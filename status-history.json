@@ -3304,12 +3304,12 @@
     },
     {
       "date": "2026-11-28",
-      "ts": "2026-11-28T22:18:57.675Z",
+      "ts": "2026-11-28T22:49:14.691Z",
       "totalEvents": 1935,
       "sources": {
         "muAthletics": 376,
         "muCalendar": 198,
-        "artsmu": 42,
+        "artsmu": 43,
         "eckert": 3,
         "campsAlumni": 9,
         "muGetInvolved": 488,
@@ -3339,7 +3339,7 @@
         "raneyCellars": "2026-11-27",
         "theBackyard": "2027-04-28"
       },
-      "runs": 11,
+      "runs": 12,
       "misses": {
         "weather": {
           "label": "Weather",
@@ -3350,13 +3350,14 @@
         },
         "manor": {
           "label": "Manor Township",
-          "count": 5,
+          "count": 6,
           "partial": 2,
-          "lastTs": "2026-11-28T18:43:16.295Z",
-          "lastError": "page 3: Request failed with status code 500"
+          "lastTs": "2026-11-28T22:49:24.450Z",
+          "lastError": "page 1: Request failed with status code 403",
+          "lastCarried": 37
         }
       }
     }
   ],
-  "lastUpdated": "2026-11-28T22:18:57.675Z"
+  "lastUpdated": "2026-11-28T22:49:14.691Z"
 }

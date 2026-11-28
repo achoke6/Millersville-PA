@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T16:45:20.540Z",
+  "generatedAt": "2026-11-28T16:53:44.562Z",
   "totalEvents": 1935,
   "withDescription": 779,
   "withImage": 175,
   "familyFriendly": 51,
   "interests": {
     "learn": 65,
-    "arts": 95,
+    "arts": 94,
     "civic": 93,
     "food": 121,
     "greek": 22,
@@ -20,7 +20,7 @@
   "sources": {
     "muAthletics": 376,
     "muCalendar": 198,
-    "artsmu": 43,
+    "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 488,
@@ -168,22 +168,24 @@
     "pendingPast": 15,
     "pendingBySource": {},
     "stalePast": 35,
-    "lastSyncAt": "2026-11-28T16:42:47.047Z"
+    "lastSyncAt": "2026-11-28T16:51:28.237Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-11-28T16:45:11.698Z"
+    "checkedAt": "2026-11-28T16:53:42.676Z"
   },
   "artsmuMerge": {
-    "fetched": 43,
-    "merged": 42,
+    "fetched": 42,
+    "merged": 41,
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -236,9 +238,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -358,7 +361,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-11-28T16:43:53.917Z",
+    "generatedAt": "2026-11-28T16:52:28.587Z",
     "toleranceMin": 15,
     "hudlEntries": 73,
     "teamsLeveled": 2,

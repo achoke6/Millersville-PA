@@ -3304,10 +3304,10 @@
     },
     {
       "date": "2026-11-28",
-      "ts": "2026-11-28T22:49:14.691Z",
-      "totalEvents": 1935,
+      "ts": "2026-11-29T00:37:52.623Z",
+      "totalEvents": 1934,
       "sources": {
-        "muAthletics": 376,
+        "muAthletics": 375,
         "muCalendar": 198,
         "artsmu": 43,
         "eckert": 3,
@@ -3321,7 +3321,7 @@
         "manor": 37,
         "raneyCellars": 5,
         "theBackyard": 26,
-        "muHudlBroadcasts": 60
+        "muHudlBroadcasts": 59
       },
       "newestDates": {
         "muAthletics": "2027-05-27",
@@ -3339,13 +3339,13 @@
         "raneyCellars": "2026-11-27",
         "theBackyard": "2027-04-28"
       },
-      "runs": 12,
+      "runs": 13,
       "misses": {
         "weather": {
           "label": "Weather",
           "count": 0,
-          "partial": 2,
-          "lastTs": "2026-11-28T13:09:09.212Z",
+          "partial": 3,
+          "lastTs": "2026-11-29T00:38:01.088Z",
           "lastError": "Open-Meteo: fetch failed"
         },
         "manor": {
@@ -3359,5 +3359,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-11-28T22:49:14.691Z"
+  "lastUpdated": "2026-11-29T00:37:52.623Z"
 }

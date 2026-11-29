@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T22:49:14.691Z",
-  "totalEvents": 1935,
+  "generatedAt": "2026-11-29T00:37:52.623Z",
+  "totalEvents": 1934,
   "withDescription": 779,
   "withImage": 175,
   "familyFriendly": 51,
@@ -18,7 +18,7 @@
   },
   "eventsToday": 2,
   "sources": {
-    "muAthletics": 376,
+    "muAthletics": 375,
     "muCalendar": 198,
     "artsmu": 43,
     "eckert": 3,
@@ -32,11 +32,11 @@
     "manor": 37,
     "raneyCellars": 5,
     "theBackyard": 26,
-    "muHudlBroadcasts": 60
+    "muHudlBroadcasts": 59
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-08-30T17:00:00.000Z",
+      "earliest": "2026-09-02T18:00:00.000Z",
       "latest": "2027-05-27T17:00:00.000Z"
     },
     "muCalendar": {
@@ -151,10 +151,10 @@
     }
   },
   "sports": {
-    "total": 911,
-    "scored": 196,
+    "total": 910,
+    "scored": 195,
     "wins": 94,
-    "losses": 90,
+    "losses": 89,
     "ties": 12
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 15,
     "pendingBySource": {},
     "stalePast": 35,
-    "lastSyncAt": "2026-11-28T22:46:53.833Z"
+    "lastSyncAt": "2026-11-29T00:34:45.253Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-11-28T22:49:07.377Z"
+    "checkedAt": "2026-11-29T00:37:44.082Z"
   },
   "artsmuMerge": {
     "fetched": 43,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -225,7 +223,7 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 376,
+        "value": 375,
         "min": 100,
         "skipped": false
       },
@@ -238,16 +236,15 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 60,
-        "inWindow": 65,
+        "matched": 59,
+        "inWindow": 64,
         "value": 0.92,
         "min": 0.5
       },
@@ -260,6 +257,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Millersville University Field Hockey vs #7 West Chester|2026-10-28T22:00:00.000Z",
+      "firstSeenAt": "2026-11-29T00:37:52.620Z",
+      "title": "Millersville University Field Hockey vs #7 West Chester",
+      "source": "MU",
+      "date": "2026-10-28T22:00:00.000Z"
+    },
     {
       "key": "Traffic Commission Meeting|2027-09-29T12:30:00.000Z",
       "firstSeenAt": "2026-11-28T14:57:13.393Z",
@@ -322,16 +326,9 @@
       "title": "Boys JV Basketball vs Eastern Lebanon County High School",
       "source": "PM",
       "date": "2026-12-01T22:00:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Wrestling @ Manheim Township High School|2026-11-30T23:00:00.000Z",
-      "firstSeenAt": "2026-11-25T19:58:31.384Z",
-      "title": "Girls Varsity Wrestling @ Manheim Township High School",
-      "source": "PM",
-      "date": "2026-11-30T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 480,
     "reasons": {
@@ -361,7 +358,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-11-28T22:48:01.855Z",
+    "generatedAt": "2026-11-29T00:36:16.489Z",
     "toleranceMin": 15,
     "hudlEntries": 73,
     "teamsLeveled": 2,

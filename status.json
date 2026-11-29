@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T07:21:04.110Z",
+  "generatedAt": "2026-11-29T09:09:04.839Z",
   "totalEvents": 1934,
   "withDescription": 779,
   "withImage": 175,
   "familyFriendly": 51,
   "interests": {
     "learn": 65,
-    "arts": 94,
+    "arts": 95,
     "civic": 93,
     "food": 121,
     "greek": 22,
@@ -20,7 +20,7 @@
   "sources": {
     "muAthletics": 375,
     "muCalendar": 198,
-    "artsmu": 42,
+    "artsmu": 43,
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 488,
@@ -72,8 +72,8 @@
       "latest": "2026-11-29T18:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-04T00:00:00.000Z",
-      "latest": "2026-12-21T00:00:00.000Z"
+      "earliest": "2026-11-29T00:00:00.000Z",
+      "latest": "2026-12-20T01:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 20
     },
     "phantomPower": {
-      "newest": "2026-12-21",
-      "daysSinceMoved": 0
+      "newest": "2026-12-20",
+      "daysSinceMoved": 1
     },
     "community": {
       "newest": "2027-05-16",
@@ -168,17 +168,17 @@
     "pendingPast": 15,
     "pendingBySource": {},
     "stalePast": 35,
-    "lastSyncAt": "2026-11-29T07:18:55.684Z"
+    "lastSyncAt": "2026-11-29T09:06:38.688Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-11-29T07:20:53.039Z"
+    "checkedAt": "2026-11-29T09:08:56.580Z"
   },
   "artsmuMerge": {
-    "fetched": 42,
-    "merged": 41,
+    "fetched": 43,
+    "merged": 42,
     "standalone": 1
   },
   "sourceHealth": {
@@ -190,7 +190,7 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 331,
+        "value": 330,
         "min": 45,
         "skipped": false
       },
@@ -261,11 +261,11 @@
   },
   "recentlyAdded": [
     {
-      "key": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT TWO|2026-12-21T00:00:00.000Z",
-      "firstSeenAt": "2026-11-29T07:21:04.107Z",
-      "title": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT TWO",
+      "key": "OBEY YOUR MASTER - Metallica Tribute|2026-11-29T00:00:00.000Z",
+      "firstSeenAt": "2026-11-29T09:09:04.837Z",
+      "title": "OBEY YOUR MASTER - Metallica Tribute",
       "source": "Other",
-      "date": "2026-12-21T00:00:00.000Z"
+      "date": "2026-11-29T00:00:00.000Z"
     },
     {
       "key": "Millersville University Field Hockey vs #7 West Chester|2026-10-28T22:00:00.000Z",
@@ -361,7 +361,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-11-29T07:19:58.882Z",
+    "generatedAt": "2026-11-29T09:07:56.195Z",
     "toleranceMin": 15,
     "hudlEntries": 73,
     "teamsLeveled": 2,

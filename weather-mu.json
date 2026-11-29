@@ -1,29 +1,8 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Friday, November 27, 2026 at 11:00 AM (Kyle Elliott, Meteorologist)",
-    "periods": [
-      {
-        "period": "This afternoon",
-        "text": "Mostly cloudy and blustery with a few brief showers. High: 48-52"
-      },
-      {
-        "period": "Tonight",
-        "text": "Mainly cloudy, breezy and mild. Low: 40-44"
-      },
-      {
-        "period": "Saturday",
-        "text": "Windy and seasonable with clouds giving way to sunshine. High: 52-56"
-      },
-      {
-        "period": "Saturday Night",
-        "text": "Mainly clear. Low: 30-34"
-      },
-      {
-        "period": "Sunday",
-        "text": "Mild with morning sunshine giving way to afternoon clouds. High: 54-58"
-      }
-    ]
+    "issued": "",
+    "periods": []
   },
   "sevenDay": {
     "issued": "Friday, November 27, 2026 at 10:58 AM (Kyle Elliott)",
@@ -128,6 +107,17 @@
   },
   "observations": [
     {
+      "time": "11:00",
+      "temp": "55",
+      "dewpoint": "31",
+      "rh": "41",
+      "windDir": "SSE",
+      "windSpeed": "3",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "10:00",
       "temp": "53",
       "dewpoint": "34",
@@ -178,17 +168,6 @@
       "rh": "73",
       "windDir": "NW",
       "windSpeed": "0",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "05:00",
-      "temp": "42",
-      "dewpoint": "28",
-      "rh": "59",
-      "windDir": "NW",
-      "windSpeed": "2",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
@@ -554,5 +533,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-11-29T15:07:55.249Z"
+  "updated": "2026-11-29T16:55:56.587Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:33:25.573Z",
+  "generatedAt": "2026-11-29T07:21:04.110Z",
   "totalEvents": 1934,
   "withDescription": 779,
   "withImage": 175,
@@ -72,8 +72,8 @@
       "latest": "2026-11-29T18:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-11-29T00:00:00.000Z",
-      "latest": "2026-12-20T01:00:00.000Z"
+      "earliest": "2026-12-04T00:00:00.000Z",
+      "latest": "2026-12-21T00:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 20
     },
     "phantomPower": {
-      "newest": "2026-12-20",
-      "daysSinceMoved": 1
+      "newest": "2026-12-21",
+      "daysSinceMoved": 0
     },
     "community": {
       "newest": "2027-05-16",
@@ -168,13 +168,13 @@
     "pendingPast": 15,
     "pendingBySource": {},
     "stalePast": 35,
-    "lastSyncAt": "2026-11-29T05:31:19.979Z"
+    "lastSyncAt": "2026-11-29T07:18:55.684Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-11-29T05:33:17.265Z"
+    "checkedAt": "2026-11-29T07:20:53.039Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -204,7 +204,7 @@
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 348,
+        "value": 347,
         "min": 30,
         "skipped": false
       },
@@ -260,6 +260,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT TWO|2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-11-29T07:21:04.107Z",
+      "title": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT TWO",
+      "source": "Other",
+      "date": "2026-12-21T00:00:00.000Z"
+    },
     {
       "key": "Millersville University Field Hockey vs #7 West Chester|2026-10-28T22:00:00.000Z",
       "firstSeenAt": "2026-11-29T00:37:52.620Z",
@@ -322,16 +329,9 @@
       "title": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT ONE",
       "source": "Other",
       "date": "2026-12-20T01:00:00.000Z"
-    },
-    {
-      "key": "Boys JV Basketball vs Eastern Lebanon County High School|2026-12-01T22:00:00.000Z",
-      "firstSeenAt": "2026-11-27T18:42:19.651Z",
-      "title": "Boys JV Basketball vs Eastern Lebanon County High School",
-      "source": "PM",
-      "date": "2026-12-01T22:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 480,
     "reasons": {
@@ -361,7 +361,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-11-29T05:32:23.332Z",
+    "generatedAt": "2026-11-29T07:19:58.882Z",
     "toleranceMin": 15,
     "hudlEntries": 73,
     "teamsLeveled": 2,

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T15:24:44.955Z",
-  "totalEvents": 1926,
-  "withDescription": 775,
+  "generatedAt": "2026-11-30T17:13:13.735Z",
+  "totalEvents": 1929,
+  "withDescription": 776,
   "withImage": 174,
   "familyFriendly": 51,
   "interests": {
@@ -23,8 +23,8 @@
     "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 484,
-    "pennManor": 632,
+    "muGetInvolved": 485,
+    "pennManor": 634,
     "borough": 45,
     "vfw": 5,
     "phantomPower": 12,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 907,
+    "total": 909,
     "scored": 194,
     "wins": 94,
     "losses": 88,
@@ -168,13 +168,13 @@
     "pendingPast": 15,
     "pendingBySource": {},
     "stalePast": 35,
-    "lastSyncAt": "2026-11-30T15:21:38.422Z"
+    "lastSyncAt": "2026-11-30T17:10:22.259Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-11-30T15:24:34.990Z"
+    "checkedAt": "2026-11-30T17:13:05.046Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -218,7 +218,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 532,
+        "value": 534,
         "min": 150,
         "skipped": false
       },
@@ -260,6 +260,27 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Women's Club Volleyball vs Messiah College|2026-12-03T19:00:00",
+      "firstSeenAt": "2026-11-30T17:13:13.733Z",
+      "title": "Women's Club Volleyball vs Messiah College",
+      "source": "MU",
+      "date": "2026-12-03T19:00:00"
+    },
+    {
+      "key": "Boys JV Basketball @ Hempfield High School|2027-01-21T23:00:00.000Z",
+      "firstSeenAt": "2026-11-30T17:13:13.733Z",
+      "title": "Boys JV Basketball @ Hempfield High School",
+      "source": "PM",
+      "date": "2027-01-21T23:00:00.000Z"
+    },
+    {
+      "key": "Boys Varsity Basketball @ Hempfield High School|2027-01-22T00:30:00.000Z",
+      "firstSeenAt": "2026-11-30T17:13:13.733Z",
+      "title": "Boys Varsity Basketball @ Hempfield High School",
+      "source": "PM",
+      "date": "2027-01-22T00:30:00.000Z"
+    },
     {
       "key": "Boys Varsity Basketball vs Eastern Lebanon County High School|2026-12-01T22:30:00.000Z",
       "firstSeenAt": "2026-11-30T14:32:48.886Z",
@@ -308,30 +329,9 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-10-06T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-11-28T14:57:13.393Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-11-28T14:57:13.393Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-11-28T14:57:13.393Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 3,
   "skippedByRule": {
     "total": 480,
     "reasons": {
@@ -346,8 +346,8 @@
     }
   },
   "gatedToStudents": {
-    "rows": 160,
-    "titles": 87,
+    "rows": 161,
+    "titles": 88,
     "rules": {
       "default-closed": 80,
       "academic-internal": 17,
@@ -355,13 +355,13 @@
       "practice": 22,
       "club-keyword": 8,
       "club-org": 7,
-      "category": 2,
-      "club-sports": 3
+      "club-sports": 4,
+      "category": 2
     },
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-11-30T15:23:21.478Z",
+    "generatedAt": "2026-11-30T17:11:41.227Z",
     "toleranceMin": 15,
     "hudlEntries": 72,
     "teamsLeveled": 2,

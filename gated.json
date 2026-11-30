@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:01:39.897Z",
+ "generatedAt": "2026-11-30T20:49:35.894Z",
  "scope": "upcoming mu-only rows (hidden from Locals), grouped by the classifier rule that gated them; repeats collapsed per title; club sports listed by ruling; non-classifier mu-only rows counted under other",
  "itemCap": 200,
  "order": [
@@ -28,8 +28,8 @@
  },
  "counts": {
   "default-closed": {
-   "rows": 80,
-   "titles": 48
+   "rows": 82,
+   "titles": 50
   },
   "academic-internal": {
    "rows": 17,
@@ -48,16 +48,16 @@
    "titles": 6
   },
   "club-org": {
-   "rows": 7,
-   "titles": 4
+   "rows": 8,
+   "titles": 5
+  },
+  "category": {
+   "rows": 3,
+   "titles": 3
   },
   "club-sports": {
    "rows": 4,
    "titles": 4
-  },
-  "category": {
-   "rows": 2,
-   "titles": 2
   }
  },
  "items": {
@@ -117,6 +117,15 @@
     "link": "https://www.millersville.edu/calendar/events/GNx5XiYLBbJOezMo7cph"
    },
    {
+    "title": "Finals Survival Night",
+    "org": "National Association for the Advancement of Colored People",
+    "source": "GetInvolved",
+    "next": "2026-12-02",
+    "count": 1,
+    "key": "Finals Survival Night|2026-12-02T23:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/13005473"
+   },
+   {
     "title": "SGA Last Stretch Event",
     "org": "Student Government Association",
     "source": "GetInvolved",
@@ -137,11 +146,11 @@
    {
     "title": "Best Buddies Vision Board Making",
     "org": "Best Buddies",
-    "source": "MU Calendar",
+    "source": "GetInvolved",
     "next": "2026-12-03",
     "count": 1,
-    "key": "Best Buddies Vision Board Making|2026-12-03T19:00:00",
-    "link": "https://www.millersville.edu/calendar/events/z3wafpZl1KzDvLPNtwde"
+    "key": "Best Buddies Vision Board Making|2026-12-04T00:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/13005480"
    },
    {
     "title": "Cozy Up for Christmas",
@@ -187,6 +196,15 @@
     "count": 1,
     "key": "Jelly cat and Lego bingo|2026-12-05T02:00:00.000Z",
     "link": "https://getinvolved.millersville.edu/event/12991501"
+   },
+   {
+    "title": "Millersville Smash Fest Fall 2026",
+    "org": "Super Smash Club",
+    "source": "GetInvolved",
+    "next": "2026-12-04",
+    "count": 1,
+    "key": "Millersville Smash Fest Fall 2026|2026-12-04T21:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/13005479"
    },
    {
     "title": "Navidades con SOLA",
@@ -784,6 +802,15 @@
     "link": "https://getinvolved.millersville.edu/event/12873687"
    },
    {
+    "title": "Karaoke and Pancakes",
+    "org": "South Village Residence Hall",
+    "source": "GetInvolved",
+    "next": "2026-12-02",
+    "count": 1,
+    "key": "Karaoke and Pancakes|2026-12-03T01:30:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/13005491"
+   },
+   {
     "title": "Alpha Sigma Tau Philanthropy Gala",
     "org": "Alpha Sigma Tau",
     "source": "GetInvolved",
@@ -809,6 +836,35 @@
     "count": 4,
     "key": "Primary Recruitment|2027-02-04T17:00:00",
     "link": "https://www.millersville.edu/calendar/events/vcTS9QmeA6U4lSABDN8K"
+   }
+  ],
+  "category": [
+   {
+    "title": "Moose Ultimate Film Review",
+    "org": "Moose Ultimate",
+    "source": "GetInvolved",
+    "next": "2026-12-02",
+    "count": 1,
+    "key": "Moose Ultimate Film Review|2026-12-02T23:30:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/13005462"
+   },
+   {
+    "title": "Fellowship Night",
+    "org": "Reformed University Fellowship",
+    "source": "GetInvolved",
+    "next": "2026-12-03",
+    "count": 1,
+    "key": "Fellowship Night|2026-12-04T01:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12646743"
+   },
+   {
+    "title": "Holiday Maker's Market",
+    "org": "Alumni",
+    "source": "GetInvolved",
+    "next": "2026-12-05",
+    "count": 1,
+    "key": "Holiday Maker's Market|2026-12-05T20:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12973438"
    }
   ],
   "club-sports": [
@@ -847,26 +903,6 @@
     "count": 1,
     "key": "'Ville Women's Club Basketball vs. Bucknell University Doubleheader Games|2027-01-23T11:00:00",
     "link": "https://www.millersville.edu/calendar/events/Ndq6lUj5qsaHsyFOCEQZ"
-   }
-  ],
-  "category": [
-   {
-    "title": "Fellowship Night",
-    "org": "Reformed University Fellowship",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Fellowship Night|2026-12-04T01:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12646743"
-   },
-   {
-    "title": "Holiday Maker's Market",
-    "org": "Alumni",
-    "source": "GetInvolved",
-    "next": "2026-12-05",
-    "count": 1,
-    "key": "Holiday Maker's Market|2026-12-05T20:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12973438"
    }
   ]
  },

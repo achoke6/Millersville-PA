@@ -3344,7 +3344,7 @@
     },
     {
       "date": "2026-11-30",
-      "ts": "2026-11-30T05:16:09.557Z",
+      "ts": "2026-11-30T07:09:53.602Z",
       "totalEvents": 1926,
       "sources": {
         "muAthletics": 375,
@@ -3379,17 +3379,17 @@
         "raneyCellars": "2026-11-27",
         "theBackyard": "2027-04-28"
       },
-      "runs": 1,
+      "runs": 2,
       "misses": {
         "weather": {
           "label": "Weather",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2026-11-30T05:16:20.178Z",
+          "partial": 2,
+          "lastTs": "2026-11-30T07:10:03.653Z",
           "lastError": "Open-Meteo: fetch failed"
         }
       }
     }
   ],
-  "lastUpdated": "2026-11-30T05:16:09.557Z"
+  "lastUpdated": "2026-11-30T07:09:53.602Z"
 }

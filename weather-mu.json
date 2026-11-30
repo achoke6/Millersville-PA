@@ -1,111 +1,154 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "",
-    "periods": []
-  },
-  "sevenDay": {
-    "issued": "Friday, November 27, 2026 at 10:58 AM (Kyle Elliott)",
-    "days": [
+    "issued": "Monday, November 30, 2026 at 08:01 AM (Harris, Leopold, Muller, Student Meteorologists)",
+    "periods": [
       {
-        "period": "Friday",
-        "sky": "Mostly Cloudy",
-        "weather": "Passing Showers",
-        "pop": ">90%",
-        "temp": "52",
-        "conf": "5"
+        "period": "Today",
+        "text": "Windy and mild with a mix of clouds and sun. High: 58-62"
       },
       {
-        "period": "Friday night",
-        "sky": "Mostly Cloudy",
-        "weather": "Breezy",
-        "pop": "<10%",
-        "temp": "42",
-        "conf": "5"
-      },
-      {
-        "period": "Saturday",
-        "sky": "Decreasing Clouds",
-        "weather": "Windy",
-        "pop": "<10%",
-        "temp": "54",
-        "conf": "5"
-      },
-      {
-        "period": "Saturday night",
-        "sky": "Mainly Clear",
-        "weather": "Fair",
-        "pop": "<10%",
-        "temp": "32",
-        "conf": "5"
-      },
-      {
-        "period": "Sunday",
-        "sky": "Increasing Clouds",
-        "weather": "Pleasant",
-        "pop": "<10%",
-        "temp": "56",
-        "conf": "5"
-      },
-      {
-        "period": "Sunday night",
-        "sky": "Mostly Cloudy",
-        "weather": "Periods of Rain",
-        "pop": "90%",
-        "temp": "44",
-        "conf": "4"
-      },
-      {
-        "period": "Monday",
-        "sky": "Mostly Cloudy",
-        "weather": "Blustery",
-        "pop": "<10%",
-        "temp": "52",
-        "conf": "4"
-      },
-      {
-        "period": "Monday night",
-        "sky": "Partly Cloudy",
-        "weather": "Fair",
-        "pop": "<10%",
-        "temp": "32",
-        "conf": "4"
+        "period": "Tonight",
+        "text": "Mainly clear. Low: 32-36"
       },
       {
         "period": "Tuesday",
-        "sky": "Partly Sunny",
-        "weather": "Seasonable",
+        "text": "Cooler with sunshine filtered through high clouds. High: 46-50"
+      },
+      {
+        "period": "Tuesday Night",
+        "text": "Mainly clear and cold. Low: 26-30"
+      },
+      {
+        "period": "Wednesday",
+        "text": "Mostly sunny and pleasant. High: 50-54"
+      }
+    ]
+  },
+  "sevenDay": {
+    "issued": "Monday, November 30, 2026 at 08:25 AM (Harris, Leopold, Muller)",
+    "days": [
+      {
+        "period": "Monday",
+        "sky": "Clouds & Sun",
+        "weather": "Windy",
+        "pop": "<10%",
+        "temp": "60",
+        "conf": "5"
+      },
+      {
+        "period": "Monday night",
+        "sky": "Mainly Clear",
+        "weather": "Fair",
+        "pop": "<10%",
+        "temp": "34",
+        "conf": "5"
+      },
+      {
+        "period": "Tuesday",
+        "sky": "Mostly Sunny",
+        "weather": "Cooler",
         "pop": "<10%",
         "temp": "48",
-        "conf": "3"
+        "conf": "5"
       },
       {
         "period": "Tuesday night",
-        "sky": "Partly Cloudy",
+        "sky": "Mainly Clear",
         "weather": "Cold",
         "pop": "<10%",
-        "temp": "26",
-        "conf": "3"
+        "temp": "28",
+        "conf": "5"
       },
       {
         "period": "Wednesday",
         "sky": "Mostly Sunny",
         "weather": "Pleasant",
         "pop": "<10%",
-        "temp": "low 50s",
-        "conf": "3"
+        "temp": "52",
+        "conf": "5"
+      },
+      {
+        "period": "Wednesday night",
+        "sky": "Mainly Clear",
+        "weather": "Fair",
+        "pop": "<10%",
+        "temp": "34",
+        "conf": "5"
       },
       {
         "period": "Thursday",
+        "sky": "Mostly Sunny",
+        "weather": "Warmer",
+        "pop": "<10%",
+        "temp": "62",
+        "conf": "5"
+      },
+      {
+        "period": "Thursday night",
+        "sky": "Partly Cloudy",
+        "weather": "Mild",
+        "pop": "<10%",
+        "temp": "40",
+        "conf": "5"
+      },
+      {
+        "period": "Friday",
         "sky": "Clouds & Sun",
-        "weather": "Milder",
+        "weather": "Mild",
+        "pop": "20%",
+        "temp": "56",
+        "conf": "4"
+      },
+      {
+        "period": "Friday night",
+        "sky": "Mostly Cloudy",
+        "weather": "Light Rain",
+        "pop": "70%",
+        "temp": "46",
+        "conf": "3"
+      },
+      {
+        "period": "Saturday",
+        "sky": "Clouds & Sun",
+        "weather": "Windy",
         "pop": "<10%",
         "temp": "upper 50s",
+        "conf": "3"
+      },
+      {
+        "period": "Sunday",
+        "sky": "Clouds & Sun",
+        "weather": "Cooler",
+        "pop": "<10%",
+        "temp": "upper 40s",
         "conf": "3"
       }
     ]
   },
   "observations": [
+    {
+      "time": "09:00",
+      "temp": "55",
+      "dewpoint": "50",
+      "rh": "85",
+      "windDir": "WNW",
+      "windSpeed": "3",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "08:00",
+      "temp": "51",
+      "dewpoint": "49",
+      "rh": "93",
+      "windDir": "SW",
+      "windSpeed": "3",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
     {
       "time": "07:00",
       "temp": "51",
@@ -149,28 +192,6 @@
       "precip": "0.06",
       "visibility": "10.0",
       "condition": "Light Rain"
-    },
-    {
-      "time": "03:00",
-      "temp": "49",
-      "dewpoint": "48",
-      "rh": "96",
-      "windDir": "SSW",
-      "windSpeed": "11",
-      "precip": "0.06",
-      "visibility": "4.9",
-      "condition": "Rain"
-    },
-    {
-      "time": "02:00",
-      "temp": "48",
-      "dewpoint": "48",
-      "rh": "97",
-      "windDir": "SSW",
-      "windSpeed": "8",
-      "precip": "0.12",
-      "visibility": "7.7",
-      "condition": "Rain"
     }
   ],
   "dailySummary": {
@@ -544,5 +565,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-11-30T12:31:55.950Z"
+  "updated": "2026-11-30T14:20:00.570Z"
 }

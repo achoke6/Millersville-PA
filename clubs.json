@@ -427,13 +427,12 @@
   },
   {
     "name": "Club Tennis",
-    "category": "Academic",
+    "category": "Sporting",
     "categories": [
-      "Academic",
-      "Sports and Leisure"
+      "Sporting"
     ],
-    "shortName": "MUCT",
-    "id": "muct"
+    "shortName": "",
+    "id": ""
   },
   {
     "name": "Coding Club",
@@ -1551,10 +1550,12 @@
   },
   {
     "name": "Society of Motion Picture and Television Engineers",
-    "category": "",
-    "categories": [],
-    "shortName": "",
-    "id": ""
+    "category": "Academic",
+    "categories": [
+      "Academic"
+    ],
+    "shortName": "SMPTE-MU",
+    "id": "smpte"
   },
   {
     "name": "Society On Latino Affairs",

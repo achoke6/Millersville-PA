@@ -3364,7 +3364,7 @@
     },
     {
       "date": "2026-12-01",
-      "ts": "2026-12-01T10:33:18.070Z",
+      "ts": "2026-12-01T12:20:43.812Z",
       "totalEvents": 1917,
       "sources": {
         "muAthletics": 374,
@@ -3399,8 +3399,18 @@
         "raneyCellars": "2026-11-27",
         "theBackyard": "2027-04-28"
       },
-      "runs": 4
+      "runs": 5,
+      "misses": {
+        "manor": {
+          "label": "Manor Township",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-01T12:20:51.279Z",
+          "lastError": "page 1: Request failed with status code 403",
+          "lastCarried": 37
+        }
+      }
     }
   ],
-  "lastUpdated": "2026-12-01T10:33:18.070Z"
+  "lastUpdated": "2026-12-01T12:20:43.812Z"
 }

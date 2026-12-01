@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T19:06:52.395Z",
-  "totalEvents": 1922,
+  "generatedAt": "2026-12-01T20:54:35.456Z",
+  "totalEvents": 1924,
   "withDescription": 773,
   "withImage": 181,
   "familyFriendly": 50,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 4
   },
-  "eventsToday": 23,
+  "eventsToday": 25,
   "sources": {
     "muAthletics": 374,
     "muCalendar": 199,
@@ -24,7 +24,7 @@
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 483,
-    "pennManor": 632,
+    "pennManor": 634,
     "borough": 45,
     "vfw": 5,
     "phantomPower": 12,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 906,
+    "total": 908,
     "scored": 192,
     "wins": 92,
     "losses": 88,
@@ -170,13 +170,13 @@
       "Campus Life": 1
     },
     "stalePast": 36,
-    "lastSyncAt": "2026-12-01T19:03:42.724Z"
+    "lastSyncAt": "2026-12-01T20:52:21.949Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-12-01T19:06:44.234Z"
+    "checkedAt": "2026-12-01T20:54:24.833Z"
   },
   "artsmuMerge": {
     "fetched": 43,
@@ -218,7 +218,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 532,
+        "value": 534,
         "min": 150,
         "skipped": false
       },
@@ -259,6 +259,27 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Girls Varsity Basketball vs Conrad Weiser High School|2026-12-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-01T20:54:35.453Z",
+      "title": "Girls Varsity Basketball vs Conrad Weiser High School",
+      "source": "PM",
+      "date": "2026-12-01T23:00:00.000Z"
+    },
+    {
+      "key": "Girls JV Basketball vs Conrad Weiser High School|2026-12-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-01T20:54:35.453Z",
+      "title": "Girls JV Basketball vs Conrad Weiser High School",
+      "source": "PM",
+      "date": "2026-12-01T23:00:00.000Z"
+    },
+    {
+      "key": "Boys JV Basketball @ Ephrata Area High School|2026-12-18T23:00:00.000Z",
+      "firstSeenAt": "2026-12-01T20:54:35.453Z",
+      "title": "Boys JV Basketball @ Ephrata Area High School",
+      "source": "PM",
+      "date": "2026-12-18T23:00:00.000Z"
+    },
     {
       "key": "Millersville University Men's Soccer vs #4W Slippery Rock|2026-11-01T18:00:00.000Z",
       "firstSeenAt": "2026-12-01T18:34:57.952Z",
@@ -307,34 +328,13 @@
       "title": "MMA Club Open Mat",
       "source": "MU",
       "date": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "key": "MMA 101 Classes|2026-12-03T00:00:00.000Z",
-      "firstSeenAt": "2026-12-01T16:43:42.509Z",
-      "title": "MMA 101 Classes",
-      "source": "MU",
-      "date": "2026-12-03T00:00:00.000Z"
-    },
-    {
-      "key": "MMA Club Open Mat|2026-12-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-01T16:43:42.509Z",
-      "title": "MMA Club Open Mat",
-      "source": "MU",
-      "date": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "key": "Historic Commission|2026-12-15T00:00:00.000Z",
-      "firstSeenAt": "2026-12-01T16:43:42.509Z",
-      "title": "Historic Commission",
-      "source": "Borough",
-      "date": "2026-12-15T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 3,
   "skippedByRule": {
-    "total": 476,
+    "total": 478,
     "reasons": {
-      "pm-sub-varsity": 311,
+      "pm-sub-varsity": 313,
       "mu-calendar-athletics": 104,
       "camps-skipped": 28,
       "intramural-dup": 1,
@@ -360,7 +360,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-01T19:05:09.476Z",
+    "generatedAt": "2026-12-01T20:53:32.469Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

@@ -119,25 +119,7 @@
     "note": "Seasonal roadside produce stand · open July–November, Mon–Sat",
     "closedDays": [
       "Sunday"
-    ],
-    "weekly": [
-      "Brussels Sprouts – $1.50 each or 4/$5.00",
-      "Cabbage – 1-9 $1.50/head · 10-49 $1.25/head · 50+ $1.00/head",
-      "Broccoli – $1.50/head or 4/$5.00",
-      "Cauliflower – $2.00/head",
-      "Romanesco – $2.00/head",
-      "Bell Peppers – 3/$1.00",
-      "Eggplant – $1.00 each or 4/$3.00",
-      "Turnips – $1.50/quart",
-      "Jalapeno Peppers – $1.00/pint or $2.00/quart",
-      "Banana Peppers (sweet) – 4/$1.00",
-      "Cayenne Peppers – 4/$1.00",
-      "Neck Pumpkins – $4.00 each",
-      "Butternut Squash – $2.00 each",
-      "Spaghetti Squash – $2.00 each",
-      "Acorn Squash – $1.50 each"
-    ],
-    "weeklyFetchedAt": "2026-11-30T12:34:13.548Z"
+    ]
   },
   "jesus-dogs": {
     "name": "Jesus Dogs",
@@ -165,8 +147,12 @@
       "Monday"
     ],
     "note": "Members & Guests · Weekly specials change each week",
-    "weekly": [],
-    "weeklyDateRange": "",
+    "weekly": [
+      "Thanksgiving Sub – $12.95",
+      "Monterey Chicken – $13.95",
+      "Prime Rib – $17.95 12 oz Queen Cut / $21.95 16 oz King Cut (Friday only)"
+    ],
+    "weeklyDateRange": "Tuesday, December 1 through Saturday, December 5",
     "recurring": {
       "Tuesday": "Shrimp Night",
       "Wednesday": "Wing Night",

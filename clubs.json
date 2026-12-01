@@ -60,12 +60,8 @@
   },
   {
     "name": "Alpha Sigma Alpha",
-    "category": "Competition",
-    "categories": [
-      "Competition",
-      "Fundraiser",
-      "Sporting"
-    ],
+    "category": "",
+    "categories": [],
     "shortName": "",
     "id": ""
   },
@@ -226,13 +222,12 @@
   },
   {
     "name": "Biology Club",
-    "category": "Meeting",
+    "category": "Academic",
     "categories": [
-      "Meeting",
-      "Social"
+      "Academic"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "Bio Club",
+    "id": "bioclub"
   },
   {
     "name": "Black Student Union",
@@ -275,9 +270,9 @@
   },
   {
     "name": "Campus Life",
-    "category": "Social",
+    "category": "Final Stretch",
     "categories": [
-      "Social"
+      "Final Stretch"
     ],
     "shortName": "",
     "id": ""
@@ -354,12 +349,12 @@
   },
   {
     "name": "Citamard Players",
-    "category": "Arts & Culture",
+    "category": "Performance",
     "categories": [
-      "Arts & Culture"
+      "Performance"
     ],
-    "shortName": "Citamard",
-    "id": "citamardplayers"
+    "shortName": "",
+    "id": ""
   },
   {
     "name": "Civic & Community Engagement",
@@ -726,8 +721,11 @@
   },
   {
     "name": "Fencing Guild",
-    "category": "",
-    "categories": [],
+    "category": "Social",
+    "categories": [
+      "Social",
+      "Sporting"
+    ],
     "shortName": "",
     "id": ""
   },
@@ -1059,13 +1057,13 @@
   },
   {
     "name": "Mathematics Educators",
-    "category": "Academic",
+    "category": "Meeting",
     "categories": [
-      "Academic",
-      "Service & Civic Engagement"
+      "Meeting",
+      "Social"
     ],
-    "shortName": "MEMU",
-    "id": "memu"
+    "shortName": "",
+    "id": ""
   },
   {
     "name": "McNairy Library",
@@ -1094,8 +1092,10 @@
   },
   {
     "name": "Men's Club Lacrosse",
-    "category": "",
-    "categories": [],
+    "category": "Fundraiser",
+    "categories": [
+      "Fundraiser"
+    ],
     "shortName": "",
     "id": ""
   },
@@ -1263,23 +1263,19 @@
   },
   {
     "name": "National Association for the Advancement of Colored People",
-    "category": "Academic",
+    "category": "Social",
     "categories": [
-      "Academic",
-      "Service & Civic Engagement",
-      "Identity-Based"
+      "Social"
     ],
-    "shortName": "NAACP",
-    "id": "naacp"
+    "shortName": "",
+    "id": ""
   },
   {
     "name": "National Science Teachers Association MU",
-    "category": "Academic",
-    "categories": [
-      "Academic"
-    ],
-    "shortName": "NSTA MU",
-    "id": "nsta-mu"
+    "category": "",
+    "categories": [],
+    "shortName": "",
+    "id": ""
   },
   {
     "name": "National Society of Black Engineers",
@@ -1575,8 +1571,10 @@
   },
   {
     "name": "South Village Residence Hall",
-    "category": "",
-    "categories": [],
+    "category": "Social",
+    "categories": [
+      "Social"
+    ],
     "shortName": "South Village",
     "id": ""
   },
@@ -1894,10 +1892,8 @@
   },
   {
     "name": "WIXQ 91.7 FM",
-    "category": "Tabling",
-    "categories": [
-      "Tabling"
-    ],
+    "category": "",
+    "categories": [],
     "shortName": "",
     "id": ""
   },

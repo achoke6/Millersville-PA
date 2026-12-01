@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-11-30T12:34:23.296Z",
-  "totalEvents": 1926,
-  "withDescription": 775,
-  "withImage": 174,
-  "familyFriendly": 51,
+  "generatedAt": "2026-12-01T15:56:36.738Z",
+  "totalEvents": 1919,
+  "withDescription": 770,
+  "withImage": 170,
+  "familyFriendly": 50,
   "interests": {
     "learn": 65,
-    "arts": 95,
+    "arts": 96,
     "civic": 93,
     "food": 121,
-    "greek": 22,
+    "greek": 23,
     "causes": 32,
-    "music": 89,
+    "music": 90,
     "crafts": 14,
     "active": 4,
-    "reshall": 3
+    "reshall": 4
   },
-  "eventsToday": 18,
+  "eventsToday": 23,
   "sources": {
-    "muAthletics": 375,
-    "muCalendar": 198,
+    "muAthletics": 374,
+    "muCalendar": 199,
     "artsmu": 43,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 484,
+    "muGetInvolved": 479,
     "pennManor": 632,
     "borough": 45,
     "vfw": 5,
@@ -31,8 +31,8 @@
     "community": 13,
     "manor": 37,
     "raneyCellars": 5,
-    "theBackyard": 26,
-    "muHudlBroadcasts": 59
+    "theBackyard": 25,
+    "muHudlBroadcasts": 57
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -56,12 +56,12 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-01T11:30:00.000Z",
+      "earliest": "2026-09-02T11:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-01T21:30:00.000Z",
-      "latest": "2027-10-25T20:00:00.000Z"
+      "earliest": "2026-09-02T20:00:00.000Z",
+      "latest": "2027-11-30T21:00:00.000Z"
     },
     "borough": {
       "earliest": "2026-09-02T22:30:00.000Z",
@@ -88,7 +88,7 @@
       "latest": "2026-11-27T23:00:00.000Z"
     },
     "theBackyard": {
-      "earliest": "2026-09-01T15:00:00.000Z",
+      "earliest": "2026-09-02T15:00:00.000Z",
       "latest": "2027-04-28T15:00:00.000Z"
     }
   },
@@ -99,82 +99,84 @@
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 88
+      "daysSinceMoved": 89
     },
     "eckert": {
       "newest": "2026-11-12",
-      "daysSinceMoved": 21
+      "daysSinceMoved": 22
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 42
+      "daysSinceMoved": 43
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 27
+      "daysSinceMoved": 28
     },
     "pennManor": {
-      "newest": "2027-10-25",
-      "daysSinceMoved": 36
+      "newest": "2027-11-30",
+      "daysSinceMoved": 1
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 30
+      "daysSinceMoved": 31
     },
     "vfw": {
       "newest": "2026-11-29",
-      "daysSinceMoved": 21
+      "daysSinceMoved": 22
     },
     "phantomPower": {
       "newest": "2026-12-21",
-      "daysSinceMoved": 1
+      "daysSinceMoved": 2
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 20
+      "daysSinceMoved": 21
     },
     "manor": {
       "newest": "2027-11-24",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "raneyCellars": {
       "newest": "2026-11-27",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 53
+      "daysSinceMoved": 54
     }
   },
   "sports": {
-    "total": 907,
-    "scored": 194,
-    "wins": 94,
+    "total": 906,
+    "scored": 192,
+    "wins": 92,
     "losses": 88,
     "ties": 12
   },
   "registrations": {
-    "open": 2,
-    "next2Weeks": 1,
-    "nextClose": "2026-12-01",
+    "open": 1,
+    "next2Weeks": 0,
+    "nextClose": "2027-05-16",
     "openNoDeadline": 0
   },
   "reviewQueue": {
-    "pendingFuture": 0,
+    "pendingFuture": 1,
     "pendingPast": 15,
-    "pendingBySource": {},
-    "stalePast": 35,
-    "lastSyncAt": "2026-11-30T12:31:53.676Z"
+    "pendingBySource": {
+      "Campus Life": 1
+    },
+    "stalePast": 36,
+    "lastSyncAt": "2026-12-01T15:54:06.279Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-11-30T12:34:13.929Z"
+    "checkedAt": "2026-12-01T15:56:29.977Z"
   },
   "artsmuMerge": {
     "fetched": 43,
@@ -188,28 +190,28 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 329,
+        "value": 364,
         "min": 45,
         "skipped": false
       },
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 178,
+        "value": 177,
         "min": 60,
         "skipped": false
       },
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 346,
+        "value": 345,
         "min": 30,
         "skipped": false
       },
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 335,
+        "value": 334,
         "min": 21,
         "skipped": false
       },
@@ -223,7 +225,7 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 375,
+        "value": 374,
         "min": 100,
         "skipped": false
       },
@@ -243,9 +245,9 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 59,
+        "matched": 57,
         "inWindow": 64,
-        "value": 0.92,
+        "value": 0.89,
         "min": 0.5
       },
       {
@@ -258,81 +260,81 @@
   },
   "recentlyAdded": [
     {
-      "key": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT TWO|2026-12-21T00:00:00.000Z",
-      "firstSeenAt": "2026-11-29T10:57:17.927Z",
-      "title": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT TWO",
-      "source": "Other",
-      "date": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Field Hockey vs #7 West Chester|2026-10-28T22:00:00.000Z",
-      "firstSeenAt": "2026-11-29T00:37:52.620Z",
-      "title": "Millersville University Field Hockey vs #7 West Chester",
+      "key": "Holiday Resin Crafts|2026-12-02T19:00:00.000Z",
+      "firstSeenAt": "2026-12-01T15:56:36.737Z",
+      "title": "Holiday Resin Crafts",
       "source": "MU",
-      "date": "2026-10-28T22:00:00.000Z"
+      "date": "2026-12-02T19:00:00.000Z"
     },
     {
-      "key": "Traffic Commission Meeting|2027-09-29T12:30:00.000Z",
-      "firstSeenAt": "2026-11-28T14:57:13.393Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-09-29T12:30:00.000Z"
+      "key": "Girls JV Wrestling @ Governor Mifflin High School|2026-12-28T15:00:00.000Z",
+      "firstSeenAt": "2026-12-01T15:56:36.737Z",
+      "title": "Girls JV Wrestling @ Governor Mifflin High School",
+      "source": "PM",
+      "date": "2026-12-28T15:00:00.000Z"
     },
     {
-      "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
-      "firstSeenAt": "2026-11-28T14:57:13.393Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-10-04T23:00:00.000Z"
+      "key": "Millersville University Field Hockey vs #5 Bloomsburg|2026-10-31T17:00:00.000Z",
+      "firstSeenAt": "2026-12-01T05:49:46.817Z",
+      "title": "Millersville University Field Hockey vs #5 Bloomsburg",
+      "source": "MU",
+      "date": "2026-10-31T17:00:00.000Z"
     },
     {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-11-28T14:57:13.393Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
+      "key": "Millersville University Women's Soccer vs #5E Bloomsburg|2026-10-31T18:00:00.000Z",
+      "firstSeenAt": "2026-12-01T05:49:46.817Z",
+      "title": "Millersville University Women's Soccer vs #5E Bloomsburg",
+      "source": "MU",
+      "date": "2026-10-31T18:00:00.000Z"
     },
     {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-11-28T14:57:13.393Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
+      "key": "YDSA General Meeting|2026-11-17T18:30:00",
+      "firstSeenAt": "2026-12-01T00:26:10.716Z",
+      "title": "YDSA General Meeting",
+      "source": "MU",
+      "date": "2026-11-17T18:30:00"
     },
     {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-11-28T14:57:13.393Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
+      "key": "RUF Bible Study|2026-11-17T19:00:00",
+      "firstSeenAt": "2026-12-01T00:26:10.716Z",
+      "title": "RUF Bible Study",
+      "source": "MU",
+      "date": "2026-11-17T19:00:00"
     },
     {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-11-28T14:57:13.393Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
+      "key": "Boys Varsity Basketball @ Eastern Lebanon County High School|2027-11-30T21:00:00.000Z",
+      "firstSeenAt": "2026-12-01T00:26:10.716Z",
+      "title": "Boys Varsity Basketball @ Eastern Lebanon County High School",
+      "source": "PM",
+      "date": "2027-11-30T21:00:00.000Z"
     },
     {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-11-28T14:57:13.393Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
+      "key": "FALL ART SALES!|2026-11-17T10:00:00",
+      "firstSeenAt": "2026-11-30T20:49:36.162Z",
+      "title": "FALL ART SALES!",
+      "source": "MU",
+      "date": "2026-11-17T10:00:00"
     },
     {
-      "key": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT ONE|2026-12-20T01:00:00.000Z",
-      "firstSeenAt": "2026-11-28T07:45:10.111Z",
-      "title": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT ONE",
-      "source": "Other",
-      "date": "2026-12-20T01:00:00.000Z"
+      "key": "SGA Student Appreciation Event|2026-11-17T17:30:00",
+      "firstSeenAt": "2026-11-30T20:49:36.162Z",
+      "title": "SGA Student Appreciation Event",
+      "source": "MU",
+      "date": "2026-11-17T17:30:00"
+    },
+    {
+      "key": "Citamard Shorts|2026-11-19T23:30:00.000Z",
+      "firstSeenAt": "2026-11-30T20:49:36.162Z",
+      "title": "Citamard Shorts",
+      "source": "MU",
+      "date": "2026-11-19T23:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
-    "total": 480,
+    "total": 476,
     "reasons": {
-      "pm-sub-varsity": 315,
+      "pm-sub-varsity": 311,
       "mu-calendar-athletics": 104,
       "camps-skipped": 28,
       "intramural-dup": 1,
@@ -343,24 +345,24 @@
     }
   },
   "gatedToStudents": {
-    "rows": 160,
-    "titles": 87,
+    "rows": 152,
+    "titles": 86,
     "rules": {
-      "default-closed": 80,
-      "academic-internal": 17,
-      "title-meeting-tabling": 21,
-      "practice": 22,
-      "club-keyword": 8,
-      "club-org": 7,
-      "category": 2,
-      "club-sports": 3
+      "practice": 19,
+      "default-closed": 81,
+      "title-meeting-tabling": 15,
+      "club-keyword": 6,
+      "club-org": 8,
+      "academic-internal": 16,
+      "category": 3,
+      "club-sports": 4
     },
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-11-30T12:33:05.106Z",
+    "generatedAt": "2026-12-01T15:55:38.234Z",
     "toleranceMin": 15,
-    "hudlEntries": 72,
+    "hudlEntries": 71,
     "teamsLeveled": 2,
     "checked": 8,
     "agree": 7,

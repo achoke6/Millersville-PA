@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T16:07:26.711Z",
-  "totalEvents": 1918,
-  "withDescription": 769,
-  "withImage": 170,
+  "generatedAt": "2026-12-01T16:43:42.512Z",
+  "totalEvents": 1922,
+  "withDescription": 773,
+  "withImage": 178,
   "familyFriendly": 50,
   "interests": {
     "learn": 65,
@@ -16,14 +16,14 @@
     "active": 4,
     "reshall": 4
   },
-  "eventsToday": 22,
+  "eventsToday": 23,
   "sources": {
     "muAthletics": 374,
     "muCalendar": 199,
     "artsmu": 43,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 479,
+    "muGetInvolved": 483,
     "pennManor": 632,
     "borough": 45,
     "vfw": 5,
@@ -32,7 +32,7 @@
     "manor": 37,
     "raneyCellars": 5,
     "theBackyard": 25,
-    "muHudlBroadcasts": 57
+    "muHudlBroadcasts": 65
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -170,13 +170,13 @@
       "Campus Life": 1
     },
     "stalePast": 36,
-    "lastSyncAt": "2026-12-01T16:04:10.718Z"
+    "lastSyncAt": "2026-12-01T16:41:14.954Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-12-01T16:07:19.242Z"
+    "checkedAt": "2026-12-01T16:43:32.554Z"
   },
   "artsmuMerge": {
     "fetched": 43,
@@ -245,8 +245,8 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 57,
-        "inWindow": 64,
+        "matched": 65,
+        "inWindow": 73,
         "value": 0.89,
         "min": 0.5
       },
@@ -260,77 +260,77 @@
   },
   "recentlyAdded": [
     {
-      "key": "Holiday Resin Crafts|2026-12-02T19:00:00.000Z",
-      "firstSeenAt": "2026-12-01T15:56:36.737Z",
-      "title": "Holiday Resin Crafts",
+      "key": "Borough Council Meeting|2026-09-08T22:00:00.000Z",
+      "firstSeenAt": "2026-12-01T16:43:42.509Z",
+      "title": "Borough Council Meeting",
+      "source": "Borough",
+      "date": "2026-09-08T22:00:00.000Z"
+    },
+    {
+      "key": "Borough Council Meeting|2026-09-22T22:00:00.000Z",
+      "firstSeenAt": "2026-12-01T16:43:42.509Z",
+      "title": "Borough Council Meeting",
+      "source": "Borough",
+      "date": "2026-09-22T22:00:00.000Z"
+    },
+    {
+      "key": "Borough Council Meeting|2026-10-13T22:00:00.000Z",
+      "firstSeenAt": "2026-12-01T16:43:42.509Z",
+      "title": "Borough Council Meeting",
+      "source": "Borough",
+      "date": "2026-10-13T22:00:00.000Z"
+    },
+    {
+      "key": "Civil Service Commission|2026-10-19T22:00:00.000Z",
+      "firstSeenAt": "2026-12-01T16:43:42.509Z",
+      "title": "Civil Service Commission",
+      "source": "Borough",
+      "date": "2026-10-19T22:00:00.000Z"
+    },
+    {
+      "key": "Borough Council Meeting|2026-10-27T22:00:00.000Z",
+      "firstSeenAt": "2026-12-01T16:43:42.509Z",
+      "title": "Borough Council Meeting",
+      "source": "Borough",
+      "date": "2026-10-27T22:00:00.000Z"
+    },
+    {
+      "key": "MMA Club Open Mat|2026-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-01T16:43:42.509Z",
+      "title": "MMA Club Open Mat",
       "source": "MU",
-      "date": "2026-12-02T19:00:00.000Z"
+      "date": "2026-12-02T00:00:00.000Z"
     },
     {
-      "key": "Girls JV Wrestling @ Governor Mifflin High School|2026-12-28T15:00:00.000Z",
-      "firstSeenAt": "2026-12-01T15:56:36.737Z",
-      "title": "Girls JV Wrestling @ Governor Mifflin High School",
-      "source": "PM",
-      "date": "2026-12-28T15:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Field Hockey vs #5 Bloomsburg|2026-10-31T17:00:00.000Z",
-      "firstSeenAt": "2026-12-01T05:49:46.817Z",
-      "title": "Millersville University Field Hockey vs #5 Bloomsburg",
+      "key": "MMA 101 Classes|2026-12-03T00:00:00.000Z",
+      "firstSeenAt": "2026-12-01T16:43:42.509Z",
+      "title": "MMA 101 Classes",
       "source": "MU",
-      "date": "2026-10-31T17:00:00.000Z"
+      "date": "2026-12-03T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Women's Soccer vs #5E Bloomsburg|2026-10-31T18:00:00.000Z",
-      "firstSeenAt": "2026-12-01T05:49:46.817Z",
-      "title": "Millersville University Women's Soccer vs #5E Bloomsburg",
+      "key": "MMA Club Open Mat|2026-12-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-01T16:43:42.509Z",
+      "title": "MMA Club Open Mat",
       "source": "MU",
-      "date": "2026-10-31T18:00:00.000Z"
+      "date": "2026-12-04T00:00:00.000Z"
     },
     {
-      "key": "YDSA General Meeting|2026-11-17T18:30:00",
-      "firstSeenAt": "2026-12-01T00:26:10.716Z",
-      "title": "YDSA General Meeting",
+      "key": "Historic Commission|2026-12-15T00:00:00.000Z",
+      "firstSeenAt": "2026-12-01T16:43:42.509Z",
+      "title": "Historic Commission",
+      "source": "Borough",
+      "date": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "key": "Game vs Bucknell|2027-01-23T15:00:00.000Z",
+      "firstSeenAt": "2026-12-01T16:43:42.509Z",
+      "title": "Game vs Bucknell",
       "source": "MU",
-      "date": "2026-11-17T18:30:00"
-    },
-    {
-      "key": "RUF Bible Study|2026-11-17T19:00:00",
-      "firstSeenAt": "2026-12-01T00:26:10.716Z",
-      "title": "RUF Bible Study",
-      "source": "MU",
-      "date": "2026-11-17T19:00:00"
-    },
-    {
-      "key": "Boys Varsity Basketball @ Eastern Lebanon County High School|2027-11-30T21:00:00.000Z",
-      "firstSeenAt": "2026-12-01T00:26:10.716Z",
-      "title": "Boys Varsity Basketball @ Eastern Lebanon County High School",
-      "source": "PM",
-      "date": "2027-11-30T21:00:00.000Z"
-    },
-    {
-      "key": "FALL ART SALES!|2026-11-17T10:00:00",
-      "firstSeenAt": "2026-11-30T20:49:36.162Z",
-      "title": "FALL ART SALES!",
-      "source": "MU",
-      "date": "2026-11-17T10:00:00"
-    },
-    {
-      "key": "SGA Student Appreciation Event|2026-11-17T17:30:00",
-      "firstSeenAt": "2026-11-30T20:49:36.162Z",
-      "title": "SGA Student Appreciation Event",
-      "source": "MU",
-      "date": "2026-11-17T17:30:00"
-    },
-    {
-      "key": "Citamard Shorts|2026-11-19T23:30:00.000Z",
-      "firstSeenAt": "2026-11-30T20:49:36.162Z",
-      "title": "Citamard Shorts",
-      "source": "MU",
-      "date": "2026-11-19T23:30:00.000Z"
+      "date": "2027-01-23T15:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 10,
   "skippedByRule": {
     "total": 476,
     "reasons": {
@@ -345,22 +345,22 @@
     }
   },
   "gatedToStudents": {
-    "rows": 152,
-    "titles": 86,
+    "rows": 156,
+    "titles": 89,
     "rules": {
       "practice": 19,
-      "default-closed": 81,
+      "default-closed": 84,
       "title-meeting-tabling": 15,
       "club-keyword": 6,
       "club-org": 8,
       "academic-internal": 16,
       "category": 3,
-      "club-sports": 4
+      "club-sports": 5
     },
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-01T16:05:47.143Z",
+    "generatedAt": "2026-12-01T16:42:42.624Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

@@ -3848,6 +3848,8 @@ async function runScraper() {
         }
 
         let muCount = 0;
+        let muCalAllDayCount = 0;      // 2026-12-01: rows starting 12:00 AM, flagged all-day (see the emit block)
+        const muCalAllDayEnds = {};    // the feed's END time-of-day on those rows — logged, so a REAL midnight event would stand out
         let muCalEtixRows = 0;   // rows carrying an etix /p/ link in ANY field (2026-09-21 canary)
 
         // ---- Coursedog `category` OUTAGE (2026-09-25) ----
@@ -4149,8 +4151,24 @@ async function runScraper() {
                 ? (obj.startDate.length === 16 ? obj.startDate + ':00' : obj.startDate)
                 : '';
 
+            // ALL-DAY rows (Adam's 2026-11-25 ruling, built 12-01): Coursedog publishes holidays,
+            // breaks and academic dates with a 12:00 AM start, and the site printed them as
+            // "12:00 AM – 2:00 AM" ("HAPPY THANKSGIVING! - University Closed"). A row whose start
+            // is exactly 00:00 is flagged allDay — the app prints "All Day". `date` is NOT
+            // touched: the event key is title|date, so nothing re-keys (deep links, featured.json
+            // and override matches hold) and the row still sorts first on its day. No endTime is
+            // added (this source never emitted one). The feed's end time-of-day is only COUNTED
+            // for the log line below — a real midnight event would show there as e.g. `02:00`.
+            const muCalAllDay = /T00:00(?::00)?$/.test(startRaw);
+            if (muCalAllDay) {
+                muCalAllDayCount++;
+                const endHm = String(obj.endDate || '').slice(11, 16) || 'none';
+                muCalAllDayEnds[endHm] = (muCalAllDayEnds[endHm] || 0) + 1;
+            }
+
             events.push({
                 title: decoratedTitle, date: startRaw, location: eventLoc,
+                ...(muCalAllDay ? { allDay: true } : {}),
                 tags: [...new Set(tags)], price: pricing.price,
                 ticketLink: pricing.link, sourceLink,
                 ...(pricing.ticketStatus ? { ticketStatus: pricing.ticketStatus } : {}),
@@ -4162,6 +4180,7 @@ async function runScraper() {
             muCount++;
         });
         console.log(`✅ MU Calendar (non-sport): ${muCount} events`);
+        if (muCalAllDayCount) console.log(`  🗓 MU Calendar: ${muCalAllDayCount} row(s) starting 12:00 AM flagged all-day (feed end times: ${Object.entries(muCalAllDayEnds).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ×${v}`).join(' · ')})`);
         if (muCalProxyBlank === 0) {
             console.log(`  ✓ MU Calendar: category populated by proxy on all ${data.data.length} rows (Coursedog lookup + customerName heuristics dormant; ${cdLookupNote})`);
         } else if (muCalCatEmpty === 0) {
@@ -7897,6 +7916,7 @@ async function runScraper() {
             if ((candidates[0].ensembleAlias || familyFunFest) && isArtsmuEvent(loser.event) && !isArtsmuEvent(winner)
                 && loser.event.date && parseEventInstant(loser.event.date) !== parseEventInstant(winner.date)) {
                 winner.date = loser.event.date;
+                delete winner.allDay;   // 2026-12-01: an MU Calendar all-day (12:00 AM) winner that takes artsmu's real showtime is not all-day any more
                 if (loser.event.endTime) winner.endTime = loser.event.endTime; else if (winner.endTime) delete winner.endTime;
                 timeMerged = true;
             }

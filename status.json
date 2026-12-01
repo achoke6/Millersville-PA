@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-01T14:08:37.699Z",
-  "totalEvents": 1917,
-  "withDescription": 769,
-  "withImage": 169,
+  "generatedAt": "2026-12-01T15:56:36.738Z",
+  "totalEvents": 1919,
+  "withDescription": 770,
+  "withImage": 170,
   "familyFriendly": 50,
   "interests": {
     "learn": 65,
-    "arts": 95,
+    "arts": 96,
     "civic": 93,
     "food": 121,
     "greek": 23,
     "causes": 32,
     "music": 90,
-    "crafts": 13,
+    "crafts": 14,
     "active": 4,
     "reshall": 4
   },
@@ -20,11 +20,11 @@
   "sources": {
     "muAthletics": 374,
     "muCalendar": 199,
-    "artsmu": 42,
+    "artsmu": 43,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 478,
-    "pennManor": 631,
+    "muGetInvolved": 479,
+    "pennManor": 632,
     "borough": 45,
     "vfw": 5,
     "phantomPower": 12,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 905,
+    "total": 906,
     "scored": 192,
     "wins": 92,
     "losses": 88,
@@ -164,21 +164,23 @@
     "openNoDeadline": 0
   },
   "reviewQueue": {
-    "pendingFuture": 0,
+    "pendingFuture": 1,
     "pendingPast": 15,
-    "pendingBySource": {},
+    "pendingBySource": {
+      "Campus Life": 1
+    },
     "stalePast": 36,
-    "lastSyncAt": "2026-12-01T14:06:11.932Z"
+    "lastSyncAt": "2026-12-01T15:54:06.279Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-12-01T14:08:30.728Z"
+    "checkedAt": "2026-12-01T15:56:29.977Z"
   },
   "artsmuMerge": {
-    "fetched": 42,
-    "merged": 41,
+    "fetched": 43,
+    "merged": 42,
     "standalone": 1
   },
   "sourceHealth": {
@@ -216,7 +218,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 531,
+        "value": 532,
         "min": 150,
         "skipped": false
       },
@@ -257,6 +259,20 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Holiday Resin Crafts|2026-12-02T19:00:00.000Z",
+      "firstSeenAt": "2026-12-01T15:56:36.737Z",
+      "title": "Holiday Resin Crafts",
+      "source": "MU",
+      "date": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "key": "Girls JV Wrestling @ Governor Mifflin High School|2026-12-28T15:00:00.000Z",
+      "firstSeenAt": "2026-12-01T15:56:36.737Z",
+      "title": "Girls JV Wrestling @ Governor Mifflin High School",
+      "source": "PM",
+      "date": "2026-12-28T15:00:00.000Z"
+    },
     {
       "key": "Millersville University Field Hockey vs #5 Bloomsburg|2026-10-31T17:00:00.000Z",
       "firstSeenAt": "2026-12-01T05:49:46.817Z",
@@ -312,23 +328,9 @@
       "title": "Citamard Shorts",
       "source": "MU",
       "date": "2026-11-19T23:30:00.000Z"
-    },
-    {
-      "key": "Pie a Player|2026-11-20T20:00:00.000Z",
-      "firstSeenAt": "2026-11-30T20:49:36.162Z",
-      "title": "Pie a Player",
-      "source": "MU",
-      "date": "2026-11-20T20:00:00.000Z"
-    },
-    {
-      "key": "Citamard Shorts|2026-11-20T23:30:00.000Z",
-      "firstSeenAt": "2026-11-30T20:49:36.162Z",
-      "title": "Citamard Shorts",
-      "source": "MU",
-      "date": "2026-11-20T23:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
     "total": 476,
     "reasons": {
@@ -343,11 +345,11 @@
     }
   },
   "gatedToStudents": {
-    "rows": 151,
-    "titles": 85,
+    "rows": 152,
+    "titles": 86,
     "rules": {
       "practice": 19,
-      "default-closed": 80,
+      "default-closed": 81,
       "title-meeting-tabling": 15,
       "club-keyword": 6,
       "club-org": 8,
@@ -358,7 +360,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-01T14:07:25.388Z",
+    "generatedAt": "2026-12-01T15:55:38.234Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

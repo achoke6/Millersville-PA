@@ -1,11 +1,11 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Tuesday, December 01, 2026 at 08:18 AM (Guillaume, Johnson, Kerby, Lowell, Student Meteorologists)",
+    "issued": "Tuesday, December 01, 2026 at 11:58 AM (Daugherty and Rooney, Student Meteorologists)",
     "periods": [
       {
-        "period": "Today",
-        "text": "Cooler with sunshine filtered through high clouds High: 46-50"
+        "period": "This afternoon",
+        "text": "Partly sunny and cooler. High: 46-50"
       },
       {
         "period": "Tonight",
@@ -26,7 +26,7 @@
     ]
   },
   "sevenDay": {
-    "issued": "Tuesday, December 01, 2026 at 08:35 AM (Guillaume, Johnson, Kerby, Lowell)",
+    "issued": "Tuesday, December 01, 2026 at 11:47 AM (Guillaume, Johnson, Kerby, Lowell)",
     "days": [
       {
         "period": "Tuesday",
@@ -78,7 +78,7 @@
       },
       {
         "period": "Friday",
-        "sky": "Mostly Cloudy",
+        "sky": "Mostly Sunny",
         "weather": "Afternoon Showers",
         "pop": "60%",
         "temp": "56",
@@ -128,6 +128,28 @@
   },
   "observations": [
     {
+      "time": "13:00",
+      "temp": "45",
+      "dewpoint": "30",
+      "rh": "55",
+      "windDir": "WNW",
+      "windSpeed": "5",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "12:00",
+      "temp": "46",
+      "dewpoint": "28",
+      "rh": "51",
+      "windDir": "NNW",
+      "windSpeed": "7",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "11:00",
       "temp": "44",
       "dewpoint": "30",
@@ -166,28 +188,6 @@
       "dewpoint": "29",
       "rh": "67",
       "windDir": "WSW",
-      "windSpeed": "2",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "07:00",
-      "temp": "34",
-      "dewpoint": "27",
-      "rh": "77",
-      "windDir": "WSW",
-      "windSpeed": "2",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "06:00",
-      "temp": "35",
-      "dewpoint": "27",
-      "rh": "72",
-      "windDir": "W",
       "windSpeed": "2",
       "precip": "0.00",
       "visibility": "12 +",
@@ -536,9 +536,9 @@
     "yearMinDate": "January 21"
   },
   "discussion": {
-    "headline": "Heavy Rain, wind to hamper thanksgiving day plans",
-    "dateLine": "2:00 p.m. Tuesday, November 24, 2026",
-    "excerpt": "Thanksgiving Week kicked off on a partly-to-mostly cloudy, breezy and mild note across northern MD and southeastern PA. A cold front swept through the Commonwealth on Monday and brought a few brief showers to the Lower Susquehanna Valley, but the majority of the day was dry with temperatures in the 60s. Behind the front, northerly winds of 10-20 mph have ushered a much cooler and drier air mass into the region this afternoon. …",
+    "headline": "wet and mild conditions to rule the roost this december",
+    "dateLine": "11:30 a.m. Tuesday, December 1, 2026",
+    "excerpt": "Due to plenty of mild nights and a slew of days with high temperatures above 60°F, November 2026 concluded as the warmest on record at Millersville University since 1914. The Thanksgiving deluge helped mitigate the monthly rainfall deficit, but precipitation was still below normal (see below). …",
     "url": "https://www.millersville.edu/weathercenter/forecasts/weather-discussion.php"
   },
   "images": {
@@ -546,6 +546,13 @@
     "surfaceAnalysis": "https://www.wpc.ncep.noaa.gov/sfc/radsfcus_exp_new.gif"
   },
   "videos": [
+    {
+      "title": "Short Term Forecast 12/01/2026",
+      "videoId": "qG2KwW42Qr0",
+      "url": "https://www.youtube.com/watch?v=qG2KwW42Qr0",
+      "published": "2026-12-01T16:46:35+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/qG2KwW42Qr0/hqdefault.jpg"
+    },
     {
       "title": "Short Term Forecast 11/30/2026",
       "videoId": "T_131DMKSJE",
@@ -566,15 +573,8 @@
       "url": "https://www.youtube.com/watch?v=bCH79P0Buew",
       "published": "2026-11-25T13:50:55+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/bCH79P0Buew/hqdefault.jpg"
-    },
-    {
-      "title": "Short Term Forecast 11/24/2026",
-      "videoId": "SSGsmqJ3wyc",
-      "url": "https://www.youtube.com/watch?v=SSGsmqJ3wyc",
-      "published": "2026-11-24T16:38:52+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/SSGsmqJ3wyc/hqdefault.jpg"
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-01T16:04:12.904Z"
+  "updated": "2026-12-01T18:32:37.184Z"
 }

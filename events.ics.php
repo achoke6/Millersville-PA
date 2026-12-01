@@ -266,9 +266,37 @@ function buildVevent($e) {
     // Time-TBA playoff rows (pm-postseason.json date-only entries, 2026-11-11) go out as
     // ALL-DAY events so subscribers never see the build's noon placeholder as a real time.
     $timeTBA = !empty($e['timeTBA']);
-    if ($timeTBA) {
-        $etDay = clone $dt; $etDay->setTimezone(new DateTimeZone('America/New_York'));
-        $etNext = clone $etDay; $etNext->modify('+1 day');
+    // ALL-DAY rows (2026-12-01): every row the site prints as "All Day" ($e['allDay']) goes
+    // out as an all-day entry as well — MU Calendar holidays / breaks / academic dates, Penn
+    // Manor book fairs and chorus days, Borough / Raney / Backyard date entries, multi-day MU
+    // meets. Before this they exported with the clock time their stored date happens to carry
+    // (12:00 AM – 2:00 AM, 12:00 AM – 11:59 PM, 7:00 AM …). Display only: nothing here touches
+    // which events a subscription matches (eventMatchesFeed above is unchanged).
+    //   First day = the Eastern date of the stored start (every source's anchor — Eastern
+    //   midnight, noon UTC, noon Eastern — falls on the right day).
+    //   Last day  = the Eastern date 12 h + 1 s BEFORE the stored end. That lands inside the
+    //   true last day for all three end shapes: 11:59:59 PM of the last day (Penn Manor),
+    //   10:59 PM of the last day (MU meets), and "start + N×24 h" (Borough-style), and it is
+    //   safe across the clock change. No endTime, an end on the first day, or a Time-TBA row
+    //   = one day (Time-TBA rows are unchanged: one day + "(time TBA)" in the SUMMARY).
+    $allDay = $timeTBA || !empty($e['allDay']);
+    if ($allDay) {
+        $etZone = new DateTimeZone('America/New_York');
+        $etDay = clone $dt; $etDay->setTimezone($etZone);
+        $lastYmd = $etDay->format('Y-m-d');
+        if (!$timeTBA && !empty($e['endTime'])) {
+            $endEt = parseInstant((string)$e['endTime']);
+            if ($endEt) {
+                $endEt->setTimezone($etZone);
+                $endEt->modify('-43201 seconds');
+                $endYmd = $endEt->format('Y-m-d');
+                // Later than the first day, and sane (a bad end must not paint months).
+                $spanDays = (int) round((strtotime($endYmd . ' 12:00:00 UTC') - strtotime($lastYmd . ' 12:00:00 UTC')) / 86400);
+                if ($spanDays >= 1 && $spanDays <= 60) $lastYmd = $endYmd;
+            }
+        }
+        $etNext = new DateTime($lastYmd . ' 00:00:00', $etZone);   // DTEND is exclusive: the day AFTER the last day
+        $etNext->modify('+1 day');
         $lines[] = 'DTSTART;VALUE=DATE:' . $etDay->format('Ymd');
         $lines[] = 'DTEND;VALUE=DATE:'   . $etNext->format('Ymd');
     } else {

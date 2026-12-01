@@ -43,6 +43,46 @@ function resolveEndTime({ origStart, origEnd, instanceStart, isAllDay = false })
     return end.toISOString();
 }
 
+// icalIsAllDay(ev) — is this iCal entry a DATE entry (no clock time)?  (2026-12-01)
+// The Borough and Backyard parsers used to ask "does it start at midnight UTC?". That is
+// also exactly what a 7 PM Eastern meeting looks like in winter (and an 8 PM one in summer),
+// so the Borough's Historic Commission — 7 PM, second Monday — was treated as all-day and
+// parked on the NEXT day ("All Day, Tue Dec 15" for Mon Dec 14, 7 PM). The feed says which
+// it is: all-day entries are written DTSTART;VALUE=DATE (node-ical: datetype 'date',
+// start.dateOnly), timed ones DTSTART;TZID=America/New_York or a UTC instant. Probe of the
+// live Borough feed, 12-01: 476 VALUE=DATE / 1,554 TZID / 477 UTC entries.
+// The last clause keeps one shape-only fallback (the MU Sidearm rule): a midnight-UTC start
+// whose span is a whole number of days. A meeting never has that; a date-typed entry that
+// lost its type would.
+function icalIsAllDay(ev) {
+    if (!ev) return false;
+    if (ev.datetype === 'date' || (ev.start && ev.start.dateOnly)) return true;
+    const st = new Date(ev.start), en = ev.end ? new Date(ev.end) : null;
+    if (isNaN(st.getTime()) || !en || isNaN(en.getTime())) return false;
+    const span = en.getTime() - st.getTime();
+    return st.getUTCHours() === 0 && st.getUTCMinutes() === 0 && span >= 86400000 && span % 86400000 === 0;
+}
+// An all-day entry sits at noon UTC on its own date so the calendar day holds in Eastern.
+function icalNoonUTC(d) {
+    const x = new Date(d);
+    return new Date(Date.UTC(x.getUTCFullYear(), x.getUTCMonth(), x.getUTCDate(), 12, 0, 0));
+}
+// icalOccInstant(ev, occ) — the true instant of one expanded occurrence of a TIMED series.
+// On the runner (clock zone UTC) the occurrence node-ical's repeat rule hands back already IS
+// that instant: a DTSTART;TZID=America/New_York series is expanded in its own zone, so 6 PM
+// stays 6 PM on both sides of the clock change (proven on node-ical 0.20.1 with the Borough
+// feed's exact entry shapes). On a machine whose clock zone is NOT UTC, rrule.js shifts such
+// occurrences by that machine's own UTC offset — adding the offset back makes the result the
+// same everywhere (it adds 0 on the runner). Series written in UTC carry no zone and are
+// returned unshifted, so they are left alone. NOTE: this covers the TIME only. The EXDATE /
+// edited-instance keys and the all-day dates in the Borough and Backyard blocks have always
+// assumed a UTC clock (the old code gave different rows under America/New_York too) — the
+// scraper is meant to run on the UTC runner.
+function icalOccInstant(ev, occ) {
+    const zoned = !!(ev && ev.rrule && ev.rrule.origOptions && ev.rrule.origOptions.tzid);
+    return new Date(occ.getTime() + (zoned ? occ.getTimezoneOffset() * 60000 : 0));
+}
+
 
 // Load shortnames-overlay.json once at startup. Used to populate event
 // orgShortName fields on the way out, so the marauder home pill can show
@@ -2771,8 +2811,20 @@ async function runScraper() {
                     schools.forEach(s => prior.schools.add(s));
                     continue;
                 }
+                // ALL-DAY rows (Adam, 2026-12-01): the district enters book fairs, chorus days,
+                // assemblies and some concerts as ALL-DAY events — TEC sends 12:00:00 AM → 11:59:59 PM
+                // Eastern — and the site printed "12:00 AM". Flagged allDay so the app prints "All
+                // Day". Two signals, either is enough: TEC's own `all_day` (carried on the record as
+                // ev.allDay since the REST migration, never read until now) OR the whole-day span
+                // itself (midnight start AND 23:59:59 end, both read in Eastern so it holds across
+                // the clock change). `date` and `endTime` are NOT touched — the event key is
+                // title|date, so nothing re-keys, and a week-long Book Fair keeps its date range.
+                const pmEtClock = d => (d && !isNaN(d.getTime())) ? new Intl.DateTimeFormat('en-GB', { timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).format(d) : '';
+                const pmAllDayFlag = ev.allDay === true;
+                const pmAllDaySpan = pmEtClock(eventDate) === '00:00:00' && pmEtClock(ev.end ? new Date(ev.end) : null) === '23:59:59';
                 pmGenPending.push({
                     key: mergeKey, title, eventDate,
+                    allDay: pmAllDayFlag || pmAllDaySpan, allDayFlag: pmAllDayFlag,
                     endTime: resolveEndTime({ origStart: ev.start, origEnd: ev.end, instanceStart: eventDate }),
                     schools: new Set(schools), venue: ev.location || '',
                     tags: [...new Set(tags)],
@@ -2782,6 +2834,7 @@ async function runScraper() {
             }
         }
         let pmGenMerged = 0, pmGenPrefixed = 0;
+        let pmGenAllDay = 0, pmGenAllDayFlag = 0;   // 2026-12-01: all-day rows, and how many of them TEC flagged itself
         for (const p of pmGenPending) {
             const schoolList = [...p.schools];
             const shorts = schoolList.map(pmSchoolShort);
@@ -2801,14 +2854,17 @@ async function runScraper() {
             events.push({
                 title, date: p.eventDate.toISOString(),
                 endTime: p.endTime,
+                ...(p.allDay ? { allDay: true } : {}),
                 location,
                 tags: p.tags, price: "Free", ticketLink: "",
                 sourceLink: p.sourceLink,
                 streamLink: p.streamLink
             });
             pmGenCount++;
+            if (p.allDay) { pmGenAllDay++; if (p.allDayFlag) pmGenAllDayFlag++; }
         }
         console.log(`✅ Penn Manor (general): ${pmGenCount} non-athletic events (${pmGenPrefixed} school-prefixed, ${pmGenMerged} multi-school merges; athletics come from the athletics-category feed below)`);
+        if (pmGenAllDay) console.log(`  🗓 Penn Manor (general): ${pmGenAllDay} all-day row(s) flagged (TEC all_day on ${pmGenAllDayFlag}; ${pmGenAllDay - pmGenAllDayFlag} by whole-day span only)`);
         pmCarry.ok.general = true;
     } catch (e) { console.error("❌ Penn Manor error:", e.message); recordMiss('pennManorGeneral', 'Penn Manor calendar', e); pmCarryApply('general', 'Penn Manor (general)'); }
 
@@ -4923,6 +4979,7 @@ async function runScraper() {
         let boroughRecurring = 0;
         let boroughCollectionSkipped = 0;
         let boroughSpamSkipped = 0;
+        let boroughRecTimed = 0, boroughRecAllDay = 0, boroughRecUtcSeries = 0;   // 2026-12-01 canary (log line below)
 
         // Recurring municipal collection days (trash/recycling, woody yard waste,
         // appliance/tire) are intentionally NOT surfaced on the app — Adam's
@@ -4984,24 +5041,25 @@ async function runScraper() {
                 try {
                     const occurrences = ev.rrule.between(pastDate, futureDate);
                     for (const occ of occurrences) {
-                        const origStart = new Date(ev.start);
-                        
-                        // Get the date from the occurrence (UTC components = intended local date)
+                        // The occurrence's UTC calendar date — the key the feed's own exceptions (EXDATE,
+                        // edited instances) are filed under. Unchanged.
                         const occYear = occ.getUTCFullYear();
                         const occMonth = occ.getUTCMonth();
                         const occDay = occ.getUTCDate();
-                        
-                        // Detect all-day events: they have midnight UTC start or the ical 'datetype' is 'date-time' vs 'date'
-                        const isAllDay = (origStart.getUTCHours() === 0 && origStart.getUTCMinutes() === 0) ||
-                                         (ev.start && ev.start.dateOnly) ||
-                                         (ev.datetype === 'date');
-                        
-                        // For all-day events, use noon UTC so the date stays correct in Eastern time
-                        // For timed events, use the original UTC time
-                        const origHour = isAllDay ? 12 : origStart.getUTCHours();
-                        const origMin = isAllDay ? 0 : origStart.getUTCMinutes();
-                        
-                        const eventDate = new Date(Date.UTC(occYear, occMonth, occDay, origHour, origMin, 0));
+
+                        // TIMED series (2026-12-01): the occurrence node-ical hands back IS the meeting's
+                        // true instant — the feed writes DTSTART;TZID=America/New_York and the repeat
+                        // rule is expanded in that zone, so 6 PM stays 6 PM on both sides of the clock
+                        // change. The old code threw that time away and stamped the SERIES' first UTC
+                        // hour on every date, which is an hour late all summer for a series entered in
+                        // winter (Borough Council read 7:00 PM Mar–Oct; the Borough meets at 6:00).
+                        // ALL-DAY series: noon UTC on the occurrence's date, as before — but decided by
+                        // the entry's date type (icalIsAllDay), not by "starts at midnight UTC".
+                        const isAllDay = icalIsAllDay(ev);
+                        const eventDate = isAllDay
+                            ? new Date(Date.UTC(occYear, occMonth, occDay, 12, 0, 0))
+                            : icalOccInstant(ev, occ);
+                        if (isAllDay) boroughRecAllDay++; else { boroughRecTimed++; if (occ === occurrences[0] && ev.start && ev.start.tz === 'Etc/UTC') boroughRecUtcSeries++; }
 
                         // Check for exceptions/modifications (EXDATE)
                         const occKey = `${occYear}-${String(occMonth+1).padStart(2,'0')}-${String(occDay).padStart(2,'0')}`;
@@ -5020,8 +5078,11 @@ async function runScraper() {
                             const boroughStream = /council/i.test(modTitle) ? 'https://www.youtube.com/@MillersvilleBorough/streams' : '';
                             events.push({
                                 title: modTitle,
-                                date: new Date(mod.start).toISOString(),
-                                endTime: resolveEndTime({ origStart: mod.start, origEnd: mod.end, instanceStart: mod.start, isAllDay }),
+                                // 2026-12-01: an edited instance is judged by ITS OWN date type (an edited
+                                // all-day instance used to come out timed at midnight UTC, unflagged).
+                                date: (icalIsAllDay(mod) ? icalNoonUTC(mod.start) : new Date(mod.start)).toISOString(),
+                                endTime: resolveEndTime({ origStart: mod.start, origEnd: mod.end, instanceStart: icalIsAllDay(mod) ? icalNoonUTC(mod.start) : mod.start, isAllDay: icalIsAllDay(mod) }),
+                                ...(icalIsAllDay(mod) ? { allDay: true } : {}),
                                 location: mod.location || loc,
                                 tags: ['Borough'],
                                 price: 'Free', ticketLink: '',
@@ -5053,9 +5114,10 @@ async function runScraper() {
                 let eventDate = new Date(ev.start);
                 if (isNaN(eventDate.getTime()) || eventDate < pastDate || eventDate >= futureDate) continue;
 
-                // Fix all-day events: midnight UTC → noon UTC so date stays correct in Eastern
-                const singleIsAllDay = (eventDate.getUTCHours() === 0 && eventDate.getUTCMinutes() === 0) ||
-                                       (ev.start && ev.start.dateOnly) || (ev.datetype === 'date');
+                // All-day events: midnight UTC → noon UTC so the date stays correct in Eastern.
+                // 2026-12-01: decided by the entry's date type (icalIsAllDay) — a single meeting at
+                // 7 PM EST / 8 PM EDT is midnight UTC too and used to land here.
+                const singleIsAllDay = icalIsAllDay(ev);
                 if (singleIsAllDay) {
                     eventDate = new Date(Date.UTC(eventDate.getUTCFullYear(), eventDate.getUTCMonth(), eventDate.getUTCDate(), 12, 0, 0));
                 }
@@ -5077,6 +5139,7 @@ async function runScraper() {
             }
         }
         console.log(`✅ Borough Calendar: ${boroughCount} events (${boroughRecurring} from recurring)`);
+        console.log(`  🕒 Borough recurring: ${boroughRecTimed} timed row(s) at each meeting's own Eastern time, ${boroughRecAllDay} all-day${boroughRecUtcSeries ? ` — ⚠️ ${boroughRecUtcSeries} timed series written in UTC (repeats at a fixed UTC hour; check it across the clock change)` : ''}`);
         if (boroughCollectionSkipped) console.log(`  ⏭️ skipped ${boroughCollectionSkipped} recurring collection day(s) (trash/yard-waste/appliance — intentionally hidden)`);
         if (boroughSpamSkipped) console.log(`  🚫 filtered ${boroughSpamSkipped} vendor/transaction spam event(s) from Borough calendar`);
 
@@ -5558,18 +5621,16 @@ async function runScraper() {
                 try {
                     const occurrences = ev.rrule.between(pastDate, futureDate);
                     for (const occ of occurrences) {
-                        const origStart = new Date(ev.start);
-                        // UTC components of the occurrence = intended local date
+                        // The occurrence's UTC calendar date = the key EXDATE / edited instances use.
                         const occYear = occ.getUTCFullYear();
                         const occMonth = occ.getUTCMonth();
                         const occDay = occ.getUTCDate();
-                        const isAllDay = (origStart.getUTCHours() === 0 && origStart.getUTCMinutes() === 0) ||
-                                         (ev.start && ev.start.dateOnly) ||
-                                         (ev.datetype === 'date');
-                        // All-day → noon UTC so the date stays correct in ET
-                        const origHour = isAllDay ? 12 : origStart.getUTCHours();
-                        const origMin = isAllDay ? 0 : origStart.getUTCMinutes();
-                        const eventDate = new Date(Date.UTC(occYear, occMonth, occDay, origHour, origMin, 0));
+                        // 2026-12-01 (same fix as the Borough block): a timed occurrence is used AS IS —
+                        // icalOccInstant; all-day = date type, parked at noon UTC.
+                        const isAllDay = icalIsAllDay(ev);
+                        const eventDate = isAllDay
+                            ? new Date(Date.UTC(occYear, occMonth, occDay, 12, 0, 0))
+                            : icalOccInstant(ev, occ);
 
                         const occKey = `${occYear}-${String(occMonth+1).padStart(2,'0')}-${String(occDay).padStart(2,'0')}`;
                         if (ev.exdate) {
@@ -5583,9 +5644,9 @@ async function runScraper() {
                             const mod = ev.recurrences[occKey];
                             backyardEmit({
                                 title: (mod.summary || title).trim(),
-                                date: new Date(mod.start).toISOString(),
-                                endTime: resolveEndTime({ origStart: mod.start, origEnd: mod.end, instanceStart: mod.start, isAllDay }),
-                                location: mod.location, description: mod.description, allDay: isAllDay
+                                date: (icalIsAllDay(mod) ? icalNoonUTC(mod.start) : new Date(mod.start)).toISOString(),
+                                endTime: resolveEndTime({ origStart: mod.start, origEnd: mod.end, instanceStart: icalIsAllDay(mod) ? icalNoonUTC(mod.start) : mod.start, isAllDay: icalIsAllDay(mod) }),
+                                location: mod.location, description: mod.description, allDay: icalIsAllDay(mod)
                             });
                         } else {
                             backyardEmit({
@@ -5604,9 +5665,9 @@ async function runScraper() {
             } else {
                 let eventDate = new Date(ev.start);
                 if (isNaN(eventDate.getTime()) || eventDate < pastDate || eventDate >= futureDate) continue;
-                // All-day events: midnight UTC → noon UTC so date stays correct in ET
-                const singleIsAllDay = (eventDate.getUTCHours() === 0 && eventDate.getUTCMinutes() === 0) ||
-                                       (ev.start && ev.start.dateOnly) || (ev.datetype === 'date');
+                // All-day events: midnight UTC → noon UTC so the date stays correct in ET.
+                // 2026-12-01: by date type (icalIsAllDay), not "starts at midnight UTC".
+                const singleIsAllDay = icalIsAllDay(ev);
                 if (singleIsAllDay) {
                     eventDate = new Date(Date.UTC(eventDate.getUTCFullYear(), eventDate.getUTCMonth(), eventDate.getUTCDate(), 12, 0, 0));
                 }

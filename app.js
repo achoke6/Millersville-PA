@@ -3398,7 +3398,12 @@ function isMultiDay(e) {
     const start = new Date(e.date);
     const end = getEventEndTime(e);
     if (!start || !end || isNaN(start.getTime()) || isNaN(end.getTime())) return false;
-    return (end.getTime() - start.getTime()) > 12 * 3600 * 1000;
+    // 2026-12-01: ...AND the end must fall on a LATER calendar day. A one-day all-day entry
+    // (Penn Manor sends 12:00 AM → 11:59:59 PM = 24 h) passed the duration test alone and the
+    // popup printed "Dec 4 – Dec 4"; it now reads as one day ("Friday, December 4, 2026 · All
+    // Day"). The 8pm–midnight show above is still short of 12 h, and a real multi-day row
+    // still ends on a later day, so neither changes.
+    return (end.getTime() - start.getTime()) > 12 * 3600 * 1000 && toDateStr(end) !== toDateStr(start);
 }
 // ==============================================================================
 

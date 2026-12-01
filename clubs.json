@@ -222,13 +222,12 @@
   },
   {
     "name": "Biology Club",
-    "category": "Meeting",
+    "category": "Academic",
     "categories": [
-      "Meeting",
-      "Social"
+      "Academic"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "Bio Club",
+    "id": "bioclub"
   },
   {
     "name": "Black Student Union",
@@ -722,8 +721,11 @@
   },
   {
     "name": "Fencing Guild",
-    "category": "",
-    "categories": [],
+    "category": "Social",
+    "categories": [
+      "Social",
+      "Sporting"
+    ],
     "shortName": "",
     "id": ""
   },
@@ -1270,12 +1272,10 @@
   },
   {
     "name": "National Science Teachers Association MU",
-    "category": "Academic",
-    "categories": [
-      "Academic"
-    ],
-    "shortName": "NSTA MU",
-    "id": "nsta-mu"
+    "category": "",
+    "categories": [],
+    "shortName": "",
+    "id": ""
   },
   {
     "name": "National Society of Black Engineers",

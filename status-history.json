@@ -1,42 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-02",
-      "ts": "2026-09-03T01:00:11.856Z",
-      "totalEvents": 1191,
-      "sources": {
-        "muAthletics": 316,
-        "muCalendar": 158,
-        "artsmu": 21,
-        "campsAlumni": 40,
-        "muGetInvolved": 286,
-        "pennManor": 60,
-        "borough": 67,
-        "vfw": 11,
-        "phantomPower": 13,
-        "community": 22,
-        "manor": 42,
-        "raneyCellars": 5,
-        "theBackyard": 11,
-        "muHudlBroadcasts": 0
-      },
-      "newestDates": {
-        "muAthletics": "2027-05-27",
-        "muCalendar": "2027-06-04",
-        "artsmu": "2027-05-02",
-        "campsAlumni": "2027-04-03",
-        "muGetInvolved": "2027-05-05",
-        "pennManor": "2026-09-25",
-        "borough": "2026-12-25",
-        "vfw": "2026-10-22",
-        "phantomPower": "2026-10-04",
-        "community": "2027-04-16",
-        "manor": "2027-09-01",
-        "raneyCellars": "2026-09-10",
-        "theBackyard": "2026-09-30"
-      }
-    },
-    {
       "date": "2026-09-03",
       "ts": "2026-09-04T02:59:15.864Z",
       "totalEvents": 1149,
@@ -3397,7 +3361,46 @@
           "lastCarried": 37
         }
       }
+    },
+    {
+      "date": "2026-12-01",
+      "ts": "2026-12-01T05:49:46.838Z",
+      "totalEvents": 1917,
+      "sources": {
+        "muAthletics": 374,
+        "muCalendar": 199,
+        "artsmu": 42,
+        "eckert": 3,
+        "campsAlumni": 9,
+        "muGetInvolved": 478,
+        "pennManor": 631,
+        "borough": 45,
+        "vfw": 5,
+        "phantomPower": 12,
+        "community": 13,
+        "manor": 37,
+        "raneyCellars": 5,
+        "theBackyard": 25,
+        "muHudlBroadcasts": 57
+      },
+      "newestDates": {
+        "muAthletics": "2027-05-27",
+        "muCalendar": "2027-11-11",
+        "artsmu": "2027-06-04",
+        "eckert": "2026-11-12",
+        "campsAlumni": "2027-08-20",
+        "muGetInvolved": "2027-10-27",
+        "pennManor": "2027-11-30",
+        "borough": "2027-10-31",
+        "vfw": "2026-11-29",
+        "phantomPower": "2026-12-21",
+        "community": "2027-05-16",
+        "manor": "2027-11-24",
+        "raneyCellars": "2026-11-27",
+        "theBackyard": "2027-04-28"
+      },
+      "runs": 1
     }
   ],
-  "lastUpdated": "2026-12-01T04:02:10.035Z"
+  "lastUpdated": "2026-12-01T05:49:46.838Z"
 }

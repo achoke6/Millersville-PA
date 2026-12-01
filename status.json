@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T04:02:10.035Z",
-  "totalEvents": 1920,
-  "withDescription": 771,
+  "generatedAt": "2026-12-01T05:49:46.838Z",
+  "totalEvents": 1917,
+  "withDescription": 769,
   "withImage": 169,
-  "familyFriendly": 51,
+  "familyFriendly": 50,
   "interests": {
     "learn": 65,
     "arts": 95,
@@ -16,10 +16,10 @@
     "active": 4,
     "reshall": 4
   },
-  "eventsToday": 18,
+  "eventsToday": 23,
   "sources": {
-    "muAthletics": 375,
-    "muCalendar": 200,
+    "muAthletics": 374,
+    "muCalendar": 199,
     "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
@@ -32,7 +32,7 @@
     "manor": 37,
     "raneyCellars": 5,
     "theBackyard": 25,
-    "muHudlBroadcasts": 59
+    "muHudlBroadcasts": 57
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -99,82 +99,82 @@
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 88
+      "daysSinceMoved": 89
     },
     "eckert": {
       "newest": "2026-11-12",
-      "daysSinceMoved": 21
+      "daysSinceMoved": 22
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 42
+      "daysSinceMoved": 43
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 27
+      "daysSinceMoved": 28
     },
     "pennManor": {
       "newest": "2027-11-30",
-      "daysSinceMoved": 0
+      "daysSinceMoved": 1
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 30
+      "daysSinceMoved": 31
     },
     "vfw": {
       "newest": "2026-11-29",
-      "daysSinceMoved": 21
+      "daysSinceMoved": 22
     },
     "phantomPower": {
       "newest": "2026-12-21",
-      "daysSinceMoved": 1
+      "daysSinceMoved": 2
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 20
+      "daysSinceMoved": 21
     },
     "manor": {
       "newest": "2027-11-24",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "raneyCellars": {
       "newest": "2026-11-27",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 53
+      "daysSinceMoved": 54
     }
   },
   "sports": {
-    "total": 906,
-    "scored": 193,
-    "wins": 93,
+    "total": 905,
+    "scored": 192,
+    "wins": 92,
     "losses": 88,
     "ties": 12
   },
   "registrations": {
-    "open": 2,
-    "next2Weeks": 1,
-    "nextClose": "2026-12-01",
+    "open": 1,
+    "next2Weeks": 0,
+    "nextClose": "2027-05-16",
     "openNoDeadline": 0
   },
   "reviewQueue": {
     "pendingFuture": 0,
     "pendingPast": 15,
     "pendingBySource": {},
-    "stalePast": 35,
-    "lastSyncAt": "2026-12-01T03:59:41.720Z"
+    "stalePast": 36,
+    "lastSyncAt": "2026-12-01T05:47:47.878Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-12-01T04:01:58.799Z"
+    "checkedAt": "2026-12-01T05:49:37.526Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -195,7 +195,7 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 178,
+        "value": 177,
         "min": 60,
         "skipped": false
       },
@@ -223,7 +223,7 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 375,
+        "value": 374,
         "min": 100,
         "skipped": false
       },
@@ -243,9 +243,9 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 59,
+        "matched": 57,
         "inWindow": 64,
-        "value": 0.92,
+        "value": 0.89,
         "min": 0.5
       },
       {
@@ -257,6 +257,20 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Millersville University Field Hockey vs #5 Bloomsburg|2026-10-31T17:00:00.000Z",
+      "firstSeenAt": "2026-12-01T05:49:46.817Z",
+      "title": "Millersville University Field Hockey vs #5 Bloomsburg",
+      "source": "MU",
+      "date": "2026-10-31T17:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Women's Soccer vs #5E Bloomsburg|2026-10-31T18:00:00.000Z",
+      "firstSeenAt": "2026-12-01T05:49:46.817Z",
+      "title": "Millersville University Women's Soccer vs #5E Bloomsburg",
+      "source": "MU",
+      "date": "2026-10-31T18:00:00.000Z"
+    },
     {
       "key": "YDSA General Meeting|2026-11-17T18:30:00",
       "firstSeenAt": "2026-12-01T00:26:10.716Z",
@@ -312,23 +326,9 @@
       "title": "Citamard Shorts",
       "source": "MU",
       "date": "2026-11-20T23:30:00.000Z"
-    },
-    {
-      "key": "Citamard Shorts|2026-11-21T23:30:00.000Z",
-      "firstSeenAt": "2026-11-30T20:49:36.162Z",
-      "title": "Citamard Shorts",
-      "source": "MU",
-      "date": "2026-11-21T23:30:00.000Z"
-    },
-    {
-      "key": "MEMU Meeting|2026-11-23T23:00:00.000Z",
-      "firstSeenAt": "2026-11-30T20:49:36.162Z",
-      "title": "MEMU Meeting",
-      "source": "MU",
-      "date": "2026-11-23T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
     "total": 476,
     "reasons": {
@@ -343,22 +343,22 @@
     }
   },
   "gatedToStudents": {
-    "rows": 165,
-    "titles": 92,
+    "rows": 151,
+    "titles": 85,
     "rules": {
-      "default-closed": 82,
-      "academic-internal": 17,
-      "title-meeting-tabling": 21,
-      "practice": 22,
-      "club-keyword": 8,
+      "practice": 19,
+      "default-closed": 80,
+      "title-meeting-tabling": 15,
+      "club-keyword": 6,
       "club-org": 8,
+      "academic-internal": 16,
       "category": 3,
       "club-sports": 4
     },
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-01T04:00:48.476Z",
+    "generatedAt": "2026-12-01T05:48:47.969Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

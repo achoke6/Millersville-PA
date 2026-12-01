@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T04:02:09.891Z",
+ "generatedAt": "2026-12-01T05:49:46.672Z",
  "scope": "upcoming mu-only rows (hidden from Locals), grouped by the classifier rule that gated them; repeats collapsed per title; club sports listed by ruling; non-classifier mu-only rows counted under other",
  "itemCap": 200,
  "order": [
@@ -27,29 +27,29 @@
   "club-sports": "Club sports (MU-only by ruling)"
  },
  "counts": {
-  "default-closed": {
-   "rows": 82,
-   "titles": 50
-  },
-  "academic-internal": {
-   "rows": 17,
-   "titles": 2
-  },
-  "title-meeting-tabling": {
-   "rows": 21,
-   "titles": 17
-  },
   "practice": {
-   "rows": 22,
+   "rows": 19,
    "titles": 5
   },
+  "default-closed": {
+   "rows": 80,
+   "titles": 48
+  },
+  "title-meeting-tabling": {
+   "rows": 15,
+   "titles": 13
+  },
   "club-keyword": {
-   "rows": 8,
+   "rows": 6,
    "titles": 6
   },
   "club-org": {
    "rows": 8,
    "titles": 5
+  },
+  "academic-internal": {
+   "rows": 16,
+   "titles": 1
   },
   "category": {
    "rows": 3,
@@ -61,25 +61,54 @@
   }
  },
  "items": {
-  "default-closed": [
+  "practice": [
    {
-    "title": "MMA 101 Classes",
-    "org": "Mixed Martial Arts Club",
+    "title": "Men's Ice Hockey Practice (D2)",
+    "org": "Men's Ice Hockey (D2)",
     "source": "GetInvolved",
-    "next": "2026-11-30",
-    "count": 1,
-    "key": "MMA 101 Classes|2026-12-01T00:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12968017"
+    "next": "2026-12-01",
+    "count": 12,
+    "key": "Men's Ice Hockey Practice (D2)|2026-12-01T11:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12843509"
    },
    {
-    "title": "Thanksgiving Break Ends - Classes resume at 7:00AM",
-    "org": "Registrar's Office",
-    "source": "MU Calendar",
-    "next": "2026-11-30",
+    "title": "Pickleball Practice",
+    "org": "Pickleball Club",
+    "source": "GetInvolved",
+    "next": "2026-12-01",
     "count": 1,
-    "key": "Thanksgiving Break Ends - Classes resume at 7:00AM|2026-11-30T00:00:00",
-    "link": "https://www.millersville.edu/calendar/events/kCAJO8i189FaNSmSRACf"
+    "key": "Pickleball Practice|2026-12-01T23:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12986953"
    },
+   {
+    "title": "Weekly Practice",
+    "org": "Equestrian Club",
+    "source": "GetInvolved",
+    "next": "2026-12-01",
+    "count": 2,
+    "key": "Weekly Practice|2026-12-01T22:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12818033"
+   },
+   {
+    "title": "Moose Ultimate Practice",
+    "org": "Moose Ultimate",
+    "source": "GetInvolved",
+    "next": "2026-12-02",
+    "count": 2,
+    "key": "Moose Ultimate Practice|2026-12-03T00:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12846116"
+   },
+   {
+    "title": "Practices (after Nov 4th)",
+    "org": "Fencing Guild",
+    "source": "GetInvolved",
+    "next": "2026-12-02",
+    "count": 2,
+    "key": "Practices (after Nov 4th)|2026-12-02T22:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12745959"
+   }
+  ],
+  "default-closed": [
    {
     "title": "Finish Strong!",
     "org": "University College",
@@ -513,81 +542,7 @@
     "link": "https://www.millersville.edu/calendar/events/pcLxA33HGK8UY5qXf1La"
    }
   ],
-  "academic-internal": [
-   {
-    "title": "President's Commissions: Fall Gathering 2026",
-    "org": "Office Of The President",
-    "source": "MU Calendar",
-    "next": "2026-11-30",
-    "count": 1,
-    "key": "President's Commissions: Fall Gathering 2026|2026-11-30T16:00:00",
-    "link": "https://www.millersville.edu/calendar/events/Th8z9aVr4IinPhahF19K"
-   },
-   {
-    "title": "Tell School of Music Recital Hour",
-    "org": "Visual & Performing Arts",
-    "source": "GetInvolved",
-    "next": "2026-12-02",
-    "count": 16,
-    "key": "Tell School of Music Recital Hour|2026-12-02T20:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12688493"
-   }
-  ],
   "title-meeting-tabling": [
-   {
-    "title": "Books and Banter General Meeting (2nd 1/2 of November Book)",
-    "org": "Books & Banter",
-    "source": "MU Calendar",
-    "next": "2026-11-30",
-    "count": 1,
-    "key": "Books and Banter General Meeting (2nd 1/2 of November Book)|2026-11-30T19:00:00",
-    "link": "https://www.millersville.edu/calendar/events/Ps759atKcGaEpuf9gkM5"
-   },
-   {
-    "title": "FSL: New Member Meeting",
-    "org": "Campus Life",
-    "source": "MU Calendar",
-    "next": "2026-11-30",
-    "count": 4,
-    "key": "FSL: New Member Meeting|2026-11-30T17:00:00",
-    "link": "https://www.millersville.edu/calendar/events/BA2YxGDzXchro4uc4SvQ"
-   },
-   {
-    "title": "Math Club + MEMU: Final Meeting",
-    "org": "Math Club",
-    "source": "GetInvolved",
-    "next": "2026-11-30",
-    "count": 1,
-    "key": "Math Club + MEMU: Final Meeting|2026-11-30T23:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12843436"
-   },
-   {
-    "title": "Mock Trial Club Meeting",
-    "org": "Mock Trial Club",
-    "source": "GetInvolved",
-    "next": "2026-11-30",
-    "count": 2,
-    "key": "Mock Trial Club Meeting|2026-11-30T22:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12832066"
-   },
-   {
-    "title": "Phi Alpha Theta Meeting",
-    "org": "Phi Alpha Theta",
-    "source": "GetInvolved",
-    "next": "2026-11-30",
-    "count": 1,
-    "key": "Phi Alpha Theta Meeting|2026-11-30T21:30:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12701761"
-   },
-   {
-    "title": "Reformed University Fellowship Prayer Meeting",
-    "org": "Reformed University Fellowship",
-    "source": "GetInvolved",
-    "next": "2026-11-30",
-    "count": 1,
-    "key": "Reformed University Fellowship Prayer Meeting|2026-11-30T22:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12701725"
-   },
    {
     "title": "Creative Writers Guild General Meeting",
     "org": "Creative Writers Guild",
@@ -614,6 +569,15 @@
     "count": 1,
     "key": "Equestrian Club Weekly Meeting|2026-12-02T00:30:00.000Z",
     "link": "https://getinvolved.millersville.edu/event/12818669"
+   },
+   {
+    "title": "FSL: New Member Meeting",
+    "org": "Fraternity & Sorority Life",
+    "source": "GetInvolved",
+    "next": "2026-12-01",
+    "count": 3,
+    "key": "FSL: New Member Meeting|2026-12-01T22:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12990159"
    },
    {
     "title": "SGA Advocacy Tabling",
@@ -661,6 +625,15 @@
     "link": "https://www.millersville.edu/calendar/events/UJBchwYPeQGXJJxjbMiY"
    },
    {
+    "title": "Mock Trial Club Meeting",
+    "org": "Mock Trial Club",
+    "source": "GetInvolved",
+    "next": "2026-12-02",
+    "count": 1,
+    "key": "Mock Trial Club Meeting|2026-12-02T22:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12832067"
+   },
+   {
     "title": "SGA Weekly Meeting",
     "org": "Student Government Association",
     "source": "GetInvolved",
@@ -688,72 +661,7 @@
     "link": "https://getinvolved.millersville.edu/event/12695973"
    }
   ],
-  "practice": [
-   {
-    "title": "Moose Ultimate Practice",
-    "org": "Moose Ultimate",
-    "source": "GetInvolved",
-    "next": "2026-11-30",
-    "count": 3,
-    "key": "Moose Ultimate Practice|2026-12-01T00:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12846115"
-   },
-   {
-    "title": "Weekly Practice",
-    "org": "Equestrian Club",
-    "source": "GetInvolved",
-    "next": "2026-11-30",
-    "count": 4,
-    "key": "Weekly Practice|2026-11-30T21:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12817992"
-   },
-   {
-    "title": "Men's Ice Hockey Practice (D2)",
-    "org": "Men's Ice Hockey (D2)",
-    "source": "GetInvolved",
-    "next": "2026-12-01",
-    "count": 12,
-    "key": "Men's Ice Hockey Practice (D2)|2026-12-01T11:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12843509"
-   },
-   {
-    "title": "Pickleball Practice",
-    "org": "Pickleball Club",
-    "source": "GetInvolved",
-    "next": "2026-12-01",
-    "count": 1,
-    "key": "Pickleball Practice|2026-12-01T23:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12986953"
-   },
-   {
-    "title": "Practices (after Nov 4th)",
-    "org": "Fencing Guild",
-    "source": "GetInvolved",
-    "next": "2026-12-02",
-    "count": 2,
-    "key": "Practices (after Nov 4th)|2026-12-02T22:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12745959"
-   }
-  ],
   "club-keyword": [
-   {
-    "title": "BCM Men's Bible Study",
-    "org": "Bible Campus Ministries",
-    "source": "GetInvolved",
-    "next": "2026-11-30",
-    "count": 2,
-    "key": "BCM Men's Bible Study|2026-12-01T00:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12945269"
-   },
-   {
-    "title": "Women's Bible Study",
-    "org": "Bible Campus Ministries",
-    "source": "GetInvolved",
-    "next": "2026-11-30",
-    "count": 2,
-    "key": "Women's Bible Study|2026-12-01T00:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12945298"
-   },
    {
     "title": "RUF Bible Study",
     "org": "Reformed University Fellowship",
@@ -771,6 +679,24 @@
     "count": 1,
     "key": "Tuesday Night Bible Study|2026-12-01T18:30:00",
     "link": "https://www.millersville.edu/calendar/events/vZgYUAi1jKvXraPjUo5d"
+   },
+   {
+    "title": "BCM Men's Bible Study",
+    "org": "Bible Campus Ministries",
+    "source": "GetInvolved",
+    "next": "2026-12-07",
+    "count": 1,
+    "key": "BCM Men's Bible Study|2026-12-08T00:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12945270"
+   },
+   {
+    "title": "Women's Bible Study",
+    "org": "Bible Campus Ministries",
+    "source": "GetInvolved",
+    "next": "2026-12-07",
+    "count": 1,
+    "key": "Women's Bible Study|2026-12-08T00:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12945299"
    },
    {
     "title": "Grade A Practice Interviews",
@@ -836,6 +762,17 @@
     "count": 4,
     "key": "Primary Recruitment|2027-02-04T17:00:00",
     "link": "https://www.millersville.edu/calendar/events/vcTS9QmeA6U4lSABDN8K"
+   }
+  ],
+  "academic-internal": [
+   {
+    "title": "Tell School of Music Recital Hour",
+    "org": "Visual & Performing Arts",
+    "source": "GetInvolved",
+    "next": "2026-12-02",
+    "count": 16,
+    "key": "Tell School of Music Recital Hour|2026-12-02T20:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12688493"
    }
   ],
   "category": [

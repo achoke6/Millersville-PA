@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:20:43.812Z",
+  "generatedAt": "2026-12-01T14:08:37.699Z",
   "totalEvents": 1917,
   "withDescription": 769,
   "withImage": 169,
@@ -168,13 +168,13 @@
     "pendingPast": 15,
     "pendingBySource": {},
     "stalePast": 36,
-    "lastSyncAt": "2026-12-01T12:18:47.522Z"
+    "lastSyncAt": "2026-12-01T14:06:11.932Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-12-01T12:20:35.219Z"
+    "checkedAt": "2026-12-01T14:08:30.728Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -238,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -361,7 +358,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-01T12:19:56.268Z",
+    "generatedAt": "2026-12-01T14:07:25.388Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

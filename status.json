@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T16:43:42.512Z",
+  "generatedAt": "2026-12-01T18:34:57.955Z",
   "totalEvents": 1922,
   "withDescription": 773,
-  "withImage": 178,
+  "withImage": 181,
   "familyFriendly": 50,
   "interests": {
     "learn": 65,
-    "arts": 96,
+    "arts": 95,
     "civic": 93,
     "food": 120,
     "greek": 23,
@@ -20,7 +20,7 @@
   "sources": {
     "muAthletics": 374,
     "muCalendar": 199,
-    "artsmu": 43,
+    "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 483,
@@ -32,7 +32,7 @@
     "manor": 37,
     "raneyCellars": 5,
     "theBackyard": 25,
-    "muHudlBroadcasts": 65
+    "muHudlBroadcasts": 69
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -170,17 +170,17 @@
       "Campus Life": 1
     },
     "stalePast": 36,
-    "lastSyncAt": "2026-12-01T16:41:14.954Z"
+    "lastSyncAt": "2026-12-01T18:32:24.441Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-12-01T16:43:32.554Z"
+    "checkedAt": "2026-12-01T18:34:55.829Z"
   },
   "artsmuMerge": {
-    "fetched": 43,
-    "merged": 42,
+    "fetched": 42,
+    "merged": 41,
     "standalone": 1
   },
   "sourceHealth": {
@@ -245,9 +245,9 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 65,
-        "inWindow": 73,
-        "value": 0.89,
+        "matched": 69,
+        "inWindow": 78,
+        "value": 0.88,
         "min": 0.5
       },
       {
@@ -259,6 +259,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Millersville University Men's Soccer vs #4W Slippery Rock|2026-11-01T18:00:00.000Z",
+      "firstSeenAt": "2026-12-01T18:34:57.952Z",
+      "title": "Millersville University Men's Soccer vs #4W Slippery Rock",
+      "source": "MU",
+      "date": "2026-11-01T18:00:00.000Z"
+    },
     {
       "key": "Borough Council Meeting|2026-09-08T22:00:00.000Z",
       "firstSeenAt": "2026-12-01T16:43:42.509Z",
@@ -321,16 +328,9 @@
       "title": "Historic Commission",
       "source": "Borough",
       "date": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "key": "Game vs Bucknell|2027-01-23T15:00:00.000Z",
-      "firstSeenAt": "2026-12-01T16:43:42.509Z",
-      "title": "Game vs Bucknell",
-      "source": "MU",
-      "date": "2027-01-23T15:00:00.000Z"
     }
   ],
-  "addedLastRun": 10,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 476,
     "reasons": {
@@ -349,9 +349,9 @@
     "titles": 89,
     "rules": {
       "practice": 19,
-      "default-closed": 84,
+      "default-closed": 83,
       "title-meeting-tabling": 15,
-      "club-keyword": 6,
+      "club-keyword": 7,
       "club-org": 8,
       "academic-internal": 16,
       "category": 3,
@@ -360,7 +360,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-01T16:42:42.624Z",
+    "generatedAt": "2026-12-01T18:33:54.848Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

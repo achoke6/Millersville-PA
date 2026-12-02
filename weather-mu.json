@@ -1,7 +1,7 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Tuesday, December 01, 2026 at 05:19 PM (Beetham, Cerri, Dougherty, Student Meteorologists)",
+    "issued": "Tuesday, December 01, 2026 at 05:41 PM (Beetham, Cerri, Dougherty, Student Meteorologists)",
     "periods": [
       {
         "period": "Tonight",
@@ -21,7 +21,7 @@
       },
       {
         "period": "Friday",
-        "text": "Mostly sunny with an afternoon shower. High: 54-58"
+        "text": "Mostly cloudy with an afternoon shower. High: 54-58"
       }
     ]
   },
@@ -128,6 +128,28 @@
   },
   "observations": [
     {
+      "time": "19:00",
+      "temp": "38",
+      "dewpoint": "31",
+      "rh": "74",
+      "windDir": "WNW",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "18:00",
+      "temp": "40",
+      "dewpoint": "30",
+      "rh": "68",
+      "windDir": "WSW",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "17:00",
       "temp": "43",
       "dewpoint": "30",
@@ -167,28 +189,6 @@
       "rh": "53",
       "windDir": "NNW",
       "windSpeed": "6",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "13:00",
-      "temp": "45",
-      "dewpoint": "30",
-      "rh": "55",
-      "windDir": "WNW",
-      "windSpeed": "5",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "12:00",
-      "temp": "46",
-      "dewpoint": "28",
-      "rh": "51",
-      "windDir": "NNW",
-      "windSpeed": "7",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
@@ -576,5 +576,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-01T22:40:06.018Z"
+  "updated": "2026-12-02T00:29:55.604Z"
 }

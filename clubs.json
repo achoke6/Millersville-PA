@@ -279,10 +279,8 @@
   },
   {
     "name": "Campus Recreation",
-    "category": "Competition",
+    "category": "Sporting",
     "categories": [
-      "Competition",
-      "Social",
       "Sporting"
     ],
     "shortName": "",
@@ -601,9 +599,9 @@
   },
   {
     "name": "Delta Sigma Theta Sorority, Inc.",
-    "category": "Lecture or Speaker",
+    "category": "Meeting",
     "categories": [
-      "Lecture or Speaker"
+      "Meeting"
     ],
     "shortName": "",
     "id": ""
@@ -698,9 +696,9 @@
   },
   {
     "name": "Equestrian Club",
-    "category": "Sporting",
+    "category": "Social",
     "categories": [
-      "Sporting"
+      "Social"
     ],
     "shortName": "",
     "id": ""
@@ -1234,9 +1232,9 @@
   },
   {
     "name": "Music Production Club",
-    "category": "Fundraiser",
+    "category": "Meeting",
     "categories": [
-      "Fundraiser"
+      "Meeting"
     ],
     "shortName": "",
     "id": ""
@@ -1465,8 +1463,11 @@
   },
   {
     "name": "Reformed University Fellowship",
-    "category": "",
-    "categories": [],
+    "category": "Meeting",
+    "categories": [
+      "Meeting",
+      "Social"
+    ],
     "shortName": "RUF",
     "id": ""
   },
@@ -1630,9 +1631,9 @@
   },
   {
     "name": "Student Government Association",
-    "category": "Tabling",
+    "category": "Service",
     "categories": [
-      "Tabling"
+      "Service"
     ],
     "shortName": "SGA",
     "id": ""
@@ -1684,12 +1685,12 @@
   },
   {
     "name": "Tau Kappa Epsilon",
-    "category": "Fraternity & Sorority Life",
+    "category": "Tabling",
     "categories": [
-      "Fraternity & Sorority Life"
+      "Tabling"
     ],
-    "shortName": "TKE",
-    "id": "taukappaepsilon"
+    "shortName": "",
+    "id": ""
   },
   {
     "name": "TCG Players of Millersville",

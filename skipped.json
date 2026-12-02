@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T22:44:25.674Z",
+ "generatedAt": "2026-12-02T00:34:28.273Z",
  "scope": "content-rule skips only — no date-window drops, no duplicates; gated (mu-only/townie-only) rows are emitted, not listed here",
  "itemCap": 40,
  "labels": {
@@ -22,39 +22,28 @@
   "pm-stale-twin": "Penn Manor: game listed twice, the copy with no location dropped"
  },
  "counts": {
-  "pm-sub-varsity": 313,
+  "pm-sub-varsity": 312,
   "mu-calendar-athletics": 104,
   "camps-skipped": 28,
-  "intramural-dup": 1,
   "borough-collection": 13,
   "borough-reservation": 17,
   "submission-not-approved": 1,
   "pm-stale-twin": 1
  },
  "items": {
-  "intramural-dup": [
-   {
-    "source": "GetInvolved",
-    "title": "Pickleball Tournament Registration Deadline",
-    "date": "2026-11-18T17:00:00+00:00",
-    "location": "",
-    "link": "",
-    "note": "DSE Rec carries the registration"
-   }
-  ],
   "borough-reservation": [
    {
     "source": "Borough",
-    "title": "Reserve Public Meeting Room",
-    "date": "2026-11-09T23:00:00.000Z",
+    "title": "Reserve, Public Meeting Room",
+    "date": "2026-09-16T22:00:00.000Z",
     "location": "Millersville Borough",
     "link": "https://millersvilleborough.org/resident-info/calendar/",
     "note": "enrich via borough-overrides.json if this is a real event"
    },
    {
     "source": "Borough",
-    "title": "Reserve, Public Meeting Room",
-    "date": "2026-09-16T22:00:00.000Z",
+    "title": "Reserve Public Meeting Room",
+    "date": "2026-11-09T23:00:00.000Z",
     "location": "Millersville Borough",
     "link": "https://millersvilleborough.org/resident-info/calendar/",
     "note": "enrich via borough-overrides.json if this is a real event"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:38:17.152Z",
+  "generatedAt": "2026-12-02T19:16:26.248Z",
   "totalEvents": 1917,
   "withDescription": 764,
   "withImage": 168,
@@ -164,19 +164,17 @@
     "openNoDeadline": 0
   },
   "reviewQueue": {
-    "pendingFuture": 1,
-    "pendingPast": 15,
-    "pendingBySource": {
-      "Campus Life": 1
-    },
-    "stalePast": 36,
-    "lastSyncAt": "2026-12-02T18:35:47.690Z"
+    "pendingFuture": 0,
+    "pendingPast": 16,
+    "pendingBySource": {},
+    "stalePast": 37,
+    "lastSyncAt": "2026-12-02T19:14:15.695Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
-    "pendingPast": 1,
+    "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-02T18:38:09.878Z"
+    "checkedAt": "2026-12-02T19:16:17.997Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -332,14 +330,13 @@
   ],
   "addedLastRun": 0,
   "skippedByRule": {
-    "total": 477,
+    "total": 476,
     "reasons": {
       "pm-sub-varsity": 313,
       "mu-calendar-athletics": 104,
       "camps-skipped": 28,
       "borough-collection": 13,
       "borough-reservation": 17,
-      "submission-not-approved": 1,
       "pm-stale-twin": 1
     }
   },
@@ -359,7 +356,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-02T18:37:15.825Z",
+    "generatedAt": "2026-12-02T19:15:26.360Z",
     "toleranceMin": 15,
     "hudlEntries": 72,
     "teamsLeveled": 2,

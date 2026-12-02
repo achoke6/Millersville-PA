@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:34:28.499Z",
+  "generatedAt": "2026-12-02T02:23:29.991Z",
   "totalEvents": 1903,
   "withDescription": 759,
   "withImage": 168,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 4
   },
-  "eventsToday": 25,
+  "eventsToday": 24,
   "sources": {
     "muAthletics": 372,
     "muCalendar": 200,
@@ -170,13 +170,13 @@
       "Campus Life": 1
     },
     "stalePast": 36,
-    "lastSyncAt": "2026-12-02T00:29:54.179Z"
+    "lastSyncAt": "2026-12-02T02:20:10.029Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-12-02T00:34:19.152Z"
+    "checkedAt": "2026-12-02T02:23:12.041Z"
   },
   "artsmuMerge": {
     "fetched": 43,
@@ -260,6 +260,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "Trivia Night|2026-12-23T01:00:00.000Z",
+      "firstSeenAt": "2026-12-02T02:23:29.989Z",
+      "title": "Trivia Night",
+      "source": "Jack's Tavern",
+      "date": "2026-12-23T01:00:00.000Z"
+    },
+    {
       "key": "Creative Writers Guild General Meeting|2026-11-17T18:00:00",
       "firstSeenAt": "2026-12-02T00:34:28.493Z",
       "title": "Creative Writers Guild General Meeting",
@@ -321,16 +328,9 @@
       "title": "Millersville University Men's Soccer vs #4W Slippery Rock",
       "source": "MU",
       "date": "2026-11-01T18:00:00.000Z"
-    },
-    {
-      "key": "Borough Council Meeting|2026-09-08T22:00:00.000Z",
-      "firstSeenAt": "2026-12-01T16:43:42.509Z",
-      "title": "Borough Council Meeting",
-      "source": "Borough",
-      "date": "2026-09-08T22:00:00.000Z"
     }
   ],
-  "addedLastRun": 5,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 476,
     "reasons": {
@@ -359,7 +359,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-02T00:31:02.483Z",
+    "generatedAt": "2026-12-02T02:21:22.602Z",
     "toleranceMin": 15,
     "hudlEntries": 72,
     "teamsLeveled": 2,

@@ -1,18 +1,14 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Tuesday, December 01, 2026 at 05:41 PM (Beetham, Cerri, Dougherty, Student Meteorologists)",
+    "issued": "Wednesday, December 02, 2026 at 08:05 AM (Reynolds, Shertzer, Whitehurst, Student Meteorologists)",
     "periods": [
       {
+        "period": "Today",
+        "text": "Sunny, milder, and pleasant. High: 50-54"
+      },
+      {
         "period": "Tonight",
-        "text": "Mainly clear and cold. Low: 26-30"
-      },
-      {
-        "period": "Tomorrow",
-        "text": "Mostly sunny and pleasant. High: 50-54"
-      },
-      {
-        "period": "Tomorrow Night",
         "text": "Mainly clear. Low: 30-34"
       },
       {
@@ -20,33 +16,21 @@
         "text": "Mostly sunny and warmer. High: 60-64"
       },
       {
+        "period": "Thursday Night",
+        "text": "Partly cloudy and mild. Low: 36-40"
+      },
+      {
         "period": "Friday",
-        "text": "Mostly cloudy with an afternoon shower. High: 54-58"
+        "text": "Mostly cloudy and mild with afternoon showers. High: 54-58"
       }
     ]
   },
   "sevenDay": {
-    "issued": "Tuesday, December 01, 2026 at 11:47 AM (Guillaume, Johnson, Kerby, Lowell)",
+    "issued": "Wednesday, December 02, 2026 at 08:39 AM (Jones, Shertzer, Whitehurst)",
     "days": [
       {
-        "period": "Tuesday",
-        "sky": "Clouds & Sun",
-        "weather": "Cooler",
-        "pop": "<10%",
-        "temp": "48",
-        "conf": "5"
-      },
-      {
-        "period": "Tuesday night",
-        "sky": "Mainly Clear",
-        "weather": "Cold",
-        "pop": "<10%",
-        "temp": "28",
-        "conf": "5"
-      },
-      {
         "period": "Wednesday",
-        "sky": "Mostly Sunny",
+        "sky": "Sunny",
         "weather": "Pleasant",
         "pop": "<10%",
         "temp": "52",
@@ -78,9 +62,9 @@
       },
       {
         "period": "Friday",
-        "sky": "Mostly Sunny",
+        "sky": "Mostly Cloudy",
         "weather": "Afternoon Showers",
-        "pop": "60%",
+        "pop": "70%",
         "temp": "56",
         "conf": "4"
       },
@@ -88,24 +72,24 @@
         "period": "Friday night",
         "sky": "Mostly Cloudy",
         "weather": "Evening Showers",
-        "pop": "70%",
+        "pop": "80%",
         "temp": "48",
-        "conf": "3"
+        "conf": "4"
       },
       {
         "period": "Saturday",
         "sky": "Clouds & Sun",
         "weather": "Unseasonably Warm",
         "pop": "<10%",
-        "temp": "64",
-        "conf": "3"
+        "temp": "68",
+        "conf": "4"
       },
       {
         "period": "Saturday night",
         "sky": "Mainly Clear",
-        "weather": "Fair",
+        "weather": "Mild",
         "pop": "<10%",
-        "temp": "36",
+        "temp": "38",
         "conf": "3"
       },
       {
@@ -113,7 +97,15 @@
         "sky": "Clouds & Sun",
         "weather": "Cooler",
         "pop": "<10%",
-        "temp": "upper 40s",
+        "temp": "50",
+        "conf": "3"
+      },
+      {
+        "period": "Sunday night",
+        "sky": "Mostly Cloudy",
+        "weather": "Chance of Rain",
+        "pop": "40%",
+        "temp": "46",
         "conf": "3"
       },
       {
@@ -121,12 +113,31 @@
         "sky": "Mostly Cloudy",
         "weather": "Chance of Rain",
         "pop": "30%",
-        "temp": "low 50s",
+        "temp": "low 60s",
+        "conf": "3"
+      },
+      {
+        "period": "Tuesday",
+        "sky": "Mostly Sunny",
+        "weather": "Cooler",
+        "pop": "<10%",
+        "temp": "upper 40s",
         "conf": "3"
       }
     ]
   },
   "observations": [
+    {
+      "time": "09:00",
+      "temp": "35",
+      "dewpoint": "31",
+      "rh": "84",
+      "windDir": "E",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "5.8",
+      "condition": "None"
+    },
     {
       "time": "08:00",
       "temp": "29",
@@ -180,17 +191,6 @@
       "windSpeed": "1",
       "precip": "0.00",
       "visibility": "4.9",
-      "condition": "None"
-    },
-    {
-      "time": "03:00",
-      "temp": "29",
-      "dewpoint": "29",
-      "rh": "97",
-      "windDir": "SSW",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "5.9",
       "condition": "None"
     }
   ],
@@ -257,5 +257,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-02T13:33:14.413Z"
+  "updated": "2026-12-02T14:59:47.424Z"
 }

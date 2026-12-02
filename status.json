@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T13:35:31.016Z",
-  "totalEvents": 1913,
-  "withDescription": 760,
+  "generatedAt": "2026-12-02T15:02:24.173Z",
+  "totalEvents": 1917,
+  "withDescription": 764,
   "withImage": 168,
   "familyFriendly": 50,
   "interests": {
-    "food": 119,
+    "food": 123,
     "civic": 92,
-    "arts": 95,
+    "arts": 94,
     "greek": 23,
     "learn": 64,
     "causes": 31,
@@ -16,17 +16,17 @@
     "active": 4,
     "reshall": 4
   },
-  "eventsToday": 18,
+  "eventsToday": 19,
   "sources": {
     "muAthletics": 372,
     "muCalendar": 201,
-    "artsmu": 43,
+    "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 468,
     "pennManor": 631,
     "borough": 44,
-    "vfw": 5,
+    "vfw": 9,
     "phantomPower": 21,
     "community": 13,
     "manor": 37,
@@ -68,8 +68,8 @@
       "latest": "2027-10-31T22:00:00.000Z"
     },
     "vfw": {
-      "earliest": "2026-11-18T23:00:00.000Z",
-      "latest": "2026-11-29T18:00:00.000Z"
+      "earliest": "2026-11-22T18:00:00.000Z",
+      "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
       "earliest": "2026-12-04T00:00:00.000Z",
@@ -126,8 +126,8 @@
       "daysSinceMoved": 32
     },
     "vfw": {
-      "newest": "2026-11-29",
-      "daysSinceMoved": 23
+      "newest": "2026-12-24",
+      "daysSinceMoved": 0
     },
     "phantomPower": {
       "newest": "2027-04-30",
@@ -170,17 +170,17 @@
       "Campus Life": 1
     },
     "stalePast": 36,
-    "lastSyncAt": "2026-12-02T13:33:12.578Z"
+    "lastSyncAt": "2026-12-02T14:59:45.547Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-12-02T13:35:21.992Z"
+    "checkedAt": "2026-12-02T15:02:13.616Z"
   },
   "artsmuMerge": {
-    "fetched": 43,
-    "merged": 42,
+    "fetched": 42,
+    "merged": 41,
     "standalone": 1
   },
   "sourceHealth": {
@@ -260,6 +260,41 @@
   },
   "recentlyAdded": [
     {
+      "key": "Auxiliary Meeting|2026-12-03T00:00:00.000Z",
+      "firstSeenAt": "2026-12-02T15:02:24.170Z",
+      "title": "Auxiliary Meeting",
+      "source": "Other",
+      "date": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "key": "Post Meeting|2026-12-16T23:00:00.000Z",
+      "firstSeenAt": "2026-12-02T15:02:24.170Z",
+      "title": "Post Meeting",
+      "source": "Other",
+      "date": "2026-12-16T23:00:00.000Z"
+    },
+    {
+      "key": "Trivia Night|2026-12-16T23:00:00.000Z",
+      "firstSeenAt": "2026-12-02T15:02:24.170Z",
+      "title": "Trivia Night",
+      "source": "Other",
+      "date": "2026-12-16T23:00:00.000Z"
+    },
+    {
+      "key": "Meat Tray Bingo|2026-12-20T18:00:00.000Z",
+      "firstSeenAt": "2026-12-02T15:02:24.170Z",
+      "title": "Meat Tray Bingo",
+      "source": "Other",
+      "date": "2026-12-20T18:00:00.000Z"
+    },
+    {
+      "key": "Christmas Eve Party|2026-12-24T21:00:00.000Z",
+      "firstSeenAt": "2026-12-02T15:02:24.170Z",
+      "title": "Christmas Eve Party",
+      "source": "Other",
+      "date": "2026-12-24T21:00:00.000Z"
+    },
+    {
       "key": "The Koffin Kats|2026-12-10T00:00:00.000Z",
       "firstSeenAt": "2026-12-02T08:12:21.342Z",
       "title": "The Koffin Kats",
@@ -293,44 +328,9 @@
       "title": "The Filthy Heathens",
       "source": "Other",
       "date": "2027-03-22T00:00:00.000Z"
-    },
-    {
-      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T08:12:21.342Z",
-      "title": "L.A. Guns",
-      "source": "Other",
-      "date": "2027-04-02T00:00:00.000Z"
-    },
-    {
-      "key": "Gutalax|2027-04-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T08:12:21.342Z",
-      "title": "Gutalax",
-      "source": "Other",
-      "date": "2027-04-04T00:00:00.000Z"
-    },
-    {
-      "key": "Cursive|2027-04-29T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T08:12:21.342Z",
-      "title": "Cursive",
-      "source": "Other",
-      "date": "2027-04-29T00:00:00.000Z"
-    },
-    {
-      "key": "Priest|2027-04-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T08:12:21.342Z",
-      "title": "Priest",
-      "source": "Other",
-      "date": "2027-04-30T00:00:00.000Z"
-    },
-    {
-      "key": "MUMMB Beat the Board|2026-11-20T18:00:00",
-      "firstSeenAt": "2026-12-02T06:19:18.173Z",
-      "title": "MUMMB Beat the Board",
-      "source": "MU",
-      "date": "2026-11-20T18:00:00"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 5,
   "skippedByRule": {
     "total": 476,
     "reasons": {
@@ -359,7 +359,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-02T13:34:21.025Z",
+    "generatedAt": "2026-12-02T15:00:51.659Z",
     "toleranceMin": 15,
     "hudlEntries": 72,
     "teamsLeveled": 2,

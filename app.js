@@ -10106,6 +10106,12 @@ function runSearch(q) {
     // and the row says WHICH service matched ("ID Services · at Boyer Building").
     const svcMatch = s => (s.services || []).find(x => x.toLowerCase().includes(ql)) || '';
     const svcHits = (allPlaces||[]).filter(s => {
+        // 2026-12-02 (Adam): a place the viewer's identity hides from the map and the
+        // lists is not a search hit either. Before this it was listed with a "Not shown
+        // on your map" note, and tapping it landed on a map with nothing highlighted
+        // (a townie searching "ID Services" got "ID Services · at Boyer Building").
+        // Places only: hidden EVENTS still list with their "Not shown in your feed" note.
+        if (!placeAudienceVisible(s)) return false;
         return svcMatch(s) || (s.name + ' ' + (s.category||'') + ' ' + (s.cuisine||'') + ' ' + (s.description||'')).toLowerCase().includes(ql);
     }).sort((a, b) => (svcMatch(b) ? 1 : 0) - (svcMatch(a) ? 1 : 0)).slice(0, 5);
     if (svcHits.length) {
@@ -10116,10 +10122,6 @@ function runSearch(q) {
             // highlighted. openPlaceFromSearch clears a blocking chip/lens,
             // pulls the card up and opens the pin's popup once the map is up.
             const slug = placeSlug(s).replace(/'/g, "\\'");
-            const hiddenPlace = !placeAudienceVisible(s);
-            const hiddenPlaceNote = hiddenPlace
-                ? `<div style="font-size:0.72rem;color:var(--text-muted);margin-top:4px;font-style:italic;">Not shown on your map — you marked yourself as a ${muAffiliation === 'townie' ? 'townie' : 'Marauder'}</div>`
-                : '';
             const matchedSvc = svcMatch(s);
             const titleLine = matchedSvc ? `${escHtml(matchedSvc)} <span style="font-weight:400;color:var(--text-muted);">· at ${escHtml(s.name)}</span>` : escHtml(s.name);
             const subLine = matchedSvc
@@ -10128,7 +10130,6 @@ function runSearch(q) {
             html += `<div class="search-result" onclick="document.getElementById('search-overlay').remove();window.openPlaceFromSearch('${slug}');">
                 <p style="font-weight:600;margin:2px 0;">${titleLine}</p>
                 <span style="font-size:0.8rem;color:var(--text-muted);">${subLine}</span>
-                ${hiddenPlaceNote}
             </div>`;
         });
         html += '</div>';

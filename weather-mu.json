@@ -128,6 +128,28 @@
   },
   "observations": [
     {
+      "time": "01:00",
+      "temp": "32",
+      "dewpoint": "30",
+      "rh": "94",
+      "windDir": "WNW",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "8.3",
+      "condition": "None"
+    },
+    {
+      "time": "00:00",
+      "temp": "34",
+      "dewpoint": "31",
+      "rh": "90",
+      "windDir": "S",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "9.4",
+      "condition": "None"
+    },
+    {
       "time": "23:00",
       "temp": "33",
       "dewpoint": "31",
@@ -170,365 +192,24 @@
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
-    },
-    {
-      "time": "19:00",
-      "temp": "38",
-      "dewpoint": "31",
-      "rh": "74",
-      "windDir": "WNW",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "18:00",
-      "temp": "40",
-      "dewpoint": "30",
-      "rh": "68",
-      "windDir": "WSW",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
     }
   ],
   "dailySummary": {
-    "monthLabel": "November 2026",
+    "monthLabel": "December 2026",
     "days": [
       {
-        "date": "11/01",
-        "max": "64",
-        "maxTime": "13:57",
-        "min": "36",
-        "minTime": "06:47",
-        "windDir": "161",
-        "windSpeed": "8",
-        "windTime": "11:40",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/02",
-        "max": "69",
-        "maxTime": "14:06",
-        "min": "38",
-        "minTime": "05:28",
-        "windDir": "206",
-        "windSpeed": "13",
-        "windTime": "15:11",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/03",
-        "max": "74",
-        "maxTime": "14:08",
-        "min": "42",
-        "minTime": "03:19",
-        "windDir": "201",
-        "windSpeed": "11",
-        "windTime": "13:17",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/04",
-        "max": "76",
-        "maxTime": "13:23",
-        "min": "49",
-        "minTime": "06:56",
-        "windDir": "206",
-        "windSpeed": "16",
-        "windTime": "11:57",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/05",
-        "max": "74",
-        "maxTime": "13:39",
-        "min": "62",
-        "minTime": "02:25",
-        "windDir": "218",
-        "windSpeed": "20",
-        "windTime": "09:18",
-        "rain": "0.09"
-      },
-      {
-        "date": "11/06",
-        "max": "72",
-        "maxTime": "12:59",
-        "min": "60",
-        "minTime": "19:55",
-        "windDir": "207",
-        "windSpeed": "12",
-        "windTime": "16:58",
-        "rain": "0.01"
-      },
-      {
-        "date": "11/07",
-        "max": "61",
-        "maxTime": "00:02",
-        "min": "45",
-        "minTime": "07:16",
-        "windDir": "328",
-        "windSpeed": "25",
-        "windTime": "10:08",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/08",
-        "max": "60",
-        "maxTime": "13:42",
-        "min": "43",
-        "minTime": "23:42",
-        "windDir": "315",
-        "windSpeed": "21",
-        "windTime": "05:20",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/09",
-        "max": "60",
-        "maxTime": "14:18",
-        "min": "40",
-        "minTime": "05:24",
-        "windDir": "311",
-        "windSpeed": "28",
-        "windTime": "12:03",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/10",
-        "max": "67",
-        "maxTime": "15:51",
-        "min": "38",
-        "minTime": "07:10",
-        "windDir": "248",
-        "windSpeed": "21",
-        "windTime": "13:32",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/11",
-        "max": "67",
-        "maxTime": "13:49",
-        "min": "35",
-        "minTime": "06:25",
-        "windDir": "202",
-        "windSpeed": "13",
-        "windTime": "11:52",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/12",
-        "max": "61",
-        "maxTime": "13:40",
-        "min": "44",
-        "minTime": "23:51",
-        "windDir": "338",
-        "windSpeed": "21",
-        "windTime": "21:17",
-        "rain": "0.31"
-      },
-      {
-        "date": "11/13",
-        "max": "45",
-        "maxTime": "13:14",
-        "min": "40",
-        "minTime": "05:01",
-        "windDir": "355",
-        "windSpeed": "22",
-        "windTime": "15:15",
-        "rain": "0.02"
-      },
-      {
-        "date": "11/14",
+        "date": "12/01",
         "max": "47",
-        "maxTime": "14:00",
-        "min": "39",
-        "minTime": "04:37",
-        "windDir": "347",
-        "windSpeed": "21",
-        "windTime": "10:21",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/15",
-        "max": "50",
-        "maxTime": "13:06",
-        "min": "35",
-        "minTime": "21:17",
-        "windDir": "355",
-        "windSpeed": "21",
-        "windTime": "10:02",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/16",
-        "max": "53",
-        "maxTime": "12:17",
-        "min": "35",
-        "minTime": "23:04",
-        "windDir": "349",
-        "windSpeed": "20",
-        "windTime": "11:21",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/17",
-        "max": "57",
-        "maxTime": "15:51",
-        "min": "29",
-        "minTime": "06:56",
-        "windDir": "350",
-        "windSpeed": "14",
-        "windTime": "09:49",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/18",
-        "max": "63",
-        "maxTime": "13:57",
-        "min": "29",
-        "minTime": "06:13",
-        "windDir": "336",
-        "windSpeed": "11",
-        "windTime": "12:34",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/19",
-        "max": "68",
-        "maxTime": "14:12",
-        "min": "28",
-        "minTime": "07:13",
-        "windDir": "234",
-        "windSpeed": "7",
-        "windTime": "13:56",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/20",
-        "max": "68",
-        "maxTime": "12:58",
-        "min": "30",
-        "minTime": "06:18",
-        "windDir": "355",
-        "windSpeed": "13",
-        "windTime": "13:30",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/21",
-        "max": "66",
-        "maxTime": "14:21",
-        "min": "34",
-        "minTime": "06:18",
-        "windDir": "135",
-        "windSpeed": "10",
-        "windTime": "14:41",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/22",
-        "max": "66",
-        "maxTime": "14:06",
-        "min": "47",
-        "minTime": "06:02",
-        "windDir": "58",
-        "windSpeed": "11",
-        "windTime": "14:39",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/23",
-        "max": "65",
-        "maxTime": "10:00",
-        "min": "46",
-        "minTime": "23:34",
-        "windDir": "343",
-        "windSpeed": "20",
-        "windTime": "22:00",
-        "rain": "0.01"
-      },
-      {
-        "date": "11/24",
-        "max": "48",
-        "maxTime": "13:12",
-        "min": "29",
-        "minTime": "22:29",
-        "windDir": "25",
-        "windSpeed": "19",
-        "windTime": "10:50",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/25",
-        "max": "43",
-        "maxTime": "14:37",
-        "min": "25",
-        "minTime": "06:52",
-        "windDir": "92",
-        "windSpeed": "19",
-        "windTime": "16:25",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/26",
-        "max": "50",
-        "maxTime": "22:15",
-        "min": "41",
-        "minTime": "07:54",
-        "windDir": "105",
-        "windSpeed": "40",
-        "windTime": "16:48",
-        "rain": "1.18"
-      },
-      {
-        "date": "11/27",
-        "max": "55",
-        "maxTime": "01:33",
-        "min": "45",
-        "minTime": "23:20",
-        "windDir": "203",
-        "windSpeed": "21",
-        "windTime": "08:57",
-        "rain": "0.07"
-      },
-      {
-        "date": "11/28",
-        "max": "55",
-        "maxTime": "14:37",
-        "min": "42",
-        "minTime": "04:23",
-        "windDir": "245",
-        "windSpeed": "17",
-        "windTime": "09:51",
-        "rain": "0.00"
-      },
-      {
-        "date": "11/29",
-        "max": "60",
-        "maxTime": "13:40",
+        "maxTime": "14:28",
         "min": "33",
-        "minTime": "07:15",
-        "windDir": "196",
-        "windSpeed": "16",
-        "windTime": "21:02",
-        "rain": "0.10"
-      },
-      {
-        "date": "11/30",
-        "max": "57",
-        "maxTime": "10:27",
-        "min": "42",
-        "minTime": "22:44",
-        "windDir": "315",
-        "windSpeed": "36",
-        "windTime": "14:04",
-        "rain": "0.38"
+        "minTime": "06:34",
+        "windDir": "349",
+        "windSpeed": "14",
+        "windTime": "12:06",
+        "rain": "0.00"
       }
     ],
-    "totalRain": "2.17",
+    "totalRain": "0.00",
     "ytdRain": "34.60",
     "yearMax": "102",
     "yearMaxDate": "July 03",
@@ -576,5 +257,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-02T04:24:57.985Z"
+  "updated": "2026-12-02T06:15:54.863Z"
 }

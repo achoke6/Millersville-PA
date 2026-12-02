@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T04:30:10.679Z",
-  "totalEvents": 1903,
-  "withDescription": 759,
+  "generatedAt": "2026-12-02T06:19:18.175Z",
+  "totalEvents": 1904,
+  "withDescription": 760,
   "withImage": 168,
   "familyFriendly": 50,
   "interests": {
@@ -16,10 +16,10 @@
     "active": 4,
     "reshall": 4
   },
-  "eventsToday": 24,
+  "eventsToday": 18,
   "sources": {
     "muAthletics": 372,
-    "muCalendar": 200,
+    "muCalendar": 201,
     "artsmu": 43,
     "eckert": 3,
     "campsAlumni": 9,
@@ -99,55 +99,55 @@
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 7
+      "daysSinceMoved": 8
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 89
+      "daysSinceMoved": 27
     },
     "eckert": {
       "newest": "2026-11-12",
-      "daysSinceMoved": 22
+      "daysSinceMoved": 23
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 43
+      "daysSinceMoved": 44
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 28
+      "daysSinceMoved": 29
     },
     "pennManor": {
       "newest": "2027-11-30",
-      "daysSinceMoved": 1
+      "daysSinceMoved": 2
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 31
+      "daysSinceMoved": 32
     },
     "vfw": {
       "newest": "2026-11-29",
-      "daysSinceMoved": 22
+      "daysSinceMoved": 23
     },
     "phantomPower": {
       "newest": "2026-12-21",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 21
+      "daysSinceMoved": 22
     },
     "manor": {
       "newest": "2027-11-24",
-      "daysSinceMoved": 7
+      "daysSinceMoved": 8
     },
     "raneyCellars": {
       "newest": "2026-11-27",
-      "daysSinceMoved": 7
+      "daysSinceMoved": 8
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 54
+      "daysSinceMoved": 55
     }
   },
   "sports": {
@@ -170,13 +170,13 @@
       "Campus Life": 1
     },
     "stalePast": 36,
-    "lastSyncAt": "2026-12-02T04:24:55.687Z"
+    "lastSyncAt": "2026-12-02T06:15:52.269Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-12-02T04:29:59.498Z"
+    "checkedAt": "2026-12-02T06:19:10.665Z"
   },
   "artsmuMerge": {
     "fetched": 43,
@@ -197,14 +197,14 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 177,
+        "value": 176,
         "min": 60,
         "skipped": false
       },
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 345,
+        "value": 344,
         "min": 30,
         "skipped": false
       },
@@ -259,6 +259,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "MUMMB Beat the Board|2026-11-20T18:00:00",
+      "firstSeenAt": "2026-12-02T06:19:18.173Z",
+      "title": "MUMMB Beat the Board",
+      "source": "MU",
+      "date": "2026-11-20T18:00:00"
+    },
     {
       "key": "Trivia Night|2026-12-23T01:00:00.000Z",
       "firstSeenAt": "2026-12-02T02:23:29.989Z",
@@ -321,16 +328,9 @@
       "title": "Boys JV Basketball @ Ephrata Area High School",
       "source": "PM",
       "date": "2026-12-18T23:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Men's Soccer vs #4W Slippery Rock|2026-11-01T18:00:00.000Z",
-      "firstSeenAt": "2026-12-01T18:34:57.952Z",
-      "title": "Millersville University Men's Soccer vs #4W Slippery Rock",
-      "source": "MU",
-      "date": "2026-11-01T18:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 476,
     "reasons": {
@@ -344,22 +344,22 @@
     }
   },
   "gatedToStudents": {
-    "rows": 156,
-    "titles": 89,
+    "rows": 139,
+    "titles": 76,
     "rules": {
-      "practice": 19,
-      "default-closed": 83,
-      "title-meeting-tabling": 15,
-      "club-keyword": 7,
-      "club-org": 8,
+      "practice": 16,
+      "default-closed": 79,
+      "title-meeting-tabling": 8,
       "academic-internal": 16,
       "category": 3,
-      "club-sports": 5
+      "club-org": 7,
+      "club-sports": 5,
+      "club-keyword": 5
     },
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-02T04:26:00.229Z",
+    "generatedAt": "2026-12-02T06:17:02.568Z",
     "toleranceMin": 15,
     "hudlEntries": 72,
     "teamsLeveled": 2,

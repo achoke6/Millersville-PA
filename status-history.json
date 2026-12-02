@@ -1,42 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-03",
-      "ts": "2026-09-04T02:59:15.864Z",
-      "totalEvents": 1149,
-      "sources": {
-        "muAthletics": 316,
-        "muCalendar": 52,
-        "artsmu": 70,
-        "campsAlumni": 40,
-        "muGetInvolved": 308,
-        "pennManor": 52,
-        "borough": 68,
-        "vfw": 12,
-        "phantomPower": 13,
-        "community": 22,
-        "manor": 41,
-        "raneyCellars": 7,
-        "theBackyard": 11,
-        "muHudlBroadcasts": 0
-      },
-      "newestDates": {
-        "muAthletics": "2027-05-27",
-        "muCalendar": "2027-05-02",
-        "artsmu": "2027-06-04",
-        "campsAlumni": "2027-04-03",
-        "muGetInvolved": "2027-04-29",
-        "pennManor": "2026-09-25",
-        "borough": "2026-12-25",
-        "vfw": "2026-10-22",
-        "phantomPower": "2026-10-04",
-        "community": "2027-04-16",
-        "manor": "2027-09-01",
-        "raneyCellars": "2026-09-11",
-        "theBackyard": "2026-09-30"
-      }
-    },
-    {
       "date": "2026-09-04",
       "ts": "2026-09-05T00:40:09.447Z",
       "totalEvents": 1235,
@@ -3416,7 +3380,55 @@
           "lastError": "Open-Meteo: fetch failed"
         }
       }
+    },
+    {
+      "date": "2026-12-02",
+      "ts": "2026-12-02T06:19:18.175Z",
+      "totalEvents": 1904,
+      "sources": {
+        "muAthletics": 372,
+        "muCalendar": 201,
+        "artsmu": 43,
+        "eckert": 3,
+        "campsAlumni": 9,
+        "muGetInvolved": 468,
+        "pennManor": 631,
+        "borough": 44,
+        "vfw": 5,
+        "phantomPower": 12,
+        "community": 13,
+        "manor": 37,
+        "raneyCellars": 5,
+        "theBackyard": 24,
+        "muHudlBroadcasts": 68
+      },
+      "newestDates": {
+        "muAthletics": "2027-05-27",
+        "muCalendar": "2027-11-11",
+        "artsmu": "2027-06-04",
+        "eckert": "2026-11-12",
+        "campsAlumni": "2027-08-20",
+        "muGetInvolved": "2027-10-27",
+        "pennManor": "2027-11-30",
+        "borough": "2027-10-31",
+        "vfw": "2026-11-29",
+        "phantomPower": "2026-12-21",
+        "community": "2027-05-16",
+        "manor": "2027-11-24",
+        "raneyCellars": "2026-11-27",
+        "theBackyard": "2027-04-28"
+      },
+      "runs": 1,
+      "misses": {
+        "manor": {
+          "label": "Manor Township",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-02T06:19:27.397Z",
+          "lastError": "page 3: Request failed with status code 503"
+        }
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T04:30:10.679Z"
+  "lastUpdated": "2026-12-02T06:19:18.175Z"
 }

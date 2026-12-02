@@ -28,8 +28,19 @@ name: Daily Push Notifications
 #     at the gate, and the original three catch it. The idempotency check is
 #     what keeps six slots from sending twice. A green run in the Actions list
 #     is NOT a send — read "Local ET" / "proceeding" in the dst_check step, or
-#     notifications-status.json's lastRunAt. The durable fix is a hosted
-#     scheduler calling workflow_dispatch at ~7:05 AM ET (not built yet).
+#     notifications-status.json's lastRunAt.
+#   - 2026-12-02: DURABLE TRIGGER BUILT. GitHub's own crons had drifted to 6-13
+#     hours late (Nov 30 - Dec 2: every slot landed between 7 PM and 4 AM ET,
+#     all bailed at the gate, three mornings with no send). The primary trigger
+#     is now OUTSIDE GitHub: a Healthchecks.io check on a "5 7 * * *"
+#     America/New_York schedule goes DOWN at ~7:06 AM ET every morning ON
+#     PURPOSE, and its DOWN webhook calls workflow_dispatch on this file. The
+#     last step below pings that check after EVERY run (sent, skipped or
+#     failed), which puts it back UP so it can go DOWN - and dispatch - again
+#     the next morning. The six crons stay as a backstop and as a second source
+#     of pings. A dispatched run now obeys the same 6-10 AM window and the same
+#     once-a-day check as a cron run; only "Run workflow" with FORCE ticked
+#     skips them (that is the testing path).
 #   - Add idempotency check via notifications-status.json on DreamHost: if
 #     we already ran today (in ET date), skip. This prevents multiple crons
 #     from firing on the same day.
@@ -47,7 +58,22 @@ on:
     - cron: '30 9 * * *'   # 9:30 UTC  = 5:30am EDT / 4:30am EST
     - cron: '30 10 * * *'  # 10:30 UTC = 6:30am EDT / 5:30am EST
     - cron: '30 11 * * *'  # 11:30 UTC = 7:30am EDT / 6:30am EST
-  workflow_dispatch:       # manual trigger for testing
+  # Primary trigger since 2026-12-02: the Healthchecks.io DOWN webhook POSTs
+  # .../actions/workflows/notifications.yml/dispatches {"ref":"main"} at ~7:06 AM
+  # ET (see the header). No inputs are sent, so force stays false.
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Send now, even outside 6-10 AM ET or if already sent today (testing only)'
+        type: boolean
+        default: false
+
+# One run at a time (2026-12-02): the webhook dispatch and a late cron can start
+# in the same minute; queued, the second one sees the first one's status file
+# and skips instead of sending twice.
+concurrency:
+  group: daily-push
+  cancel-in-progress: false
 
 env:
   # The DreamHost-hosted status file the cron writes after each successful run.
@@ -63,9 +89,15 @@ jobs:
       - name: Check ET hour and idempotency
         id: dst_check
         run: |
-          # Manual workflow_dispatch always proceeds (testing is testing).
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "Manual run — proceeding."
+          # 2026-12-02: only a manual run with FORCE ticked skips the checks
+          # below. A plain workflow_dispatch (the 7:06 AM Healthchecks webhook,
+          # or "Run workflow" with force left off) is treated exactly like a
+          # cron run: 6-10 AM ET only, and once per ET day. Before this, every
+          # dispatch skipped both, so a stray dispatch could push at 3 AM or
+          # push twice.
+          echo "Trigger: ${{ github.event_name }} (force=${{ github.event.inputs.force || 'false' }})"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.force }}" = "true" ]; then
+            echo "Manual run with force — proceeding (window and once-a-day check skipped)."
             echo "proceed=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -97,10 +129,14 @@ jobs:
           # the workflow's `if: proceed == 'true'` saw an unset output and
           # silently skipped. Pushes never sent.
           STATUS=$(curl -sf -m 10 "$NOTIFICATIONS_STATUS_URL" || true)
-          # Verify it's actually JSON before parsing. `jq -e empty` exits 0
-          # only on valid JSON; redirect both stdout and stderr so a parse
-          # failure doesn't bleed into the log.
-          if [ -n "$STATUS" ] && echo "$STATUS" | jq -e empty >/dev/null 2>&1; then
+          # Verify it's actually a JSON object before parsing; redirect both
+          # stdout and stderr so a parse failure doesn't bleed into the log.
+          # 2026-12-02 FIX: this test used to be `jq -e empty`, which exits 4 on
+          # VALID JSON (-e reports "no output" as 4, and `empty` never outputs),
+          # so the once-a-day check below never ran - every in-window run took
+          # the "no usable prior status" branch and sent. `type == "object"`
+          # exits 0 for the status file, 1 for null / an array, 2+ for HTML.
+          if [ -n "$STATUS" ] && echo "$STATUS" | jq -e 'type == "object"' >/dev/null 2>&1; then
             LAST_RUN_AT=$(echo "$STATUS" | jq -r '.lastRunAt // empty')
             if [ -n "$LAST_RUN_AT" ]; then
               # Convert lastRunAt to ET date. `date -d` reads the ISO string,
@@ -163,3 +199,21 @@ jobs:
           DREAMHOST_PASSWORD: ${{ secrets.DREAMHOST_PASSWORD }}
           DREAMHOST_SERVER: ${{ secrets.DREAMHOST_SERVER }}
           DREAMHOST_DIR: ${{ secrets.DREAMHOST_DIR }}
+
+      # Scheduler heartbeat (2026-12-02). Pings the Healthchecks.io check that
+      # triggers this workflow (see the header). It runs after EVERY run - sent,
+      # skipped at the gate, already-sent, or failed - because the ping is what
+      # puts the check back UP, and only an UP check can go DOWN (= dispatch)
+      # at 7:06 the next morning. A ping is NOT proof of a send: read the
+      # dst_check step or notifications-status.json's lastRunAt for that.
+      # No secret set = no ping, nothing breaks.
+      - name: Ping scheduler heartbeat
+        if: always()
+        run: |
+          if [ -n "$NOTIFY_HEALTHCHECK_URL" ]; then
+            curl -fsS -m 10 --retry 3 "$NOTIFY_HEALTHCHECK_URL" >/dev/null && echo "heartbeat ping sent" || echo "heartbeat ping failed (non-fatal)"
+          else
+            echo "NOTIFY_HEALTHCHECK_URL not set - no heartbeat ping"
+          fi
+        env:
+          NOTIFY_HEALTHCHECK_URL: ${{ secrets.NOTIFY_HEALTHCHECK_URL }}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:12:21.344Z",
+  "generatedAt": "2026-12-02T10:00:06.415Z",
   "totalEvents": 1913,
   "withDescription": 760,
   "withImage": 168,
@@ -7,7 +7,7 @@
   "interests": {
     "food": 119,
     "civic": 92,
-    "arts": 95,
+    "arts": 94,
     "greek": 23,
     "learn": 64,
     "causes": 31,
@@ -20,7 +20,7 @@
   "sources": {
     "muAthletics": 372,
     "muCalendar": 201,
-    "artsmu": 43,
+    "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 468,
@@ -170,17 +170,17 @@
       "Campus Life": 1
     },
     "stalePast": 36,
-    "lastSyncAt": "2026-12-02T08:04:59.691Z"
+    "lastSyncAt": "2026-12-02T09:57:48.880Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 1,
     "approved": 4,
-    "checkedAt": "2026-12-02T08:12:14.317Z"
+    "checkedAt": "2026-12-02T09:59:55.547Z"
   },
   "artsmuMerge": {
-    "fetched": 43,
-    "merged": 42,
+    "fetched": 42,
+    "merged": 41,
     "standalone": 1
   },
   "sourceHealth": {
@@ -190,7 +190,7 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 364,
+        "value": 363,
         "min": 45,
         "skipped": false
       },
@@ -211,7 +211,7 @@
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 334,
+        "value": 333,
         "min": 21,
         "skipped": false
       },
@@ -330,7 +330,7 @@
       "date": "2026-11-20T18:00:00"
     }
   ],
-  "addedLastRun": 9,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 476,
     "reasons": {
@@ -359,7 +359,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-02T08:06:11.868Z",
+    "generatedAt": "2026-12-02T09:58:56.912Z",
     "toleranceMin": 15,
     "hudlEntries": 72,
     "teamsLeveled": 2,

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T19:56:37.081Z",
-  "totalEvents": 1902,
+  "generatedAt": "2026-12-03T20:53:57.064Z",
+  "totalEvents": 1906,
   "withDescription": 748,
   "withImage": 159,
   "familyFriendly": 50,
@@ -24,7 +24,7 @@
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 460,
-    "pennManor": 630,
+    "pennManor": 634,
     "borough": 44,
     "vfw": 9,
     "phantomPower": 21,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-03T19:51:19.977Z"
+    "lastSyncAt": "2026-12-03T20:51:18.465Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-03T19:56:28.973Z"
+    "checkedAt": "2026-12-03T20:53:45.137Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -230,7 +230,7 @@
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 98,
+        "value": 102,
         "min": 10,
         "skipped": false
       },
@@ -257,6 +257,34 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Pequea Elementary Lunch & Learn/11:45am-12:45pm|2027-02-01T05:00:00.000Z",
+      "firstSeenAt": "2026-12-03T20:53:57.061Z",
+      "title": "Pequea Elementary Lunch & Learn/11:45am-12:45pm",
+      "source": "PM",
+      "date": "2027-02-01T05:00:00.000Z"
+    },
+    {
+      "key": "Pequea Elementary Lunch & Learn/11:45am-12:45pm|2027-03-02T05:00:00.000Z",
+      "firstSeenAt": "2026-12-03T20:53:57.061Z",
+      "title": "Pequea Elementary Lunch & Learn/11:45am-12:45pm",
+      "source": "PM",
+      "date": "2027-03-02T05:00:00.000Z"
+    },
+    {
+      "key": "Pequea Elementary Lunch & Learn/11:45am-12:45pm|2027-04-06T04:00:00.000Z",
+      "firstSeenAt": "2026-12-03T20:53:57.061Z",
+      "title": "Pequea Elementary Lunch & Learn/11:45am-12:45pm",
+      "source": "PM",
+      "date": "2027-04-06T04:00:00.000Z"
+    },
+    {
+      "key": "Pequea Elementary Lunch & Learn/5:50-6:30pm|2027-05-11T04:00:00.000Z",
+      "firstSeenAt": "2026-12-03T20:53:57.061Z",
+      "title": "Pequea Elementary Lunch & Learn/5:50-6:30pm",
+      "source": "PM",
+      "date": "2027-05-11T04:00:00.000Z"
+    },
     {
       "key": "Pet Therapy|2026-12-07T17:00:00.000Z",
       "firstSeenAt": "2026-12-03T19:56:37.079Z",
@@ -298,41 +326,13 @@
       "title": "Pilates w/ Gia",
       "source": "MU",
       "date": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "key": "UAB Winter Grab and Go|2026-12-09T21:00:00.000Z",
-      "firstSeenAt": "2026-12-03T19:56:37.079Z",
-      "title": "UAB Winter Grab and Go",
-      "source": "MU",
-      "date": "2026-12-09T21:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Women's Soccer at #1W Slippery Rock|2026-11-03T18:00:00.000Z",
-      "firstSeenAt": "2026-12-03T18:54:23.246Z",
-      "title": "Millersville University Women's Soccer at #1W Slippery Rock",
-      "source": "MU",
-      "date": "2026-11-03T18:00:00.000Z"
-    },
-    {
-      "key": "Seasonal Affective Disorder|2026-12-03T18:00:00.000Z",
-      "firstSeenAt": "2026-12-03T18:54:23.246Z",
-      "title": "Seasonal Affective Disorder",
-      "source": "MU",
-      "date": "2026-12-03T18:00:00.000Z"
-    },
-    {
-      "key": "Park Commission - Cancelled|2026-12-07T23:00:00.000Z",
-      "firstSeenAt": "2026-12-03T18:54:23.246Z",
-      "title": "Park Commission - Cancelled",
-      "source": "Borough",
-      "date": "2026-12-07T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 7,
+  "addedLastRun": 4,
   "skippedByRule": {
-    "total": 468,
+    "total": 470,
     "reasons": {
-      "pm-sub-varsity": 306,
+      "pm-sub-varsity": 308,
       "mu-calendar-athletics": 103,
       "camps-skipped": 28,
       "borough-collection": 13,
@@ -356,7 +356,7 @@
     "other": 93
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-03T19:52:53.228Z",
+    "generatedAt": "2026-12-03T20:52:24.702Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-02T22:54:32.339Z",
-  "totalEvents": 1924,
-  "withDescription": 765,
-  "withImage": 168,
+  "generatedAt": "2026-12-03T00:07:21.984Z",
+  "totalEvents": 1896,
+  "withDescription": 748,
+  "withImage": 158,
   "familyFriendly": 50,
   "interests": {
-    "food": 123,
-    "civic": 92,
     "arts": 94,
     "greek": 23,
-    "learn": 64,
-    "causes": 31,
+    "learn": 63,
+    "civic": 92,
+    "causes": 30,
     "music": 98,
-    "crafts": 14,
+    "food": 121,
+    "crafts": 13,
     "active": 4,
-    "reshall": 4
+    "reshall": 3
   },
-  "eventsToday": 19,
+  "eventsToday": 18,
   "sources": {
-    "muAthletics": 372,
-    "muCalendar": 202,
+    "muAthletics": 368,
+    "muCalendar": 201,
     "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 468,
-    "pennManor": 637,
+    "muGetInvolved": 452,
+    "pennManor": 630,
     "borough": 44,
     "vfw": 9,
     "phantomPower": 21,
     "community": 13,
-    "manor": 37,
+    "manor": 38,
     "raneyCellars": 5,
-    "theBackyard": 24,
+    "theBackyard": 23,
     "muHudlBroadcasts": 68
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-03T04:00:00.000Z",
+      "earliest": "2026-09-05T14:15:00.000Z",
       "latest": "2027-05-27T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-03T17:00:00.000Z",
+      "earliest": "2026-09-04T17:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,11 +56,11 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-03T13:00:00.000Z",
+      "earliest": "2026-09-04T17:30:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-03T04:00:00.000Z",
+      "earliest": "2026-09-04T13:00:00.000Z",
       "latest": "2027-11-30T21:00:00.000Z"
     },
     "borough": {
@@ -81,14 +81,14 @@
     },
     "manor": {
       "earliest": "2026-12-03T00:00:00.000Z",
-      "latest": "2027-11-24T13:30:00.000Z"
+      "latest": "2027-12-02T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
       "latest": "2026-11-27T23:00:00.000Z"
     },
     "theBackyard": {
-      "earliest": "2026-09-03T15:00:00.000Z",
+      "earliest": "2026-09-09T15:00:00.000Z",
       "latest": "2027-04-28T15:00:00.000Z"
     }
   },
@@ -138,8 +138,8 @@
       "daysSinceMoved": 22
     },
     "manor": {
-      "newest": "2027-11-24",
-      "daysSinceMoved": 8
+      "newest": "2027-12-02",
+      "daysSinceMoved": 0
     },
     "raneyCellars": {
       "newest": "2026-11-27",
@@ -151,10 +151,10 @@
     }
   },
   "sports": {
-    "total": 909,
-    "scored": 188,
-    "wins": 89,
-    "losses": 87,
+    "total": 900,
+    "scored": 184,
+    "wins": 86,
+    "losses": 86,
     "ties": 12
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-02T22:52:31.314Z"
+    "lastSyncAt": "2026-12-03T00:05:02.387Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-02T22:54:23.422Z"
+    "checkedAt": "2026-12-03T00:07:14.552Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -216,28 +216,28 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 537,
+        "value": 532,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 372,
+        "value": 368,
         "min": 100,
         "skipped": false
       },
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 100,
+        "value": 98,
         "min": 10,
         "skipped": false
       },
       {
         "key": "manor.count",
         "ok": true,
-        "value": 37,
+        "value": 38,
         "min": 10
       },
       {
@@ -251,12 +251,19 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 32,
-        "withBroadcasts": 33
+        "matched": 30,
+        "withBroadcasts": 32
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T00:07:21.982Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
     {
       "key": "Boys Varsity Swimming vs Lancaster Catholic High School|2026-12-08T00:00:00.000Z",
       "firstSeenAt": "2026-12-02T21:42:00.030Z",
@@ -319,21 +326,14 @@
       "title": "Boys Varsity Volleyball @ Conestoga Valley High School",
       "source": "PM",
       "date": "2027-04-08T23:00:00.000Z"
-    },
-    {
-      "key": "Auxiliary Meeting|2026-12-03T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T15:02:24.170Z",
-      "title": "Auxiliary Meeting",
-      "source": "Other",
-      "date": "2026-12-03T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
-    "total": 476,
+    "total": 465,
     "reasons": {
-      "pm-sub-varsity": 313,
-      "mu-calendar-athletics": 104,
+      "pm-sub-varsity": 303,
+      "mu-calendar-athletics": 103,
       "camps-skipped": 28,
       "borough-collection": 13,
       "borough-reservation": 17,
@@ -341,12 +341,12 @@
     }
   },
   "gatedToStudents": {
-    "rows": 139,
-    "titles": 76,
+    "rows": 138,
+    "titles": 75,
     "rules": {
       "practice": 16,
       "default-closed": 79,
-      "title-meeting-tabling": 8,
+      "title-meeting-tabling": 7,
       "academic-internal": 16,
       "category": 3,
       "club-org": 7,
@@ -356,9 +356,9 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-02T22:53:35.821Z",
+    "generatedAt": "2026-12-03T00:06:17.221Z",
     "toleranceMin": 15,
-    "hudlEntries": 73,
+    "hudlEntries": 71,
     "teamsLeveled": 2,
     "checked": 8,
     "agree": 7,

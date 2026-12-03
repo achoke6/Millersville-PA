@@ -90,10 +90,8 @@
   },
   {
     "name": "American Chemical Society",
-    "category": "Educational Program",
-    "categories": [
-      "Educational Program"
-    ],
+    "category": "",
+    "categories": [],
     "shortName": "",
     "id": ""
   },
@@ -241,9 +239,8 @@
   },
   {
     "name": "Board Game Club",
-    "category": "Meeting",
+    "category": "Social",
     "categories": [
-      "Meeting",
       "Social"
     ],
     "shortName": "",
@@ -1225,8 +1222,10 @@
   },
   {
     "name": "Moose Ultimate",
-    "category": "",
-    "categories": [],
+    "category": "Sporting",
+    "categories": [
+      "Sporting"
+    ],
     "shortName": "",
     "id": ""
   },
@@ -1240,10 +1239,9 @@
     "id": ""
   },
   {
-    "name": "Muslim Student Association",
-    "category": "Social",
+    "name": "Muslim Student Association of Millersville University",
+    "category": "Fundraiser",
     "categories": [
-      "Social",
       "Fundraiser"
     ],
     "shortName": "",
@@ -1368,12 +1366,12 @@
   },
   {
     "name": "Paws On Deck",
-    "category": "Service & Civic Engagement",
+    "category": "Meeting",
     "categories": [
-      "Service & Civic Engagement"
+      "Meeting"
     ],
-    "shortName": "POD",
-    "id": "pawsondeck"
+    "shortName": "",
+    "id": ""
   },
   {
     "name": "Peer Educators",
@@ -1631,9 +1629,9 @@
   },
   {
     "name": "Student Government Association",
-    "category": "Service",
+    "category": "Meeting",
     "categories": [
-      "Service"
+      "Meeting"
     ],
     "shortName": "SGA",
     "id": ""

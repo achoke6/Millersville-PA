@@ -3383,23 +3383,23 @@
     },
     {
       "date": "2026-12-02",
-      "ts": "2026-12-02T22:54:32.339Z",
-      "totalEvents": 1924,
+      "ts": "2026-12-03T00:07:21.984Z",
+      "totalEvents": 1896,
       "sources": {
-        "muAthletics": 372,
-        "muCalendar": 202,
+        "muAthletics": 368,
+        "muCalendar": 201,
         "artsmu": 42,
         "eckert": 3,
         "campsAlumni": 9,
-        "muGetInvolved": 468,
-        "pennManor": 637,
+        "muGetInvolved": 452,
+        "pennManor": 630,
         "borough": 44,
         "vfw": 9,
         "phantomPower": 21,
         "community": 13,
-        "manor": 37,
+        "manor": 38,
         "raneyCellars": 5,
-        "theBackyard": 24,
+        "theBackyard": 23,
         "muHudlBroadcasts": 68
       },
       "newestDates": {
@@ -3414,11 +3414,11 @@
         "vfw": "2026-12-24",
         "phantomPower": "2027-04-30",
         "community": "2027-05-16",
-        "manor": "2027-11-24",
+        "manor": "2027-12-02",
         "raneyCellars": "2026-11-27",
         "theBackyard": "2027-04-28"
       },
-      "runs": 12,
+      "runs": 13,
       "misses": {
         "manor": {
           "label": "Manor Township",
@@ -3427,9 +3427,16 @@
           "lastTs": "2026-12-02T16:50:21.841Z",
           "lastError": "page 1: Request failed with status code 500",
           "lastCarried": 37
+        },
+        "weather": {
+          "label": "Weather",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-03T00:07:36.228Z",
+          "lastError": "Open-Meteo: fetch failed"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-02T22:54:32.339Z"
+  "lastUpdated": "2026-12-03T00:07:21.984Z"
 }

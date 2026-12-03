@@ -126,74 +126,7 @@
       }
     ]
   },
-  "observations": [
-    {
-      "time": "08:00",
-      "temp": "34",
-      "dewpoint": "33",
-      "rh": "95",
-      "windDir": "SE",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "4.5",
-      "condition": "None"
-    },
-    {
-      "time": "07:00",
-      "temp": "32",
-      "dewpoint": "31",
-      "rh": "98",
-      "windDir": "E",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "4.2",
-      "condition": "None"
-    },
-    {
-      "time": "06:00",
-      "temp": "31",
-      "dewpoint": "31",
-      "rh": "98",
-      "windDir": "W",
-      "windSpeed": "0",
-      "precip": "0.00",
-      "visibility": "4.1",
-      "condition": "None"
-    },
-    {
-      "time": "05:00",
-      "temp": "32",
-      "dewpoint": "31",
-      "rh": "98",
-      "windDir": "NNW",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "4.4",
-      "condition": "None"
-    },
-    {
-      "time": "04:00",
-      "temp": "32",
-      "dewpoint": "32",
-      "rh": "97",
-      "windDir": "WSW",
-      "windSpeed": "0",
-      "precip": "0.00",
-      "visibility": "4.1",
-      "condition": "None"
-    },
-    {
-      "time": "03:00",
-      "temp": "32",
-      "dewpoint": "32",
-      "rh": "97",
-      "windDir": "SSW",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "4.4",
-      "condition": "None"
-    }
-  ],
+  "observations": [],
   "dailySummary": {
     "monthLabel": "December 2026",
     "days": [
@@ -239,6 +172,13 @@
   },
   "videos": [
     {
+      "title": "Medium Range Forecast 12/03/2026",
+      "videoId": "cib1mpsJQ1s",
+      "url": "https://www.youtube.com/watch?v=cib1mpsJQ1s",
+      "published": "2026-12-03T13:57:00+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/cib1mpsJQ1s/hqdefault.jpg"
+    },
+    {
       "title": "Short Term Forecast 12/02/2026",
       "videoId": "H-txpPzWQYg",
       "url": "https://www.youtube.com/watch?v=H-txpPzWQYg",
@@ -258,15 +198,8 @@
       "url": "https://www.youtube.com/watch?v=T_131DMKSJE",
       "published": "2026-11-30T14:59:36+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/T_131DMKSJE/hqdefault.jpg"
-    },
-    {
-      "title": "Short Term Forecast 11/25/2026",
-      "videoId": "3eM8cKgSjSI",
-      "url": "https://www.youtube.com/watch?v=3eM8cKgSjSI",
-      "published": "2026-11-25T14:38:55+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/3eM8cKgSjSI/hqdefault.jpg"
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-03T13:34:03.301Z"
+  "updated": "2026-12-03T15:01:35.218Z"
 }

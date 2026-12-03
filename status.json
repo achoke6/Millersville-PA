@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-03T01:20:29.747Z",
+  "generatedAt": "2026-12-03T02:34:31.827Z",
   "totalEvents": 1896,
   "withDescription": 748,
-  "withImage": 158,
+  "withImage": 159,
   "familyFriendly": 50,
   "interests": {
     "arts": 94,
     "greek": 23,
     "learn": 63,
-    "civic": 92,
+    "civic": 91,
     "causes": 30,
-    "music": 98,
+    "music": 99,
     "food": 121,
     "crafts": 13,
     "active": 4,
     "reshall": 3
   },
-  "eventsToday": 18,
+  "eventsToday": 17,
   "sources": {
     "muAthletics": 368,
     "muCalendar": 201,
@@ -27,9 +27,9 @@
     "pennManor": 630,
     "borough": 44,
     "vfw": 9,
-    "phantomPower": 21,
+    "phantomPower": 22,
     "community": 13,
-    "manor": 38,
+    "manor": 37,
     "raneyCellars": 5,
     "theBackyard": 23,
     "muHudlBroadcasts": 68
@@ -80,7 +80,7 @@
       "latest": "2027-05-16T03:59:00.000Z"
     },
     "manor": {
-      "earliest": "2026-12-03T00:00:00.000Z",
+      "earliest": "2026-12-08T00:00:00.000Z",
       "latest": "2027-12-02T00:00:00.000Z"
     },
     "raneyCellars": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-03T01:17:59.263Z"
+    "lastSyncAt": "2026-12-03T02:30:59.505Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-03T01:20:21.725Z"
+    "checkedAt": "2026-12-03T02:34:21.535Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -237,7 +237,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 38,
+        "value": 37,
         "min": 10
       },
       {
@@ -257,6 +257,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "JIMMIE&#x27;S CHICKEN SHACK w/ Emily’s Toybox and The Kozaks|2026-12-19T01:00:00.000Z",
+      "firstSeenAt": "2026-12-03T02:34:31.824Z",
+      "title": "JIMMIE&#x27;S CHICKEN SHACK w/ Emily’s Toybox and The Kozaks",
+      "source": "Other",
+      "date": "2026-12-19T01:00:00.000Z"
+    },
     {
       "key": "JIMMIE&#x27;S CHICKEN SHACK w/ The Kozaks|2026-12-19T01:00:00.000Z",
       "firstSeenAt": "2026-12-03T01:20:29.744Z",
@@ -319,13 +326,6 @@
       "title": "Boys Varsity Baseball @ Conestoga Valley High School",
       "source": "PM",
       "date": "2027-03-24T20:15:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Lacrosse – Girls @ Conestoga Valley High School|2027-04-02T20:15:00.000Z",
-      "firstSeenAt": "2026-12-02T20:29:11.418Z",
-      "title": "Girls Varsity Lacrosse – Girls @ Conestoga Valley High School",
-      "source": "PM",
-      "date": "2027-04-02T20:15:00.000Z"
     }
   ],
   "addedLastRun": 1,
@@ -356,7 +356,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-03T01:19:18.678Z",
+    "generatedAt": "2026-12-03T02:32:02.910Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

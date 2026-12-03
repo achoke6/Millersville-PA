@@ -4,6 +4,21 @@ on:
     - cron: '17 * * * *'   # off the top of the hour: GitHub deprioritizes :00 slots (2026-10-07)
   push:
     branches: [ main ]
+  # workflow_dispatch is the REAL scheduler since 2026-12-03. GitHub's own
+  # schedule (the cron above) now fires only a few times a day, so two
+  # Healthchecks.io checks dispatch this workflow instead:
+  #   1. "Millersville.APP deploy trigger" - a cron-style check that goes
+  #      DOWN once an hour ON PURPOSE; its DOWN webhook POSTs
+  #      .../actions/workflows/main.yml/dispatches {"ref":"main"}. Email is
+  #      OFF for it. The LAST step of this job pings it after every run,
+  #      which puts it back UP so it can go DOWN - and dispatch - again
+  #      next hour.
+  #   2. "Millersville.APP scraper" - the ALARM. scrape.js pings it on
+  #      success and the failure step below pings its /fail address. With
+  #      builds hourly it stays UP, so it emails (and dispatches a retry)
+  #      only when a run fails or builds really stop (period 60 / grace 30).
+  # Before this split one check did both jobs and emailed DOWN + UP on every
+  # cycle (493 downtimes in November 2026).
   workflow_dispatch:
 # Serialize runs: the hourly cron and a push-triggered run can otherwise
 # overlap, and origin advancing mid-run sends the commit step down its
@@ -457,5 +472,23 @@ jobs:
         run: |
           if [ -n "${{ secrets.HEALTHCHECK_URL }}" ]; then
             curl -fsS -m 10 --retry 3 "${{ secrets.HEALTHCHECK_URL }}/fail" || true
+          fi
+
+      # Deploy-trigger heartbeat (2026-12-03). Pings the Healthchecks.io
+      # "Millersville.APP deploy trigger" check (see the note at the top).
+      # It runs after EVERY run - green, red or cancelled - because the ping
+      # is what puts that check back UP, and only an UP check can go DOWN
+      # (= dispatch the next build) at the next hour. A ping here is NOT
+      # proof the build was good: the scraper check and the smoke test say
+      # that. No secret set = no ping, nothing breaks.
+      - name: Ping deploy trigger
+        if: always()
+        env:
+          DEPLOY_TRIGGER_URL: ${{ secrets.DEPLOY_TRIGGER_URL }}
+        run: |
+          if [ -n "$DEPLOY_TRIGGER_URL" ]; then
+            curl -fsS -m 10 --retry 3 "$DEPLOY_TRIGGER_URL" >/dev/null && echo "deploy trigger ping sent" || echo "deploy trigger ping failed (non-fatal)"
+          else
+            echo "DEPLOY_TRIGGER_URL not set - no trigger ping"
           fi
 

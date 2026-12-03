@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T21:54:12.916Z",
-  "totalEvents": 1906,
+  "generatedAt": "2026-12-03T22:55:12.805Z",
+  "totalEvents": 1907,
   "withDescription": 748,
   "withImage": 159,
   "familyFriendly": 50,
@@ -10,7 +10,7 @@
     "learn": 63,
     "civic": 91,
     "causes": 30,
-    "music": 98,
+    "music": 99,
     "food": 120,
     "crafts": 13,
     "active": 5,
@@ -27,7 +27,7 @@
     "pennManor": 634,
     "borough": 44,
     "vfw": 9,
-    "phantomPower": 21,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 5,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-03T21:51:17.489Z"
+    "lastSyncAt": "2026-12-03T22:51:29.070Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-03T21:54:01.574Z"
+    "checkedAt": "2026-12-03T22:55:03.826Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -258,6 +258,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "Redefined|2027-01-09T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T22:55:12.803Z",
+      "title": "Redefined",
+      "source": "Other",
+      "date": "2027-01-09T00:00:00.000Z"
+    },
+    {
       "key": "Pequea Elementary Lunch & Learn/11:45am-12:45pm|2027-02-01T05:00:00.000Z",
       "firstSeenAt": "2026-12-03T20:53:57.061Z",
       "title": "Pequea Elementary Lunch & Learn/11:45am-12:45pm",
@@ -319,16 +326,9 @@
       "title": "Puns of Thankfulness",
       "source": "MU",
       "date": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "key": "Pilates w/ Gia|2026-12-09T00:00:00.000Z",
-      "firstSeenAt": "2026-12-03T19:56:37.079Z",
-      "title": "Pilates w/ Gia",
-      "source": "MU",
-      "date": "2026-12-09T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,7 +356,7 @@
     "other": 93
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-03T21:52:37.547Z",
+    "generatedAt": "2026-12-03T22:52:46.499Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 3,

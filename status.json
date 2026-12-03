@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-02T18:38:17.152Z",
-  "totalEvents": 1917,
-  "withDescription": 764,
-  "withImage": 168,
+  "generatedAt": "2026-12-03T13:37:50.886Z",
+  "totalEvents": 1895,
+  "withDescription": 748,
+  "withImage": 158,
   "familyFriendly": 50,
   "interests": {
-    "food": 123,
-    "civic": 92,
     "arts": 94,
     "greek": 23,
-    "learn": 64,
-    "causes": 31,
+    "learn": 63,
+    "civic": 91,
+    "causes": 30,
     "music": 98,
-    "crafts": 14,
+    "food": 121,
+    "crafts": 13,
     "active": 4,
-    "reshall": 4
+    "reshall": 3
   },
   "eventsToday": 19,
   "sources": {
-    "muAthletics": 372,
+    "muAthletics": 368,
     "muCalendar": 201,
     "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 468,
-    "pennManor": 631,
+    "muGetInvolved": 452,
+    "pennManor": 630,
     "borough": 44,
     "vfw": 9,
     "phantomPower": 21,
     "community": 13,
     "manor": 37,
     "raneyCellars": 5,
-    "theBackyard": 24,
+    "theBackyard": 23,
     "muHudlBroadcasts": 68
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-03T04:00:00.000Z",
+      "earliest": "2026-09-05T14:15:00.000Z",
       "latest": "2027-05-27T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-03T17:00:00.000Z",
+      "earliest": "2026-09-04T17:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,11 +56,11 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-03T13:00:00.000Z",
+      "earliest": "2026-09-04T17:30:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-03T04:00:00.000Z",
+      "earliest": "2026-09-04T13:00:00.000Z",
       "latest": "2027-11-30T21:00:00.000Z"
     },
     "borough": {
@@ -80,15 +80,15 @@
       "latest": "2027-05-16T03:59:00.000Z"
     },
     "manor": {
-      "earliest": "2026-12-03T00:00:00.000Z",
-      "latest": "2027-11-24T13:30:00.000Z"
+      "earliest": "2026-12-08T00:00:00.000Z",
+      "latest": "2027-12-02T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
       "latest": "2026-11-27T23:00:00.000Z"
     },
     "theBackyard": {
-      "earliest": "2026-09-03T15:00:00.000Z",
+      "earliest": "2026-09-09T15:00:00.000Z",
       "latest": "2027-04-28T15:00:00.000Z"
     }
   },
@@ -99,62 +99,62 @@
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 8
+      "daysSinceMoved": 9
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 27
+      "daysSinceMoved": 28
     },
     "eckert": {
       "newest": "2026-11-12",
-      "daysSinceMoved": 23
+      "daysSinceMoved": 24
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 44
+      "daysSinceMoved": 45
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 29
+      "daysSinceMoved": 30
     },
     "pennManor": {
       "newest": "2027-11-30",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 32
+      "daysSinceMoved": 33
     },
     "vfw": {
       "newest": "2026-12-24",
-      "daysSinceMoved": 0
+      "daysSinceMoved": 1
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 0
+      "daysSinceMoved": 1
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 22
+      "daysSinceMoved": 23
     },
     "manor": {
-      "newest": "2027-11-24",
-      "daysSinceMoved": 8
+      "newest": "2027-12-02",
+      "daysSinceMoved": 1
     },
     "raneyCellars": {
       "newest": "2026-11-27",
-      "daysSinceMoved": 8
+      "daysSinceMoved": 9
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 55
+      "daysSinceMoved": 56
     }
   },
   "sports": {
-    "total": 903,
-    "scored": 188,
-    "wins": 89,
-    "losses": 87,
+    "total": 900,
+    "scored": 184,
+    "wins": 86,
+    "losses": 86,
     "ties": 12
   },
   "registrations": {
@@ -164,19 +164,17 @@
     "openNoDeadline": 0
   },
   "reviewQueue": {
-    "pendingFuture": 1,
-    "pendingPast": 15,
-    "pendingBySource": {
-      "Campus Life": 1
-    },
-    "stalePast": 36,
-    "lastSyncAt": "2026-12-02T18:35:47.690Z"
+    "pendingFuture": 0,
+    "pendingPast": 16,
+    "pendingBySource": {},
+    "stalePast": 37,
+    "lastSyncAt": "2026-12-03T13:34:01.198Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
-    "pendingPast": 1,
+    "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-02T18:38:09.878Z"
+    "checkedAt": "2026-12-03T13:37:43.229Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -190,49 +188,49 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 363,
+        "value": 362,
         "min": 45,
         "skipped": false
       },
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 176,
+        "value": 175,
         "min": 60,
         "skipped": false
       },
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 344,
+        "value": 343,
         "min": 30,
         "skipped": false
       },
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 333,
+        "value": 332,
         "min": 21,
         "skipped": false
       },
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 531,
+        "value": 532,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 372,
+        "value": 368,
         "min": 100,
         "skipped": false
       },
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 100,
+        "value": 98,
         "min": 10,
         "skipped": false
       },
@@ -253,115 +251,114 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 32,
-        "withBroadcasts": 33
+        "matched": 30,
+        "withBroadcasts": 32
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "Auxiliary Meeting|2026-12-03T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T15:02:24.170Z",
-      "title": "Auxiliary Meeting",
-      "source": "Other",
-      "date": "2026-12-03T00:00:00.000Z"
+      "key": "Karaoke Night|2026-12-24T03:00:00.000Z",
+      "firstSeenAt": "2026-12-03T03:47:54.956Z",
+      "title": "Karaoke Night",
+      "source": "Jack's Tavern",
+      "date": "2026-12-24T03:00:00.000Z"
     },
     {
-      "key": "Post Meeting|2026-12-16T23:00:00.000Z",
-      "firstSeenAt": "2026-12-02T15:02:24.170Z",
-      "title": "Post Meeting",
+      "key": "JIMMIE&#x27;S CHICKEN SHACK w/ The Kozaks|2026-12-19T01:00:00.000Z",
+      "firstSeenAt": "2026-12-03T01:20:29.744Z",
+      "title": "JIMMIE&#x27;S CHICKEN SHACK w/ The Kozaks",
       "source": "Other",
-      "date": "2026-12-16T23:00:00.000Z"
+      "date": "2026-12-19T01:00:00.000Z"
     },
     {
-      "key": "Trivia Night|2026-12-16T23:00:00.000Z",
-      "firstSeenAt": "2026-12-02T15:02:24.170Z",
-      "title": "Trivia Night",
-      "source": "Other",
-      "date": "2026-12-16T23:00:00.000Z"
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T00:07:21.982Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
     },
     {
-      "key": "Meat Tray Bingo|2026-12-20T18:00:00.000Z",
-      "firstSeenAt": "2026-12-02T15:02:24.170Z",
-      "title": "Meat Tray Bingo",
-      "source": "Other",
-      "date": "2026-12-20T18:00:00.000Z"
+      "key": "Boys Varsity Swimming vs Lancaster Catholic High School|2026-12-08T00:00:00.000Z",
+      "firstSeenAt": "2026-12-02T21:42:00.030Z",
+      "title": "Boys Varsity Swimming vs Lancaster Catholic High School",
+      "source": "PM",
+      "date": "2026-12-08T00:00:00.000Z"
     },
     {
-      "key": "Christmas Eve Party|2026-12-24T21:00:00.000Z",
-      "firstSeenAt": "2026-12-02T15:02:24.170Z",
-      "title": "Christmas Eve Party",
-      "source": "Other",
-      "date": "2026-12-24T21:00:00.000Z"
+      "key": "Girls Varsity Swimming vs Lancaster Catholic High School|2026-12-08T00:00:00.000Z",
+      "firstSeenAt": "2026-12-02T21:42:00.030Z",
+      "title": "Girls Varsity Swimming vs Lancaster Catholic High School",
+      "source": "PM",
+      "date": "2026-12-08T00:00:00.000Z"
     },
     {
-      "key": "The Koffin Kats|2026-12-10T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T08:12:21.342Z",
-      "title": "The Koffin Kats",
-      "source": "Other",
-      "date": "2026-12-10T00:00:00.000Z"
+      "key": "Carter G. Woodson Event|2027-02-18T18:00:00",
+      "firstSeenAt": "2026-12-02T21:42:00.030Z",
+      "title": "Carter G. Woodson Event",
+      "source": "MU",
+      "date": "2027-02-18T18:00:00"
     },
     {
-      "key": "Dot Dot Curve|2027-01-10T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T08:12:21.342Z",
-      "title": "Dot Dot Curve",
-      "source": "Other",
-      "date": "2027-01-10T00:00:00.000Z"
+      "key": "Boys JV Baseball @ Conestoga Valley High School|2027-03-24T20:15:00.000Z",
+      "firstSeenAt": "2026-12-02T21:42:00.030Z",
+      "title": "Boys JV Baseball @ Conestoga Valley High School",
+      "source": "PM",
+      "date": "2027-03-24T20:15:00.000Z"
     },
     {
-      "key": "Year Zero|2027-01-17T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T08:12:21.342Z",
-      "title": "Year Zero",
-      "source": "Other",
-      "date": "2027-01-17T00:00:00.000Z"
+      "key": "Girls JV Lacrosse – Girls @ Conestoga Valley High School|2027-04-02T21:45:00.000Z",
+      "firstSeenAt": "2026-12-02T21:42:00.030Z",
+      "title": "Girls JV Lacrosse – Girls @ Conestoga Valley High School",
+      "source": "PM",
+      "date": "2027-04-02T21:45:00.000Z"
     },
     {
-      "key": "White Beast|2027-01-24T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T08:12:21.342Z",
-      "title": "White Beast",
-      "source": "Other",
-      "date": "2027-01-24T00:00:00.000Z"
+      "key": "Boys JV Volleyball @ Conestoga Valley High School|2027-04-08T21:30:00.000Z",
+      "firstSeenAt": "2026-12-02T21:42:00.030Z",
+      "title": "Boys JV Volleyball @ Conestoga Valley High School",
+      "source": "PM",
+      "date": "2027-04-08T21:30:00.000Z"
     },
     {
-      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T08:12:21.342Z",
-      "title": "The Filthy Heathens",
-      "source": "Other",
-      "date": "2027-03-22T00:00:00.000Z"
+      "key": "Boys Varsity Baseball @ Conestoga Valley High School|2027-03-24T20:15:00.000Z",
+      "firstSeenAt": "2026-12-02T20:29:11.418Z",
+      "title": "Boys Varsity Baseball @ Conestoga Valley High School",
+      "source": "PM",
+      "date": "2027-03-24T20:15:00.000Z"
     }
   ],
   "addedLastRun": 0,
   "skippedByRule": {
-    "total": 477,
+    "total": 465,
     "reasons": {
-      "pm-sub-varsity": 313,
-      "mu-calendar-athletics": 104,
+      "pm-sub-varsity": 303,
+      "mu-calendar-athletics": 103,
       "camps-skipped": 28,
       "borough-collection": 13,
       "borough-reservation": 17,
-      "submission-not-approved": 1,
       "pm-stale-twin": 1
     }
   },
   "gatedToStudents": {
-    "rows": 139,
-    "titles": 76,
+    "rows": 124,
+    "titles": 66,
     "rules": {
-      "practice": 16,
-      "default-closed": 79,
-      "title-meeting-tabling": 8,
-      "academic-internal": 16,
-      "category": 3,
-      "club-org": 7,
+      "default-closed": 73,
       "club-sports": 5,
-      "club-keyword": 5
+      "title-meeting-tabling": 5,
+      "practice": 13,
+      "category": 2,
+      "club-org": 6,
+      "club-keyword": 5,
+      "academic-internal": 15
     },
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-02T18:37:15.825Z",
+    "generatedAt": "2026-12-03T13:35:34.586Z",
     "toleranceMin": 15,
-    "hudlEntries": 72,
+    "hudlEntries": 71,
     "teamsLeveled": 2,
     "checked": 8,
     "agree": 7,

@@ -1,42 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-04",
-      "ts": "2026-09-05T00:40:09.447Z",
-      "totalEvents": 1235,
-      "sources": {
-        "muAthletics": 316,
-        "muCalendar": 157,
-        "artsmu": 22,
-        "campsAlumni": 40,
-        "muGetInvolved": 336,
-        "pennManor": 53,
-        "borough": 68,
-        "vfw": 12,
-        "phantomPower": 13,
-        "community": 22,
-        "manor": 41,
-        "raneyCellars": 7,
-        "theBackyard": 11,
-        "muHudlBroadcasts": 0
-      },
-      "newestDates": {
-        "muAthletics": "2027-05-27",
-        "muCalendar": "2027-06-04",
-        "artsmu": "2027-05-02",
-        "campsAlumni": "2027-04-03",
-        "muGetInvolved": "2027-04-29",
-        "pennManor": "2026-09-25",
-        "borough": "2026-12-25",
-        "vfw": "2026-10-22",
-        "phantomPower": "2026-10-04",
-        "community": "2027-04-16",
-        "manor": "2027-09-01",
-        "raneyCellars": "2026-09-11",
-        "theBackyard": "2026-09-30"
-      }
-    },
-    {
       "date": "2026-09-05",
       "ts": "2026-09-06T01:25:27.890Z",
       "totalEvents": 1604,
@@ -3383,23 +3347,23 @@
     },
     {
       "date": "2026-12-02",
-      "ts": "2026-12-02T18:38:17.152Z",
-      "totalEvents": 1917,
+      "ts": "2026-12-03T03:47:54.958Z",
+      "totalEvents": 1896,
       "sources": {
-        "muAthletics": 372,
+        "muAthletics": 368,
         "muCalendar": 201,
         "artsmu": 42,
         "eckert": 3,
         "campsAlumni": 9,
-        "muGetInvolved": 468,
-        "pennManor": 631,
+        "muGetInvolved": 452,
+        "pennManor": 630,
         "borough": 44,
         "vfw": 9,
-        "phantomPower": 21,
+        "phantomPower": 22,
         "community": 13,
         "manor": 37,
         "raneyCellars": 5,
-        "theBackyard": 24,
+        "theBackyard": 23,
         "muHudlBroadcasts": 68
       },
       "newestDates": {
@@ -3414,7 +3378,62 @@
         "vfw": "2026-12-24",
         "phantomPower": "2027-04-30",
         "community": "2027-05-16",
-        "manor": "2027-11-24",
+        "manor": "2027-12-02",
+        "raneyCellars": "2026-11-27",
+        "theBackyard": "2027-04-28"
+      },
+      "runs": 16,
+      "misses": {
+        "manor": {
+          "label": "Manor Township",
+          "count": 1,
+          "partial": 2,
+          "lastTs": "2026-12-03T02:34:38.153Z",
+          "lastError": "page 3: Request failed with status code 503"
+        },
+        "weather": {
+          "label": "Weather",
+          "count": 0,
+          "partial": 2,
+          "lastTs": "2026-12-03T01:20:39.787Z",
+          "lastError": "Open-Meteo: fetch failed"
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "ts": "2026-12-03T13:37:50.886Z",
+      "totalEvents": 1895,
+      "sources": {
+        "muAthletics": 368,
+        "muCalendar": 201,
+        "artsmu": 42,
+        "eckert": 3,
+        "campsAlumni": 9,
+        "muGetInvolved": 452,
+        "pennManor": 630,
+        "borough": 44,
+        "vfw": 9,
+        "phantomPower": 21,
+        "community": 13,
+        "manor": 37,
+        "raneyCellars": 5,
+        "theBackyard": 23,
+        "muHudlBroadcasts": 68
+      },
+      "newestDates": {
+        "muAthletics": "2027-05-27",
+        "muCalendar": "2027-11-11",
+        "artsmu": "2027-06-04",
+        "eckert": "2026-11-12",
+        "campsAlumni": "2027-08-20",
+        "muGetInvolved": "2027-10-27",
+        "pennManor": "2027-11-30",
+        "borough": "2027-10-31",
+        "vfw": "2026-12-24",
+        "phantomPower": "2027-04-30",
+        "community": "2027-05-16",
+        "manor": "2027-12-02",
         "raneyCellars": "2026-11-27",
         "theBackyard": "2027-04-28"
       },
@@ -3424,12 +3443,11 @@
           "label": "Manor Township",
           "count": 1,
           "partial": 1,
-          "lastTs": "2026-12-02T16:50:21.841Z",
-          "lastError": "page 1: Request failed with status code 500",
-          "lastCarried": 37
+          "lastTs": "2026-12-03T13:37:59.762Z",
+          "lastError": "page 3: Request failed with status code 500"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-02T18:38:17.152Z"
+  "lastUpdated": "2026-12-03T13:37:50.886Z"
 }

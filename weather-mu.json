@@ -126,7 +126,74 @@
       }
     ]
   },
-  "observations": [],
+  "observations": [
+    {
+      "time": "01:00",
+      "temp": "34",
+      "dewpoint": "33",
+      "rh": "95",
+      "windDir": "SSW",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "6.6",
+      "condition": "None"
+    },
+    {
+      "time": "00:00",
+      "temp": "35",
+      "dewpoint": "34",
+      "rh": "96",
+      "windDir": "NE",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "6.0",
+      "condition": "None"
+    },
+    {
+      "time": "23:00",
+      "temp": "36",
+      "dewpoint": "34",
+      "rh": "93",
+      "windDir": "NE",
+      "windSpeed": "0",
+      "precip": "0.00",
+      "visibility": "5.4",
+      "condition": "None"
+    },
+    {
+      "time": "22:00",
+      "temp": "37",
+      "dewpoint": "34",
+      "rh": "89",
+      "windDir": "ENE",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "7.6",
+      "condition": "None"
+    },
+    {
+      "time": "21:00",
+      "temp": "39",
+      "dewpoint": "35",
+      "rh": "85",
+      "windDir": "SW",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "11.7",
+      "condition": "None"
+    },
+    {
+      "time": "20:00",
+      "temp": "42",
+      "dewpoint": "35",
+      "rh": "78",
+      "windDir": "SSW",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    }
+  ],
   "dailySummary": {
     "monthLabel": "December 2026",
     "days": [
@@ -139,6 +206,17 @@
         "windDir": "349",
         "windSpeed": "14",
         "windTime": "12:06",
+        "rain": "0.00"
+      },
+      {
+        "date": "12/02",
+        "max": "53",
+        "maxTime": "13:57",
+        "min": "26",
+        "minTime": "06:58",
+        "windDir": "228",
+        "windSpeed": "11",
+        "windTime": "12:58",
         "rain": "0.00"
       }
     ],
@@ -190,5 +268,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-03T05:01:50.234Z"
+  "updated": "2026-12-03T06:14:47.592Z"
 }

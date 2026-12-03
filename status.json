@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T05:04:22.388Z",
-  "totalEvents": 1895,
+  "generatedAt": "2026-12-03T06:17:29.064Z",
+  "totalEvents": 1896,
   "withDescription": 748,
-  "withImage": 158,
+  "withImage": 159,
   "familyFriendly": 50,
   "interests": {
     "arts": 94,
@@ -10,7 +10,7 @@
     "learn": 63,
     "civic": 91,
     "causes": 30,
-    "music": 98,
+    "music": 99,
     "food": 121,
     "crafts": 13,
     "active": 4,
@@ -27,7 +27,7 @@
     "pennManor": 630,
     "borough": 44,
     "vfw": 9,
-    "phantomPower": 21,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 5,
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-04T00:00:00.000Z",
-      "latest": "2026-12-21T00:00:00.000Z"
+      "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-03T05:01:48.572Z"
+    "lastSyncAt": "2026-12-03T06:14:46.123Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-03T05:04:17.271Z"
+    "checkedAt": "2026-12-03T06:17:19.690Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -202,7 +202,7 @@
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 344,
+        "value": 343,
         "min": 30,
         "skipped": false
       },
@@ -257,6 +257,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "JIMMIE&#x27;S CHICKEN SHACK w/ Emily’s Toybox and The Kozaks|2026-12-19T01:00:00.000Z",
+      "firstSeenAt": "2026-12-03T06:17:29.062Z",
+      "title": "JIMMIE&#x27;S CHICKEN SHACK w/ Emily’s Toybox and The Kozaks",
+      "source": "Other",
+      "date": "2026-12-19T01:00:00.000Z"
+    },
     {
       "key": "Karaoke Night|2026-12-24T03:00:00.000Z",
       "firstSeenAt": "2026-12-03T03:47:54.956Z",
@@ -319,16 +326,9 @@
       "title": "Boys JV Volleyball @ Conestoga Valley High School",
       "source": "PM",
       "date": "2027-04-08T21:30:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Baseball @ Conestoga Valley High School|2027-03-24T20:15:00.000Z",
-      "firstSeenAt": "2026-12-02T20:29:11.418Z",
-      "title": "Boys Varsity Baseball @ Conestoga Valley High School",
-      "source": "PM",
-      "date": "2027-03-24T20:15:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 465,
     "reasons": {
@@ -356,7 +356,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-03T05:02:50.513Z",
+    "generatedAt": "2026-12-03T06:15:52.704Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

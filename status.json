@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:35:39.036Z",
+  "generatedAt": "2026-12-03T15:55:14.467Z",
   "totalEvents": 1895,
   "withDescription": 748,
   "withImage": 158,
@@ -164,17 +164,19 @@
     "openNoDeadline": 0
   },
   "reviewQueue": {
-    "pendingFuture": 0,
+    "pendingFuture": 6,
     "pendingPast": 16,
-    "pendingBySource": {},
+    "pendingBySource": {
+      "Campus Life": 6
+    },
     "stalePast": 37,
-    "lastSyncAt": "2026-12-03T15:32:28.221Z"
+    "lastSyncAt": "2026-12-03T15:51:50.351Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-03T15:35:30.355Z"
+    "checkedAt": "2026-12-03T15:55:07.493Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -356,7 +358,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-03T15:34:11.386Z",
+    "generatedAt": "2026-12-03T15:53:21.609Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T03:47:54.958Z",
-  "totalEvents": 1896,
+  "generatedAt": "2026-12-03T05:00:39.803Z",
+  "totalEvents": 1886,
   "withDescription": 748,
-  "withImage": 159,
+  "withImage": 158,
   "familyFriendly": 50,
   "interests": {
     "arts": 94,
@@ -10,13 +10,13 @@
     "learn": 63,
     "civic": 91,
     "causes": 30,
-    "music": 99,
+    "music": 89,
     "food": 121,
     "crafts": 13,
     "active": 4,
     "reshall": 3
   },
-  "eventsToday": 16,
+  "eventsToday": 19,
   "sources": {
     "muAthletics": 368,
     "muCalendar": 201,
@@ -27,7 +27,7 @@
     "pennManor": 630,
     "borough": 44,
     "vfw": 9,
-    "phantomPower": 22,
+    "phantomPower": 12,
     "community": 13,
     "manor": 37,
     "raneyCellars": 5,
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-04T00:00:00.000Z",
-      "latest": "2027-04-30T00:00:00.000Z"
+      "latest": "2026-12-21T00:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -99,55 +99,55 @@
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 8
+      "daysSinceMoved": 9
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 27
+      "daysSinceMoved": 28
     },
     "eckert": {
       "newest": "2026-11-12",
-      "daysSinceMoved": 23
+      "daysSinceMoved": 24
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 44
+      "daysSinceMoved": 45
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 29
+      "daysSinceMoved": 30
     },
     "pennManor": {
       "newest": "2027-11-30",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 32
+      "daysSinceMoved": 33
     },
     "vfw": {
       "newest": "2026-12-24",
-      "daysSinceMoved": 0
+      "daysSinceMoved": 1
     },
     "phantomPower": {
-      "newest": "2027-04-30",
-      "daysSinceMoved": 0
+      "newest": "2026-12-21",
+      "daysSinceMoved": 4
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 22
+      "daysSinceMoved": 23
     },
     "manor": {
       "newest": "2027-12-02",
-      "daysSinceMoved": 0
+      "daysSinceMoved": 1
     },
     "raneyCellars": {
       "newest": "2026-11-27",
-      "daysSinceMoved": 8
+      "daysSinceMoved": 9
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 55
+      "daysSinceMoved": 56
     }
   },
   "sports": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-03T03:45:05.193Z"
+    "lastSyncAt": "2026-12-03T04:57:34.758Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-03T03:47:43.632Z"
+    "checkedAt": "2026-12-03T05:00:31.097Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -195,7 +195,7 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 176,
+        "value": 175,
         "min": 60,
         "skipped": false
       },
@@ -265,13 +265,6 @@
       "date": "2026-12-24T03:00:00.000Z"
     },
     {
-      "key": "JIMMIE&#x27;S CHICKEN SHACK w/ Emily’s Toybox and The Kozaks|2026-12-19T01:00:00.000Z",
-      "firstSeenAt": "2026-12-03T02:34:31.824Z",
-      "title": "JIMMIE&#x27;S CHICKEN SHACK w/ Emily’s Toybox and The Kozaks",
-      "source": "Other",
-      "date": "2026-12-19T01:00:00.000Z"
-    },
-    {
       "key": "JIMMIE&#x27;S CHICKEN SHACK w/ The Kozaks|2026-12-19T01:00:00.000Z",
       "firstSeenAt": "2026-12-03T01:20:29.744Z",
       "title": "JIMMIE&#x27;S CHICKEN SHACK w/ The Kozaks",
@@ -326,9 +319,16 @@
       "title": "Boys JV Volleyball @ Conestoga Valley High School",
       "source": "PM",
       "date": "2027-04-08T21:30:00.000Z"
+    },
+    {
+      "key": "Boys Varsity Baseball @ Conestoga Valley High School|2027-03-24T20:15:00.000Z",
+      "firstSeenAt": "2026-12-02T20:29:11.418Z",
+      "title": "Boys Varsity Baseball @ Conestoga Valley High School",
+      "source": "PM",
+      "date": "2027-03-24T20:15:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 465,
     "reasons": {
@@ -341,22 +341,22 @@
     }
   },
   "gatedToStudents": {
-    "rows": 138,
-    "titles": 75,
+    "rows": 124,
+    "titles": 66,
     "rules": {
-      "practice": 16,
-      "default-closed": 79,
-      "title-meeting-tabling": 7,
-      "academic-internal": 16,
-      "category": 3,
-      "club-org": 7,
+      "default-closed": 73,
       "club-sports": 5,
-      "club-keyword": 5
+      "title-meeting-tabling": 5,
+      "practice": 13,
+      "category": 2,
+      "club-org": 6,
+      "club-keyword": 5,
+      "academic-internal": 15
     },
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-03T03:46:22.286Z",
+    "generatedAt": "2026-12-03T04:58:54.285Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

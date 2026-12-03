@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:53:57.064Z",
+  "generatedAt": "2026-12-03T21:54:12.916Z",
   "totalEvents": 1906,
   "withDescription": 748,
   "withImage": 159,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-03T20:51:18.465Z"
+    "lastSyncAt": "2026-12-03T21:51:17.489Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-03T20:53:45.137Z"
+    "checkedAt": "2026-12-03T21:54:01.574Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -251,8 +251,8 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 30,
-        "withBroadcasts": 32
+        "matched": 39,
+        "withBroadcasts": 40
       }
     ]
   },
@@ -328,7 +328,7 @@
       "date": "2026-12-09T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 4,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,16 +356,43 @@
     "other": 93
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-03T20:52:24.702Z",
+    "generatedAt": "2026-12-03T21:52:37.547Z",
     "toleranceMin": 15,
-    "hudlEntries": 71,
-    "teamsLeveled": 2,
-    "checked": 8,
-    "agree": 7,
-    "unlisted": 0,
+    "hudlEntries": 94,
+    "teamsLeveled": 3,
+    "checked": 28,
+    "agree": 24,
+    "unlisted": 3,
     "skippedTeams": 0,
-    "flagCount": 1,
+    "flagCount": 4,
     "flags": [
+      {
+        "kind": "opponent",
+        "team": "Girls Varsity Basketball",
+        "title": "Girls Varsity Basketball vs Lancaster Catholic High School",
+        "key": "Girls Varsity Basketball vs Lancaster Catholic High School|2026-12-05T00:45:00.000Z",
+        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-vs-lancaster-catholic-high-school/",
+        "site": "Fri, Dec 4, 7:45 PM · Lancaster Catholic High School",
+        "hudl": "Fri, Dec 4, 6:00 PM · Central Dauphin High School"
+      },
+      {
+        "kind": "time",
+        "team": "Girls Varsity Basketball",
+        "title": "Girls Varsity Basketball @ Exeter Township High School – .",
+        "key": "Girls Varsity Basketball @ Exeter Township High School – .|2026-12-08T22:30:00.000Z",
+        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-exeter-township-high-school/",
+        "site": "Tue, Dec 8, 5:30 PM · Exeter Township High School – .",
+        "hudl": "Tue, Dec 8, 7:15 PM · Exeter Township High School"
+      },
+      {
+        "kind": "time",
+        "team": "Girls Varsity Basketball",
+        "title": "Girls Varsity Basketball @ Conestoga Valley High School",
+        "key": "Girls Varsity Basketball @ Conestoga Valley High School|2026-12-22T00:30:00.000Z",
+        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-conestoga-valley-senior-high-school-3/",
+        "site": "Mon, Dec 21, 7:30 PM · Conestoga Valley High School",
+        "hudl": "Mon, Dec 21, 6:00 PM · Conestoga Valley High School"
+      },
       {
         "kind": "opponent",
         "team": "Boys Varsity Basketball",

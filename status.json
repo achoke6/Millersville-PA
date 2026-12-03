@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-03T17:54:43.279Z",
-  "totalEvents": 1878,
-  "withDescription": 747,
-  "withImage": 158,
+  "generatedAt": "2026-12-03T18:54:23.248Z",
+  "totalEvents": 1895,
+  "withDescription": 748,
+  "withImage": 159,
   "familyFriendly": 50,
   "interests": {
     "arts": 94,
     "greek": 23,
     "learn": 63,
-    "civic": 86,
+    "civic": 91,
     "causes": 30,
-    "music": 89,
+    "music": 98,
     "food": 120,
     "crafts": 13,
     "active": 4,
     "reshall": 3
   },
-  "eventsToday": 18,
+  "eventsToday": 19,
   "sources": {
     "muAthletics": 368,
     "muCalendar": 201,
     "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 452,
+    "muGetInvolved": 453,
     "pennManor": 630,
     "borough": 44,
     "vfw": 9,
-    "phantomPower": 12,
+    "phantomPower": 21,
     "community": 13,
-    "manor": 30,
+    "manor": 37,
     "raneyCellars": 5,
     "theBackyard": 23,
     "muHudlBroadcasts": 68
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-04T00:00:00.000Z",
-      "latest": "2026-12-21T00:00:00.000Z"
+      "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-08T00:00:00.000Z",
-      "latest": "2027-09-29T12:30:00.000Z"
+      "latest": "2027-12-02T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -130,16 +130,16 @@
       "daysSinceMoved": 1
     },
     "phantomPower": {
-      "newest": "2026-12-21",
-      "daysSinceMoved": 4
+      "newest": "2027-04-30",
+      "daysSinceMoved": 1
     },
     "community": {
       "newest": "2027-05-16",
       "daysSinceMoved": 23
     },
     "manor": {
-      "newest": "2027-09-29",
-      "daysSinceMoved": 65
+      "newest": "2027-12-02",
+      "daysSinceMoved": 1
     },
     "raneyCellars": {
       "newest": "2026-11-27",
@@ -152,10 +152,10 @@
   },
   "sports": {
     "total": 900,
-    "scored": 143,
-    "wins": 66,
-    "losses": 70,
-    "ties": 7
+    "scored": 184,
+    "wins": 86,
+    "losses": 86,
+    "ties": 12
   },
   "registrations": {
     "open": 1,
@@ -170,13 +170,13 @@
       "Campus Life": 7
     },
     "stalePast": 37,
-    "lastSyncAt": "2026-12-03T17:51:25.424Z"
+    "lastSyncAt": "2026-12-03T18:51:16.434Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-03T17:54:37.089Z"
+    "checkedAt": "2026-12-03T18:54:13.995Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -239,7 +239,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 30,
+        "value": 37,
         "min": 10
       },
       {
@@ -260,81 +260,81 @@
   },
   "recentlyAdded": [
     {
-      "key": "Karaoke Night|2026-12-24T03:00:00.000Z",
-      "firstSeenAt": "2026-12-03T03:47:54.956Z",
-      "title": "Karaoke Night",
-      "source": "Jack's Tavern",
-      "date": "2026-12-24T03:00:00.000Z"
-    },
-    {
-      "key": "JIMMIE&#x27;S CHICKEN SHACK w/ The Kozaks|2026-12-19T01:00:00.000Z",
-      "firstSeenAt": "2026-12-03T01:20:29.744Z",
-      "title": "JIMMIE&#x27;S CHICKEN SHACK w/ The Kozaks",
-      "source": "Other",
-      "date": "2026-12-19T01:00:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Swimming vs Lancaster Catholic High School|2026-12-08T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T21:42:00.030Z",
-      "title": "Boys Varsity Swimming vs Lancaster Catholic High School",
-      "source": "PM",
-      "date": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Swimming vs Lancaster Catholic High School|2026-12-08T00:00:00.000Z",
-      "firstSeenAt": "2026-12-02T21:42:00.030Z",
-      "title": "Girls Varsity Swimming vs Lancaster Catholic High School",
-      "source": "PM",
-      "date": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "key": "Carter G. Woodson Event|2027-02-18T18:00:00",
-      "firstSeenAt": "2026-12-02T21:42:00.030Z",
-      "title": "Carter G. Woodson Event",
+      "key": "Millersville University Women's Soccer at #1W Slippery Rock|2026-11-03T18:00:00.000Z",
+      "firstSeenAt": "2026-12-03T18:54:23.246Z",
+      "title": "Millersville University Women's Soccer at #1W Slippery Rock",
       "source": "MU",
-      "date": "2027-02-18T18:00:00"
+      "date": "2026-11-03T18:00:00.000Z"
     },
     {
-      "key": "Boys JV Baseball @ Conestoga Valley High School|2027-03-24T20:15:00.000Z",
-      "firstSeenAt": "2026-12-02T21:42:00.030Z",
-      "title": "Boys JV Baseball @ Conestoga Valley High School",
-      "source": "PM",
-      "date": "2027-03-24T20:15:00.000Z"
+      "key": "Seasonal Affective Disorder|2026-12-03T18:00:00.000Z",
+      "firstSeenAt": "2026-12-03T18:54:23.246Z",
+      "title": "Seasonal Affective Disorder",
+      "source": "MU",
+      "date": "2026-12-03T18:00:00.000Z"
     },
     {
-      "key": "Girls JV Lacrosse – Girls @ Conestoga Valley High School|2027-04-02T21:45:00.000Z",
-      "firstSeenAt": "2026-12-02T21:42:00.030Z",
-      "title": "Girls JV Lacrosse – Girls @ Conestoga Valley High School",
-      "source": "PM",
-      "date": "2027-04-02T21:45:00.000Z"
+      "key": "Park Commission - Cancelled|2026-12-07T23:00:00.000Z",
+      "firstSeenAt": "2026-12-03T18:54:23.246Z",
+      "title": "Park Commission - Cancelled",
+      "source": "Borough",
+      "date": "2026-12-07T23:00:00.000Z"
     },
     {
-      "key": "Boys JV Volleyball @ Conestoga Valley High School|2027-04-08T21:30:00.000Z",
-      "firstSeenAt": "2026-12-02T21:42:00.030Z",
-      "title": "Boys JV Volleyball @ Conestoga Valley High School",
-      "source": "PM",
-      "date": "2027-04-08T21:30:00.000Z"
+      "key": "The Koffin Kats|2026-12-10T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T18:54:23.246Z",
+      "title": "The Koffin Kats",
+      "source": "Other",
+      "date": "2026-12-10T00:00:00.000Z"
     },
     {
-      "key": "Boys Varsity Baseball @ Conestoga Valley High School|2027-03-24T20:15:00.000Z",
-      "firstSeenAt": "2026-12-02T20:29:11.418Z",
-      "title": "Boys Varsity Baseball @ Conestoga Valley High School",
-      "source": "PM",
-      "date": "2027-03-24T20:15:00.000Z"
+      "key": "Dot Dot Curve|2027-01-10T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T18:54:23.246Z",
+      "title": "Dot Dot Curve",
+      "source": "Other",
+      "date": "2027-01-10T00:00:00.000Z"
     },
     {
-      "key": "Girls Varsity Lacrosse – Girls @ Conestoga Valley High School|2027-04-02T20:15:00.000Z",
-      "firstSeenAt": "2026-12-02T20:29:11.418Z",
-      "title": "Girls Varsity Lacrosse – Girls @ Conestoga Valley High School",
-      "source": "PM",
-      "date": "2027-04-02T20:15:00.000Z"
+      "key": "Year Zero|2027-01-17T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T18:54:23.246Z",
+      "title": "Year Zero",
+      "source": "Other",
+      "date": "2027-01-17T00:00:00.000Z"
+    },
+    {
+      "key": "White Beast|2027-01-24T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T18:54:23.246Z",
+      "title": "White Beast",
+      "source": "Other",
+      "date": "2027-01-24T00:00:00.000Z"
+    },
+    {
+      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T18:54:23.246Z",
+      "title": "The Filthy Heathens",
+      "source": "Other",
+      "date": "2027-03-22T00:00:00.000Z"
+    },
+    {
+      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T18:54:23.246Z",
+      "title": "L.A. Guns",
+      "source": "Other",
+      "date": "2027-04-02T00:00:00.000Z"
+    },
+    {
+      "key": "Gutalax|2027-04-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T18:54:23.246Z",
+      "title": "Gutalax",
+      "source": "Other",
+      "date": "2027-04-04T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 19,
   "skippedByRule": {
-    "total": 466,
+    "total": 468,
     "reasons": {
-      "pm-sub-varsity": 304,
+      "pm-sub-varsity": 306,
       "mu-calendar-athletics": 103,
       "camps-skipped": 28,
       "borough-collection": 13,
@@ -343,10 +343,10 @@
     }
   },
   "gatedToStudents": {
-    "rows": 124,
-    "titles": 66,
+    "rows": 125,
+    "titles": 67,
     "rules": {
-      "default-closed": 73,
+      "default-closed": 74,
       "club-sports": 5,
       "title-meeting-tabling": 5,
       "practice": 13,
@@ -358,7 +358,7 @@
     "other": 86
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-03T17:52:53.293Z",
+    "generatedAt": "2026-12-03T18:52:49.689Z",
     "toleranceMin": 15,
     "hudlEntries": 71,
     "teamsLeveled": 2,

@@ -3422,7 +3422,7 @@
     },
     {
       "date": "2026-12-04",
-      "ts": "2026-12-04T19:56:26.544Z",
+      "ts": "2026-12-04T20:55:01.629Z",
       "totalEvents": 1899,
       "sources": {
         "muAthletics": 368,
@@ -3457,7 +3457,7 @@
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 16,
+      "runs": 17,
       "misses": {
         "weather": {
           "label": "Weather",
@@ -3469,13 +3469,12 @@
         "manor": {
           "label": "Manor Township",
           "count": 1,
-          "partial": 7,
-          "lastTs": "2026-12-04T19:56:33.176Z",
-          "lastError": "page 1: connect ETIMEDOUT 160.153.73.225:443",
-          "lastCarried": 37
+          "partial": 8,
+          "lastTs": "2026-12-04T20:55:10.550Z",
+          "lastError": "page 3: Request failed with status code 500"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-04T19:56:26.544Z"
+  "lastUpdated": "2026-12-04T20:55:01.629Z"
 }

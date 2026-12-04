@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:54:00.376Z",
+ "generatedAt": "2026-12-04T05:54:13.505Z",
  "scope": "upcoming mu-only rows (hidden from Locals), grouped by the classifier rule that gated them; repeats collapsed per title; club sports listed by ruling; non-classifier mu-only rows counted under other",
  "itemCap": 200,
  "order": [
@@ -28,28 +28,28 @@
  },
  "counts": {
   "default-closed": {
-   "rows": 74,
-   "titles": 43
-  },
-  "club-sports": {
-   "rows": 5,
-   "titles": 5
+   "rows": 67,
+   "titles": 37
   },
   "practice": {
-   "rows": 13,
-   "titles": 4
+   "rows": 10,
+   "titles": 2
   },
   "title-meeting-tabling": {
-   "rows": 5,
-   "titles": 4
-  },
-  "category": {
-   "rows": 2,
+   "rows": 3,
    "titles": 2
+  },
+  "club-sports": {
+   "rows": 4,
+   "titles": 4
   },
   "club-org": {
    "rows": 6,
    "titles": 3
+  },
+  "category": {
+   "rows": 1,
+   "titles": 1
   },
   "club-keyword": {
    "rows": 5,
@@ -62,69 +62,6 @@
  },
  "items": {
   "default-closed": [
-   {
-    "title": "Best Buddies Vision Board Making",
-    "org": "Best Buddies",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Best Buddies Vision Board Making|2026-12-04T00:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/13005480"
-   },
-   {
-    "title": "Cozy Up for Christmas",
-    "org": "Campus Recreation",
-    "source": "MU Calendar",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Cozy Up for Christmas|2026-12-03T18:30:00",
-    "link": "https://www.millersville.edu/calendar/events/gIsxPtrMXpUhXGVs6iDe"
-   },
-   {
-    "title": "Craft Clean Up",
-    "org": "Books & Banter",
-    "source": "MU Calendar",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Craft Clean Up|2026-12-03T10:00:00",
-    "link": "https://www.millersville.edu/calendar/events/jDfUr29xlSKT01DVFCEq"
-   },
-   {
-    "title": "EPPIIC Journeys Celebration",
-    "org": "Advancement Department",
-    "source": "MU Calendar",
-    "next": "2026-12-03",
-    "count": 2,
-    "key": "EPPIIC Journeys Celebration|2026-12-03T17:00:00",
-    "link": "https://www.millersville.edu/calendar/events/qfvdPt88LMJRzwyKpi40"
-   },
-   {
-    "title": "MMA Club Open Mat",
-    "org": "Mixed Martial Arts Club",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "MMA Club Open Mat|2026-12-04T00:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/13007557"
-   },
-   {
-    "title": "Paws Before Finals",
-    "org": "Paws On Deck",
-    "source": "MU Calendar",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Paws Before Finals|2026-12-03T16:30:00",
-    "link": "https://www.millersville.edu/calendar/events/xNScPb0yPVBQQOAhbZLg"
-   },
-   {
-    "title": "Seasonal Affective Disorder",
-    "org": "Center for Health Education and Promotion",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Seasonal Affective Disorder|2026-12-03T18:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/13013704"
-   },
    {
     "title": "Jelly cat and Lego bingo",
     "org": "University Activities Board",
@@ -414,6 +351,15 @@
     "link": "https://www.millersville.edu/calendar/events/ErRJPbFlAMhCtgRSZvQc"
    },
    {
+    "title": "EPPIIC Journeys Celebration",
+    "org": "Advancement Department",
+    "source": "MU Calendar",
+    "next": "2027-04-27",
+    "count": 1,
+    "key": "EPPIIC Journeys Celebration|2027-04-27T17:00:00",
+    "link": "https://www.millersville.edu/calendar/events/kIXbE6UEDAZecbmfbRKq"
+   },
+   {
     "title": "Mentorship Recruitment & Recognition Day",
     "org": "The Career Center",
     "source": "MU Calendar",
@@ -450,16 +396,47 @@
     "link": "https://www.millersville.edu/calendar/events/pcLxA33HGK8UY5qXf1La"
    }
   ],
-  "club-sports": [
+  "practice": [
    {
-    "title": "Women's Club Volleyball vs Messiah College",
-    "org": "Women's Club Volleyball",
-    "source": "MU Calendar",
-    "next": "2026-12-03",
+    "title": "Practices (after Nov 4th)",
+    "org": "Fencing Guild",
+    "source": "GetInvolved",
+    "next": "2026-12-04",
     "count": 1,
-    "key": "Women's Club Volleyball vs Messiah College|2026-12-03T19:00:00",
-    "link": "https://www.millersville.edu/calendar/events/saFCy8WKAykHtTIaILa6"
+    "key": "Practices (after Nov 4th)|2026-12-04T22:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12745960"
    },
+   {
+    "title": "Men's Ice Hockey Practice (D2)",
+    "org": "Men's Ice Hockey (D2)",
+    "source": "GetInvolved",
+    "next": "2027-01-19",
+    "count": 9,
+    "key": "Men's Ice Hockey Practice (D2)|2027-01-19T11:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12843517"
+   }
+  ],
+  "title-meeting-tabling": [
+   {
+    "title": "AniMU Weekly Meeting",
+    "org": "AniMU: The Anime and Video Gaming Club",
+    "source": "GetInvolved",
+    "next": "2026-12-04",
+    "count": 1,
+    "key": "AniMU Weekly Meeting|2026-12-04T23:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12695973"
+   },
+   {
+    "title": "FSL: New Member Meeting",
+    "org": "Campus Life",
+    "source": "MU Calendar",
+    "next": "2027-04-27",
+    "count": 2,
+    "key": "FSL: New Member Meeting|2027-04-27T17:00:00",
+    "link": "https://www.millersville.edu/calendar/events/YLkLblbgdSrqiYWTfe9Y"
+   }
+  ],
+  "club-sports": [
    {
     "title": "Men's Ice Hockey vs University of Pennsylvania",
     "org": "Men's Ice Hockey (D2)",
@@ -497,102 +474,6 @@
     "link": "https://getinvolved.millersville.edu/event/13007603"
    }
   ],
-  "practice": [
-   {
-    "title": "Men's Ice Hockey Practice (D2)",
-    "org": "Men's Ice Hockey (D2)",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 10,
-    "key": "Men's Ice Hockey Practice (D2)|2026-12-04T02:30:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12843529"
-   },
-   {
-    "title": "Moose Ultimate Practice",
-    "org": "Moose Ultimate",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Moose Ultimate Practice|2026-12-04T00:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12929305"
-   },
-   {
-    "title": "Weekly Practice",
-    "org": "Equestrian Club",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Weekly Practice|2026-12-03T22:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12984500"
-   },
-   {
-    "title": "Practices (after Nov 4th)",
-    "org": "Fencing Guild",
-    "source": "GetInvolved",
-    "next": "2026-12-04",
-    "count": 1,
-    "key": "Practices (after Nov 4th)|2026-12-04T22:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12745960"
-   }
-  ],
-  "title-meeting-tabling": [
-   {
-    "title": "SGA Weekly Meeting",
-    "org": "Student Government Association",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "SGA Weekly Meeting|2026-12-04T00:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12611283"
-   },
-   {
-    "title": "Slip n' Score Meeting",
-    "org": "Slip n' Score Society",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Slip n' Score Meeting|2026-12-03T22:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12830993"
-   },
-   {
-    "title": "AniMU Weekly Meeting",
-    "org": "AniMU: The Anime and Video Gaming Club",
-    "source": "GetInvolved",
-    "next": "2026-12-04",
-    "count": 1,
-    "key": "AniMU Weekly Meeting|2026-12-04T23:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12695973"
-   },
-   {
-    "title": "FSL: New Member Meeting",
-    "org": "Campus Life",
-    "source": "MU Calendar",
-    "next": "2027-04-27",
-    "count": 2,
-    "key": "FSL: New Member Meeting|2027-04-27T17:00:00",
-    "link": "https://www.millersville.edu/calendar/events/YLkLblbgdSrqiYWTfe9Y"
-   }
-  ],
-  "category": [
-   {
-    "title": "Fellowship Night",
-    "org": "Reformed University Fellowship",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Fellowship Night|2026-12-04T01:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12646743"
-   },
-   {
-    "title": "Holiday Maker's Market",
-    "org": "Alumni",
-    "source": "GetInvolved",
-    "next": "2026-12-05",
-    "count": 1,
-    "key": "Holiday Maker's Market|2026-12-05T20:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12973438"
-   }
-  ],
   "club-org": [
    {
     "title": "Alpha Sigma Tau Philanthropy Gala",
@@ -620,6 +501,17 @@
     "count": 4,
     "key": "Primary Recruitment|2027-02-04T17:00:00",
     "link": "https://www.millersville.edu/calendar/events/vcTS9QmeA6U4lSABDN8K"
+   }
+  ],
+  "category": [
+   {
+    "title": "Holiday Maker's Market",
+    "org": "Alumni",
+    "source": "GetInvolved",
+    "next": "2026-12-05",
+    "count": 1,
+    "key": "Holiday Maker's Market|2026-12-05T20:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12973438"
    }
   ],
   "club-keyword": [

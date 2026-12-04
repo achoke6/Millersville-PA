@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:54:09.462Z",
+  "generatedAt": "2026-12-04T04:54:00.474Z",
   "totalEvents": 1889,
   "withDescription": 738,
   "withImage": 152,
@@ -16,7 +16,7 @@
     "active": 5,
     "reshall": 3
   },
-  "eventsToday": 18,
+  "eventsToday": 17,
   "sources": {
     "muAthletics": 368,
     "muCalendar": 200,
@@ -72,7 +72,7 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-04T00:00:00.000Z",
+      "earliest": "2026-12-05T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-04T03:51:17.800Z"
+    "lastSyncAt": "2026-12-04T04:51:16.824Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-04T03:53:56.527Z"
+    "checkedAt": "2026-12-04T04:53:50.215Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -238,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -260,6 +257,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "MENTALIA&#x27;S STUPID DRAG SHOW|2026-12-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-04T04:54:00.472Z",
+      "title": "MENTALIA&#x27;S STUPID DRAG SHOW",
+      "source": "Other",
+      "date": "2026-12-24T01:00:00.000Z"
+    },
     {
       "key": "FALL ART SALES!|2026-11-19T10:00:00",
       "firstSeenAt": "2026-12-04T00:54:16.558Z",
@@ -322,16 +326,9 @@
       "title": "Traffic Commission Meeting",
       "source": "Manor",
       "date": "2027-11-24T13:30:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-04T00:54:16.558Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-12-02T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -359,7 +356,7 @@
     "other": 92
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-04T03:52:30.583Z",
+    "generatedAt": "2026-12-04T04:52:30.900Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

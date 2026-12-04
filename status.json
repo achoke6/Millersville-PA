@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T15:54:02.879Z",
-  "totalEvents": 1895,
-  "withDescription": 743,
-  "withImage": 152,
+  "generatedAt": "2026-12-04T16:58:52.007Z",
+  "totalEvents": 1896,
+  "withDescription": 744,
+  "withImage": 153,
   "familyFriendly": 51,
   "interests": {
     "learn": 66,
@@ -16,14 +16,14 @@
     "active": 5,
     "reshall": 3
   },
-  "eventsToday": 22,
+  "eventsToday": 23,
   "sources": {
     "muAthletics": 368,
     "muCalendar": 200,
     "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 455,
+    "muGetInvolved": 456,
     "pennManor": 626,
     "borough": 44,
     "vfw": 9,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-04T15:51:16.183Z"
+    "lastSyncAt": "2026-12-04T16:51:18.594Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-04T15:53:59.425Z"
+    "checkedAt": "2026-12-04T16:58:48.808Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -258,6 +258,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "Ice Hockey Club Secret Santa|2026-12-05T00:00:00.000Z",
+      "firstSeenAt": "2026-12-04T16:58:52.004Z",
+      "title": "Ice Hockey Club Secret Santa",
+      "source": "MU",
+      "date": "2026-12-05T00:00:00.000Z"
+    },
+    {
       "key": "Rlocal Pizza|2026-12-06T18:00:00.000Z",
       "firstSeenAt": "2026-12-04T15:54:02.877Z",
       "title": "Rlocal Pizza",
@@ -319,13 +326,6 @@
       "title": "Traffic Commission Meeting",
       "source": "Manor",
       "date": "2027-10-27T12:30:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-04T13:54:23.871Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
     }
   ],
   "addedLastRun": 1,
@@ -341,10 +341,10 @@
     }
   },
   "gatedToStudents": {
-    "rows": 114,
-    "titles": 56,
+    "rows": 115,
+    "titles": 57,
     "rules": {
-      "default-closed": 70,
+      "default-closed": 71,
       "practice": 10,
       "title-meeting-tabling": 3,
       "club-sports": 4,
@@ -356,7 +356,7 @@
     "other": 92
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-04T15:52:31.372Z",
+    "generatedAt": "2026-12-04T16:52:30.113Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

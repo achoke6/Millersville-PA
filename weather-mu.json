@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "11:00",
+      "temp": "52",
+      "dewpoint": "44",
+      "rh": "73",
+      "windDir": "ESE",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "7.2",
+      "condition": "None"
+    },
+    {
       "time": "10:00",
       "temp": "48",
       "dewpoint": "41",
@@ -181,17 +192,6 @@
       "precip": "0.00",
       "visibility": "4.6",
       "condition": "None"
-    },
-    {
-      "time": "05:00",
-      "temp": "35",
-      "dewpoint": "35",
-      "rh": "98",
-      "windDir": "N",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "2.8",
-      "condition": "Mist"
     }
   ],
   "dailySummary": {
@@ -240,8 +240,8 @@
   },
   "discussion": {
     "headline": "wet and mild conditions to rule the roost this december",
-    "dateLine": "11:30 a.m. Tuesday, December 1, 2026",
-    "excerpt": "Due to plenty of mild nights and a slew of days with high temperatures above 60°F, November 2026 concluded as the warmest on record at Millersville University since 1914. The Thanksgiving deluge helped mitigate the monthly rainfall deficit, but precipitation was still below normal (see below). …",
+    "dateLine": "11:30 a.m. Friday, December 4, 2026, Update",
+    "excerpt": "The first few days of December have been tranquil and pleasantly mild across the Lower Susquehanna Valley. Southerly winds on the backside of a high pressure system over the western Atlantic ushered milder air into the region on Wednesday and Thursday. Under sunny skies, high temperatures reached the low 50s Wednesday afternoon. Despite a veil of high clouds on Thursday, temperatures were even higher and peaked in the upper 50s.. some 10-15°F above normal. …",
     "url": "https://www.millersville.edu/weathercenter/forecasts/weather-discussion.php"
   },
   "images": {
@@ -279,5 +279,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-04T15:51:17.638Z"
+  "updated": "2026-12-04T16:51:19.992Z"
 }

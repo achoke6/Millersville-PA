@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "09:00",
+      "temp": "41",
+      "dewpoint": "39",
+      "rh": "90",
+      "windDir": "SSW",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "6.1",
+      "condition": "None"
+    },
+    {
       "time": "08:00",
       "temp": "36",
       "dewpoint": "35",
@@ -180,17 +191,6 @@
       "windSpeed": "2",
       "precip": "0.00",
       "visibility": "4.3",
-      "condition": "None"
-    },
-    {
-      "time": "03:00",
-      "temp": "36",
-      "dewpoint": "36",
-      "rh": "97",
-      "windDir": "NW",
-      "windSpeed": "0",
-      "precip": "0.00",
-      "visibility": "3.3",
       "condition": "None"
     }
   ],
@@ -250,6 +250,13 @@
   },
   "videos": [
     {
+      "title": "Short Term Forecast 12/04/2026",
+      "videoId": "aJfIS5pyhZY",
+      "url": "https://www.youtube.com/watch?v=aJfIS5pyhZY",
+      "published": "2026-12-04T14:19:44+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/aJfIS5pyhZY/hqdefault.jpg"
+    },
+    {
       "title": "Short Term Forecast 12/03/2026",
       "videoId": "Bs7ZBYQxQfQ",
       "url": "https://www.youtube.com/watch?v=Bs7ZBYQxQfQ",
@@ -269,15 +276,8 @@
       "url": "https://www.youtube.com/watch?v=H-txpPzWQYg",
       "published": "2026-12-02T17:41:53+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/H-txpPzWQYg/hqdefault.jpg"
-    },
-    {
-      "title": "Short Term Forecast 12/01/2026",
-      "videoId": "qG2KwW42Qr0",
-      "url": "https://www.youtube.com/watch?v=qG2KwW42Qr0",
-      "published": "2026-12-01T16:46:35+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/qG2KwW42Qr0/hqdefault.jpg"
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-04T13:51:33.205Z"
+  "updated": "2026-12-04T14:46:03.234Z"
 }

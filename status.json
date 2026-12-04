@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T13:54:23.873Z",
-  "totalEvents": 1892,
-  "withDescription": 741,
+  "generatedAt": "2026-12-04T14:51:27.345Z",
+  "totalEvents": 1894,
+  "withDescription": 743,
   "withImage": 152,
-  "familyFriendly": 49,
+  "familyFriendly": 51,
   "interests": {
     "learn": 66,
     "greek": 22,
@@ -11,7 +11,7 @@
     "causes": 29,
     "arts": 92,
     "music": 99,
-    "food": 119,
+    "food": 120,
     "crafts": 12,
     "active": 5,
     "reshall": 3
@@ -152,15 +152,15 @@
   },
   "sports": {
     "total": 892,
-    "scored": 182,
-    "wins": 84,
-    "losses": 86,
-    "ties": 12
+    "scored": 143,
+    "wins": 66,
+    "losses": 70,
+    "ties": 7
   },
   "registrations": {
-    "open": 1,
+    "open": 2,
     "next2Weeks": 0,
-    "nextClose": "2027-05-16",
+    "nextClose": "2027-01-17",
     "openNoDeadline": 0
   },
   "reviewQueue": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-04T13:51:31.149Z"
+    "lastSyncAt": "2026-12-04T14:46:01.078Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-04T13:54:15.612Z"
+    "checkedAt": "2026-12-04T14:51:23.216Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -258,6 +258,20 @@
   },
   "recentlyAdded": [
     {
+      "key": "Breakfast with Santa|2026-12-19T13:00:00.000Z",
+      "firstSeenAt": "2026-12-04T14:51:27.342Z",
+      "title": "Breakfast with Santa",
+      "source": "Other",
+      "date": "2026-12-19T13:00:00.000Z"
+    },
+    {
+      "key": "Penn Manor Soccer Club - Spring 2027 Registration|2027-01-17T04:59:00.000Z",
+      "firstSeenAt": "2026-12-04T14:51:27.342Z",
+      "title": "Penn Manor Soccer Club - Spring 2027 Registration",
+      "source": "Other",
+      "date": "2027-01-17T04:59:00.000Z"
+    },
+    {
       "key": "Academic Resilience Speaker Series|2027-02-17T15:00:00",
       "firstSeenAt": "2026-12-04T13:54:23.871Z",
       "title": "Academic Resilience Speaker Series",
@@ -312,23 +326,9 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-11-03T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-04T13:54:23.871Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-04T13:54:23.871Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-12-02T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 10,
+  "addedLastRun": 2,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,7 +356,7 @@
     "other": 92
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-04T13:52:56.841Z",
+    "generatedAt": "2026-12-04T14:47:54.992Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

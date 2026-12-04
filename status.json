@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:54:05.756Z",
+  "generatedAt": "2026-12-04T18:55:28.722Z",
   "totalEvents": 1896,
   "withDescription": 744,
   "withImage": 153,
@@ -32,7 +32,7 @@
     "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 23,
-    "muHudlBroadcasts": 69
+    "muHudlBroadcasts": 68
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-04T17:51:22.568Z"
+    "lastSyncAt": "2026-12-04T18:51:20.344Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-04T17:54:02.810Z"
+    "checkedAt": "2026-12-04T18:55:25.785Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -243,9 +243,9 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 69,
+        "matched": 68,
         "inWindow": 76,
-        "value": 0.91,
+        "value": 0.89,
         "min": 0.5
       },
       {
@@ -257,6 +257,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Millersville University Men's Soccer vs #3E East Stroudsburg|2026-11-04T18:00:00.000Z",
+      "firstSeenAt": "2026-12-04T18:55:28.720Z",
+      "title": "Millersville University Men's Soccer vs #3E East Stroudsburg",
+      "source": "MU",
+      "date": "2026-11-04T18:00:00.000Z"
+    },
     {
       "key": "Ice Hockey Club Secret Santa|2026-12-05T00:00:00.000Z",
       "firstSeenAt": "2026-12-04T16:58:52.004Z",
@@ -319,16 +326,9 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-10-06T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-04T13:54:23.871Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,7 +356,7 @@
     "other": 92
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-04T17:52:28.046Z",
+    "generatedAt": "2026-12-04T18:52:31.800Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

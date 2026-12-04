@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T14:56:57.905Z",
-  "totalEvents": 1894,
+  "generatedAt": "2026-12-04T15:54:02.879Z",
+  "totalEvents": 1895,
   "withDescription": 743,
   "withImage": 152,
   "familyFriendly": 51,
@@ -11,7 +11,7 @@
     "causes": 29,
     "arts": 92,
     "music": 99,
-    "food": 120,
+    "food": 121,
     "crafts": 12,
     "active": 5,
     "reshall": 3
@@ -30,7 +30,7 @@
     "phantomPower": 22,
     "community": 13,
     "manor": 37,
-    "raneyCellars": 5,
+    "raneyCellars": 6,
     "theBackyard": 23,
     "muHudlBroadcasts": 69
   },
@@ -85,7 +85,7 @@
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
-      "latest": "2026-11-27T23:00:00.000Z"
+      "latest": "2026-12-06T18:00:00.000Z"
     },
     "theBackyard": {
       "earliest": "2026-09-09T15:00:00.000Z",
@@ -142,8 +142,8 @@
       "daysSinceMoved": 2
     },
     "raneyCellars": {
-      "newest": "2026-11-27",
-      "daysSinceMoved": 10
+      "newest": "2026-12-06",
+      "daysSinceMoved": 0
     },
     "theBackyard": {
       "newest": "2027-04-28",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-04T14:52:11.099Z"
+    "lastSyncAt": "2026-12-04T15:51:16.183Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-04T14:56:54.884Z"
+    "checkedAt": "2026-12-04T15:53:59.425Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -258,6 +258,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "Rlocal Pizza|2026-12-06T18:00:00.000Z",
+      "firstSeenAt": "2026-12-04T15:54:02.877Z",
+      "title": "Rlocal Pizza",
+      "source": "Raney Cellars",
+      "date": "2026-12-06T18:00:00.000Z"
+    },
+    {
       "key": "Breakfast with Santa|2026-12-19T13:00:00.000Z",
       "firstSeenAt": "2026-12-04T14:56:57.902Z",
       "title": "Breakfast with Santa",
@@ -319,16 +326,9 @@
       "title": "Supervisors Meeting",
       "source": "Manor",
       "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-04T13:54:23.871Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 2,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,7 +356,7 @@
     "other": 92
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-04T14:53:34.510Z",
+    "generatedAt": "2026-12-04T15:52:31.372Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:54:22.411Z",
+  "generatedAt": "2026-12-04T09:54:23.240Z",
   "totalEvents": 1889,
   "withDescription": 738,
   "withImage": 152,
@@ -72,7 +72,7 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-05T00:00:00.000Z",
+      "earliest": "2026-12-04T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-04T08:51:28.333Z"
+    "lastSyncAt": "2026-12-04T09:51:18.508Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-04T08:54:13.191Z"
+    "checkedAt": "2026-12-04T09:54:11.029Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -188,7 +188,7 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 362,
+        "value": 361,
         "min": 45,
         "skipped": false
       },
@@ -258,6 +258,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "COMEDIAN RAJ BELANI|2026-12-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-04T09:54:23.212Z",
+      "title": "COMEDIAN RAJ BELANI",
+      "source": "Other",
+      "date": "2026-12-04T00:00:00.000Z"
+    },
+    {
       "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
       "firstSeenAt": "2026-12-04T08:54:22.408Z",
       "title": "Supervisors Meeting",
@@ -307,13 +314,6 @@
       "date": "2027-12-02T00:00:00.000Z"
     },
     {
-      "key": "MENTALIA&#x27;S STUPID DRAG SHOW|2026-12-24T01:00:00.000Z",
-      "firstSeenAt": "2026-12-04T05:59:21.067Z",
-      "title": "MENTALIA&#x27;S STUPID DRAG SHOW",
-      "source": "Other",
-      "date": "2026-12-24T01:00:00.000Z"
-    },
-    {
       "key": "FALL ART SALES!|2026-11-19T10:00:00",
       "firstSeenAt": "2026-12-04T00:54:16.558Z",
       "title": "FALL ART SALES!",
@@ -328,7 +328,7 @@
       "date": "2026-11-19T19:00:00"
     }
   ],
-  "addedLastRun": 7,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,7 +356,7 @@
     "other": 92
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-04T08:52:45.657Z",
+    "generatedAt": "2026-12-04T09:52:38.739Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

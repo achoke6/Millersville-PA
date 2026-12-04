@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:54:34.577Z",
+ "generatedAt": "2026-12-04T00:54:16.319Z",
  "scope": "upcoming mu-only rows (hidden from Locals), grouped by the classifier rule that gated them; repeats collapsed per title; club sports listed by ruling; non-classifier mu-only rows counted under other",
  "itemCap": 200,
  "order": [
@@ -35,12 +35,12 @@
    "rows": 5,
    "titles": 5
   },
-  "title-meeting-tabling": {
-   "rows": 5,
-   "titles": 4
-  },
   "practice": {
    "rows": 13,
+   "titles": 4
+  },
+  "title-meeting-tabling": {
+   "rows": 5,
    "titles": 4
   },
   "category": {
@@ -497,44 +497,6 @@
     "link": "https://getinvolved.millersville.edu/event/13007603"
    }
   ],
-  "title-meeting-tabling": [
-   {
-    "title": "SGA Weekly Meeting",
-    "org": "Student Government Association",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "SGA Weekly Meeting|2026-12-04T00:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12611283"
-   },
-   {
-    "title": "Slip n' Score Meeting",
-    "org": "Slip n' Score Society",
-    "source": "GetInvolved",
-    "next": "2026-12-03",
-    "count": 1,
-    "key": "Slip n' Score Meeting|2026-12-03T22:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12830993"
-   },
-   {
-    "title": "AniMU Weekly Meeting",
-    "org": "AniMU: The Anime and Video Gaming Club",
-    "source": "GetInvolved",
-    "next": "2026-12-04",
-    "count": 1,
-    "key": "AniMU Weekly Meeting|2026-12-04T23:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12695973"
-   },
-   {
-    "title": "FSL: New Member Meeting",
-    "org": "Campus Life",
-    "source": "MU Calendar",
-    "next": "2027-04-27",
-    "count": 2,
-    "key": "FSL: New Member Meeting|2027-04-27T17:00:00",
-    "link": "https://www.millersville.edu/calendar/events/YLkLblbgdSrqiYWTfe9Y"
-   }
-  ],
   "practice": [
    {
     "title": "Men's Ice Hockey Practice (D2)",
@@ -571,6 +533,44 @@
     "count": 1,
     "key": "Practices (after Nov 4th)|2026-12-04T22:00:00.000Z",
     "link": "https://getinvolved.millersville.edu/event/12745960"
+   }
+  ],
+  "title-meeting-tabling": [
+   {
+    "title": "SGA Weekly Meeting",
+    "org": "Student Government Association",
+    "source": "GetInvolved",
+    "next": "2026-12-03",
+    "count": 1,
+    "key": "SGA Weekly Meeting|2026-12-04T00:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12611283"
+   },
+   {
+    "title": "Slip n' Score Meeting",
+    "org": "Slip n' Score Society",
+    "source": "GetInvolved",
+    "next": "2026-12-03",
+    "count": 1,
+    "key": "Slip n' Score Meeting|2026-12-03T22:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12830993"
+   },
+   {
+    "title": "AniMU Weekly Meeting",
+    "org": "AniMU: The Anime and Video Gaming Club",
+    "source": "GetInvolved",
+    "next": "2026-12-04",
+    "count": 1,
+    "key": "AniMU Weekly Meeting|2026-12-04T23:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12695973"
+   },
+   {
+    "title": "FSL: New Member Meeting",
+    "org": "Campus Life",
+    "source": "MU Calendar",
+    "next": "2027-04-27",
+    "count": 2,
+    "key": "FSL: New Member Meeting|2027-04-27T17:00:00",
+    "link": "https://www.millersville.edu/calendar/events/YLkLblbgdSrqiYWTfe9Y"
    }
   ],
   "category": [

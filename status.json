@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-03T23:54:34.737Z",
-  "totalEvents": 1900,
-  "withDescription": 748,
-  "withImage": 159,
-  "familyFriendly": 50,
+  "generatedAt": "2026-12-04T00:54:16.561Z",
+  "totalEvents": 1890,
+  "withDescription": 739,
+  "withImage": 152,
+  "familyFriendly": 49,
   "interests": {
-    "arts": 94,
-    "greek": 23,
     "learn": 63,
-    "civic": 86,
-    "causes": 30,
+    "greek": 22,
+    "civic": 91,
+    "causes": 29,
+    "arts": 92,
     "music": 99,
     "food": 120,
-    "crafts": 13,
+    "crafts": 12,
     "active": 5,
     "reshall": 3
   },
   "eventsToday": 19,
   "sources": {
     "muAthletics": 368,
-    "muCalendar": 201,
+    "muCalendar": 200,
     "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 460,
-    "pennManor": 634,
+    "muGetInvolved": 452,
+    "pennManor": 626,
     "borough": 44,
     "vfw": 9,
     "phantomPower": 22,
     "community": 13,
-    "manor": 30,
+    "manor": 37,
     "raneyCellars": 5,
     "theBackyard": 23,
     "muHudlBroadcasts": 69
@@ -40,7 +40,7 @@
       "latest": "2027-05-27T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-04T17:00:00.000Z",
+      "earliest": "2026-09-07T00:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,11 +56,11 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-04T17:30:00.000Z",
+      "earliest": "2026-09-06T16:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-04T13:00:00.000Z",
+      "earliest": "2026-09-05T13:10:00.000Z",
       "latest": "2027-11-30T21:00:00.000Z"
     },
     "borough": {
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-08T00:00:00.000Z",
-      "latest": "2027-09-29T12:30:00.000Z"
+      "latest": "2027-12-02T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 23
     },
     "manor": {
-      "newest": "2027-09-29",
-      "daysSinceMoved": 65
+      "newest": "2027-12-02",
+      "daysSinceMoved": 1
     },
     "raneyCellars": {
       "newest": "2026-11-27",
@@ -151,9 +151,9 @@
     }
   },
   "sports": {
-    "total": 900,
-    "scored": 184,
-    "wins": 86,
+    "total": 892,
+    "scored": 181,
+    "wins": 83,
     "losses": 86,
     "ties": 12
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-03T23:51:20.689Z"
+    "lastSyncAt": "2026-12-04T00:51:38.112Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-03T23:54:26.741Z"
+    "checkedAt": "2026-12-04T00:54:06.636Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -216,7 +216,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 532,
+        "value": 524,
         "min": 150,
         "skipped": false
       },
@@ -237,7 +237,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 30,
+        "value": 37,
         "min": 10
       },
       {
@@ -252,83 +252,83 @@
         "key": "pmHudl.matched",
         "ok": true,
         "matched": 39,
-        "withBroadcasts": 40
+        "withBroadcasts": 39
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "Redefined|2027-01-09T00:00:00.000Z",
-      "firstSeenAt": "2026-12-03T22:55:12.803Z",
-      "title": "Redefined",
-      "source": "Other",
-      "date": "2027-01-09T00:00:00.000Z"
-    },
-    {
-      "key": "Pequea Elementary Lunch & Learn/11:45am-12:45pm|2027-02-01T05:00:00.000Z",
-      "firstSeenAt": "2026-12-03T20:53:57.061Z",
-      "title": "Pequea Elementary Lunch & Learn/11:45am-12:45pm",
-      "source": "PM",
-      "date": "2027-02-01T05:00:00.000Z"
-    },
-    {
-      "key": "Pequea Elementary Lunch & Learn/11:45am-12:45pm|2027-03-02T05:00:00.000Z",
-      "firstSeenAt": "2026-12-03T20:53:57.061Z",
-      "title": "Pequea Elementary Lunch & Learn/11:45am-12:45pm",
-      "source": "PM",
-      "date": "2027-03-02T05:00:00.000Z"
-    },
-    {
-      "key": "Pequea Elementary Lunch & Learn/11:45am-12:45pm|2027-04-06T04:00:00.000Z",
-      "firstSeenAt": "2026-12-03T20:53:57.061Z",
-      "title": "Pequea Elementary Lunch & Learn/11:45am-12:45pm",
-      "source": "PM",
-      "date": "2027-04-06T04:00:00.000Z"
-    },
-    {
-      "key": "Pequea Elementary Lunch & Learn/5:50-6:30pm|2027-05-11T04:00:00.000Z",
-      "firstSeenAt": "2026-12-03T20:53:57.061Z",
-      "title": "Pequea Elementary Lunch & Learn/5:50-6:30pm",
-      "source": "PM",
-      "date": "2027-05-11T04:00:00.000Z"
-    },
-    {
-      "key": "Pet Therapy|2026-12-07T17:00:00.000Z",
-      "firstSeenAt": "2026-12-03T19:56:37.079Z",
-      "title": "Pet Therapy",
+      "key": "FALL ART SALES!|2026-11-19T10:00:00",
+      "firstSeenAt": "2026-12-04T00:54:16.558Z",
+      "title": "FALL ART SALES!",
       "source": "MU",
-      "date": "2026-12-07T17:00:00.000Z"
+      "date": "2026-11-19T10:00:00"
     },
     {
-      "key": "Puns of Thankfulness|2026-12-07T17:00:00.000Z",
-      "firstSeenAt": "2026-12-03T19:56:37.079Z",
-      "title": "Puns of Thankfulness",
+      "key": "Letters of Love|2026-11-19T19:00:00",
+      "firstSeenAt": "2026-12-04T00:54:16.558Z",
+      "title": "Letters of Love",
       "source": "MU",
-      "date": "2026-12-07T17:00:00.000Z"
+      "date": "2026-11-19T19:00:00"
     },
     {
-      "key": "Lights, Music, Zumba|2026-12-08T00:00:00.000Z",
-      "firstSeenAt": "2026-12-03T19:56:37.079Z",
-      "title": "Lights, Music, Zumba",
+      "key": "Board Game Club Weekly Meeting|2026-12-02T23:00:00.000Z",
+      "firstSeenAt": "2026-12-04T00:54:16.558Z",
+      "title": "Board Game Club Weekly Meeting",
       "source": "MU",
-      "date": "2026-12-08T00:00:00.000Z"
+      "date": "2026-12-02T23:00:00.000Z"
     },
     {
-      "key": "Pet Therapy|2026-12-08T17:00:00.000Z",
-      "firstSeenAt": "2026-12-03T19:56:37.079Z",
-      "title": "Pet Therapy",
-      "source": "MU",
-      "date": "2026-12-08T17:00:00.000Z"
+      "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
+      "firstSeenAt": "2026-12-04T00:54:16.558Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-10-04T23:00:00.000Z"
     },
     {
-      "key": "Puns of Thankfulness|2026-12-08T17:00:00.000Z",
-      "firstSeenAt": "2026-12-03T19:56:37.079Z",
-      "title": "Puns of Thankfulness",
-      "source": "MU",
-      "date": "2026-12-08T17:00:00.000Z"
+      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
+      "firstSeenAt": "2026-12-04T00:54:16.558Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-10-06T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
+      "firstSeenAt": "2026-12-04T00:54:16.558Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-10-27T12:30:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-04T00:54:16.558Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-04T00:54:16.558Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-04T00:54:16.558Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-04T00:54:16.558Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 10,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -346,8 +346,8 @@
     "rules": {
       "default-closed": 74,
       "club-sports": 5,
-      "title-meeting-tabling": 5,
       "practice": 13,
+      "title-meeting-tabling": 5,
       "category": 2,
       "club-org": 6,
       "club-keyword": 5,
@@ -356,9 +356,9 @@
     "other": 93
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-03T23:52:36.859Z",
+    "generatedAt": "2026-12-04T00:52:45.949Z",
     "toleranceMin": 15,
-    "hudlEntries": 94,
+    "hudlEntries": 93,
     "teamsLeveled": 3,
     "checked": 28,
     "agree": 24,

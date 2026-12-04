@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T18:55:28.722Z",
-  "totalEvents": 1896,
-  "withDescription": 744,
+  "generatedAt": "2026-12-04T19:56:26.544Z",
+  "totalEvents": 1899,
+  "withDescription": 745,
   "withImage": 153,
   "familyFriendly": 51,
   "interests": {
@@ -9,7 +9,7 @@
     "greek": 22,
     "civic": 91,
     "causes": 29,
-    "arts": 92,
+    "arts": 93,
     "music": 99,
     "food": 121,
     "crafts": 12,
@@ -23,8 +23,8 @@
     "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 456,
-    "pennManor": 626,
+    "muGetInvolved": 457,
+    "pennManor": 628,
     "borough": 44,
     "vfw": 9,
     "phantomPower": 22,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 892,
+    "total": 894,
     "scored": 143,
     "wins": 66,
     "losses": 70,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-04T18:51:20.344Z"
+    "lastSyncAt": "2026-12-04T19:51:24.715Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-04T18:55:25.785Z"
+    "checkedAt": "2026-12-04T19:56:14.175Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -216,7 +218,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 524,
+        "value": 526,
         "min": 150,
         "skipped": false
       },
@@ -236,9 +238,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -257,6 +260,27 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "One Day Play|2026-12-05T13:00:00.000Z",
+      "firstSeenAt": "2026-12-04T19:56:26.541Z",
+      "title": "One Day Play",
+      "source": "MU",
+      "date": "2026-12-05T13:00:00.000Z"
+    },
+    {
+      "key": "Boys JV Volleyball @ Cocalico High School|2027-03-19T20:00:00.000Z",
+      "firstSeenAt": "2026-12-04T19:56:26.541Z",
+      "title": "Boys JV Volleyball @ Cocalico High School",
+      "source": "PM",
+      "date": "2027-03-19T20:00:00.000Z"
+    },
+    {
+      "key": "Boys Varsity Volleyball @ Cocalico High School|2027-03-20T13:00:00.000Z",
+      "firstSeenAt": "2026-12-04T19:56:26.541Z",
+      "title": "Boys Varsity Volleyball @ Cocalico High School",
+      "source": "PM",
+      "date": "2027-03-20T13:00:00.000Z"
+    },
     {
       "key": "Millersville University Men's Soccer vs #3E East Stroudsburg|2026-11-04T18:00:00.000Z",
       "firstSeenAt": "2026-12-04T18:55:28.720Z",
@@ -305,30 +329,9 @@
       "title": "Academic Resilience Speaker Series",
       "source": "MU",
       "date": "2027-03-17T15:00:00"
-    },
-    {
-      "key": "Academic Resilience Speaker Series|2027-04-21T15:00:00",
-      "firstSeenAt": "2026-12-04T13:54:23.871Z",
-      "title": "Academic Resilience Speaker Series",
-      "source": "MU",
-      "date": "2027-04-21T15:00:00"
-    },
-    {
-      "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
-      "firstSeenAt": "2026-12-04T13:54:23.871Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-10-04T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-04T13:54:23.871Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 3,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -341,10 +344,10 @@
     }
   },
   "gatedToStudents": {
-    "rows": 115,
-    "titles": 57,
+    "rows": 116,
+    "titles": 58,
     "rules": {
-      "default-closed": 71,
+      "default-closed": 72,
       "practice": 10,
       "title-meeting-tabling": 3,
       "club-sports": 4,
@@ -356,7 +359,7 @@
     "other": 92
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-04T18:52:31.800Z",
+    "generatedAt": "2026-12-04T19:52:50.074Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

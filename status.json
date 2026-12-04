@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-04T07:54:35.511Z",
-  "totalEvents": 1882,
+  "generatedAt": "2026-12-04T08:54:22.411Z",
+  "totalEvents": 1889,
   "withDescription": 738,
   "withImage": 152,
   "familyFriendly": 49,
   "interests": {
     "learn": 63,
     "greek": 22,
-    "civic": 86,
+    "civic": 91,
     "causes": 29,
     "arts": 92,
     "music": 99,
@@ -29,7 +29,7 @@
     "vfw": 9,
     "phantomPower": 22,
     "community": 13,
-    "manor": 30,
+    "manor": 37,
     "raneyCellars": 5,
     "theBackyard": 23,
     "muHudlBroadcasts": 69
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-08T00:00:00.000Z",
-      "latest": "2027-09-29T12:30:00.000Z"
+      "latest": "2027-12-02T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 24
     },
     "manor": {
-      "newest": "2027-09-29",
-      "daysSinceMoved": 66
+      "newest": "2027-12-02",
+      "daysSinceMoved": 2
     },
     "raneyCellars": {
       "newest": "2026-11-27",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 37,
-    "lastSyncAt": "2026-12-04T07:51:18.876Z"
+    "lastSyncAt": "2026-12-04T08:51:28.333Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-04T07:54:25.392Z"
+    "checkedAt": "2026-12-04T08:54:13.191Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -237,7 +237,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 30,
+        "value": 37,
         "min": 10
       },
       {
@@ -258,6 +258,55 @@
   },
   "recentlyAdded": [
     {
+      "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
+      "firstSeenAt": "2026-12-04T08:54:22.408Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-10-04T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
+      "firstSeenAt": "2026-12-04T08:54:22.408Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-10-06T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
+      "firstSeenAt": "2026-12-04T08:54:22.408Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-10-27T12:30:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-04T08:54:22.408Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-04T08:54:22.408Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-04T08:54:22.408Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-04T08:54:22.408Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
       "key": "MENTALIA&#x27;S STUPID DRAG SHOW|2026-12-24T01:00:00.000Z",
       "firstSeenAt": "2026-12-04T05:59:21.067Z",
       "title": "MENTALIA&#x27;S STUPID DRAG SHOW",
@@ -277,58 +326,9 @@
       "title": "Letters of Love",
       "source": "MU",
       "date": "2026-11-19T19:00:00"
-    },
-    {
-      "key": "Board Game Club Weekly Meeting|2026-12-02T23:00:00.000Z",
-      "firstSeenAt": "2026-12-04T00:54:16.558Z",
-      "title": "Board Game Club Weekly Meeting",
-      "source": "MU",
-      "date": "2026-12-02T23:00:00.000Z"
-    },
-    {
-      "key": "Redefined|2027-01-09T00:00:00.000Z",
-      "firstSeenAt": "2026-12-03T22:55:12.803Z",
-      "title": "Redefined",
-      "source": "Other",
-      "date": "2027-01-09T00:00:00.000Z"
-    },
-    {
-      "key": "Pequea Elementary Lunch & Learn/11:45am-12:45pm|2027-02-01T05:00:00.000Z",
-      "firstSeenAt": "2026-12-03T20:53:57.061Z",
-      "title": "Pequea Elementary Lunch & Learn/11:45am-12:45pm",
-      "source": "PM",
-      "date": "2027-02-01T05:00:00.000Z"
-    },
-    {
-      "key": "Pequea Elementary Lunch & Learn/11:45am-12:45pm|2027-03-02T05:00:00.000Z",
-      "firstSeenAt": "2026-12-03T20:53:57.061Z",
-      "title": "Pequea Elementary Lunch & Learn/11:45am-12:45pm",
-      "source": "PM",
-      "date": "2027-03-02T05:00:00.000Z"
-    },
-    {
-      "key": "Pequea Elementary Lunch & Learn/11:45am-12:45pm|2027-04-06T04:00:00.000Z",
-      "firstSeenAt": "2026-12-03T20:53:57.061Z",
-      "title": "Pequea Elementary Lunch & Learn/11:45am-12:45pm",
-      "source": "PM",
-      "date": "2027-04-06T04:00:00.000Z"
-    },
-    {
-      "key": "Pequea Elementary Lunch & Learn/5:50-6:30pm|2027-05-11T04:00:00.000Z",
-      "firstSeenAt": "2026-12-03T20:53:57.061Z",
-      "title": "Pequea Elementary Lunch & Learn/5:50-6:30pm",
-      "source": "PM",
-      "date": "2027-05-11T04:00:00.000Z"
-    },
-    {
-      "key": "Pet Therapy|2026-12-07T17:00:00.000Z",
-      "firstSeenAt": "2026-12-03T19:56:37.079Z",
-      "title": "Pet Therapy",
-      "source": "MU",
-      "date": "2026-12-07T17:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 7,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,7 +356,7 @@
     "other": 92
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-04T07:52:32.834Z",
+    "generatedAt": "2026-12-04T08:52:45.657Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

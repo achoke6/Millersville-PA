@@ -1,18 +1,14 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Friday, December 04, 2026 at 05:33 PM (Cokain, Iraca, McCarthy, Student Meteorologists)",
+    "issued": "Saturday, December 05, 2026 at 08:21 AM (Corman, King, Smith, Student Meteorologists)",
     "periods": [
       {
+        "period": "Today",
+        "text": "Patchy fog before 10 AM; Unseasonably warm with a mix of clouds and sun. High: 66-70"
+      },
+      {
         "period": "Tonight",
-        "text": "Mostly cloudy and mild with showers ending around midnight. Low: 46-50"
-      },
-      {
-        "period": "Tomorrow",
-        "text": "Unseasonably warm with a mix of clouds and sun. High: 66-70"
-      },
-      {
-        "period": "Tomorrow Night",
         "text": "Partly cloudy and mild. Low: 38-42"
       },
       {
@@ -20,30 +16,18 @@
         "text": "Mostly cloudy, breezy, and cooler. High: 50-54"
       },
       {
+        "period": "Sunday Night",
+        "text": "Mostly cloudy and breezy with periods of rain. Low: 48-52↑"
+      },
+      {
         "period": "Monday",
-        "text": "Windy with a mix of clouds and sun. High: 60-64"
+        "text": "Windy with a mix of clouds and sun. High: 62-66"
       }
     ]
   },
   "sevenDay": {
-    "issued": "Friday, December 04, 2026 at 08:20 AM (Cokain, McCarthy)",
+    "issued": "Saturday, December 05, 2026 at 09:04 AM (Corman, King, Smith)",
     "days": [
-      {
-        "period": "Friday",
-        "sky": "Mostly Cloudy",
-        "weather": "Afternoon Showers",
-        "pop": "60%",
-        "temp": "58",
-        "conf": "5"
-      },
-      {
-        "period": "Friday night",
-        "sky": "Mostly Cloudy",
-        "weather": "Evening Showers",
-        "pop": ">90%",
-        "temp": "48",
-        "conf": "5"
-      },
       {
         "period": "Saturday",
         "sky": "Clouds & Sun",
@@ -57,7 +41,7 @@
         "sky": "Partly Cloudy",
         "weather": "Mild",
         "pop": "<10%",
-        "temp": "40",
+        "temp": "42",
         "conf": "5"
       },
       {
@@ -72,17 +56,17 @@
         "period": "Sunday night",
         "sky": "Mostly Cloudy",
         "weather": "Periods of Rain",
-        "pop": "90%",
+        "pop": ">90%",
         "temp": "50↑",
-        "conf": "4"
+        "conf": "5"
       },
       {
         "period": "Monday",
         "sky": "Clouds & Sun",
         "weather": "Windy",
         "pop": "20%",
-        "temp": "62",
-        "conf": "4"
+        "temp": "64",
+        "conf": "5"
       },
       {
         "period": "Monday night",
@@ -90,7 +74,7 @@
         "weather": "Breezy",
         "pop": "<10%",
         "temp": "34",
-        "conf": "4"
+        "conf": "5"
       },
       {
         "period": "Tuesday",
@@ -113,7 +97,15 @@
         "sky": "Mostly Sunny",
         "weather": "Pleasant",
         "pop": "<10%",
-        "temp": "low 50s",
+        "temp": "52",
+        "conf": "3"
+      },
+      {
+        "period": "Wednesday night",
+        "sky": "Partly Cloudy",
+        "weather": "Fair",
+        "pop": "<10%",
+        "temp": "30",
         "conf": "3"
       },
       {
@@ -123,10 +115,29 @@
         "pop": "30%",
         "temp": "low 50s",
         "conf": "3"
+      },
+      {
+        "period": "Friday",
+        "sky": "Clouds & Sun",
+        "weather": "Seasonable",
+        "pop": "<10%",
+        "temp": "mid 40s",
+        "conf": "3"
       }
     ]
   },
   "observations": [
+    {
+      "time": "09:00",
+      "temp": "55",
+      "dewpoint": "55",
+      "rh": "100",
+      "windDir": "NNE",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "0.51",
+      "condition": "Fog"
+    },
     {
       "time": "08:00",
       "temp": "52",
@@ -181,17 +192,6 @@
       "precip": "0.00",
       "visibility": "0.45",
       "condition": "Light Drizzle Fog"
-    },
-    {
-      "time": "03:00",
-      "temp": "51",
-      "dewpoint": "51",
-      "rh": "100",
-      "windDir": "SSW",
-      "windSpeed": "2",
-      "precip": "0.01",
-      "visibility": "0.26",
-      "condition": "Light Showers Rain Fog"
     }
   ],
   "dailySummary": {
@@ -290,5 +290,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-05T13:51:17.761Z"
+  "updated": "2026-12-05T14:18:38.394Z"
 }

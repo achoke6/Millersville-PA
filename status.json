@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T14:53:58.039Z",
-  "totalEvents": 1887,
+  "generatedAt": "2026-12-05T15:54:37.806Z",
+  "totalEvents": 1888,
   "withDescription": 736,
   "withImage": 147,
   "familyFriendly": 51,
@@ -10,7 +10,7 @@
     "civic": 91,
     "causes": 29,
     "arts": 92,
-    "music": 99,
+    "music": 100,
     "food": 120,
     "crafts": 12,
     "active": 5,
@@ -27,7 +27,7 @@
     "pennManor": 628,
     "borough": 44,
     "vfw": 9,
-    "phantomPower": 22,
+    "phantomPower": 23,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-06T01:00:00.000Z",
+      "earliest": "2026-12-05T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-05T14:51:28.101Z"
+    "lastSyncAt": "2026-12-05T15:51:19.030Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-05T14:53:55.309Z"
+    "checkedAt": "2026-12-05T15:54:34.525Z"
   },
   "artsmuMerge": {
     "fetched": 41,
@@ -258,6 +258,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "Ryan Cabrera|2026-12-05T00:00:00.000Z",
+      "firstSeenAt": "2026-12-05T15:54:37.803Z",
+      "title": "Ryan Cabrera",
+      "source": "Other",
+      "date": "2026-12-05T00:00:00.000Z"
+    },
+    {
       "key": "Girls Varsity Basketball vs Central York High School|2026-12-05T18:45:00.000Z",
       "firstSeenAt": "2026-12-05T13:53:39.601Z",
       "title": "Girls Varsity Basketball vs Central York High School",
@@ -319,16 +326,9 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-12-02T00:00:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Basketball @ Governor Mifflin High School|2026-12-05T21:00:00.000Z",
-      "firstSeenAt": "2026-12-05T02:57:53.929Z",
-      "title": "Boys Varsity Basketball @ Governor Mifflin High School",
-      "source": "PM",
-      "date": "2026-12-05T21:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,7 +356,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-05T14:52:42.115Z",
+    "generatedAt": "2026-12-05T15:52:34.371Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 3,

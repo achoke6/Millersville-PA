@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T04:53:59.302Z",
-  "totalEvents": 1886,
+  "generatedAt": "2026-12-05T05:53:54.243Z",
+  "totalEvents": 1887,
   "withDescription": 736,
   "withImage": 147,
   "familyFriendly": 51,
@@ -10,13 +10,13 @@
     "civic": 91,
     "causes": 29,
     "arts": 92,
-    "music": 99,
+    "music": 100,
     "food": 120,
     "crafts": 12,
     "active": 5,
     "reshall": 3
   },
-  "eventsToday": 21,
+  "eventsToday": 22,
   "sources": {
     "muAthletics": 365,
     "muCalendar": 200,
@@ -27,7 +27,7 @@
     "pennManor": 627,
     "borough": 44,
     "vfw": 9,
-    "phantomPower": 22,
+    "phantomPower": 23,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -99,55 +99,55 @@
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 10
+      "daysSinceMoved": 11
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 29
+      "daysSinceMoved": 30
     },
     "eckert": {
       "newest": "2026-11-12",
-      "daysSinceMoved": 25
+      "daysSinceMoved": 26
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 46
+      "daysSinceMoved": 47
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 31
+      "daysSinceMoved": 32
     },
     "pennManor": {
       "newest": "2027-11-30",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 34
+      "daysSinceMoved": 35
     },
     "vfw": {
       "newest": "2026-12-24",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 24
+      "daysSinceMoved": 25
     },
     "manor": {
       "newest": "2027-12-02",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "raneyCellars": {
       "newest": "2026-12-06",
-      "daysSinceMoved": 0
+      "daysSinceMoved": 1
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 57
+      "daysSinceMoved": 58
     }
   },
   "sports": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-05T04:51:25.433Z"
+    "lastSyncAt": "2026-12-05T05:51:30.678Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-05T04:53:55.363Z"
+    "checkedAt": "2026-12-05T05:53:49.809Z"
   },
   "artsmuMerge": {
     "fetched": 41,
@@ -195,7 +195,7 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 174,
+        "value": 173,
         "min": 60,
         "skipped": false
       },
@@ -258,6 +258,20 @@
   },
   "recentlyAdded": [
     {
+      "key": "Ryan Cabrera|2026-12-05T00:00:00.000Z",
+      "firstSeenAt": "2026-12-05T05:53:54.241Z",
+      "title": "Ryan Cabrera",
+      "source": "Other",
+      "date": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "key": "Emo Night Brooklyn: An Emo & Pop Punk Party|2026-12-27T01:30:00.000Z",
+      "firstSeenAt": "2026-12-05T05:53:54.241Z",
+      "title": "Emo Night Brooklyn: An Emo & Pop Punk Party",
+      "source": "Other",
+      "date": "2026-12-27T01:30:00.000Z"
+    },
+    {
       "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
       "firstSeenAt": "2026-12-05T04:53:59.299Z",
       "title": "Supervisors Meeting",
@@ -312,23 +326,9 @@
       "title": "Boys Varsity Basketball @ Governor Mifflin High School",
       "source": "PM",
       "date": "2026-12-05T21:00:00.000Z"
-    },
-    {
-      "key": "One Day Play|2026-12-05T13:00:00.000Z",
-      "firstSeenAt": "2026-12-04T19:56:26.541Z",
-      "title": "One Day Play",
-      "source": "MU",
-      "date": "2026-12-05T13:00:00.000Z"
-    },
-    {
-      "key": "Boys JV Volleyball @ Cocalico High School|2027-03-19T20:00:00.000Z",
-      "firstSeenAt": "2026-12-04T19:56:26.541Z",
-      "title": "Boys JV Volleyball @ Cocalico High School",
-      "source": "PM",
-      "date": "2027-03-19T20:00:00.000Z"
     }
   ],
-  "addedLastRun": 7,
+  "addedLastRun": 2,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -341,22 +341,22 @@
     }
   },
   "gatedToStudents": {
-    "rows": 115,
-    "titles": 57,
+    "rows": 108,
+    "titles": 50,
     "rules": {
-      "default-closed": 71,
-      "practice": 10,
-      "title-meeting-tabling": 3,
-      "club-sports": 4,
+      "default-closed": 67,
       "club-org": 6,
       "category": 1,
+      "club-sports": 3,
       "club-keyword": 5,
-      "academic-internal": 15
+      "practice": 9,
+      "academic-internal": 15,
+      "title-meeting-tabling": 2
     },
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-05T04:52:40.503Z",
+    "generatedAt": "2026-12-05T05:52:34.748Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T04:53:59.122Z",
+ "generatedAt": "2026-12-05T05:53:54.017Z",
  "scope": "upcoming mu-only rows (hidden from Locals), grouped by the classifier rule that gated them; repeats collapsed per title; club sports listed by ruling; non-classifier mu-only rows counted under other",
  "itemCap": 200,
  "order": [
@@ -28,20 +28,8 @@
  },
  "counts": {
   "default-closed": {
-   "rows": 71,
-   "titles": 39
-  },
-  "practice": {
-   "rows": 10,
-   "titles": 2
-  },
-  "title-meeting-tabling": {
-   "rows": 3,
-   "titles": 2
-  },
-  "club-sports": {
-   "rows": 4,
-   "titles": 4
+   "rows": 67,
+   "titles": 35
   },
   "club-org": {
    "rows": 6,
@@ -51,53 +39,29 @@
    "rows": 1,
    "titles": 1
   },
+  "club-sports": {
+   "rows": 3,
+   "titles": 3
+  },
   "club-keyword": {
    "rows": 5,
    "titles": 5
   },
+  "practice": {
+   "rows": 9,
+   "titles": 1
+  },
   "academic-internal": {
    "rows": 15,
+   "titles": 1
+  },
+  "title-meeting-tabling": {
+   "rows": 2,
    "titles": 1
   }
  },
  "items": {
   "default-closed": [
-   {
-    "title": "Ice Hockey Club Secret Santa",
-    "org": "Ice Hockey Club (D3)",
-    "source": "GetInvolved",
-    "next": "2026-12-04",
-    "count": 1,
-    "key": "Ice Hockey Club Secret Santa|2026-12-05T00:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/13015514"
-   },
-   {
-    "title": "Jelly cat and Lego bingo",
-    "org": "University Activities Board",
-    "source": "GetInvolved",
-    "next": "2026-12-04",
-    "count": 1,
-    "key": "Jelly cat and Lego bingo|2026-12-05T02:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12991501"
-   },
-   {
-    "title": "Navidades con SOLA",
-    "org": "Society On Latino Affairs",
-    "source": "GetInvolved",
-    "next": "2026-12-04",
-    "count": 1,
-    "key": "Navidades con SOLA|2026-12-04T22:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12979352"
-   },
-   {
-    "title": "Weekly Run",
-    "org": "Running Club",
-    "source": "GetInvolved",
-    "next": "2026-12-04",
-    "count": 1,
-    "key": "Weekly Run|2026-12-04T21:30:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12817884"
-   },
    {
     "title": "Kutztown Versus Millersville -The Ville Vendetta",
     "org": "Super Smash Club",
@@ -414,84 +378,6 @@
     "link": "https://www.millersville.edu/calendar/events/pcLxA33HGK8UY5qXf1La"
    }
   ],
-  "practice": [
-   {
-    "title": "Practices (after Nov 4th)",
-    "org": "Fencing Guild",
-    "source": "GetInvolved",
-    "next": "2026-12-04",
-    "count": 1,
-    "key": "Practices (after Nov 4th)|2026-12-04T22:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12745960"
-   },
-   {
-    "title": "Men's Ice Hockey Practice (D2)",
-    "org": "Men's Ice Hockey (D2)",
-    "source": "GetInvolved",
-    "next": "2027-01-19",
-    "count": 9,
-    "key": "Men's Ice Hockey Practice (D2)|2027-01-19T11:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12843517"
-   }
-  ],
-  "title-meeting-tabling": [
-   {
-    "title": "AniMU Weekly Meeting",
-    "org": "AniMU: The Anime and Video Gaming Club",
-    "source": "GetInvolved",
-    "next": "2026-12-04",
-    "count": 1,
-    "key": "AniMU Weekly Meeting|2026-12-04T23:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12695973"
-   },
-   {
-    "title": "FSL: New Member Meeting",
-    "org": "Campus Life",
-    "source": "MU Calendar",
-    "next": "2027-04-27",
-    "count": 2,
-    "key": "FSL: New Member Meeting|2027-04-27T17:00:00",
-    "link": "https://www.millersville.edu/calendar/events/YLkLblbgdSrqiYWTfe9Y"
-   }
-  ],
-  "club-sports": [
-   {
-    "title": "Men's Ice Hockey vs University of Pennsylvania",
-    "org": "Men's Ice Hockey (D2)",
-    "source": "GetInvolved",
-    "next": "2026-12-04",
-    "count": 1,
-    "key": "Men's Ice Hockey vs University of Pennsylvania|2026-12-05T00:15:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12987698"
-   },
-   {
-    "title": "Men's Ice Hockey vs Stockton University - Fan Appreciation Night - Black Out !",
-    "org": "Men's Ice Hockey (D2)",
-    "source": "GetInvolved",
-    "next": "2026-12-05",
-    "count": 1,
-    "key": "Men's Ice Hockey vs Stockton University - Fan Appreciation Night - Black Out !|2026-12-05T21:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12987689"
-   },
-   {
-    "title": "'Ville Women's Club Basketball vs. Bucknell University Doubleheader Games",
-    "org": "Women's Club Basketball",
-    "source": "MU Calendar",
-    "next": "2027-01-23",
-    "count": 1,
-    "key": "'Ville Women's Club Basketball vs. Bucknell University Doubleheader Games|2027-01-23T11:00:00",
-    "link": "https://www.millersville.edu/calendar/events/Ndq6lUj5qsaHsyFOCEQZ"
-   },
-   {
-    "title": "Game vs Bucknell",
-    "org": "Women's Club Basketball",
-    "source": "GetInvolved",
-    "next": "2027-01-23",
-    "count": 1,
-    "key": "Game vs Bucknell|2027-01-23T15:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/13007603"
-   }
-  ],
   "club-org": [
    {
     "title": "Alpha Sigma Tau Philanthropy Gala",
@@ -530,6 +416,35 @@
     "count": 1,
     "key": "Holiday Maker's Market|2026-12-05T20:00:00.000Z",
     "link": "https://getinvolved.millersville.edu/event/12973438"
+   }
+  ],
+  "club-sports": [
+   {
+    "title": "Men's Ice Hockey vs Stockton University - Fan Appreciation Night - Black Out !",
+    "org": "Men's Ice Hockey (D2)",
+    "source": "GetInvolved",
+    "next": "2026-12-05",
+    "count": 1,
+    "key": "Men's Ice Hockey vs Stockton University - Fan Appreciation Night - Black Out !|2026-12-05T21:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12987689"
+   },
+   {
+    "title": "'Ville Women's Club Basketball vs. Bucknell University Doubleheader Games",
+    "org": "Women's Club Basketball",
+    "source": "MU Calendar",
+    "next": "2027-01-23",
+    "count": 1,
+    "key": "'Ville Women's Club Basketball vs. Bucknell University Doubleheader Games|2027-01-23T11:00:00",
+    "link": "https://www.millersville.edu/calendar/events/Ndq6lUj5qsaHsyFOCEQZ"
+   },
+   {
+    "title": "Game vs Bucknell",
+    "org": "Women's Club Basketball",
+    "source": "GetInvolved",
+    "next": "2027-01-23",
+    "count": 1,
+    "key": "Game vs Bucknell|2027-01-23T15:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/13007603"
    }
   ],
   "club-keyword": [
@@ -579,6 +494,17 @@
     "link": "https://www.millersville.edu/calendar/events/QChSjAs0u6oYC7KbpOSD"
    }
   ],
+  "practice": [
+   {
+    "title": "Men's Ice Hockey Practice (D2)",
+    "org": "Men's Ice Hockey (D2)",
+    "source": "GetInvolved",
+    "next": "2027-01-19",
+    "count": 9,
+    "key": "Men's Ice Hockey Practice (D2)|2027-01-19T11:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12843517"
+   }
+  ],
   "academic-internal": [
    {
     "title": "Tell School of Music Recital Hour",
@@ -588,6 +514,17 @@
     "count": 15,
     "key": "Tell School of Music Recital Hour|2027-01-20T20:00:00.000Z",
     "link": "https://getinvolved.millersville.edu/event/12688494"
+   }
+  ],
+  "title-meeting-tabling": [
+   {
+    "title": "FSL: New Member Meeting",
+    "org": "Campus Life",
+    "source": "MU Calendar",
+    "next": "2027-04-27",
+    "count": 2,
+    "key": "FSL: New Member Meeting|2027-04-27T17:00:00",
+    "link": "https://www.millersville.edu/calendar/events/YLkLblbgdSrqiYWTfe9Y"
    }
   ]
  },

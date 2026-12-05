@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-05T16:54:13.096Z",
-  "totalEvents": 1888,
+  "generatedAt": "2026-12-05T17:54:26.651Z",
+  "totalEvents": 1864,
   "withDescription": 736,
   "withImage": 147,
   "familyFriendly": 51,
   "interests": {
     "learn": 66,
     "greek": 22,
-    "civic": 91,
+    "civic": 86,
     "causes": 29,
     "arts": 92,
-    "music": 100,
+    "music": 99,
     "food": 120,
     "crafts": 12,
     "active": 5,
@@ -18,7 +18,7 @@
   },
   "eventsToday": 23,
   "sources": {
-    "muAthletics": 365,
+    "muAthletics": 349,
     "muCalendar": 200,
     "artsmu": 41,
     "eckert": 3,
@@ -27,12 +27,12 @@
     "pennManor": 628,
     "borough": 44,
     "vfw": 9,
-    "phantomPower": 23,
+    "phantomPower": 22,
     "community": 13,
-    "manor": 37,
+    "manor": 30,
     "raneyCellars": 6,
     "theBackyard": 23,
-    "muHudlBroadcasts": 68
+    "muHudlBroadcasts": 61
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -72,7 +72,7 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-05T00:00:00.000Z",
+      "earliest": "2026-12-06T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-08T00:00:00.000Z",
-      "latest": "2027-12-02T00:00:00.000Z"
+      "latest": "2027-09-29T12:30:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 25
     },
     "manor": {
-      "newest": "2027-12-02",
-      "daysSinceMoved": 3
+      "newest": "2027-09-29",
+      "daysSinceMoved": 67
     },
     "raneyCellars": {
       "newest": "2026-12-06",
@@ -151,11 +151,11 @@
     }
   },
   "sports": {
-    "total": 891,
-    "scored": 146,
-    "wins": 67,
-    "losses": 72,
-    "ties": 7
+    "total": 875,
+    "scored": 130,
+    "wins": 57,
+    "losses": 68,
+    "ties": 5
   },
   "registrations": {
     "open": 2,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-05T16:51:25.083Z"
+    "lastSyncAt": "2026-12-05T17:51:28.011Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-05T16:54:09.150Z"
+    "checkedAt": "2026-12-05T17:54:23.958Z"
   },
   "artsmuMerge": {
     "fetched": 41,
@@ -223,7 +223,7 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 365,
+        "value": 349,
         "min": 100,
         "skipped": false
       },
@@ -237,15 +237,15 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 37,
+        "value": 30,
         "min": 10
       },
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 68,
+        "matched": 61,
         "inWindow": 76,
-        "value": 0.89,
+        "value": 0.8,
         "min": 0.5
       },
       {
@@ -257,13 +257,6 @@
     ]
   },
   "recentlyAdded": [
-    {
-      "key": "Ryan Cabrera|2026-12-05T00:00:00.000Z",
-      "firstSeenAt": "2026-12-05T15:54:37.803Z",
-      "title": "Ryan Cabrera",
-      "source": "Other",
-      "date": "2026-12-05T00:00:00.000Z"
-    },
     {
       "key": "Girls Varsity Basketball vs Central York High School|2026-12-05T18:45:00.000Z",
       "firstSeenAt": "2026-12-05T13:53:39.601Z",
@@ -279,53 +272,60 @@
       "date": "2026-12-27T01:30:00.000Z"
     },
     {
-      "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
-      "firstSeenAt": "2026-12-05T04:53:59.299Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-10-04T23:00:00.000Z"
+      "key": "Boys Varsity Basketball @ Governor Mifflin High School|2026-12-05T21:00:00.000Z",
+      "firstSeenAt": "2026-12-05T02:57:53.929Z",
+      "title": "Boys Varsity Basketball @ Governor Mifflin High School",
+      "source": "PM",
+      "date": "2026-12-05T21:00:00.000Z"
     },
     {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-05T04:53:59.299Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
+      "key": "One Day Play|2026-12-05T13:00:00.000Z",
+      "firstSeenAt": "2026-12-04T19:56:26.541Z",
+      "title": "One Day Play",
+      "source": "MU",
+      "date": "2026-12-05T13:00:00.000Z"
     },
     {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-05T04:53:59.299Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
+      "key": "Boys JV Volleyball @ Cocalico High School|2027-03-19T20:00:00.000Z",
+      "firstSeenAt": "2026-12-04T19:56:26.541Z",
+      "title": "Boys JV Volleyball @ Cocalico High School",
+      "source": "PM",
+      "date": "2027-03-19T20:00:00.000Z"
     },
     {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-05T04:53:59.299Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
+      "key": "Boys Varsity Volleyball @ Cocalico High School|2027-03-20T13:00:00.000Z",
+      "firstSeenAt": "2026-12-04T19:56:26.541Z",
+      "title": "Boys Varsity Volleyball @ Cocalico High School",
+      "source": "PM",
+      "date": "2027-03-20T13:00:00.000Z"
     },
     {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-05T04:53:59.299Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
+      "key": "Ice Hockey Club Secret Santa|2026-12-05T00:00:00.000Z",
+      "firstSeenAt": "2026-12-04T16:58:52.004Z",
+      "title": "Ice Hockey Club Secret Santa",
+      "source": "MU",
+      "date": "2026-12-05T00:00:00.000Z"
     },
     {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-05T04:53:59.299Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
+      "key": "Rlocal Pizza|2026-12-06T18:00:00.000Z",
+      "firstSeenAt": "2026-12-04T15:54:02.877Z",
+      "title": "Rlocal Pizza",
+      "source": "Raney Cellars",
+      "date": "2026-12-06T18:00:00.000Z"
     },
     {
-      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-05T04:53:59.299Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-12-02T00:00:00.000Z"
+      "key": "Breakfast with Santa|2026-12-19T13:00:00.000Z",
+      "firstSeenAt": "2026-12-04T14:56:57.902Z",
+      "title": "Breakfast with Santa",
+      "source": "Other",
+      "date": "2026-12-19T13:00:00.000Z"
+    },
+    {
+      "key": "Penn Manor Soccer Club - Spring 2027 Registration|2027-01-17T04:59:00.000Z",
+      "firstSeenAt": "2026-12-04T14:56:57.902Z",
+      "title": "Penn Manor Soccer Club - Spring 2027 Registration",
+      "source": "Other",
+      "date": "2027-01-17T04:59:00.000Z"
     }
   ],
   "addedLastRun": 0,
@@ -356,25 +356,16 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-05T16:52:25.396Z",
+    "generatedAt": "2026-12-05T17:52:50.669Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 3,
-    "checked": 28,
+    "checked": 27,
     "agree": 23,
     "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 5,
+    "flagCount": 4,
     "flags": [
-      {
-        "kind": "time",
-        "team": "Girls Varsity Basketball",
-        "title": "Girls Varsity Basketball vs Central York High School",
-        "key": "Girls Varsity Basketball vs Central York High School|2026-12-05T18:45:00.000Z",
-        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-vs-central-york-high-school/",
-        "site": "Sat, Dec 5, 1:45 PM · Central York High School",
-        "hudl": "Sat, Dec 5, 12:00 PM · Central Dauphin High School"
-      },
       {
         "kind": "opponent",
         "team": "Girls Varsity Basketball",

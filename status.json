@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T01:54:09.434Z",
+  "generatedAt": "2026-12-05T02:57:53.932Z",
   "totalEvents": 1886,
-  "withDescription": 737,
+  "withDescription": 736,
   "withImage": 147,
   "familyFriendly": 51,
   "interests": {
@@ -11,12 +11,12 @@
     "causes": 29,
     "arts": 92,
     "music": 99,
-    "food": 121,
+    "food": 120,
     "crafts": 12,
     "active": 5,
     "reshall": 3
   },
-  "eventsToday": 22,
+  "eventsToday": 21,
   "sources": {
     "muAthletics": 365,
     "muCalendar": 200,
@@ -24,7 +24,7 @@
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 449,
-    "pennManor": 626,
+    "pennManor": 627,
     "borough": 44,
     "vfw": 9,
     "phantomPower": 22,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 889,
+    "total": 890,
     "scored": 143,
     "wins": 65,
     "losses": 71,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-05T01:51:30.813Z"
+    "lastSyncAt": "2026-12-05T02:51:26.546Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-05T01:54:06.796Z"
+    "checkedAt": "2026-12-05T02:57:49.702Z"
   },
   "artsmuMerge": {
     "fetched": 41,
@@ -216,7 +216,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 524,
+        "value": 525,
         "min": 150,
         "skipped": false
       },
@@ -257,6 +257,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Boys Varsity Basketball @ Governor Mifflin High School|2026-12-05T21:00:00.000Z",
+      "firstSeenAt": "2026-12-05T02:57:53.929Z",
+      "title": "Boys Varsity Basketball @ Governor Mifflin High School",
+      "source": "PM",
+      "date": "2026-12-05T21:00:00.000Z"
+    },
     {
       "key": "One Day Play|2026-12-05T13:00:00.000Z",
       "firstSeenAt": "2026-12-04T19:56:26.541Z",
@@ -319,16 +326,9 @@
       "title": "Academic Resilience Speaker Series",
       "source": "MU",
       "date": "2027-02-17T15:00:00"
-    },
-    {
-      "key": "Academic Resilience Speaker Series|2027-03-17T15:00:00",
-      "firstSeenAt": "2026-12-04T13:54:23.871Z",
-      "title": "Academic Resilience Speaker Series",
-      "source": "MU",
-      "date": "2027-03-17T15:00:00"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -353,10 +353,10 @@
       "club-keyword": 5,
       "academic-internal": 15
     },
-    "other": 92
+    "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-05T01:52:44.430Z",
+    "generatedAt": "2026-12-05T02:52:30.294Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

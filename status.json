@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T03:54:07.679Z",
-  "totalEvents": 1886,
+  "generatedAt": "2026-12-05T04:22:27.406Z",
+  "totalEvents": 1879,
   "withDescription": 736,
   "withImage": 147,
   "familyFriendly": 51,
   "interests": {
     "learn": 66,
     "greek": 22,
-    "civic": 91,
+    "civic": 86,
     "causes": 29,
     "arts": 92,
     "music": 99,
@@ -29,7 +29,7 @@
     "vfw": 9,
     "phantomPower": 22,
     "community": 13,
-    "manor": 37,
+    "manor": 30,
     "raneyCellars": 6,
     "theBackyard": 23,
     "muHudlBroadcasts": 68
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-08T00:00:00.000Z",
-      "latest": "2027-12-02T00:00:00.000Z"
+      "latest": "2027-09-29T12:30:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 24
     },
     "manor": {
-      "newest": "2027-12-02",
-      "daysSinceMoved": 2
+      "newest": "2027-09-29",
+      "daysSinceMoved": 66
     },
     "raneyCellars": {
       "newest": "2026-12-06",
@@ -152,9 +152,9 @@
   },
   "sports": {
     "total": 890,
-    "scored": 143,
+    "scored": 144,
     "wins": 65,
-    "losses": 71,
+    "losses": 72,
     "ties": 7
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-05T03:51:26.518Z"
+    "lastSyncAt": "2026-12-05T04:19:01.785Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-05T03:54:04.325Z"
+    "checkedAt": "2026-12-05T04:22:23.614Z"
   },
   "artsmuMerge": {
     "fetched": 41,
@@ -237,7 +237,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 37,
+        "value": 30,
         "min": 10
       },
       {
@@ -356,7 +356,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-05T03:52:45.923Z",
+    "generatedAt": "2026-12-05T04:20:16.500Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

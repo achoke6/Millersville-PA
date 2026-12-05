@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T12:55:03.009Z",
-  "totalEvents": 1887,
+  "generatedAt": "2026-12-05T13:53:39.603Z",
+  "totalEvents": 1888,
   "withDescription": 736,
   "withImage": 147,
   "familyFriendly": 51,
@@ -16,7 +16,7 @@
     "active": 5,
     "reshall": 3
   },
-  "eventsToday": 22,
+  "eventsToday": 23,
   "sources": {
     "muAthletics": 365,
     "muCalendar": 200,
@@ -24,7 +24,7 @@
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 449,
-    "pennManor": 627,
+    "pennManor": 628,
     "borough": 44,
     "vfw": 9,
     "phantomPower": 23,
@@ -151,9 +151,9 @@
     }
   },
   "sports": {
-    "total": 890,
-    "scored": 145,
-    "wins": 66,
+    "total": 891,
+    "scored": 146,
+    "wins": 67,
     "losses": 72,
     "ties": 7
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-05T12:51:29.108Z"
+    "lastSyncAt": "2026-12-05T13:51:16.133Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-05T12:55:00.492Z"
+    "checkedAt": "2026-12-05T13:53:37.422Z"
   },
   "artsmuMerge": {
     "fetched": 41,
@@ -216,7 +216,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 525,
+        "value": 526,
         "min": 150,
         "skipped": false
       },
@@ -251,12 +251,19 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 39,
+        "matched": 40,
         "withBroadcasts": 39
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Girls Varsity Basketball vs Central York High School|2026-12-05T18:45:00.000Z",
+      "firstSeenAt": "2026-12-05T13:53:39.601Z",
+      "title": "Girls Varsity Basketball vs Central York High School",
+      "source": "PM",
+      "date": "2026-12-05T18:45:00.000Z"
+    },
     {
       "key": "Ryan Cabrera|2026-12-05T00:00:00.000Z",
       "firstSeenAt": "2026-12-05T05:53:54.241Z",
@@ -319,16 +326,9 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-12-02T00:00:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Basketball @ Governor Mifflin High School|2026-12-05T21:00:00.000Z",
-      "firstSeenAt": "2026-12-05T02:57:53.929Z",
-      "title": "Boys Varsity Basketball @ Governor Mifflin High School",
-      "source": "PM",
-      "date": "2026-12-05T21:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,16 +356,34 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-05T12:52:35.744Z",
+    "generatedAt": "2026-12-05T13:52:23.283Z",
     "toleranceMin": 15,
-    "hudlEntries": 93,
+    "hudlEntries": 94,
     "teamsLeveled": 3,
-    "checked": 25,
-    "agree": 22,
-    "unlisted": 3,
+    "checked": 28,
+    "agree": 23,
+    "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 3,
+    "flagCount": 5,
     "flags": [
+      {
+        "kind": "time",
+        "team": "Girls Varsity Basketball",
+        "title": "Girls Varsity Basketball vs Central York High School",
+        "key": "Girls Varsity Basketball vs Central York High School|2026-12-05T18:45:00.000Z",
+        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-vs-central-york-high-school/",
+        "site": "Sat, Dec 5, 1:45 PM · Central York High School",
+        "hudl": "Sat, Dec 5, 12:00 PM · Central Dauphin High School"
+      },
+      {
+        "kind": "opponent",
+        "team": "Girls Varsity Basketball",
+        "title": "Girls Varsity Basketball vs Central York High School",
+        "key": "Girls Varsity Basketball vs Central York High School|2026-12-05T18:45:00.000Z",
+        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-vs-central-york-high-school/",
+        "site": "Sat, Dec 5, 1:45 PM · Central York High School",
+        "hudl": "Sat, Dec 5, 1:45 PM · TBD"
+      },
       {
         "kind": "time",
         "team": "Girls Varsity Basketball",

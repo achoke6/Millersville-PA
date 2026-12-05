@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T18:54:06.087Z",
-  "totalEvents": 1887,
+  "generatedAt": "2026-12-05T19:53:47.441Z",
+  "totalEvents": 1888,
   "withDescription": 736,
   "withImage": 147,
   "familyFriendly": 51,
@@ -9,8 +9,8 @@
     "greek": 22,
     "civic": 91,
     "causes": 29,
-    "arts": 92,
-    "music": 99,
+    "arts": 93,
+    "music": 100,
     "food": 120,
     "crafts": 12,
     "active": 5,
@@ -20,14 +20,14 @@
   "sources": {
     "muAthletics": 365,
     "muCalendar": 200,
-    "artsmu": 41,
+    "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 449,
     "pennManor": 628,
     "borough": 44,
     "vfw": 9,
-    "phantomPower": 22,
+    "phantomPower": 23,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-06T01:00:00.000Z",
+      "earliest": "2026-12-05T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,17 +168,17 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-05T18:51:28.603Z"
+    "lastSyncAt": "2026-12-05T19:51:17.807Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-05T18:54:03.399Z"
+    "checkedAt": "2026-12-05T19:53:44.118Z"
   },
   "artsmuMerge": {
-    "fetched": 41,
-    "merged": 40,
+    "fetched": 42,
+    "merged": 41,
     "standalone": 1
   },
   "sourceHealth": {
@@ -258,6 +258,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "Ryan Cabrera|2026-12-05T00:00:00.000Z",
+      "firstSeenAt": "2026-12-05T19:53:47.439Z",
+      "title": "Ryan Cabrera",
+      "source": "Other",
+      "date": "2026-12-05T00:00:00.000Z"
+    },
+    {
       "key": "Millersville University Men's Soccer at Shepherd|2026-09-09T19:30:00.000Z",
       "firstSeenAt": "2026-12-05T18:54:06.084Z",
       "title": "Millersville University Men's Soccer at Shepherd",
@@ -319,16 +326,9 @@
       "title": "Millersville University Men's Soccer vs St. Thomas Aquinas",
       "source": "MU",
       "date": "2026-10-10T19:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Men's Soccer vs Shepherd|2026-10-14T17:00:00.000Z",
-      "firstSeenAt": "2026-12-05T18:54:06.084Z",
-      "title": "Millersville University Men's Soccer vs Shepherd",
-      "source": "MU",
-      "date": "2026-10-14T17:00:00.000Z"
     }
   ],
-  "addedLastRun": 23,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,7 +356,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-05T18:52:35.169Z",
+    "generatedAt": "2026-12-05T19:52:24.224Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 3,

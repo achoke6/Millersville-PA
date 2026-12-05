@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T23:58:31.140Z",
-  "totalEvents": 1899,
-  "withDescription": 745,
-  "withImage": 153,
+  "generatedAt": "2026-12-05T00:54:05.105Z",
+  "totalEvents": 1886,
+  "withDescription": 737,
+  "withImage": 147,
   "familyFriendly": 51,
   "interests": {
     "learn": 66,
@@ -16,15 +16,15 @@
     "active": 5,
     "reshall": 3
   },
-  "eventsToday": 23,
+  "eventsToday": 22,
   "sources": {
-    "muAthletics": 368,
+    "muAthletics": 365,
     "muCalendar": 200,
     "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 457,
-    "pennManor": 628,
+    "muGetInvolved": 449,
+    "pennManor": 626,
     "borough": 44,
     "vfw": 9,
     "phantomPower": 22,
@@ -36,7 +36,7 @@
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-05T14:15:00.000Z",
+      "earliest": "2026-09-06T04:00:00.000Z",
       "latest": "2027-05-27T17:00:00.000Z"
     },
     "muCalendar": {
@@ -60,7 +60,7 @@
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-05T13:10:00.000Z",
+      "earliest": "2026-09-08T19:45:00.000Z",
       "latest": "2027-11-30T21:00:00.000Z"
     },
     "borough": {
@@ -151,10 +151,10 @@
     }
   },
   "sports": {
-    "total": 894,
-    "scored": 144,
-    "wins": 67,
-    "losses": 70,
+    "total": 889,
+    "scored": 143,
+    "wins": 65,
+    "losses": 71,
     "ties": 7
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-04T23:51:26.859Z"
+    "lastSyncAt": "2026-12-05T00:51:21.498Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-04T23:58:27.941Z"
+    "checkedAt": "2026-12-05T00:54:01.677Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -216,14 +216,14 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 526,
+        "value": 524,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 368,
+        "value": 365,
         "min": 100,
         "skipped": false
       },
@@ -341,10 +341,10 @@
     }
   },
   "gatedToStudents": {
-    "rows": 116,
-    "titles": 58,
+    "rows": 115,
+    "titles": 57,
     "rules": {
-      "default-closed": 72,
+      "default-closed": 71,
       "practice": 10,
       "title-meeting-tabling": 3,
       "club-sports": 4,
@@ -356,12 +356,12 @@
     "other": 92
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-04T23:52:39.149Z",
+    "generatedAt": "2026-12-05T00:52:34.515Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,
-    "checked": 26,
-    "agree": 23,
+    "checked": 25,
+    "agree": 22,
     "unlisted": 3,
     "skippedTeams": 0,
     "flagCount": 3,

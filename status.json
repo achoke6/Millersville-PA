@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T20:53:50.937Z",
-  "totalEvents": 1888,
+  "generatedAt": "2026-12-05T21:54:18.112Z",
+  "totalEvents": 1889,
   "withDescription": 736,
   "withImage": 147,
   "familyFriendly": 51,
@@ -10,7 +10,7 @@
     "civic": 91,
     "causes": 29,
     "arts": 93,
-    "music": 99,
+    "music": 100,
     "food": 120,
     "crafts": 12,
     "active": 5,
@@ -27,7 +27,7 @@
     "pennManor": 629,
     "borough": 44,
     "vfw": 9,
-    "phantomPower": 22,
+    "phantomPower": 23,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-06T01:00:00.000Z",
+      "earliest": "2026-12-05T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -152,9 +152,9 @@
   },
   "sports": {
     "total": 892,
-    "scored": 146,
-    "wins": 67,
-    "losses": 72,
+    "scored": 149,
+    "wins": 69,
+    "losses": 73,
     "ties": 7
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-05T20:51:24.719Z"
+    "lastSyncAt": "2026-12-05T21:51:16.827Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-05T20:53:48.190Z"
+    "checkedAt": "2026-12-05T21:54:14.640Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -258,6 +258,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "Ryan Cabrera|2026-12-05T00:00:00.000Z",
+      "firstSeenAt": "2026-12-05T21:54:18.106Z",
+      "title": "Ryan Cabrera",
+      "source": "Other",
+      "date": "2026-12-05T00:00:00.000Z"
+    },
+    {
       "key": "Girls Varsity Wrestling vs Reading Senior High School|2027-01-03T22:30:00.000Z",
       "firstSeenAt": "2026-12-05T20:53:50.934Z",
       "title": "Girls Varsity Wrestling vs Reading Senior High School",
@@ -319,13 +326,6 @@
       "title": "Millersville University Men's Soccer at West Chester",
       "source": "MU",
       "date": "2026-10-07T19:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Men's Soccer vs St. Thomas Aquinas|2026-10-10T19:00:00.000Z",
-      "firstSeenAt": "2026-12-05T18:54:06.084Z",
-      "title": "Millersville University Men's Soccer vs St. Thomas Aquinas",
-      "source": "MU",
-      "date": "2026-10-10T19:00:00.000Z"
     }
   ],
   "addedLastRun": 1,
@@ -356,7 +356,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-05T20:52:29.976Z",
+    "generatedAt": "2026-12-05T21:52:16.928Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 3,

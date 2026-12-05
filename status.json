@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T04:22:27.406Z",
-  "totalEvents": 1879,
+  "generatedAt": "2026-12-05T04:53:59.302Z",
+  "totalEvents": 1886,
   "withDescription": 736,
   "withImage": 147,
   "familyFriendly": 51,
   "interests": {
     "learn": 66,
     "greek": 22,
-    "civic": 86,
+    "civic": 91,
     "causes": 29,
     "arts": 92,
     "music": 99,
@@ -29,7 +29,7 @@
     "vfw": 9,
     "phantomPower": 22,
     "community": 13,
-    "manor": 30,
+    "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 23,
     "muHudlBroadcasts": 68
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-08T00:00:00.000Z",
-      "latest": "2027-09-29T12:30:00.000Z"
+      "latest": "2027-12-02T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 24
     },
     "manor": {
-      "newest": "2027-09-29",
-      "daysSinceMoved": 66
+      "newest": "2027-12-02",
+      "daysSinceMoved": 2
     },
     "raneyCellars": {
       "newest": "2026-12-06",
@@ -152,8 +152,8 @@
   },
   "sports": {
     "total": 890,
-    "scored": 144,
-    "wins": 65,
+    "scored": 145,
+    "wins": 66,
     "losses": 72,
     "ties": 7
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-05T04:19:01.785Z"
+    "lastSyncAt": "2026-12-05T04:51:25.433Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-05T04:22:23.614Z"
+    "checkedAt": "2026-12-05T04:53:55.363Z"
   },
   "artsmuMerge": {
     "fetched": 41,
@@ -237,7 +237,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 30,
+        "value": 37,
         "min": 10
       },
       {
@@ -258,6 +258,55 @@
   },
   "recentlyAdded": [
     {
+      "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
+      "firstSeenAt": "2026-12-05T04:53:59.299Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-10-04T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
+      "firstSeenAt": "2026-12-05T04:53:59.299Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-10-06T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
+      "firstSeenAt": "2026-12-05T04:53:59.299Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-10-27T12:30:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-05T04:53:59.299Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-05T04:53:59.299Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-05T04:53:59.299Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-05T04:53:59.299Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
       "key": "Boys Varsity Basketball @ Governor Mifflin High School|2026-12-05T21:00:00.000Z",
       "firstSeenAt": "2026-12-05T02:57:53.929Z",
       "title": "Boys Varsity Basketball @ Governor Mifflin High School",
@@ -277,58 +326,9 @@
       "title": "Boys JV Volleyball @ Cocalico High School",
       "source": "PM",
       "date": "2027-03-19T20:00:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Volleyball @ Cocalico High School|2027-03-20T13:00:00.000Z",
-      "firstSeenAt": "2026-12-04T19:56:26.541Z",
-      "title": "Boys Varsity Volleyball @ Cocalico High School",
-      "source": "PM",
-      "date": "2027-03-20T13:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Men's Soccer vs #3E East Stroudsburg|2026-11-04T18:00:00.000Z",
-      "firstSeenAt": "2026-12-04T18:55:28.720Z",
-      "title": "Millersville University Men's Soccer vs #3E East Stroudsburg",
-      "source": "MU",
-      "date": "2026-11-04T18:00:00.000Z"
-    },
-    {
-      "key": "Ice Hockey Club Secret Santa|2026-12-05T00:00:00.000Z",
-      "firstSeenAt": "2026-12-04T16:58:52.004Z",
-      "title": "Ice Hockey Club Secret Santa",
-      "source": "MU",
-      "date": "2026-12-05T00:00:00.000Z"
-    },
-    {
-      "key": "Rlocal Pizza|2026-12-06T18:00:00.000Z",
-      "firstSeenAt": "2026-12-04T15:54:02.877Z",
-      "title": "Rlocal Pizza",
-      "source": "Raney Cellars",
-      "date": "2026-12-06T18:00:00.000Z"
-    },
-    {
-      "key": "Breakfast with Santa|2026-12-19T13:00:00.000Z",
-      "firstSeenAt": "2026-12-04T14:56:57.902Z",
-      "title": "Breakfast with Santa",
-      "source": "Other",
-      "date": "2026-12-19T13:00:00.000Z"
-    },
-    {
-      "key": "Penn Manor Soccer Club - Spring 2027 Registration|2027-01-17T04:59:00.000Z",
-      "firstSeenAt": "2026-12-04T14:56:57.902Z",
-      "title": "Penn Manor Soccer Club - Spring 2027 Registration",
-      "source": "Other",
-      "date": "2027-01-17T04:59:00.000Z"
-    },
-    {
-      "key": "Academic Resilience Speaker Series|2027-02-17T15:00:00",
-      "firstSeenAt": "2026-12-04T13:54:23.871Z",
-      "title": "Academic Resilience Speaker Series",
-      "source": "MU",
-      "date": "2027-02-17T15:00:00"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 7,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -356,7 +356,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-05T04:20:16.500Z",
+    "generatedAt": "2026-12-05T04:52:40.503Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 3,

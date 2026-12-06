@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T14:53:33.857Z",
-  "totalEvents": 1876,
+  "generatedAt": "2026-12-06T15:53:14.771Z",
+  "totalEvents": 1875,
   "withDescription": 731,
   "withImage": 144,
   "familyFriendly": 50,
@@ -10,7 +10,7 @@
     "civic": 86,
     "causes": 28,
     "arts": 91,
-    "music": 100,
+    "music": 99,
     "food": 120,
     "crafts": 12,
     "active": 5,
@@ -27,12 +27,12 @@
     "pennManor": 629,
     "borough": 43,
     "vfw": 9,
-    "phantomPower": 23,
+    "phantomPower": 22,
     "community": 13,
     "manor": 30,
     "raneyCellars": 6,
     "theBackyard": 23,
-    "muHudlBroadcasts": 70
+    "muHudlBroadcasts": 84
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -72,7 +72,7 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-06T00:00:00.000Z",
+      "earliest": "2026-12-09T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -152,10 +152,10 @@
   },
   "sports": {
     "total": 891,
-    "scored": 151,
-    "wins": 71,
-    "losses": 73,
-    "ties": 7
+    "scored": 137,
+    "wins": 62,
+    "losses": 70,
+    "ties": 5
   },
   "registrations": {
     "open": 2,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-06T14:51:19.771Z"
+    "lastSyncAt": "2026-12-06T15:51:22.827Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-06T14:53:30.092Z"
+    "checkedAt": "2026-12-06T15:53:12.136Z"
   },
   "artsmuMerge": {
     "fetched": 39,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -236,15 +238,16 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 30,
-        "min": 10
+        "min": 10,
+        "carriedForward": 30
       },
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 70,
-        "inWindow": 78,
+        "matched": 84,
+        "inWindow": 93,
         "value": 0.9,
         "min": 0.5
       },
@@ -355,7 +358,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-06T14:52:24.094Z",
+    "generatedAt": "2026-12-06T15:52:34.992Z",
     "toleranceMin": 15,
     "hudlEntries": 98,
     "teamsLeveled": 3,

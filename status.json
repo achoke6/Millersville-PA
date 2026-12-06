@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-06T06:56:23.025Z",
-  "totalEvents": 1865,
+  "generatedAt": "2026-12-06T07:53:33.956Z",
+  "totalEvents": 1883,
   "withDescription": 731,
   "withImage": 144,
   "familyFriendly": 50,
   "interests": {
     "learn": 66,
     "greek": 20,
-    "civic": 86,
+    "civic": 91,
     "causes": 28,
     "arts": 91,
-    "music": 89,
+    "music": 100,
     "food": 120,
     "crafts": 12,
     "active": 5,
@@ -27,9 +27,9 @@
     "pennManor": 629,
     "borough": 43,
     "vfw": 9,
-    "phantomPower": 12,
+    "phantomPower": 23,
     "community": 13,
-    "manor": 30,
+    "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 23,
     "muHudlBroadcasts": 68
@@ -72,8 +72,8 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-06T01:00:00.000Z",
-      "latest": "2026-12-27T01:30:00.000Z"
+      "earliest": "2026-12-06T00:00:00.000Z",
+      "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-08T00:00:00.000Z",
-      "latest": "2027-09-29T12:30:00.000Z"
+      "latest": "2027-12-02T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -130,16 +130,16 @@
       "daysSinceMoved": 4
     },
     "phantomPower": {
-      "newest": "2026-12-27",
-      "daysSinceMoved": 0
+      "newest": "2027-04-30",
+      "daysSinceMoved": 4
     },
     "community": {
       "newest": "2027-05-16",
       "daysSinceMoved": 26
     },
     "manor": {
-      "newest": "2027-09-29",
-      "daysSinceMoved": 68
+      "newest": "2027-12-02",
+      "daysSinceMoved": 4
     },
     "raneyCellars": {
       "newest": "2026-12-06",
@@ -152,10 +152,10 @@
   },
   "sports": {
     "total": 891,
-    "scored": 136,
-    "wins": 61,
-    "losses": 70,
-    "ties": 5
+    "scored": 151,
+    "wins": 71,
+    "losses": 73,
+    "ties": 7
   },
   "registrations": {
     "open": 2,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-06T06:51:19.317Z"
+    "lastSyncAt": "2026-12-06T07:51:22.887Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-06T06:55:37.701Z"
+    "checkedAt": "2026-12-06T07:53:30.102Z"
   },
   "artsmuMerge": {
     "fetched": 39,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -238,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
-        "value": 30,
-        "min": 10,
-        "carriedForward": 30
+        "ok": true,
+        "value": 37,
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -261,77 +258,77 @@
   },
   "recentlyAdded": [
     {
-      "key": "Delta Zeta Clothing Drive|2026-11-20T14:00:00",
-      "firstSeenAt": "2026-12-06T00:54:14.174Z",
-      "title": "Delta Zeta Clothing Drive",
-      "source": "MU",
-      "date": "2026-11-20T14:00:00"
+      "key": "Creed Fisher|2026-12-06T00:00:00.000Z",
+      "firstSeenAt": "2026-12-06T07:53:33.953Z",
+      "title": "Creed Fisher",
+      "source": "Other",
+      "date": "2026-12-06T00:00:00.000Z"
     },
     {
-      "key": "Fundraiser - Pie a Player Mens Club Lacrosse|2026-11-20T15:00:00",
-      "firstSeenAt": "2026-12-06T00:54:14.174Z",
-      "title": "Fundraiser - Pie a Player Mens Club Lacrosse",
-      "source": "MU",
-      "date": "2026-11-20T15:00:00"
+      "key": "The Koffin Kats|2026-12-10T00:00:00.000Z",
+      "firstSeenAt": "2026-12-06T07:53:33.953Z",
+      "title": "The Koffin Kats",
+      "source": "Other",
+      "date": "2026-12-10T00:00:00.000Z"
     },
     {
-      "key": "Millersville Smash Fest Fall 2026|2026-12-04T21:00:00.000Z",
-      "firstSeenAt": "2026-12-06T00:54:14.174Z",
-      "title": "Millersville Smash Fest Fall 2026",
-      "source": "MU",
-      "date": "2026-12-04T21:00:00.000Z"
+      "key": "MISS AMERICANA & THE HEARTBREAK PRINCES - Swiftmas Party|2026-12-27T20:00:00.000Z",
+      "firstSeenAt": "2026-12-06T07:53:33.953Z",
+      "title": "MISS AMERICANA & THE HEARTBREAK PRINCES - Swiftmas Party",
+      "source": "Other",
+      "date": "2026-12-27T20:00:00.000Z"
     },
     {
-      "key": "Girls Varsity Wrestling vs Reading Senior High School|2027-01-03T22:30:00.000Z",
-      "firstSeenAt": "2026-12-05T20:53:50.934Z",
-      "title": "Girls Varsity Wrestling vs Reading Senior High School",
-      "source": "PM",
-      "date": "2027-01-03T22:30:00.000Z"
+      "key": "Redefined|2027-01-09T00:00:00.000Z",
+      "firstSeenAt": "2026-12-06T07:53:33.953Z",
+      "title": "Redefined",
+      "source": "Other",
+      "date": "2027-01-09T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Men's Soccer at Shepherd|2026-09-09T19:30:00.000Z",
-      "firstSeenAt": "2026-12-05T18:54:06.084Z",
-      "title": "Millersville University Men's Soccer at Shepherd",
-      "source": "MU",
-      "date": "2026-09-09T19:30:00.000Z"
+      "key": "Dot Dot Curve|2027-01-10T00:00:00.000Z",
+      "firstSeenAt": "2026-12-06T07:53:33.953Z",
+      "title": "Dot Dot Curve",
+      "source": "Other",
+      "date": "2027-01-10T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Men's Soccer at Lackawanna|2026-09-12T17:00:00.000Z",
-      "firstSeenAt": "2026-12-05T18:54:06.084Z",
-      "title": "Millersville University Men's Soccer at Lackawanna",
-      "source": "MU",
-      "date": "2026-09-12T17:00:00.000Z"
+      "key": "Year Zero|2027-01-17T00:00:00.000Z",
+      "firstSeenAt": "2026-12-06T07:53:33.953Z",
+      "title": "Year Zero",
+      "source": "Other",
+      "date": "2027-01-17T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Men's Soccer vs West Chester|2026-09-16T23:00:00.000Z",
-      "firstSeenAt": "2026-12-05T18:54:06.084Z",
-      "title": "Millersville University Men's Soccer vs West Chester",
-      "source": "MU",
-      "date": "2026-09-16T23:00:00.000Z"
+      "key": "White Beast|2027-01-24T00:00:00.000Z",
+      "firstSeenAt": "2026-12-06T07:53:33.953Z",
+      "title": "White Beast",
+      "source": "Other",
+      "date": "2027-01-24T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Men's Soccer vs East Stroudsburg|2026-09-19T20:00:00.000Z",
-      "firstSeenAt": "2026-12-05T18:54:06.084Z",
-      "title": "Millersville University Men's Soccer vs East Stroudsburg",
-      "source": "MU",
-      "date": "2026-09-19T20:00:00.000Z"
+      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-06T07:53:33.953Z",
+      "title": "The Filthy Heathens",
+      "source": "Other",
+      "date": "2027-03-22T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Men's Soccer vs Georgian Court|2026-09-23T20:00:00.000Z",
-      "firstSeenAt": "2026-12-05T18:54:06.084Z",
-      "title": "Millersville University Men's Soccer vs Georgian Court",
-      "source": "MU",
-      "date": "2026-09-23T20:00:00.000Z"
+      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-06T07:53:33.953Z",
+      "title": "L.A. Guns",
+      "source": "Other",
+      "date": "2027-04-02T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Men's Soccer vs Bloomsburg|2026-09-26T17:00:00.000Z",
-      "firstSeenAt": "2026-12-05T18:54:06.084Z",
-      "title": "Millersville University Men's Soccer vs Bloomsburg",
-      "source": "MU",
-      "date": "2026-09-26T17:00:00.000Z"
+      "key": "Gutalax|2027-04-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-06T07:53:33.953Z",
+      "title": "Gutalax",
+      "source": "Other",
+      "date": "2027-04-04T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 19,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -358,7 +355,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-06T06:52:21.252Z",
+    "generatedAt": "2026-12-06T07:52:19.518Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 3,

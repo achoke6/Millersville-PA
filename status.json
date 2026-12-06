@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-05T23:55:04.272Z",
-  "totalEvents": 1888,
-  "withDescription": 735,
-  "withImage": 147,
+  "generatedAt": "2026-12-06T00:54:14.177Z",
+  "totalEvents": 1882,
+  "withDescription": 731,
+  "withImage": 144,
   "familyFriendly": 50,
   "interests": {
     "learn": 66,
-    "greek": 22,
+    "greek": 20,
     "civic": 91,
-    "causes": 29,
+    "causes": 28,
     "arts": 93,
-    "music": 100,
+    "music": 99,
     "food": 120,
     "crafts": 12,
     "active": 5,
     "reshall": 3
   },
-  "eventsToday": 23,
+  "eventsToday": 22,
   "sources": {
-    "muAthletics": 365,
-    "muCalendar": 200,
+    "muAthletics": 364,
+    "muCalendar": 201,
     "artsmu": 42,
     "eckert": 3,
     "campsAlumni": 9,
-    "muGetInvolved": 449,
+    "muGetInvolved": 444,
     "pennManor": 629,
     "borough": 43,
     "vfw": 9,
-    "phantomPower": 23,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -36,7 +36,7 @@
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-06T04:00:00.000Z",
+      "earliest": "2026-09-09T19:30:00.000Z",
       "latest": "2027-05-27T17:00:00.000Z"
     },
     "muCalendar": {
@@ -56,7 +56,7 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-06T16:00:00.000Z",
+      "earliest": "2026-09-08T10:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
@@ -72,7 +72,7 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-05T00:00:00.000Z",
+      "earliest": "2026-12-06T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 892,
+    "total": 891,
     "scored": 151,
     "wins": 71,
     "losses": 73,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-05T23:51:19.549Z"
+    "lastSyncAt": "2026-12-06T00:51:29.030Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-05T23:55:00.975Z"
+    "checkedAt": "2026-12-06T00:54:11.445Z"
   },
   "artsmuMerge": {
     "fetched": 42,
@@ -223,7 +223,7 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 365,
+        "value": 364,
         "min": 100,
         "skipped": false
       },
@@ -258,11 +258,25 @@
   },
   "recentlyAdded": [
     {
-      "key": "Ryan Cabrera|2026-12-05T00:00:00.000Z",
-      "firstSeenAt": "2026-12-05T23:55:04.269Z",
-      "title": "Ryan Cabrera",
-      "source": "Other",
-      "date": "2026-12-05T00:00:00.000Z"
+      "key": "Delta Zeta Clothing Drive|2026-11-20T14:00:00",
+      "firstSeenAt": "2026-12-06T00:54:14.174Z",
+      "title": "Delta Zeta Clothing Drive",
+      "source": "MU",
+      "date": "2026-11-20T14:00:00"
+    },
+    {
+      "key": "Fundraiser - Pie a Player Mens Club Lacrosse|2026-11-20T15:00:00",
+      "firstSeenAt": "2026-12-06T00:54:14.174Z",
+      "title": "Fundraiser - Pie a Player Mens Club Lacrosse",
+      "source": "MU",
+      "date": "2026-11-20T15:00:00"
+    },
+    {
+      "key": "Millersville Smash Fest Fall 2026|2026-12-04T21:00:00.000Z",
+      "firstSeenAt": "2026-12-06T00:54:14.174Z",
+      "title": "Millersville Smash Fest Fall 2026",
+      "source": "MU",
+      "date": "2026-12-04T21:00:00.000Z"
     },
     {
       "key": "Girls Varsity Wrestling vs Reading Senior High School|2027-01-03T22:30:00.000Z",
@@ -312,23 +326,9 @@
       "title": "Millersville University Men's Soccer vs Bloomsburg",
       "source": "MU",
       "date": "2026-09-26T17:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Men's Soccer at Shippensburg|2026-09-30T23:00:00.000Z",
-      "firstSeenAt": "2026-12-05T18:54:06.084Z",
-      "title": "Millersville University Men's Soccer at Shippensburg",
-      "source": "MU",
-      "date": "2026-09-30T23:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Men's Soccer at West Chester|2026-10-07T19:00:00.000Z",
-      "firstSeenAt": "2026-12-05T18:54:06.084Z",
-      "title": "Millersville University Men's Soccer at West Chester",
-      "source": "MU",
-      "date": "2026-10-07T19:00:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 3,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -341,10 +341,10 @@
     }
   },
   "gatedToStudents": {
-    "rows": 108,
-    "titles": 50,
+    "rows": 107,
+    "titles": 49,
     "rules": {
-      "default-closed": 67,
+      "default-closed": 66,
       "club-org": 6,
       "category": 1,
       "club-sports": 3,
@@ -356,7 +356,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-05T23:52:19.809Z",
+    "generatedAt": "2026-12-06T00:52:44.895Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 3,

@@ -3454,8 +3454,8 @@
     },
     {
       "date": "2026-12-06",
-      "ts": "2026-12-06T12:53:29.445Z",
-      "totalEvents": 1882,
+      "ts": "2026-12-06T13:26:45.865Z",
+      "totalEvents": 1840,
       "sources": {
         "muAthletics": 364,
         "muCalendar": 201,
@@ -3464,9 +3464,9 @@
         "campsAlumni": 9,
         "muGetInvolved": 444,
         "pennManor": 629,
-        "borough": 43,
+        "borough": 0,
         "vfw": 9,
-        "phantomPower": 22,
+        "phantomPower": 23,
         "community": 13,
         "manor": 37,
         "raneyCellars": 6,
@@ -3481,7 +3481,6 @@
         "campsAlumni": "2027-08-20",
         "muGetInvolved": "2027-10-27",
         "pennManor": "2027-11-30",
-        "borough": "2027-10-31",
         "vfw": "2026-12-24",
         "phantomPower": "2027-04-30",
         "community": "2027-05-16",
@@ -3489,7 +3488,7 @@
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 8,
+      "runs": 9,
       "misses": {
         "manor": {
           "label": "Manor Township",
@@ -3498,9 +3497,16 @@
           "lastTs": "2026-12-06T06:56:29.935Z",
           "lastError": "page 1: connect ETIMEDOUT 160.153.73.225:443",
           "lastCarried": 30
+        },
+        "borough": {
+          "label": "Borough",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-06T13:26:49.163Z",
+          "lastError": "AggregateError"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-06T12:53:29.445Z"
+  "lastUpdated": "2026-12-06T13:26:45.865Z"
 }

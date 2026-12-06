@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T19:53:58.751Z",
-  "totalEvents": 1883,
+  "generatedAt": "2026-12-06T20:53:40.371Z",
+  "totalEvents": 1882,
   "withDescription": 731,
   "withImage": 144,
   "familyFriendly": 50,
@@ -10,7 +10,7 @@
     "civic": 91,
     "causes": 28,
     "arts": 91,
-    "music": 100,
+    "music": 99,
     "food": 120,
     "crafts": 12,
     "active": 5,
@@ -27,7 +27,7 @@
     "pennManor": 629,
     "borough": 43,
     "vfw": 9,
-    "phantomPower": 23,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-06T00:00:00.000Z",
+      "earliest": "2026-12-09T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-06T19:51:21.718Z"
+    "lastSyncAt": "2026-12-06T20:51:23.249Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-06T19:53:54.127Z"
+    "checkedAt": "2026-12-06T20:53:37.622Z"
   },
   "artsmuMerge": {
     "fetched": 39,
@@ -258,13 +258,6 @@
   },
   "recentlyAdded": [
     {
-      "key": "Creed Fisher|2026-12-06T00:00:00.000Z",
-      "firstSeenAt": "2026-12-06T18:53:45.640Z",
-      "title": "Creed Fisher",
-      "source": "Other",
-      "date": "2026-12-06T00:00:00.000Z"
-    },
-    {
       "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
       "firstSeenAt": "2026-12-06T18:53:45.640Z",
       "title": "Supervisors Meeting",
@@ -326,6 +319,13 @@
       "title": "Borough Council Meeting",
       "source": "Borough",
       "date": "2026-09-08T22:00:00.000Z"
+    },
+    {
+      "key": "Saturday in the Park|2026-09-12T12:00:00.000Z",
+      "firstSeenAt": "2026-12-06T13:54:36.310Z",
+      "title": "Saturday in the Park",
+      "source": "Borough",
+      "date": "2026-09-12T12:00:00.000Z"
     }
   ],
   "addedLastRun": 0,
@@ -355,7 +355,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-06T19:52:32.562Z",
+    "generatedAt": "2026-12-06T20:52:32.244Z",
     "toleranceMin": 15,
     "hudlEntries": 98,
     "teamsLeveled": 3,

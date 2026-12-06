@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T05:54:47.051Z",
-  "totalEvents": 1875,
+  "generatedAt": "2026-12-06T06:56:23.025Z",
+  "totalEvents": 1865,
   "withDescription": 731,
   "withImage": 144,
   "familyFriendly": 50,
@@ -10,7 +10,7 @@
     "civic": 86,
     "causes": 28,
     "arts": 91,
-    "music": 99,
+    "music": 89,
     "food": 120,
     "crafts": 12,
     "active": 5,
@@ -27,7 +27,7 @@
     "pennManor": 629,
     "borough": 43,
     "vfw": 9,
-    "phantomPower": 22,
+    "phantomPower": 12,
     "community": 13,
     "manor": 30,
     "raneyCellars": 6,
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-06T01:00:00.000Z",
-      "latest": "2027-04-30T00:00:00.000Z"
+      "latest": "2026-12-27T01:30:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 4
     },
     "phantomPower": {
-      "newest": "2027-04-30",
-      "daysSinceMoved": 4
+      "newest": "2026-12-27",
+      "daysSinceMoved": 0
     },
     "community": {
       "newest": "2027-05-16",
@@ -152,10 +152,10 @@
   },
   "sports": {
     "total": 891,
-    "scored": 151,
-    "wins": 71,
-    "losses": 73,
-    "ties": 7
+    "scored": 136,
+    "wins": 61,
+    "losses": 70,
+    "ties": 5
   },
   "registrations": {
     "open": 2,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-06T05:51:24.622Z"
+    "lastSyncAt": "2026-12-06T06:51:19.317Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-06T05:54:43.947Z"
+    "checkedAt": "2026-12-06T06:55:37.701Z"
   },
   "artsmuMerge": {
     "fetched": 39,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -202,7 +204,7 @@
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 341,
+        "value": 340,
         "min": 30,
         "skipped": false
       },
@@ -236,9 +238,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 30,
-        "min": 10
+        "min": 10,
+        "carriedForward": 30
       },
       {
         "key": "muHudl.pairRatio",
@@ -355,7 +358,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-06T05:52:38.710Z",
+    "generatedAt": "2026-12-06T06:52:21.252Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 3,

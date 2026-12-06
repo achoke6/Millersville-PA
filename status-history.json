@@ -3454,8 +3454,8 @@
     },
     {
       "date": "2026-12-06",
-      "ts": "2026-12-06T05:54:47.051Z",
-      "totalEvents": 1875,
+      "ts": "2026-12-06T06:56:23.025Z",
+      "totalEvents": 1865,
       "sources": {
         "muAthletics": 364,
         "muCalendar": 201,
@@ -3466,7 +3466,7 @@
         "pennManor": 629,
         "borough": 43,
         "vfw": 9,
-        "phantomPower": 22,
+        "phantomPower": 12,
         "community": 13,
         "manor": 30,
         "raneyCellars": 6,
@@ -3483,23 +3483,24 @@
         "pennManor": "2027-11-30",
         "borough": "2027-10-31",
         "vfw": "2026-12-24",
-        "phantomPower": "2027-04-30",
+        "phantomPower": "2026-12-27",
         "community": "2027-05-16",
         "manor": "2027-09-29",
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 1,
+      "runs": 2,
       "misses": {
         "manor": {
           "label": "Manor Township",
-          "count": 0,
+          "count": 1,
           "partial": 1,
-          "lastTs": "2026-12-06T05:54:57.206Z",
-          "lastError": "page 2: Request failed with status code 503"
+          "lastTs": "2026-12-06T06:56:29.935Z",
+          "lastError": "page 1: connect ETIMEDOUT 160.153.73.225:443",
+          "lastCarried": 30
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-06T05:54:47.051Z"
+  "lastUpdated": "2026-12-06T06:56:23.025Z"
 }

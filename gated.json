@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T04:53:31.329Z",
+ "generatedAt": "2026-12-06T05:54:46.882Z",
  "scope": "upcoming mu-only rows (hidden from Locals), grouped by the classifier rule that gated them; repeats collapsed per title; club sports listed by ruling; non-classifier mu-only rows counted under other",
  "itemCap": 200,
  "order": [
@@ -28,20 +28,8 @@
  },
  "counts": {
   "default-closed": {
-   "rows": 66,
-   "titles": 34
-  },
-  "club-org": {
-   "rows": 6,
-   "titles": 3
-  },
-  "category": {
-   "rows": 1,
-   "titles": 1
-  },
-  "club-sports": {
-   "rows": 3,
-   "titles": 3
+   "rows": 65,
+   "titles": 33
   },
   "club-keyword": {
    "rows": 5,
@@ -55,6 +43,14 @@
    "rows": 15,
    "titles": 1
   },
+  "club-sports": {
+   "rows": 2,
+   "titles": 2
+  },
+  "club-org": {
+   "rows": 5,
+   "titles": 2
+  },
   "title-meeting-tabling": {
    "rows": 2,
    "titles": 1
@@ -62,15 +58,6 @@
  },
  "items": {
   "default-closed": [
-   {
-    "title": "One Day Play",
-    "org": "Citamard Players",
-    "source": "GetInvolved",
-    "next": "2026-12-05",
-    "count": 1,
-    "key": "One Day Play|2026-12-05T13:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/13016340"
-   },
    {
     "title": "Sunday Catholic Mass",
     "org": "John Newman Association",
@@ -369,75 +356,6 @@
     "link": "https://www.millersville.edu/calendar/events/pcLxA33HGK8UY5qXf1La"
    }
   ],
-  "club-org": [
-   {
-    "title": "Alpha Sigma Tau Philanthropy Gala",
-    "org": "Alpha Sigma Tau",
-    "source": "GetInvolved",
-    "next": "2026-12-05",
-    "count": 1,
-    "key": "Alpha Sigma Tau Philanthropy Gala|2026-12-05T14:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12702507"
-   },
-   {
-    "title": "FSL: AGC Carnival",
-    "org": "Campus Life",
-    "source": "MU Calendar",
-    "next": "2027-01-28",
-    "count": 1,
-    "key": "FSL: AGC Carnival|2027-01-28T17:00:00",
-    "link": "https://www.millersville.edu/calendar/events/eUVsSzcGUO2ZfloBSIs1"
-   },
-   {
-    "title": "Primary Recruitment",
-    "org": "Panhellenic Council",
-    "source": "MU Calendar",
-    "next": "2027-02-04",
-    "count": 4,
-    "key": "Primary Recruitment|2027-02-04T17:00:00",
-    "link": "https://www.millersville.edu/calendar/events/vcTS9QmeA6U4lSABDN8K"
-   }
-  ],
-  "category": [
-   {
-    "title": "Holiday Maker's Market",
-    "org": "Alumni",
-    "source": "GetInvolved",
-    "next": "2026-12-05",
-    "count": 1,
-    "key": "Holiday Maker's Market|2026-12-05T20:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12973438"
-   }
-  ],
-  "club-sports": [
-   {
-    "title": "Men's Ice Hockey vs Stockton University - Fan Appreciation Night - Black Out !",
-    "org": "Men's Ice Hockey (D2)",
-    "source": "GetInvolved",
-    "next": "2026-12-05",
-    "count": 1,
-    "key": "Men's Ice Hockey vs Stockton University - Fan Appreciation Night - Black Out !|2026-12-05T21:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12987689"
-   },
-   {
-    "title": "'Ville Women's Club Basketball vs. Bucknell University Doubleheader Games",
-    "org": "Women's Club Basketball",
-    "source": "MU Calendar",
-    "next": "2027-01-23",
-    "count": 1,
-    "key": "'Ville Women's Club Basketball vs. Bucknell University Doubleheader Games|2027-01-23T11:00:00",
-    "link": "https://www.millersville.edu/calendar/events/Ndq6lUj5qsaHsyFOCEQZ"
-   },
-   {
-    "title": "Game vs Bucknell",
-    "org": "Women's Club Basketball",
-    "source": "GetInvolved",
-    "next": "2027-01-23",
-    "count": 1,
-    "key": "Game vs Bucknell|2027-01-23T15:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/13007603"
-   }
-  ],
   "club-keyword": [
    {
     "title": "BCM Men's Bible Study",
@@ -505,6 +423,46 @@
     "count": 15,
     "key": "Tell School of Music Recital Hour|2027-01-20T20:00:00.000Z",
     "link": "https://getinvolved.millersville.edu/event/12688494"
+   }
+  ],
+  "club-sports": [
+   {
+    "title": "'Ville Women's Club Basketball vs. Bucknell University Doubleheader Games",
+    "org": "Women's Club Basketball",
+    "source": "MU Calendar",
+    "next": "2027-01-23",
+    "count": 1,
+    "key": "'Ville Women's Club Basketball vs. Bucknell University Doubleheader Games|2027-01-23T11:00:00",
+    "link": "https://www.millersville.edu/calendar/events/Ndq6lUj5qsaHsyFOCEQZ"
+   },
+   {
+    "title": "Game vs Bucknell",
+    "org": "Women's Club Basketball",
+    "source": "GetInvolved",
+    "next": "2027-01-23",
+    "count": 1,
+    "key": "Game vs Bucknell|2027-01-23T15:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/13007603"
+   }
+  ],
+  "club-org": [
+   {
+    "title": "FSL: AGC Carnival",
+    "org": "Campus Life",
+    "source": "MU Calendar",
+    "next": "2027-01-28",
+    "count": 1,
+    "key": "FSL: AGC Carnival|2027-01-28T17:00:00",
+    "link": "https://www.millersville.edu/calendar/events/eUVsSzcGUO2ZfloBSIs1"
+   },
+   {
+    "title": "Primary Recruitment",
+    "org": "Panhellenic Council",
+    "source": "MU Calendar",
+    "next": "2027-02-04",
+    "count": 4,
+    "key": "Primary Recruitment|2027-02-04T17:00:00",
+    "link": "https://www.millersville.edu/calendar/events/vcTS9QmeA6U4lSABDN8K"
    }
   ],
   "title-meeting-tabling": [

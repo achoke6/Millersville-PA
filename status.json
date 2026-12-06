@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-06T04:53:31.497Z",
-  "totalEvents": 1882,
+  "generatedAt": "2026-12-06T05:54:47.051Z",
+  "totalEvents": 1875,
   "withDescription": 731,
   "withImage": 144,
   "familyFriendly": 50,
   "interests": {
     "learn": 66,
     "greek": 20,
-    "civic": 91,
+    "civic": 86,
     "causes": 28,
-    "arts": 93,
+    "arts": 91,
     "music": 99,
     "food": 120,
     "crafts": 12,
     "active": 5,
     "reshall": 3
   },
-  "eventsToday": 22,
+  "eventsToday": 4,
   "sources": {
     "muAthletics": 364,
     "muCalendar": 201,
-    "artsmu": 42,
+    "artsmu": 39,
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 444,
@@ -29,7 +29,7 @@
     "vfw": 9,
     "phantomPower": 22,
     "community": 13,
-    "manor": 37,
+    "manor": 30,
     "raneyCellars": 6,
     "theBackyard": 23,
     "muHudlBroadcasts": 68
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-08T00:00:00.000Z",
-      "latest": "2027-12-02T00:00:00.000Z"
+      "latest": "2027-09-29T12:30:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -99,63 +99,63 @@
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 11
+      "daysSinceMoved": 12
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 30
+      "daysSinceMoved": 31
     },
     "eckert": {
       "newest": "2026-11-12",
-      "daysSinceMoved": 26
+      "daysSinceMoved": 27
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 47
+      "daysSinceMoved": 48
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 32
+      "daysSinceMoved": 33
     },
     "pennManor": {
       "newest": "2027-11-30",
-      "daysSinceMoved": 5
+      "daysSinceMoved": 6
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 35
+      "daysSinceMoved": 36
     },
     "vfw": {
       "newest": "2026-12-24",
-      "daysSinceMoved": 3
+      "daysSinceMoved": 4
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 3
+      "daysSinceMoved": 4
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 25
+      "daysSinceMoved": 26
     },
     "manor": {
-      "newest": "2027-12-02",
-      "daysSinceMoved": 3
+      "newest": "2027-09-29",
+      "daysSinceMoved": 68
     },
     "raneyCellars": {
       "newest": "2026-12-06",
-      "daysSinceMoved": 1
+      "daysSinceMoved": 2
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 58
+      "daysSinceMoved": 59
     }
   },
   "sports": {
     "total": 891,
-    "scored": 136,
-    "wins": 61,
-    "losses": 70,
-    "ties": 5
+    "scored": 151,
+    "wins": 71,
+    "losses": 73,
+    "ties": 7
   },
   "registrations": {
     "open": 2,
@@ -168,24 +168,22 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-06T04:51:27.690Z"
+    "lastSyncAt": "2026-12-06T05:51:24.622Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-06T04:53:26.946Z"
+    "checkedAt": "2026-12-06T05:54:43.947Z"
   },
   "artsmuMerge": {
-    "fetched": 42,
-    "merged": 41,
+    "fetched": 39,
+    "merged": 38,
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -197,7 +195,7 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 173,
+        "value": 172,
         "min": 60,
         "skipped": false
       },
@@ -238,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
-        "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "ok": true,
+        "value": 30,
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -260,55 +257,6 @@
     ]
   },
   "recentlyAdded": [
-    {
-      "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T02:54:14.307Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-10-04T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T02:54:14.307Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-06T02:54:14.307Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T02:54:14.307Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T02:54:14.307Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-06T02:54:14.307Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-06T02:54:14.307Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-12-02T00:00:00.000Z"
-    },
     {
       "key": "Delta Zeta Clothing Drive|2026-11-20T14:00:00",
       "firstSeenAt": "2026-12-06T00:54:14.174Z",
@@ -329,6 +277,55 @@
       "title": "Millersville Smash Fest Fall 2026",
       "source": "MU",
       "date": "2026-12-04T21:00:00.000Z"
+    },
+    {
+      "key": "Girls Varsity Wrestling vs Reading Senior High School|2027-01-03T22:30:00.000Z",
+      "firstSeenAt": "2026-12-05T20:53:50.934Z",
+      "title": "Girls Varsity Wrestling vs Reading Senior High School",
+      "source": "PM",
+      "date": "2027-01-03T22:30:00.000Z"
+    },
+    {
+      "key": "Millersville University Men's Soccer at Shepherd|2026-09-09T19:30:00.000Z",
+      "firstSeenAt": "2026-12-05T18:54:06.084Z",
+      "title": "Millersville University Men's Soccer at Shepherd",
+      "source": "MU",
+      "date": "2026-09-09T19:30:00.000Z"
+    },
+    {
+      "key": "Millersville University Men's Soccer at Lackawanna|2026-09-12T17:00:00.000Z",
+      "firstSeenAt": "2026-12-05T18:54:06.084Z",
+      "title": "Millersville University Men's Soccer at Lackawanna",
+      "source": "MU",
+      "date": "2026-09-12T17:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Men's Soccer vs West Chester|2026-09-16T23:00:00.000Z",
+      "firstSeenAt": "2026-12-05T18:54:06.084Z",
+      "title": "Millersville University Men's Soccer vs West Chester",
+      "source": "MU",
+      "date": "2026-09-16T23:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Men's Soccer vs East Stroudsburg|2026-09-19T20:00:00.000Z",
+      "firstSeenAt": "2026-12-05T18:54:06.084Z",
+      "title": "Millersville University Men's Soccer vs East Stroudsburg",
+      "source": "MU",
+      "date": "2026-09-19T20:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Men's Soccer vs Georgian Court|2026-09-23T20:00:00.000Z",
+      "firstSeenAt": "2026-12-05T18:54:06.084Z",
+      "title": "Millersville University Men's Soccer vs Georgian Court",
+      "source": "MU",
+      "date": "2026-09-23T20:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Men's Soccer vs Bloomsburg|2026-09-26T17:00:00.000Z",
+      "firstSeenAt": "2026-12-05T18:54:06.084Z",
+      "title": "Millersville University Men's Soccer vs Bloomsburg",
+      "source": "MU",
+      "date": "2026-09-26T17:00:00.000Z"
     }
   ],
   "addedLastRun": 0,
@@ -344,22 +341,21 @@
     }
   },
   "gatedToStudents": {
-    "rows": 107,
-    "titles": 49,
+    "rows": 103,
+    "titles": 45,
     "rules": {
-      "default-closed": 66,
-      "club-org": 6,
-      "category": 1,
-      "club-sports": 3,
+      "default-closed": 65,
       "club-keyword": 5,
       "practice": 9,
       "academic-internal": 15,
+      "club-sports": 2,
+      "club-org": 5,
       "title-meeting-tabling": 2
     },
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-06T04:52:26.254Z",
+    "generatedAt": "2026-12-06T05:52:38.710Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 3,

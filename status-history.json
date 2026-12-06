@@ -3441,8 +3441,8 @@
     },
     {
       "date": "2026-12-05",
-      "ts": "2026-12-06T00:54:14.177Z",
-      "totalEvents": 1882,
+      "ts": "2026-12-06T01:54:53.628Z",
+      "totalEvents": 1875,
       "sources": {
         "muAthletics": 364,
         "muCalendar": 201,
@@ -3455,7 +3455,7 @@
         "vfw": 9,
         "phantomPower": 22,
         "community": 13,
-        "manor": 37,
+        "manor": 30,
         "raneyCellars": 6,
         "theBackyard": 23,
         "muHudlBroadcasts": 68
@@ -3472,22 +3472,21 @@
         "vfw": "2026-12-24",
         "phantomPower": "2027-04-30",
         "community": "2027-05-16",
-        "manor": "2027-12-02",
+        "manor": "2027-09-29",
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 23,
+      "runs": 24,
       "misses": {
         "manor": {
           "label": "Manor Township",
           "count": 2,
-          "partial": 7,
-          "lastTs": "2026-12-05T23:17:58.749Z",
-          "lastError": "page 1: Request failed with status code 500",
-          "lastCarried": 37
+          "partial": 8,
+          "lastTs": "2026-12-06T01:55:00.361Z",
+          "lastError": "page 2: Request failed with status code 503"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-06T00:54:14.177Z"
+  "lastUpdated": "2026-12-06T01:54:53.628Z"
 }

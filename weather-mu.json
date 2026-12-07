@@ -1,11 +1,11 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Monday, December 07, 2026 at 07:59 AM (Harris, Leopold, Muller, Student Meteorologists)",
+    "issued": "Monday, December 07, 2026 at 12:03 PM (Neidlinger, Nornhold, Student Meteorologists)",
     "periods": [
       {
-        "period": "Today",
-        "text": "Partly sunny, windy and turning cooler. High: 62-66↓"
+        "period": "This afternoon",
+        "text": "Mostly sunny, windy and turning cooler. High: 56-60↓"
       },
       {
         "period": "Tonight",
@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "12:00",
+      "temp": "59",
+      "dewpoint": "39",
+      "rh": "47",
+      "windDir": "NW",
+      "windSpeed": "12",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "11:00",
       "temp": "58",
       "dewpoint": "41",
@@ -178,17 +189,6 @@
       "rh": "90",
       "windDir": "SW",
       "windSpeed": "5",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "06:00",
-      "temp": "63",
-      "dewpoint": "60",
-      "rh": "91",
-      "windDir": "SW",
-      "windSpeed": "4",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
@@ -312,5 +312,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-07T16:51:25.663Z"
+  "updated": "2026-12-07T17:51:33.834Z"
 }

@@ -3474,10 +3474,10 @@
     },
     {
       "date": "2026-12-07",
-      "ts": "2026-12-07T16:54:34.363Z",
-      "totalEvents": 1878,
+      "ts": "2026-12-07T17:55:19.797Z",
+      "totalEvents": 1876,
       "sources": {
-        "muAthletics": 363,
+        "muAthletics": 361,
         "muCalendar": 200,
         "artsmu": 38,
         "eckert": 5,
@@ -3509,7 +3509,7 @@
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 19,
+      "runs": 21,
       "misses": {
         "newsBorough": {
           "label": "News: Borough",
@@ -3521,16 +3521,16 @@
         "manor": {
           "label": "Manor Township",
           "count": 1,
-          "partial": 3,
-          "lastTs": "2026-12-07T16:54:35.467Z",
-          "lastError": "page 3: Request failed with status code 503"
+          "partial": 5,
+          "lastTs": "2026-12-07T17:55:22.703Z",
+          "lastError": "page 3: Request failed with status code 500"
         },
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 0,
+          "count": 1,
           "partial": 4,
-          "lastTs": "2026-12-07T16:54:35.467Z",
-          "lastError": "Boys: HTTP 403"
+          "lastTs": "2026-12-07T16:58:37.098Z",
+          "lastError": "Boys: schedule table not found | Girls: schedule table not found"
         },
         "maxPreps": {
           "label": "MaxPreps scores",
@@ -3542,5 +3542,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-07T16:54:34.363Z"
+  "lastUpdated": "2026-12-07T17:55:19.797Z"
 }

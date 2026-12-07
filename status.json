@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T16:54:34.363Z",
-  "totalEvents": 1878,
+  "generatedAt": "2026-12-07T17:55:19.797Z",
+  "totalEvents": 1876,
   "withDescription": 730,
   "withImage": 143,
   "familyFriendly": 50,
@@ -18,7 +18,7 @@
   },
   "eventsToday": 16,
   "sources": {
-    "muAthletics": 363,
+    "muAthletics": 361,
     "muCalendar": 200,
     "artsmu": 38,
     "eckert": 5,
@@ -151,11 +151,11 @@
     }
   },
   "sports": {
-    "total": 890,
-    "scored": 152,
-    "wins": 72,
-    "losses": 73,
-    "ties": 7
+    "total": 888,
+    "scored": 192,
+    "wins": 91,
+    "losses": 89,
+    "ties": 12
   },
   "registrations": {
     "open": 2,
@@ -167,14 +167,14 @@
     "pendingFuture": 0,
     "pendingPast": 16,
     "pendingBySource": {},
-    "stalePast": 38,
-    "lastSyncAt": "2026-12-07T16:51:24.177Z"
+    "stalePast": 40,
+    "lastSyncAt": "2026-12-07T17:51:31.212Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-07T16:54:31.526Z"
+    "checkedAt": "2026-12-07T17:55:15.276Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -223,7 +223,7 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 363,
+        "value": 361,
         "min": 100,
         "skipped": false
       },
@@ -259,49 +259,49 @@
   "recentlyAdded": [
     {
       "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
-      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "firstSeenAt": "2026-12-07T17:55:19.736Z",
       "title": "Supervisors Meeting",
       "source": "Manor",
       "date": "2027-10-04T23:00:00.000Z"
     },
     {
       "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "firstSeenAt": "2026-12-07T17:55:19.736Z",
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-10-06T23:00:00.000Z"
     },
     {
       "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "firstSeenAt": "2026-12-07T17:55:19.736Z",
       "title": "Traffic Commission Meeting",
       "source": "Manor",
       "date": "2027-10-27T12:30:00.000Z"
     },
     {
       "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "firstSeenAt": "2026-12-07T17:55:19.736Z",
       "title": "Supervisors Meeting",
       "source": "Manor",
       "date": "2027-11-01T23:00:00.000Z"
     },
     {
       "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "firstSeenAt": "2026-12-07T17:55:19.736Z",
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-11-03T23:00:00.000Z"
     },
     {
       "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "firstSeenAt": "2026-12-07T17:55:19.736Z",
       "title": "Traffic Commission Meeting",
       "source": "Manor",
       "date": "2027-11-24T13:30:00.000Z"
     },
     {
       "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "firstSeenAt": "2026-12-07T17:55:19.736Z",
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-12-02T00:00:00.000Z"
@@ -328,7 +328,7 @@
       "date": "2026-11-20T16:00:00"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 7,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -355,7 +355,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-07T16:52:31.787Z",
+    "generatedAt": "2026-12-07T17:52:35.016Z",
     "toleranceMin": 15,
     "hudlEntries": 99,
     "teamsLeveled": 3,
@@ -391,6 +391,147 @@
         "link": "https://www.pennmanor.net/event/boys-varsity-basketball-vs-northeastern-high-school/",
         "site": "Sat, Jan 16, 12:30 PM · Northeastern High School",
         "hudl": "Sat, Jan 16, 12:30 PM · Northern York High School"
+      }
+    ]
+  },
+  "pmResults": {
+    "played": 119,
+    "withResult": 85,
+    "teams": [
+      {
+        "team": "Girls Field Hockey",
+        "played": 24,
+        "withResult": 18,
+        "sources": {
+          "District 3": 15,
+          "Playoff file": 3
+        },
+        "lastPlayed": "2026-11-17"
+      },
+      {
+        "team": "Girls Soccer",
+        "played": 16,
+        "withResult": 14,
+        "sources": {
+          "District 3": 14
+        },
+        "lastPlayed": "2026-10-27"
+      },
+      {
+        "team": "Girls Volleyball",
+        "played": 16,
+        "withResult": 14,
+        "sources": {
+          "District 3": 14
+        },
+        "lastPlayed": "2026-10-15"
+      },
+      {
+        "team": "Boys Soccer",
+        "played": 15,
+        "withResult": 13,
+        "sources": {
+          "District 3": 13
+        },
+        "lastPlayed": "2026-10-27"
+      },
+      {
+        "team": "Girls Tennis",
+        "played": 11,
+        "withResult": 10,
+        "sources": {
+          "District 3": 10
+        },
+        "lastPlayed": "2026-10-15"
+      },
+      {
+        "team": "Boys Football",
+        "played": 9,
+        "withResult": 9,
+        "sources": {
+          "District 3": 8,
+          "Hudl": 1
+        },
+        "lastPlayed": "2026-11-06"
+      },
+      {
+        "team": "Boys Cross Country",
+        "played": 7,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-10-15"
+      },
+      {
+        "team": "Girls Cross Country",
+        "played": 4,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-10-06"
+      },
+      {
+        "team": "Boys Basketball",
+        "played": 3,
+        "withResult": 2,
+        "sources": {
+          "Hudl": 2
+        },
+        "lastPlayed": "2026-12-05"
+      },
+      {
+        "team": "Boys Golf",
+        "played": 3,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-09-16"
+      },
+      {
+        "team": "Girls Basketball",
+        "played": 3,
+        "withResult": 2,
+        "sources": {
+          "District 3": 1,
+          "Hudl": 1
+        },
+        "lastPlayed": "2026-12-05"
+      },
+      {
+        "team": "Boys Wrestling",
+        "played": 2,
+        "withResult": 2,
+        "sources": {
+          "PA-Wrestling": 2
+        },
+        "lastPlayed": "2026-12-05"
+      },
+      {
+        "team": "Cheerleading",
+        "played": 2,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-10-16"
+      },
+      {
+        "team": "Girls Wrestling",
+        "played": 2,
+        "withResult": 1,
+        "sources": {
+          "PA-Wrestling": 1
+        },
+        "lastPlayed": "2026-12-05"
+      },
+      {
+        "team": "Boys Bowling",
+        "played": 1,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-12-03"
+      },
+      {
+        "team": "Girls Bowling",
+        "played": 1,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-12-03"
       }
     ]
   }

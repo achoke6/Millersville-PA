@@ -3474,7 +3474,7 @@
     },
     {
       "date": "2026-12-07",
-      "ts": "2026-12-07T18:53:50.931Z",
+      "ts": "2026-12-07T19:54:16.393Z",
       "totalEvents": 1875,
       "sources": {
         "muAthletics": 361,
@@ -3509,7 +3509,7 @@
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 23,
+      "runs": 24,
       "misses": {
         "newsBorough": {
           "label": "News: Borough",
@@ -3538,9 +3538,16 @@
           "partial": 0,
           "lastTs": "2026-12-07T16:54:35.467Z",
           "lastError": "18 of 18 pages refused (HTTP 403 ×18)"
+        },
+        "dseRec": {
+          "label": "Intramural signups (DSE Rec)",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-07T19:54:24.076Z",
+          "lastError": "unexpected payload shape"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-07T18:53:50.931Z"
+  "lastUpdated": "2026-12-07T19:54:16.393Z"
 }

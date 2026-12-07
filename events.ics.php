@@ -347,9 +347,18 @@ function icsFold($line) {
     if (strlen($line) <= 75) return $line;
     $folded = '';
     $remaining = $line;
-    while (strlen($remaining) > 75) {
-        $folded .= substr($remaining, 0, 75) . "\r\n ";
-        $remaining = substr($remaining, 75);
+    // First physical line: 75 octets. Continuation lines start with a
+    // space that counts toward the 75, so they carry 74 octets of text.
+    $limit = 75;
+    while (strlen($remaining) > $limit) {
+        $cut = $limit;
+        // Never cut inside a UTF-8 character (emoji, curly quote, en dash):
+        // a byte of the form 10xxxxxx is the middle of one, so back up to
+        // the byte that starts it. (2026-12-07)
+        while ($cut > 1 && (ord($remaining[$cut]) & 0xC0) === 0x80) $cut--;
+        $folded .= substr($remaining, 0, $cut) . "\r\n ";
+        $remaining = substr($remaining, $cut);
+        $limit = 74;
     }
     return $folded . $remaining;
 }

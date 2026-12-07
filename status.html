@@ -702,6 +702,23 @@ async function render() {
     // same upcoming games (status.json.pmHudlCheck). Log-only: nothing on the site is
     // changed by it and neither source is treated as the authority; it lists the games
     // where the two disagree so a human can look. Informational, no status colors.
+    // Penn Manor results coverage (2026-12-07, status.json.pmResults): per varsity team,
+    // played events vs events that carry a result, and where the results came from. A team
+    // with 3+ played events and NO result is marked -- that is a sport with no working
+    // source, or one whose source stopped. Informational: no effect on the health banner.
+    let pmResultsCard = '';
+    if (status.pmResults && Array.isArray(status.pmResults.teams)) {
+        const pr = status.pmResults;
+        const prRows = pr.teams.map(r => {
+            const src = Object.keys(r.sources || {}).sort((a, b) => r.sources[b] - r.sources[a]).map(s => escH(s) + ' ' + r.sources[s]).join(' \u00b7 ');
+            const none = r.played >= 3 && !r.withResult;
+            return metric(escH(r.team), r.withResult + ' of ' + r.played, { status: none ? 'warn' : undefined, hint: (src || 'no result source') + (r.lastPlayed ? ' \u00b7 last played ' + escH(r.lastPlayed) : '') });
+        }).join('');
+        pmResultsCard = card('Penn Manor Results (played events on the site)',
+            metric('Events with a result', pr.withResult + ' of ' + pr.played, { hint: (pr.played ? Math.round(100 * pr.withResult / pr.played) : 0) + '% \u00b7 varsity only \u00b7 a tournament placement counts' }) +
+            (prRows || '<div class="status-metric muted"><span class="status-metric-label">No played Penn Manor events in the window</span></div>')
+        );
+    }
     let pmCheckCard = '';
     if (status.pmHudlCheck) {
         const pc = status.pmHudlCheck;
@@ -770,7 +787,7 @@ async function render() {
             );
         }
     }
-    document.getElementById('grid').innerHTML = sourcesCard + missesCard + sportsCard + contentCard + interestsCard + registrationsCard + reviewQueueCard + notificationsCard + autoScraperCard + recentAddedCard + skippedCard + gatedCard + pmCheckCard;
+    document.getElementById('grid').innerHTML = sourcesCard + missesCard + sportsCard + contentCard + interestsCard + registrationsCard + reviewQueueCard + notificationsCard + autoScraperCard + recentAddedCard + skippedCard + gatedCard + pmResultsCard + pmCheckCard;
 }
 
 render();

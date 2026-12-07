@@ -1,0 +1,111 @@
+<?php
+/**
+ * score-relay.php — fetches two Penn Manor wrestling schedule pages for the build.
+ *
+ * Why (2026-12-07): pa-wrestling.com sits behind Cloudflare, which answers
+ * HTTP 403 to GitHub's build servers. The same pages load normally from
+ * DreamHost (relay-probe.php, 2026-12-07: both HTTP 200). So scrape.js asks
+ * THIS file for the page and DreamHost fetches it. MaxPreps was tried the same
+ * way and refuses DreamHost too, so it is not relayed.
+ *
+ * Request:  score-relay.php?k=paw-boys   |   score-relay.php?k=paw-girls
+ *   The key picks one of the FIXED addresses below. No URL, host or path is
+ *   ever taken from the request, so this is not an open proxy (same rule as
+ *   livestats.php and wxcam.php).
+ *
+ * Response:
+ *   200  the page's HTML, unchanged.   X-Relay-Source: upstream | cache | stale
+ *   400  unknown key (JSON)
+ *   502  upstream failed and no usable copy is cached (JSON with the reason;
+ *        X-Relay-Upstream carries the upstream HTTP code)
+ *   Real status codes on purpose: the only caller is scrape.js, which records a
+ *   non-200 as a source miss on the status page.
+ *
+ * Caching: 20 minutes per key in sys_get_temp_dir() (Hard Rule 9 untouched —
+ * nothing is written near the site folder). The build runs hourly, so the
+ * upstream sees at most three requests an hour per page however often this
+ * file is opened. If the upstream fails, a copy up to 24 hours old is served
+ * and marked stale.
+ */
+
+const RELAY_TARGETS = [
+    'paw-boys'  => 'https://www.pa-wrestling.com/hs/teams/pennmanor/schedule.htm',
+    'paw-girls' => 'https://www.pa-wrestling.com/hs-girls/teams/pennmanor/schedule.htm',
+];
+const RELAY_MUST_CONTAIN    = 'listingTable';   // the schedule table; a challenge page lacks it
+const CACHE_TTL_SECONDS     = 1200;
+const STALE_MAX_SECONDS     = 86400;
+const FETCH_TIMEOUT_SECONDS = 15;
+const RELAY_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+
+header('X-Robots-Tag: noindex');
+header('Cache-Control: no-store');
+
+function fail($status, $reason, $upstream = 0) {
+    http_response_code($status);
+    header('Content-Type: application/json; charset=utf-8');
+    if ($upstream) header('X-Relay-Upstream: ' . $upstream);
+    echo json_encode(['ok' => false, 'reason' => $reason, 'upstream' => $upstream], JSON_UNESCAPED_SLASHES);
+    exit;
+}
+function serve($html, $source, $ageSeconds) {
+    header('Content-Type: text/html; charset=utf-8');
+    header('X-Relay-Source: ' . $source);
+    header('X-Relay-Age: ' . max(0, (int) $ageSeconds));
+    echo $html;
+    exit;
+}
+
+$key = isset($_GET['k']) ? strtolower(trim((string) $_GET['k'])) : '';
+if (!isset(RELAY_TARGETS[$key])) fail(400, 'unknown key');
+
+$cachePath = sys_get_temp_dir() . '/millersville_score_relay_' . $key . '.html';
+$cacheAge  = file_exists($cachePath) ? time() - filemtime($cachePath) : null;
+
+// Fresh copy -> serve it without touching the upstream.
+if ($cacheAge !== null && $cacheAge < CACHE_TTL_SECONDS) {
+    $cached = @file_get_contents($cachePath);
+    if ($cached !== false && strpos($cached, RELAY_MUST_CONTAIN) !== false) serve($cached, 'cache', $cacheAge);
+}
+
+// Fetch the page.
+$body = false; $code = 0; $err = '';
+if (function_exists('curl_init')) {
+    $ch = curl_init(RELAY_TARGETS[$key]);
+    curl_setopt_array($ch, [
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_FOLLOWLOCATION => true,
+        CURLOPT_MAXREDIRS      => 3,
+        CURLOPT_CONNECTTIMEOUT => 8,
+        CURLOPT_TIMEOUT        => FETCH_TIMEOUT_SECONDS,
+        CURLOPT_ENCODING       => '',
+        CURLOPT_USERAGENT      => RELAY_UA,
+        CURLOPT_HTTPHEADER     => ['Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language: en-US,en;q=0.9'],
+    ]);
+    $body = curl_exec($ch);
+    $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+    if ($body === false) $err = curl_error($ch);
+    curl_close($ch);
+} else {
+    $err = 'curl is not available';
+}
+
+$good = $body !== false && $code === 200 && strpos($body, RELAY_MUST_CONTAIN) !== false;
+if ($good) {
+    // Write through a temp file so a half-written page is never served.
+    $tmp = $cachePath . '.' . getmypid() . '.tmp';
+    if (@file_put_contents($tmp, $body) !== false) { @rename($tmp, $cachePath); }
+    serve($body, 'upstream', 0);
+}
+
+// Upstream failed -> last good copy, if it is recent enough.
+if ($cacheAge !== null && $cacheAge < STALE_MAX_SECONDS) {
+    $cached = @file_get_contents($cachePath);
+    if ($cached !== false && strpos($cached, RELAY_MUST_CONTAIN) !== false) {
+        header('X-Relay-Upstream: ' . $code);
+        serve($cached, 'stale', $cacheAge);
+    }
+}
+
+$reason = $err !== '' ? $err : ($code !== 200 ? 'upstream HTTP ' . $code : 'schedule table not in the page (challenge page?)');
+fail(502, $reason, $code);

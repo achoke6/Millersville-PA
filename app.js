@@ -5615,7 +5615,7 @@ function renderTeamView() {
             if (spTeamShowNext) body += nextSeason.map(e => spGameRow(e, 'team')).join('');
         }
         body += '</div>';
-        if (level === 'pm' && hasRecord) body += `<div class="load-more-note">Scores from MaxPreps &amp; Hudl${pool.some(spIsScrimmageZero) ? ' · scrimmages not counted' : ''}</div>`;
+        if (level === 'pm' && hasRecord) body += `<div class="load-more-note">Scores from District 3, PA-Wrestling &amp; Hudl${pool.some(spIsScrimmageZero) ? ' · scrimmages not counted' : ''}</div>`;
         // (Patch B's divider auto-scroll retired in Patch C — the collapsed results keep the divider in the first screen.)
     }
     container.innerHTML = head + body;

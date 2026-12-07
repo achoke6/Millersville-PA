@@ -7065,9 +7065,18 @@ async function runScraper() {
         const rowSport = ev => (ev.tags || []).find(t => sportsList.includes(t)) || '';
         const oppNorm = s => String(s || '').toLowerCase().replace(/\(\d+\)/g, '').replace(/\b(high school|senior high school|senior|jr\/sr|junior|area|hs)\b/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim().split(' ')[0] || '';
         const stripHtml = h => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
-        // In-season only: a varsity row for that sport/gender within ±30 days.
-        const active = D3_SPORTS.filter(d => events.some(ev => isVarsityRow(ev) && rowSport(ev) === d.sport && (!d.gender || rowGender(ev) === d.gender)
-            && Math.abs(new Date(ev.date).getTime() - nowMs) < 30 * 864e5));
+        // 2026-12-07: a sport is fetched for as long as it has a PLAYED game on the site (the
+        // whole look-back window), or a game within the next 30 days. The old rule was "a game
+        // within ±30 days" -- and because results are rebuilt from scratch every run, a sport
+        // lost EVERY score 30 days after its last game: 97 scored Penn Manor games on 10-30,
+        // 40 on 12-07 (soccer and tennis at zero). District 3 keeps each sport's file up after
+        // the season, so the results are still there to read. A sport whose season has not
+        // started is still skipped (no fetch, no "last season" line).
+        const active = D3_SPORTS.filter(d => events.some(ev => { if (!(isVarsityRow(ev) && rowSport(ev) === d.sport && (!d.gender || rowGender(ev) === d.gender))) return false; const t = new Date(ev.date).getTime(); return t <= nowMs + 30 * 864e5; }));
+        // First ET day the site holds a Penn Manor varsity row. District 3 games before it
+        // cannot match anything (they slid out of the window), so they are not orphans and
+        // that sport's record cannot be compared.
+        const d3WindowStart = events.filter(isVarsityRow).reduce((a, ev) => { const day = deriveDayET(new Date(ev.date).getTime()); return !a || day < a ? day : a; }, '');
         if (active.length) {
             console.log(`📡 Fetching Penn Manor results from District 3 power rankings (${active.map(a => a.d3).join(', ')})...`);
             let d3Filled = 0; const d3Orphans = []; const d3Mismatch = [];
@@ -7103,7 +7112,7 @@ async function runScraper() {
                     for (const g of games) {
                         const rows = events.filter(ev => isVarsityRow(ev) && rowSport(ev) === d.sport && (!d.gender || rowGender(ev) === d.gender) && deriveDayET(new Date(ev.date).getTime()) === g.date);
                         let hit = rows.length === 1 ? rows[0] : rows.find(ev => { const t = (ev.title || '').toLowerCase(); const o = oppNorm(g.opp); return o && t.includes(o); });
-                        if (!hit) { d3Orphans.push(`${d.d3} ${g.date} ${g.ha} vs ${g.opp} ${g.result} ${g.score}`); continue; }
+                        if (!hit) { if (!d3WindowStart || g.date >= d3WindowStart) d3Orphans.push(`${d.d3} ${g.date} ${g.ha} vs ${g.opp} ${g.result} ${g.score}`); continue; }
                         if (hit.gameResult !== g.result || hit.gameScore !== g.score) { hit.gameResult = g.result; hit.gameScore = g.score; hit.scoreSource = 'D3'; sportFilled++; }
                     }
                     d3Filled += sportFilled;
@@ -7111,7 +7120,7 @@ async function runScraper() {
                     // Record canary from the ranking page (Penn Manor row: W- / L- / T cells).
                     try {
                         const rr = await fetch(rankUrl, { headers: baseHeaders, signal: ctrl.signal });
-                        if (rr.ok) {
+                        if (rr.ok && !(d3WindowStart && games.some(g => g.date < d3WindowStart))) {
                             const rh = await rr.text();
                             const mm = rh.match(/showPos\(event,'Penn Manor'\)[\s\S]*?<td[^>]*>\s*(\d+)-\s*<\/td><td[^>]*>\s*(\d+)-\s*<\/td><td[^>]*>\s*(\d+)\s*<\/td>/);
                             if (mm) {
@@ -7159,10 +7168,15 @@ async function runScraper() {
         const pawInSeason = events.some(ev => (pawIsRow(ev, 'Boys') || pawIsRow(ev, 'Girls')) && Math.abs(new Date(ev.date).getTime() - pawNowMs) <= 45 * 864e5);
         if (pawInSeason) {
             console.log('📡 Fetching Penn Manor wrestling results from PA-Wrestling.com...');
+            // 2026-12-07: Cloudflare answers 403 to GitHub's build servers, so the page is
+            // fetched by score-relay.php on millersville.app (DreamHost gets a 200). `base`
+            // stays the real address -- it is only used to build the results links.
+            const PAW_RELAY = 'https://millersville.app/score-relay.php?k=';
             const PAW_TEAMS = [
-                { gender: 'Boys', base: 'https://www.pa-wrestling.com/hs/teams/pennmanor/' },
-                { gender: 'Girls', base: 'https://www.pa-wrestling.com/hs-girls/teams/pennmanor/' }
+                { gender: 'Boys', key: 'paw-boys', base: 'https://www.pa-wrestling.com/hs/teams/pennmanor/' },
+                { gender: 'Girls', key: 'paw-girls', base: 'https://www.pa-wrestling.com/hs-girls/teams/pennmanor/' }
             ];
+            const pawFails = [];
             const PAW_MON = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
             const pawTxt = h => String(h || '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
             const pawCompact = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -7210,16 +7224,21 @@ async function runScraper() {
             const pawNotes = [];
             for (const team of PAW_TEAMS) {
                 try {
-                    const res = await fetch(team.base + 'schedule.htm', { headers: baseHeaders, signal: AbortSignal.timeout(15000) });
+                    const res = await fetch(PAW_RELAY + team.key, { headers: baseHeaders, signal: AbortSignal.timeout(30000) });
                     if (!res.ok) {
-                        console.log(`  ⚠️ PA-Wrestling ${team.gender}: HTTP ${res.status} (server=${res.headers.get('server') || '?'})`);
-                        recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', team.gender + ': HTTP ' + res.status, { partial: true });
+                        // 404 = score-relay.php is not deployed yet; 502 = the relay could not get the page.
+                        const up = res.headers.get('x-relay-upstream');
+                        const why = 'relay HTTP ' + res.status + (up ? ' (pa-wrestling.com answered ' + up + ')' : res.status === 404 ? ' (score-relay.php not on the site yet)' : '');
+                        console.log(`  ⚠️ PA-Wrestling ${team.gender}: ${why}`);
+                        pawFails.push(team.gender + ': ' + why);
                         continue;
                     }
+                    const pawSource = res.headers.get('x-relay-source') || '?';
+                    if (pawSource === 'stale') console.log(`  ♻️ PA-Wrestling ${team.gender}: relay served its last good copy (${Math.round((+res.headers.get('x-relay-age') || 0) / 60)} min old)`);
                     const parsed = pawParse(await res.text());
                     if (!parsed || !parsed.rows.length) {
                         console.log(`  ⚠️ PA-Wrestling ${team.gender}: schedule table not found or empty -- page markup changed?`);
-                        recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', team.gender + ': schedule table not found', { partial: true });
+                        pawFails.push(team.gender + ': schedule table not found');
                         continue;
                     }
                     let tPlaced = 0, tDuals = 0;
@@ -7261,16 +7280,26 @@ async function runScraper() {
                 } catch (e) {
                     const why = e.name === 'TimeoutError' || e.name === 'AbortError' ? 'timeout after 15s' : e.message;
                     console.log(`  ⚠️ PA-Wrestling ${team.gender}: ${why}`);
-                    recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', team.gender + ': ' + why, { partial: true });
+                    pawFails.push(team.gender + ': ' + why);
                 }
             }
+            // One miss per run: a full miss when BOTH pages failed, partial when one did.
+            if (pawFails.length) recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', pawFails.join(' | '), { partial: pawFails.length < PAW_TEAMS.length });
             console.log(`🤼 PA-Wrestling applied: ${pawDuals} dual result(s), ${pawPlaced} placement row(s)`);
             if (pawNotes.length) { console.log('  ℹ️ PA-Wrestling rows not applied:'); pawNotes.forEach(n => console.log(`     • ${n}`)); }
         }
     } catch (e) { console.log(`  ⚠️ PA-Wrestling error: ${e.message}`); recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', e); }
 
     // ===== PENN MANOR SCORES FROM MAXPREPS =====
-    try {
+    // RETIRED 2026-12-07 (Adam's go). MaxPreps answers HTTP 403 to GitHub's build servers
+    // AND to DreamHost (relay-probe.php), browser headers or not, so there is no hosted
+    // way to read it: 18 refused requests every build and a permanent Source Misses line.
+    // District 3 covers the team sports, PA-Wrestling covers wrestling, Hudl fills gaps.
+    // The block is kept dormant: set MAXPREPS_ENABLED to true to try it again.
+    const MAXPREPS_ENABLED = false;
+    if (!MAXPREPS_ENABLED) {
+        console.log('⏸ MaxPreps: fetch retired 2026-12-07 (refuses GitHub and DreamHost) -- District 3, PA-Wrestling and Hudl supply Penn Manor scores');
+    } else try {
         console.log("📡 Fetching Penn Manor scores from MaxPreps...");
         // Expanded list — MaxPreps URLs that may return 404 (out-of-season or missing team)
         // are handled gracefully by the fetch block below, which logs a warning and skips.
@@ -7485,10 +7514,11 @@ async function runScraper() {
                 if (hudlScore) {
                     ev.gameResult = hudlScore.result;
                     ev.gameScore = hudlScore.score;
+                    ev.scoreSource = 'Hudl';   // 2026-12-07: named, so the coverage card can say where a score came from
                     hudlScoreMatches++;
                 }
             }
-            console.log(`📺 Hudl scores filled: ${hudlScoreMatches} games (supplementing MaxPreps)`);
+            console.log(`📺 Hudl scores filled: ${hudlScoreMatches} games (gaps District 3 and PA-Wrestling left)`);
         }
     } catch (e) { console.log(`  ⚠️ Hudl scores error: ${e.message}`); }
 
@@ -9133,7 +9163,39 @@ async function runScraper() {
             gatedToStudents: gatedSummary,
             // PM-vs-Hudl schedule cross-check (2026-11-24): log-only disagreements; null when
             // the Hudl fetch failed this run.
-            pmHudlCheck
+            pmHudlCheck,
+            // Penn Manor results coverage (2026-12-07): per varsity team, how many PLAYED
+            // events on the site carry a result (a W/L score or a tournament placement) and
+            // which source supplied it. Exists because 57 results vanished between 10-30 and
+            // 12-07 with nothing flagging it. Read by status.html's "Penn Manor Results" card.
+            pmResults: (() => {
+                try {
+                    const cutoff = Date.now() - 3 * 3600e3;   // started at least 3 hours ago
+                    const SRC = { D3: 'District 3', PAW: 'PA-Wrestling', Hudl: 'Hudl', postseason: 'Playoff file', fan: 'Fan reports' };
+                    const teams = {};
+                    for (const ev of deduped) {
+                        const t = ev.tags || [];
+                        if (!t.includes('PM') || !t.includes('Athletics') || t.includes('JV') || t.includes('Jr High')) continue;
+                        if (!(new Date(ev.date).getTime() < cutoff)) continue;
+                        const sport = t.find(x => sportsList.includes(x)) || 'Other';
+                        const gender = t.includes('Girls') ? 'Girls ' : t.includes('Boys') ? 'Boys ' : '';
+                        const name = gender + sport;
+                        const row = teams[name] || (teams[name] = { team: name, played: 0, withResult: 0, sources: {}, lastPlayed: '' });
+                        row.played++;
+                        const day = deriveDayET(new Date(ev.date).getTime());
+                        if (day > row.lastPlayed) row.lastPlayed = day;
+                        if (ev.gameResult || ev.placement) {
+                            row.withResult++;
+                            const s = ev.placement && !ev.gameResult ? 'PA-Wrestling' : (SRC[ev.scoreSource] || ev.scoreSource || 'Unlabeled');
+                            row.sources[s] = (row.sources[s] || 0) + 1;
+                        }
+                    }
+                    const list = Object.values(teams).sort((a, b) => b.played - a.played || a.team.localeCompare(b.team));
+                    const played = list.reduce((a, r) => a + r.played, 0), withResult = list.reduce((a, r) => a + r.withResult, 0);
+                    console.log(`🏅 PM results coverage: ${withResult} of ${played} played varsity event(s) carry a result` + (list.filter(r => r.played >= 3 && !r.withResult).length ? ` — none for: ${list.filter(r => r.played >= 3 && !r.withResult).map(r => r.team + ' (' + r.played + ')').join(', ')}` : ''));
+                    return { played, withResult, teams: list };
+                } catch (e) { console.log(`  ⚠️ PM results coverage error: ${e.message}`); return null; }
+            })()
         };
         fs.writeFileSync(path.join(__dirname, '../status.json'), JSON.stringify(status, null, 2));
         if (status.sourceHealth.ok) {

@@ -4886,7 +4886,7 @@ async function runScraper() {
                     if (!text || text.length < 2) continue;
                     if (/^(Tickets & Info|Calendar|Buy Tickets|More Info)$/i.test(text)) continue;
                     if (jbSeen.has(url)) continue;
-                    jbSeen.set(url, { title: text, date: new Date(`${yyyy}-${mm}-${dd}T20:00:00-04:00`) });
+                    jbSeen.set(url, { title: text, date: new Date(parseEventInstant(`${yyyy}-${mm}-${dd}T20:00:00`)) });
                 }
                 console.log(`   JamBase: ${jbSeen.size} show(s)`);
             } else {
@@ -4920,7 +4920,7 @@ async function runScraper() {
         // events with JamBase as the source link. Rare — most shows have an
         // Eventbrite URL too — but ensures we don't lose a show just because
         // Phantom Power didn't link its Eventbrite equivalent.
-        const norm = s => (s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+        const norm = s => (s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().replace(/^(?:the|an|a) /, '');
         let jbOnlyCount = 0;
         for (const [jbUrl, jb] of jbSeen.entries()) {
             if (jb.date < today || jb.date >= futureDate) continue;
@@ -4929,8 +4929,9 @@ async function runScraper() {
             const firstWord = jbTitleNorm.split(' ')[0];
             const dupe = ebEventsEmitted.some(eb => {
                 const ebNorm = norm(eb.title);
-                const titleMatch = firstWord.length >= 3 &&
-                    (ebNorm.startsWith(firstWord) || jbTitleNorm.startsWith(ebNorm.split(' ')[0]));
+                const titleMatch = (firstWord.length >= 3 &&
+                    (ebNorm.startsWith(firstWord) || jbTitleNorm.startsWith(ebNorm.split(' ')[0]))) ||
+                    (jbTitleNorm.length >= 5 && (' ' + ebNorm + ' ').includes(' ' + jbTitleNorm + ' '));
                 const dayDiff = Math.abs(eb.date - jb.date) / 86400000;
                 return titleMatch && dayDiff <= 2;
             });

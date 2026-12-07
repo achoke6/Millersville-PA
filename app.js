@@ -5034,6 +5034,12 @@ function spScoreCell(e) {
     const fan = e.scoreSource === 'fan' ? `<span class="sp-fan" title="${e.fanStatus === 'verified' ? 'Verified by the site admin' : 'Fan-reported score'}">${e.fanStatus === 'verified' ? '✓' : '👥'}</span>` : '';
     return `<span class="sp-row-score"><span class="sp-res ${cls}">${escHtml(r)}</span><span class="sp-score">${escHtml(e.gameScore)}</span>${fan}</span>`;
 }
+// Tournament placement (2026-12-07): wrestling tournaments have no W/L, the team places.
+// scrape.js stamps `placement` ("6th place"), `placementEvent` and `placementLink` from
+// pa-wrestling.com. Never a gameResult, so it stays out of every W-L record.
+function spPlaceCell(e) {
+    return `<span class="sp-row-score"><span class="sp-score">${escHtml(e.placement)}</span></span>`;
+}
 function spTimeCell(e) {
     const d = new Date(e.date);
     return e.timeTBA ? 'Time TBA' : e.allDay || isNaN(d.getTime()) ? 'All day' : formatTime(d);
@@ -5042,6 +5048,7 @@ function spTimeCell(e) {
 function spRowHints(e) {
     const h = [];
     if (e.round) h.push('🏆 ' + e.round);   // postseason round from pm-postseason.json (2026-11-04)
+    if (e.placement && e.placementEvent) h.push(e.placementEvent);   // tournament name beside its placement (2026-12-07)
     if (spIsLiveNow(e)) { h.push('🔴 Live'); if (e.liveStatsLink) h.push('📊 Stats'); }
     else if (e.streamLink && (spIsScored(e) || spGameEnded(e))) h.push('📺 Replay');
     else if (e.streamLink) h.push('📺 Stream');
@@ -5066,6 +5073,7 @@ let spFanScores = null;   // fan-scores.json payload once loaded
 function spFanSport(e) { const t = e.tags || []; return Object.keys(SP_FAN_CAPS).find(s => t.includes(s)) || null; }
 function spCanReport(e) {
     if (!e || spIsScored(e) || !spGameEnded(e)) return false;
+    if (e.placement) return false;   // a tournament placement is the result (2026-12-07)
     const t = e.tags || [];
     const pmVarsity = t.includes('PM') && t.includes('Athletics') && !t.includes('JV') && !t.includes('Jr High');
     const club = t.includes('Club Sports');
@@ -5214,6 +5222,7 @@ function spGameRow(e, mode) {
         sub = subBits.concat(hints).join(' · ');
         const ltT = spLiveScoreText(e);   // Step 2 bridge/live inside a team view
         right = spIsScored(e) ? spScoreCell(e)
+            : e.placement ? spPlaceCell(e)
             : ltT && ltT.live ? `<span class="sp-pill sp-pill-live">🔴 ${escHtml(ltT.score)}${ltT.status ? ' · ' + escHtml(ltT.status) : ''}</span>`
             : ltT ? `<span class="sp-row-score">${ltT.letter ? `<span class="sp-res ${ltT.letter === 'W' ? 'sp-res-w' : ltT.letter === 'L' ? 'sp-res-l' : 'sp-res-t'}">${ltT.letter}</span>` : ''}<span class="sp-score">${escHtml(ltT.score)}</span></span>`
             : spGameEnded(e) ? spFinalCell(e) : `<span class="sp-row-time">${escHtml(spTimeCell(e))}</span>`;
@@ -5226,6 +5235,7 @@ function spGameRow(e, mode) {
         sub = [venue].concat(hints).filter(Boolean).join(' · ');
         const lt = spLiveScoreText(e);   // Step 2: proxy score while live / post-game bridge
         if (spIsScored(e)) right = spScoreCell(e);
+        else if (e.placement) right = spPlaceCell(e);
         else if (lt && lt.live) right = `<span class="sp-pill sp-pill-live">🔴 ${escHtml(lt.score)}${lt.status ? ' · ' + escHtml(lt.status) : ''}</span>`;
         else if (lt) right = `<span class="sp-row-score">${lt.letter ? `<span class="sp-res ${lt.letter === 'W' ? 'sp-res-w' : lt.letter === 'L' ? 'sp-res-l' : 'sp-res-t'}">${lt.letter}</span>` : ''}<span class="sp-score">${escHtml(lt.score)}</span></span>`;
         else if (spGameEnded(e)) right = spFinalCell(e);
@@ -5473,7 +5483,7 @@ function spTeamRecord(games) {
         rec.streak = (last === 'W' || last === 'L') ? last + n : '';
     }
     // Unreported = ended with NO result at all; a 0-0 'T' (scrimmage artifact) was reported, just not counted.
-    rec.unreported = games.filter(e => !e.gameResult && spGameEnded(e)).length;
+    rec.unreported = games.filter(e => !e.gameResult && !e.placement && spGameEnded(e)).length;
     return rec;
 }
 function spFmtRec(w, l, t) { return w + '-' + l + (t ? '-' + t : ''); }
@@ -6826,6 +6836,8 @@ function buildTimelineItem(e, now, opts = {}) {
     if (e.gameResult && e.gameScore) {
         const cls = e.gameResult==='W' ? 'tl-win' : e.gameResult==='L' ? 'tl-loss' : 'tl-tie';
         badges += `<span class="tl-badge ${cls}">${e.gameResult} ${e.gameScore}</span>`;
+    } else if (isSport && e.placement) {
+        badges += `<span class="tl-badge tl-tie">${escHtml(e.placement)}</span>`;   // tournament placement (2026-12-07)
     }
 
     // Stream icon for games with Hudl broadcast data. Three states:
@@ -7072,6 +7084,16 @@ window.openEventDetails = function(key) {
                 + `</${tag}>`;
         };
         scoreSummary = scoreBox('', '');
+    } else if (isSport && e.placement) {
+        // Tournament placement (2026-12-07): same box as a final score, one line, and the
+        // whole box links to the tournament's team results when the source gives a link.
+        const plUrl = /^https:\/\//.test(e.placementLink || '') ? e.placementLink : '';
+        const plTag = plUrl ? 'a' : 'div';
+        scoreSummary = `<${plTag}${plUrl ? ` href="${escHtml(plUrl)}" target="_blank" rel="noopener"` : ''} class="ev-score-box" style="margin-top:12px;display:flex;flex-direction:column;gap:4px;padding:10px 12px;background:var(--bg);border:1px solid var(--border);border-radius:10px;text-decoration:none;color:inherit;">`
+            + `<span style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.04em;color:var(--text-muted);font-weight:700;">Team finish</span>`
+            + `<span style="display:flex;justify-content:space-between;gap:12px;font-size:1rem;font-weight:800;color:var(--text);"><span>${escHtml(e.placementEvent || 'Tournament')}</span><span style="white-space:nowrap;">${escHtml(e.placement)}</span></span>`
+            + (plUrl ? `<span style="align-self:flex-end;margin-top:2px;font-size:0.8rem;font-weight:700;color:var(--navy);">Team results ›</span>` : '')
+            + `</${plTag}>`;
     }
 
     // Inline linescore (box score). Rendered only when the scraper populated
@@ -10008,6 +10030,10 @@ function runSearch(q) {
     const eventHits = allEvents.map(e => {
         if (!e || isSportEvent(e)) return null; // games render in the Sports section below (exact complement of that bucket -- no dupes)
         if ((e._dateMs || 0) < nowMs) return null;
+        // 2026-12-07 (Adam): an event the viewer's identity hides from the feed is not a
+        // search hit either -- same rule as hidden places (2026-12-02). It used to list
+        // with a gold badge and a "Not shown in your feed" note.
+        if (isHiddenForViewer(e)) return null;
         const titleHit = String(e.title || '').toLowerCase().includes(ql);
         const otherHit = (String(e.location || '') + ' ' + (e.tags||[]).join(' ')).toLowerCase().includes(ql);
         return titleHit ? { e, s: 2 } : otherHit ? { e, s: 1 } : null;
@@ -10022,25 +10048,10 @@ function runSearch(q) {
             const src = (e.tags||[])[0] || '';
             const eventKey = getEventKey(e).replace(/"/g, '&quot;').replace(/'/g, "\\'");
             const clickAction = `document.getElementById('search-overlay').remove();window.openEventDetails('${eventKey}');`;
-            // "Not in your feed" badge + note, accurate to the viewer's side:
-            // student-only (hidden from townies) vs townie-only (hidden from marauders).
-            const hiddenForMe = isHiddenForViewer(e);
-            const townieView = muAffiliation === 'townie';
-            const muOnlyBadge = hiddenForMe
-                ? (townieView
-                    ? '<span style="display:inline-block;background:var(--gold-soft);color:var(--navy);border:1px solid var(--gold);font-size:0.68rem;font-weight:600;padding:1px 6px;border-radius:10px;margin-left:6px;vertical-align:1px;">🎓 MU students only</span>'
-                    : '<span style="display:inline-block;background:var(--gold-soft);color:var(--navy);border:1px solid var(--gold);font-size:0.68rem;font-weight:600;padding:1px 6px;border-radius:10px;margin-left:6px;vertical-align:1px;">🏘️ Townies only</span>')
-                : '';
-            const hiddenNote = hiddenForMe
-                ? (townieView
-                    ? '<div style="font-size:0.72rem;color:var(--text-muted);margin-top:4px;font-style:italic;">Not shown in your feed — you marked yourself as a townie</div>'
-                    : '<div style="font-size:0.72rem;color:var(--text-muted);margin-top:4px;font-style:italic;">Not shown in your feed — you marked yourself as a Marauder</div>')
-                : '';
             html += `<div class="search-result" onclick="${clickAction}">
-                <span style="font-size:0.7rem;color:var(--text-muted);">${src}</span>${muOnlyBadge}
+                <span style="font-size:0.7rem;color:var(--text-muted);">${src}</span>
                 <p style="font-weight:600;margin:2px 0;">${e.title}</p>
                 <span style="font-size:0.8rem;color:var(--text-muted);">${formatDate(d)} · ${cleanLocation(e.location)}</span>
-                ${hiddenNote}
             </div>`;
         });
         html += '</div>';
@@ -10053,6 +10064,7 @@ function runSearch(q) {
         // excludes exactly this set, so the two sections partition cleanly.
         if (!isSportEvent(e)) return false;
         if ((e._dateMs || 0) < nowMs) return false;
+        if (isHiddenForViewer(e)) return false;   // 2026-12-07: hidden games (MU club sports for Locals) are not hits
         const text = (e.title + ' ' + e.location + ' ' + (e.tags||[]).join(' ')).toLowerCase();
         return text.includes(ql);
     }).slice(0, 6);
@@ -10063,17 +10075,8 @@ function runSearch(q) {
             const src = (e.tags||[])[0] || '';
             const eventKey = getEventKey(e).replace(/"/g, '&quot;').replace(/'/g, "\\'");
             const clickAction = `document.getElementById('search-overlay').remove();window.openEventDetails('${eventKey}');`;
-            // Same "not in your feed" badge the Events bucket renders (2026-11-04):
-            // mu-only club games reached townie search unlabeled.
-            const hiddenForMe = isHiddenForViewer(e);
-            const townieView = muAffiliation === 'townie';
-            const muOnlyBadge = hiddenForMe
-                ? (townieView
-                    ? '<span style="display:inline-block;background:var(--gold-soft);color:var(--navy);border:1px solid var(--gold);font-size:0.68rem;font-weight:600;padding:1px 6px;border-radius:10px;margin-left:6px;vertical-align:1px;">🎓 MU students only</span>'
-                    : '<span style="display:inline-block;background:var(--gold-soft);color:var(--navy);border:1px solid var(--gold);font-size:0.68rem;font-weight:600;padding:1px 6px;border-radius:10px;margin-left:6px;vertical-align:1px;">🏘️ Townies only</span>')
-                : '';
             html += `<div class="search-result" onclick="${clickAction}">
-                <span style="font-size:0.7rem;color:var(--text-muted);">${src}</span>${muOnlyBadge}
+                <span style="font-size:0.7rem;color:var(--text-muted);">${src}</span>
                 <p style="font-weight:600;margin:2px 0;">${e.title}</p>
                 <span style="font-size:0.8rem;color:var(--text-muted);">${formatDate(d)} · ${cleanLocation(e.location)}</span>
             </div>`;
@@ -10110,7 +10113,7 @@ function runSearch(q) {
         // lists is not a search hit either. Before this it was listed with a "Not shown
         // on your map" note, and tapping it landed on a map with nothing highlighted
         // (a townie searching "ID Services" got "ID Services · at Boyer Building").
-        // Places only: hidden EVENTS still list with their "Not shown in your feed" note.
+        // Hidden EVENTS and games follow the same rule since 2026-12-07.
         if (!placeAudienceVisible(s)) return false;
         return svcMatch(s) || (s.name + ' ' + (s.category||'') + ' ' + (s.cuisine||'') + ' ' + (s.description||'')).toLowerCase().includes(ql);
     }).sort((a, b) => (svcMatch(b) ? 1 : 0) - (svcMatch(a) ? 1 : 0)).slice(0, 5);

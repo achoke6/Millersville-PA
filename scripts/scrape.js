@@ -2151,6 +2151,7 @@ async function runScraper() {
         } catch (err) {
             const reason = err.name === 'AbortError' ? 'timeout after 10s' : err.message;
             console.log(`  ⚠️ Sidearm schedule fetch failed for ${scheduleSlug}: ${reason}`);
+            recordMiss('muSchedulePages', 'MU schedule pages (recaps / Watch links)', scheduleSlug + ': ' + reason, { partial: true });
         } finally {
             clearTimeout(timer);
         }
@@ -2901,6 +2902,7 @@ async function runScraper() {
             console.log(`  → Penn Manor Athletics REST: ${pmAthRest.pages} page(s), ${Object.keys(allPMAth).length} records (server total ${pmAthRest.total})`);
         } catch (restErr) {
             console.log(`  ⚠️ Penn Manor Athletics REST failed (${restErr.message}) - falling back to single-page iCal`);
+            recordMiss('pennManorAthletics', 'Penn Manor Athletics', 'REST failed, single-page iCal fallback: ' + restErr.message, { partial: true });
             const pageData = await ical.async.fromURL('https://www.pennmanor.net/events/category/athletics/list/?ical=1', { headers: baseHeaders });
             for (const [key, val] of Object.entries(pageData)) {
                 if (val.type === 'VEVENT') allPMAth[val.uid || key] = val;
@@ -3181,6 +3183,7 @@ async function runScraper() {
                     if (data?.errors?.length) {
                         const summary = data.errors.map(e => e.message || JSON.stringify(e)).join(' | ');
                         console.log(`  ⚠️ PM Hudl GraphQL errors: ${summary.substring(0, 300)}`);
+                        recordMiss('pmHudl', 'Hudl broadcasts (Penn Manor)', 'GraphQL errors: ' + summary, { partial: true });
                     }
                     const result = data?.data?.scheduleEntryPublicSummaries;
                     const items = result?.items || [];
@@ -3235,6 +3238,7 @@ async function runScraper() {
                     // the MU Hudl error-logging pattern below.
                     const body = await res.text().catch(() => '');
                     console.log(`  ⚠️ PM Hudl HTTP ${res.status}: ${body.substring(0, 200)}`);
+                    recordMiss('pmHudl', 'Hudl broadcasts (Penn Manor)', 'HTTP ' + res.status, { partial: true });
                     hasMore = false;
                 }
             }
@@ -3403,6 +3407,7 @@ async function runScraper() {
             if (!res.ok) {
                 const body = await res.text().catch(() => '');
                 console.log(`  ⚠️ MU Hudl HTTP ${res.status} on ${statusFilter}: ${body.substring(0, 200)}`);
+                recordMiss('muHudlBroadcasts', 'Hudl broadcasts (MU)', 'HTTP ' + res.status + ' on ' + statusFilter, { partial: true });
                 return null;
             }
             const json = await res.json();
@@ -3414,6 +3419,7 @@ async function runScraper() {
             if (json?.errors?.length) {
                 const summary = json.errors.map(e => e.message || JSON.stringify(e)).join(' | ');
                 console.log(`  ⚠️ MU Hudl GraphQL errors on ${statusFilter}: ${summary.substring(0, 300)}`);
+                recordMiss('muHudlBroadcasts', 'Hudl broadcasts (MU)', 'GraphQL errors on ' + statusFilter + ': ' + summary, { partial: true });
             }
             return json;
         };
@@ -4267,7 +4273,7 @@ async function runScraper() {
         for (const listUrl of listPages) {
             try {
                 const listRes = await fetch(listUrl, { headers: baseHeaders, signal: AbortSignal.timeout(30000) });
-                if (!listRes.ok) { console.log(`  ⚠️ ${listUrl} returned ${listRes.status}`); continue; }
+                if (!listRes.ok) { console.log(`  ⚠️ ${listUrl} returned ${listRes.status}`); recordMiss('artsmu', 'MU Arts (artsmu.com)', 'listing page: HTTP ' + listRes.status, { partial: true }); continue; }
                 const listHtml = await listRes.text();
                 // Extract event URLs matching the pattern
                 // `%` admitted 2026-11-05: accented slugs are percent-encoded on the
@@ -4834,6 +4840,7 @@ async function runScraper() {
                 console.log(`   Organizer page: ${seenIds.size} Eventbrite URL(s)`);
             } else {
                 console.log(`   ⚠️  Eventbrite organizer page returned HTTP ${orgRes.status}`);
+                recordMiss('phantomPower', 'Phantom Power', 'Eventbrite organizer page: HTTP ' + orgRes.status, { partial: true });
             }
         } catch (e) {
             console.log(`   ⚠️  Eventbrite organizer fetch failed: ${e.message}`); recordMiss('phantomPower', 'Phantom Power', 'Eventbrite organizer page: ' + e.message, { partial: true });
@@ -4950,6 +4957,7 @@ async function runScraper() {
         // the true "we lost our concert feed" state.
         if (ppCount === 0) {
             console.warn(`⚠️  DATA QUALITY: All Phantom Power sources returned 0 events. Eventbrite organizer, phantompower.net, and JamBase all failed or returned empty.`);
+            recordMiss('phantomPower', 'Phantom Power', 'all three sources returned 0 events');
             const healthUrl = process.env.HEALTHCHECK_URL;
             if (healthUrl) {
                 try {
@@ -6390,6 +6398,7 @@ async function runScraper() {
                 // continuity; the carry outcome is the "— carried forward" /
                 // "— no carry-forward" suffix.
                 const cwCarry = (failMsg) => {
+                    recordMiss('cornWagon', 'Corn Wagon specials', failMsg);   // 2026-12-07
                     let cf = null;
                     try {
                         cf = cornWagonCarryForward(
@@ -7068,7 +7077,12 @@ async function runScraper() {
                 const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 10000);
                 try {
                     const r = await fetch(fileUrl, { headers: baseHeaders, signal: ctrl.signal });
-                    if (!r.ok) { console.log(`  ⚠️ D3 ${d.d3}: HTTP ${r.status} on schedule file`); continue; }
+                    if (!r.ok) {
+                        console.log(`  ⚠️ D3 ${d.d3}: HTTP ${r.status} on schedule file`);
+                        // 2026-12-07: a 404 is the standing "no schedule file" (Golf - Boys); anything else is a miss.
+                        if (r.status !== 404) recordMiss('district3', 'District 3 results', d.d3 + ': HTTP ' + r.status, { partial: true });
+                        continue;
+                    }
                     const text = stripHtml(await r.text());
                     // "2026-09-23 A vs Cedar Crest(3) T 1-1"  (upcoming rows read "0-0" with no letter)
                     const games = [...text.matchAll(/(\d{4}-\d{2}-\d{2})\s+([HAN])\s+(?:vs|at)\s+(.+?)\s+([WLT])\s+(\d+)\s*-\s*(\d+)\b/g)]
@@ -7110,6 +7124,7 @@ async function runScraper() {
                     } catch (_) { /* canary only */ }
                 } catch (e) {
                     console.log(`  ⚠️ D3 ${d.d3}: ${e.name === 'AbortError' ? 'timeout after 10s' : e.message}`);
+                    recordMiss('district3', 'District 3 results', d.d3 + ': ' + (e.name === 'AbortError' ? 'timeout after 10s' : e.message), { partial: true });
                 } finally { clearTimeout(timer); }
             }
             console.log(`🏆 D3 results applied: ${d3Filled} game(s) across ${active.length} sport(s)`);
@@ -7119,6 +7134,140 @@ async function runScraper() {
             else console.log(`  ✓ PM records match District 3 for every active sport`);
         }
     } catch (e) { console.log(`  ⚠️ District 3 results error: ${e.message}`); recordMiss('district3', 'District 3 results', e); }
+
+    // ===== PENN MANOR WRESTLING FROM PA-WRESTLING.COM (2026-12-07) =====
+    // District 3 publishes no wrestling file and MaxPreps refuses the build, so wrestling
+    // rows had no results at all. pa-wrestling.com keeps one schedule page per team:
+    //   https://www.pa-wrestling.com/hs/teams/pennmanor/schedule.htm        (boys)
+    //   https://www.pa-wrestling.com/hs-girls/teams/pennmanor/schedule.htm  (girls)
+    // Each <tr> of table.listingTable is one event. The third cell is the result:
+    //   <a href="tournament_stats.htm?id=7494">6th place</a>   tournament -> PLACEMENT
+    //   <a href="dual_meet_stats.htm?id=92910">L 36-29</a>     dual meet  -> W/L + score
+    //   7:00 pm / TBA / details                                 not wrestled yet
+    // TRAP: the little "L" / "P" / "PS" boxes beside a name are League / Pooled /
+    // Post-season tags (div.tagBase), NOT a loss -- they are stripped before reading.
+    // A row with an empty date cell is one dual inside a duals tournament and inherits
+    // the day(s) of the row above it. Dates carry no year; the page header names the
+    // season ("2026-2027 Varsity Schedule"): Aug-Dec = first year, Jan-Jul = second.
+    // Score-fill ONLY, never creates rows. Runs before MaxPreps and Hudl (both skip rows
+    // that already carry gameResult); the Comets-first score pass below reorders a loss.
+    // A tournament sets `placement` / `placementEvent` / `placementLink` and NO
+    // gameResult, so it never counts in a W-L record.
+    try {
+        const pawNowMs = Date.now();
+        const pawIsRow = (ev, gender) => { const t = ev.tags || []; return t.includes('PM') && t.includes('Athletics') && t.includes('Wrestling') && t.includes(gender) && !t.includes('JV') && !t.includes('Jr High'); };
+        const pawInSeason = events.some(ev => (pawIsRow(ev, 'Boys') || pawIsRow(ev, 'Girls')) && Math.abs(new Date(ev.date).getTime() - pawNowMs) <= 45 * 864e5);
+        if (pawInSeason) {
+            console.log('📡 Fetching Penn Manor wrestling results from PA-Wrestling.com...');
+            const PAW_TEAMS = [
+                { gender: 'Boys', base: 'https://www.pa-wrestling.com/hs/teams/pennmanor/' },
+                { gender: 'Girls', base: 'https://www.pa-wrestling.com/hs-girls/teams/pennmanor/' }
+            ];
+            const PAW_MON = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+            const pawTxt = h => String(h || '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+            const pawCompact = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+            const pawHasOpp = ev => /\s(?:vs\.?|@|at)\s/i.test(ev.title || '');
+            // Pure parser: page html -> { season, rows[] } or null when the table is gone.
+            const pawParse = (html) => {
+                const tbl = /<table[^>]*class="listingTable"[\s\S]*?<\/table>/i.exec(html);
+                const season = /(\d{4})-(\d{4})\s+Varsity Schedule/i.exec(html);
+                if (!tbl || !season) return null;
+                const y1 = +season[1], y2 = +season[2];
+                const rows = [];
+                let prevDays = [];
+                for (const tr of tbl[0].split(/<tr\b[^>]*>/i).slice(1)) {
+                    const tds = [...tr.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(m => m[1]);
+                    if (tds.length < 3) continue;   // header row (<th>) or stray markup
+                    const days = [];
+                    for (const part of tds[0].split(/<br\s*\/?>/i)) {
+                        const dm = /([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\s*$/.exec(pawTxt(part));
+                        const mon = dm && PAW_MON[dm[1].toLowerCase()];
+                        if (mon) days.push(`${mon >= 8 ? y1 : y2}-${String(mon).padStart(2, '0')}-${String(+dm[2]).padStart(2, '0')}`);
+                    }
+                    const sub = days.length === 0;          // a dual inside the tournament row above
+                    if (!sub) prevDays = days;
+                    // Name: drop the mobile duplicate of the result and the L / P / PS tag boxes,
+                    // then keep what stands before the first line break or small-print line.
+                    const nameHtml = tds[1].replace(/<div class="mobile"[\s\S]*?<\/div>/gi, ' ').replace(/<div class="tagBase[^"]*"[^>]*>[\s\S]*?<\/div>/gi, ' ');
+                    const rawName = pawTxt(nameHtml.split(/<br\s*\/?>|<font\b/i)[0]);
+                    const name = rawName.replace(/^(?:at|vs\.?)\s+/i, '').trim();
+                    const link = /<a\s+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i.exec(tds[2]);
+                    const cell = pawTxt(tds[2]);
+                    const place = /^(\d{1,3}(?:st|nd|rd|th))\s+place$/i.exec(cell);
+                    const dual = /^([WLT])\s+(\d{1,3})\s*-\s*(\d{1,3})$/.exec(cell);
+                    const pending = !cell || /^details$/i.test(cell) || /^(?:(?:\d{1,2}:\d{2}\s*[ap]m|TBA)\s*)+$/i.test(cell);
+                    rows.push({
+                        days: sub ? prevDays.slice() : days, sub, name, cell,
+                        href: link ? link[1] : '',
+                        kind: place ? 'placement' : dual ? 'dual' : pending ? 'pending' : 'unknown',
+                        placement: place ? place[1].toLowerCase() + ' place' : '',
+                        result: dual ? dual[1] : '', score: dual ? `${dual[2]}-${dual[3]}` : ''
+                    });
+                }
+                return { season: `${y1}-${y2}`, rows };
+            };
+            let pawPlaced = 0, pawDuals = 0;
+            const pawNotes = [];
+            for (const team of PAW_TEAMS) {
+                try {
+                    const res = await fetch(team.base + 'schedule.htm', { headers: baseHeaders, signal: AbortSignal.timeout(15000) });
+                    if (!res.ok) {
+                        console.log(`  ⚠️ PA-Wrestling ${team.gender}: HTTP ${res.status} (server=${res.headers.get('server') || '?'})`);
+                        recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', team.gender + ': HTTP ' + res.status, { partial: true });
+                        continue;
+                    }
+                    const parsed = pawParse(await res.text());
+                    if (!parsed || !parsed.rows.length) {
+                        console.log(`  ⚠️ PA-Wrestling ${team.gender}: schedule table not found or empty -- page markup changed?`);
+                        recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', team.gender + ': schedule table not found', { partial: true });
+                        continue;
+                    }
+                    let tPlaced = 0, tDuals = 0;
+                    for (const r of parsed.rows) {
+                        const label = `${team.gender} ${r.days.join('/') || '?'} ${r.name}`;
+                        if (r.kind === 'unknown') { pawNotes.push(`${label}: result cell not understood ("${r.cell.slice(0, 60)}")`); continue; }
+                        if (r.kind === 'pending') continue;
+                        const link = r.href ? new URL(r.href, team.base).href : '';
+                        if (r.kind === 'placement') {
+                            // Every day of the tournament gets the placement. A day with several
+                            // rows (Penn Manor lists its own tournament once per visiting school)
+                            // takes it on the one row that names no opponent.
+                            let hitAny = false;
+                            for (const day of r.days) {
+                                const cands = events.filter(ev => pawIsRow(ev, team.gender) && deriveDayET(new Date(ev.date).getTime()) === day);
+                                const generic = cands.filter(ev => !pawHasOpp(ev));
+                                const hit = cands.length === 1 ? cands[0] : generic.length === 1 ? generic[0] : null;
+                                if (!hit) continue;
+                                hitAny = true;
+                                hit.placement = r.placement; hit.placementEvent = r.name; if (link) hit.placementLink = link;
+                                tPlaced++;
+                            }
+                            if (!hitAny) pawNotes.push(`${label} (${r.placement}): no single site row on those day(s)`);
+                        } else {
+                            let hit = null;
+                            for (const day of r.days) {
+                                const cands = events.filter(ev => pawIsRow(ev, team.gender) && deriveDayET(new Date(ev.date).getTime()) === day);
+                                const opp = pawCompact(r.name);
+                                hit = (opp && cands.find(ev => pawCompact(ev.title).includes(opp))) || (!r.sub && cands.length === 1 ? cands[0] : null);
+                                if (hit) break;
+                            }
+                            if (!hit) { pawNotes.push(`${label} (${r.result} ${r.score}): no matching site row`); continue; }
+                            hit.gameResult = r.result; hit.gameScore = r.score; hit.scoreSource = 'PAW';
+                            tDuals++;
+                        }
+                    }
+                    pawPlaced += tPlaced; pawDuals += tDuals;
+                    console.log(`  ✅ PA-Wrestling ${team.gender} (${parsed.season}): ${parsed.rows.length} event(s) on page, ${tDuals} dual result(s), ${tPlaced} row(s) given a tournament placement`);
+                } catch (e) {
+                    const why = e.name === 'TimeoutError' || e.name === 'AbortError' ? 'timeout after 15s' : e.message;
+                    console.log(`  ⚠️ PA-Wrestling ${team.gender}: ${why}`);
+                    recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', team.gender + ': ' + why, { partial: true });
+                }
+            }
+            console.log(`🤼 PA-Wrestling applied: ${pawDuals} dual result(s), ${pawPlaced} placement row(s)`);
+            if (pawNotes.length) { console.log('  ℹ️ PA-Wrestling rows not applied:'); pawNotes.forEach(n => console.log(`     • ${n}`)); }
+        }
+    } catch (e) { console.log(`  ⚠️ PA-Wrestling error: ${e.message}`); recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', e); }
 
     // ===== PENN MANOR SCORES FROM MAXPREPS =====
     try {
@@ -7161,11 +7310,48 @@ async function runScraper() {
 
         let pmScoreCount = 0;
         const pmScores = [];
+        // 2026-12-07: MaxPreps answered HTTP 403 to all 18 pages from the build while
+        // the same URLs served normally elsewhere. The request carried only an old
+        // Chrome 120 User-Agent, so send what a current browser sends on a page load
+        // (no Sec-Fetch-* here: Node's fetch always sends its own sec-fetch-mode).
+        // If the 403s continue the block is on the runner's address, not the headers.
+        // Refusals are tallied into ONE summary line (the old code printed 18) that
+        // names the wall, and a refused sweep is recorded as a source miss -- the
+        // per-page `continue` never reached the catch below, so the status page's
+        // Source Misses card could not see it. 404 = no team page / out of season
+        // (expected) and is not a miss.
+        const mpHeaders = {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8',
+            'Accept-Language': 'en-US,en;q=0.9',
+            'Cache-Control': 'no-cache',
+            'Pragma': 'no-cache',
+            'Upgrade-Insecure-Requests': '1',
+            'sec-ch-ua': '"Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"',
+            'sec-ch-ua-mobile': '?0',
+            'sec-ch-ua-platform': '"Windows"'
+        };
+        let mpServed = 0; const mpRefused = {}; let mpWall = '';
 
         for (const mp of maxPrepsSports) {
             try {
-                const res = await fetch(mp.url, { headers: baseHeaders, signal: AbortSignal.timeout(10000) });
-                if (!res.ok) { console.log(`  ⚠️ ${mp.gender} ${mp.sport}: HTTP ${res.status}`); continue; }
+                const res = await fetch(mp.url, { headers: mpHeaders, signal: AbortSignal.timeout(10000) });
+                if (!res.ok) {
+                    const mpCode = 'HTTP ' + res.status;
+                    mpRefused[mpCode] = (mpRefused[mpCode] || 0) + 1;
+                    if (!mpWall && res.status !== 404) {
+                        // Name the wall once: which server answered and how the page opens.
+                        const mpBody = await res.text().catch(() => '');
+                        const mpBits = ['server=' + (res.headers.get('server') || '?')];
+                        if (res.headers.get('cf-mitigated')) mpBits.push('cf-mitigated=' + res.headers.get('cf-mitigated'));
+                        if (res.headers.get('cf-ray')) mpBits.push('cf-ray present');
+                        if (res.headers.get('x-datadome') || /datadome/i.test(res.headers.get('set-cookie') || '')) mpBits.push('datadome');
+                        mpBits.push('body: "' + mpBody.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 160) + '"');
+                        mpWall = mpBits.join(' · ');
+                    }
+                    continue;
+                }
+                mpServed++;
                 const html = await res.text();
 
                 // MaxPreps renders schedule as HTML table or markdown-like content
@@ -7216,7 +7402,20 @@ async function runScraper() {
                 }
             } catch (e) {
                 console.log(`  ⚠️ ${mp.gender} ${mp.sport}: ${e.message}`);
+                mpRefused['no response'] = (mpRefused['no response'] || 0) + 1;
             }
+        }
+        // One line for every page MaxPreps did not serve this run, and a source miss
+        // when any of them was a real refusal (anything but a 404).
+        const mpRefusedList = Object.entries(mpRefused);
+        if (mpRefusedList.length) {
+            const mpTally = mpRefusedList.map(([k, n]) => `${k} ×${n}`).join(', ');
+            const mpNotServed = mpRefusedList.reduce((a, [, n]) => a + n, 0);
+            const mpRealMisses = mpRefusedList.filter(([k]) => k !== 'HTTP 404').reduce((a, [, n]) => a + n, 0);
+            console.log(`  ⚠️ MaxPreps: ${mpNotServed} of ${maxPrepsSports.length} page(s) not served (${mpTally}) · ${mpServed} served${mpWall ? ' · ' + mpWall : ''}`);
+            if (mpRealMisses) recordMiss('maxPreps', 'MaxPreps scores', `${mpRealMisses} of ${maxPrepsSports.length} pages refused (${mpTally})`, { partial: mpServed > 0 });
+        } else {
+            console.log(`  ✓ MaxPreps: all ${maxPrepsSports.length} page(s) served`);
         }
 
         // Match scores to PM events

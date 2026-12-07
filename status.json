@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:54:07.824Z",
+  "generatedAt": "2026-12-07T22:54:00.395Z",
   "totalEvents": 1874,
   "withDescription": 729,
   "withImage": 142,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 40,
-    "lastSyncAt": "2026-12-07T21:51:31.566Z"
+    "lastSyncAt": "2026-12-07T22:51:27.977Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-07T21:54:04.330Z"
+    "checkedAt": "2026-12-07T22:53:56.404Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -258,6 +258,27 @@
   },
   "recentlyAdded": [
     {
+      "key": "Girls Varsity Wrestling @ Hempfield High School|2026-12-09T23:30:00.000Z",
+      "firstSeenAt": "2026-12-07T22:54:00.393Z",
+      "title": "Girls Varsity Wrestling @ Hempfield High School",
+      "source": "PM",
+      "date": "2026-12-09T23:30:00.000Z"
+    },
+    {
+      "key": "Boys Varsity Wrestling @ Hempfield High School|2026-12-10T00:30:00.000Z",
+      "firstSeenAt": "2026-12-07T22:54:00.393Z",
+      "title": "Boys Varsity Wrestling @ Hempfield High School",
+      "source": "PM",
+      "date": "2026-12-10T00:30:00.000Z"
+    },
+    {
+      "key": "Boys JV Wrestling @ Hempfield High School|2026-12-10T00:30:00.000Z",
+      "firstSeenAt": "2026-12-07T22:54:00.393Z",
+      "title": "Boys JV Wrestling @ Hempfield High School",
+      "source": "PM",
+      "date": "2026-12-10T00:30:00.000Z"
+    },
+    {
       "key": "Millersville University Field Hockey at #3 East Stroudsburg|2026-11-07T18:00:00.000Z",
       "firstSeenAt": "2026-12-07T18:53:50.928Z",
       "title": "Millersville University Field Hockey at #3 East Stroudsburg",
@@ -305,30 +326,9 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-10-06T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-07T17:55:19.736Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-07T17:55:19.736Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-07T17:55:19.736Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 3,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -355,7 +355,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-07T21:52:50.582Z",
+    "generatedAt": "2026-12-07T22:52:37.840Z",
     "toleranceMin": 15,
     "hudlEntries": 99,
     "teamsLeveled": 3,

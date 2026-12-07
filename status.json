@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:54:01.877Z",
+  "generatedAt": "2026-12-07T05:53:23.675Z",
   "totalEvents": 1879,
   "withDescription": 730,
   "withImage": 143,
@@ -9,18 +9,18 @@
     "greek": 20,
     "civic": 91,
     "causes": 28,
-    "arts": 91,
+    "arts": 90,
     "music": 99,
     "food": 120,
     "crafts": 12,
     "active": 5,
     "reshall": 3
   },
-  "eventsToday": 4,
+  "eventsToday": 16,
   "sources": {
     "muAthletics": 364,
     "muCalendar": 200,
-    "artsmu": 39,
+    "artsmu": 38,
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 444,
@@ -99,55 +99,55 @@
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 12
+      "daysSinceMoved": 13
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 31
+      "daysSinceMoved": 32
     },
     "eckert": {
       "newest": "2026-11-12",
-      "daysSinceMoved": 27
+      "daysSinceMoved": 28
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 48
+      "daysSinceMoved": 49
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 33
+      "daysSinceMoved": 34
     },
     "pennManor": {
       "newest": "2027-11-30",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 36
+      "daysSinceMoved": 37
     },
     "vfw": {
       "newest": "2026-12-24",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 26
+      "daysSinceMoved": 27
     },
     "manor": {
       "newest": "2027-12-02",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "raneyCellars": {
       "newest": "2026-12-06",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 59
+      "daysSinceMoved": 60
     }
   },
   "sports": {
@@ -168,17 +168,17 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-07T04:51:30.735Z"
+    "lastSyncAt": "2026-12-07T05:51:17.583Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-07T04:53:59.130Z"
+    "checkedAt": "2026-12-07T05:53:20.605Z"
   },
   "artsmuMerge": {
-    "fetched": 39,
-    "merged": 38,
+    "fetched": 38,
+    "merged": 37,
     "standalone": 1
   },
   "sourceHealth": {
@@ -195,7 +195,7 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 172,
+        "value": 171,
         "min": 60,
         "skipped": false
       },
@@ -341,10 +341,10 @@
     }
   },
   "gatedToStudents": {
-    "rows": 103,
-    "titles": 45,
+    "rows": 102,
+    "titles": 44,
     "rules": {
-      "default-closed": 65,
+      "default-closed": 64,
       "club-keyword": 5,
       "practice": 9,
       "academic-internal": 15,
@@ -355,7 +355,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-07T04:52:47.559Z",
+    "generatedAt": "2026-12-07T05:52:28.932Z",
     "toleranceMin": 15,
     "hudlEntries": 99,
     "teamsLeveled": 3,

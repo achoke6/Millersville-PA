@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:18:17.902Z",
+  "generatedAt": "2026-12-07T15:54:25.986Z",
   "totalEvents": 1879,
   "withDescription": 730,
   "withImage": 143,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-07T15:12:04.988Z"
+    "lastSyncAt": "2026-12-07T15:51:26.070Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-07T15:18:15.488Z"
+    "checkedAt": "2026-12-07T15:54:23.592Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -258,6 +258,55 @@
   },
   "recentlyAdded": [
     {
+      "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
+      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-10-04T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
+      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-10-06T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
+      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-10-27T12:30:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-07T15:54:25.983Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
       "key": "Eckert Art Gallery Reception: “Of the Land”|2027-01-28T22:30:00.000Z",
       "firstSeenAt": "2026-12-07T15:18:17.880Z",
       "title": "Eckert Art Gallery Reception: “Of the Land”",
@@ -277,58 +326,9 @@
       "title": "Trans Day of Remembrance",
       "source": "MU",
       "date": "2026-11-20T16:00:00"
-    },
-    {
-      "key": "Kutztown Versus Millersville -The Ville Vendetta|2026-12-05T17:00:00.000Z",
-      "firstSeenAt": "2026-12-07T00:53:19.431Z",
-      "title": "Kutztown Versus Millersville -The Ville Vendetta",
-      "source": "MU",
-      "date": "2026-12-05T17:00:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T18:53:45.640Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-10-04T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T18:53:45.640Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-06T18:53:45.640Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T18:53:45.640Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T18:53:45.640Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-06T18:53:45.640Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
     }
   ],
-  "addedLastRun": 2,
+  "addedLastRun": 7,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -355,7 +355,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-07T15:13:41.075Z",
+    "generatedAt": "2026-12-07T15:52:43.091Z",
     "toleranceMin": 15,
     "hudlEntries": 99,
     "teamsLeveled": 3,

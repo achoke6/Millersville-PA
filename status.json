@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T17:55:19.797Z",
-  "totalEvents": 1876,
+  "generatedAt": "2026-12-07T18:16:34.659Z",
+  "totalEvents": 1875,
   "withDescription": 730,
   "withImage": 143,
   "familyFriendly": 50,
@@ -10,7 +10,7 @@
     "civic": 91,
     "causes": 28,
     "arts": 92,
-    "music": 99,
+    "music": 98,
     "food": 118,
     "crafts": 12,
     "active": 5,
@@ -27,7 +27,7 @@
     "pennManor": 629,
     "borough": 41,
     "vfw": 8,
-    "phantomPower": 22,
+    "phantomPower": 21,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 40,
-    "lastSyncAt": "2026-12-07T17:51:31.212Z"
+    "lastSyncAt": "2026-12-07T18:14:11.659Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-07T17:55:15.276Z"
+    "checkedAt": "2026-12-07T18:16:30.668Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -258,6 +258,34 @@
   },
   "recentlyAdded": [
     {
+      "key": "Redefined|2027-01-09T01:00:00.000Z",
+      "firstSeenAt": "2026-12-07T18:16:34.657Z",
+      "title": "Redefined",
+      "source": "Other",
+      "date": "2027-01-09T01:00:00.000Z"
+    },
+    {
+      "key": "Dot Dot Curve|2027-01-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-07T18:16:34.657Z",
+      "title": "Dot Dot Curve",
+      "source": "Other",
+      "date": "2027-01-10T01:00:00.000Z"
+    },
+    {
+      "key": "Year Zero|2027-01-17T01:00:00.000Z",
+      "firstSeenAt": "2026-12-07T18:16:34.657Z",
+      "title": "Year Zero",
+      "source": "Other",
+      "date": "2027-01-17T01:00:00.000Z"
+    },
+    {
+      "key": "White Beast|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-07T18:16:34.657Z",
+      "title": "White Beast",
+      "source": "Other",
+      "date": "2027-01-24T01:00:00.000Z"
+    },
+    {
       "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
       "firstSeenAt": "2026-12-07T17:55:19.736Z",
       "title": "Supervisors Meeting",
@@ -298,37 +326,9 @@
       "title": "Traffic Commission Meeting",
       "source": "Manor",
       "date": "2027-11-24T13:30:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-07T17:55:19.736Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-12-02T00:00:00.000Z"
-    },
-    {
-      "key": "Eckert Art Gallery Reception: “Of the Land”|2027-01-28T22:30:00.000Z",
-      "firstSeenAt": "2026-12-07T15:18:17.880Z",
-      "title": "Eckert Art Gallery Reception: “Of the Land”",
-      "source": "MU",
-      "date": "2027-01-28T22:30:00.000Z"
-    },
-    {
-      "key": "Eckert Art Gallery Reception: “Curated by Christopher Kane Taylor”|2027-03-23T21:30:00.000Z",
-      "firstSeenAt": "2026-12-07T15:18:17.880Z",
-      "title": "Eckert Art Gallery Reception: “Curated by Christopher Kane Taylor”",
-      "source": "MU",
-      "date": "2027-03-23T21:30:00.000Z"
-    },
-    {
-      "key": "Trans Day of Remembrance|2026-11-20T16:00:00",
-      "firstSeenAt": "2026-12-07T00:53:19.431Z",
-      "title": "Trans Day of Remembrance",
-      "source": "MU",
-      "date": "2026-11-20T16:00:00"
     }
   ],
-  "addedLastRun": 7,
+  "addedLastRun": 4,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -355,7 +355,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-07T17:52:35.016Z",
+    "generatedAt": "2026-12-07T18:15:16.493Z",
     "toleranceMin": 15,
     "hudlEntries": 99,
     "teamsLeveled": 3,

@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-06T16:53:21.608Z",
-  "totalEvents": 1883,
-  "withDescription": 731,
-  "withImage": 144,
+  "generatedAt": "2026-12-07T13:53:30.576Z",
+  "totalEvents": 1879,
+  "withDescription": 730,
+  "withImage": 143,
   "familyFriendly": 50,
   "interests": {
     "learn": 66,
     "greek": 20,
     "civic": 91,
     "causes": 28,
-    "arts": 91,
-    "music": 100,
+    "arts": 90,
+    "music": 99,
     "food": 120,
     "crafts": 12,
     "active": 5,
     "reshall": 3
   },
-  "eventsToday": 4,
+  "eventsToday": 16,
   "sources": {
     "muAthletics": 364,
-    "muCalendar": 201,
-    "artsmu": 39,
+    "muCalendar": 200,
+    "artsmu": 38,
     "eckert": 3,
     "campsAlumni": 9,
     "muGetInvolved": 444,
     "pennManor": 629,
-    "borough": 43,
+    "borough": 41,
     "vfw": 9,
-    "phantomPower": 23,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -40,7 +40,7 @@
       "latest": "2027-05-27T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-07T00:00:00.000Z",
+      "earliest": "2026-09-08T07:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -64,7 +64,7 @@
       "latest": "2027-11-30T21:00:00.000Z"
     },
     "borough": {
-      "earliest": "2026-09-07T12:00:00.000Z",
+      "earliest": "2026-09-08T22:00:00.000Z",
       "latest": "2027-10-31T22:00:00.000Z"
     },
     "vfw": {
@@ -72,7 +72,7 @@
       "latest": "2026-12-24T21:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-06T00:00:00.000Z",
+      "earliest": "2026-12-09T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -99,55 +99,55 @@
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 12
+      "daysSinceMoved": 13
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 31
+      "daysSinceMoved": 32
     },
     "eckert": {
       "newest": "2026-11-12",
-      "daysSinceMoved": 27
+      "daysSinceMoved": 28
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 48
+      "daysSinceMoved": 49
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 33
+      "daysSinceMoved": 34
     },
     "pennManor": {
       "newest": "2027-11-30",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 36
+      "daysSinceMoved": 37
     },
     "vfw": {
       "newest": "2026-12-24",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 26
+      "daysSinceMoved": 27
     },
     "manor": {
       "newest": "2027-12-02",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "raneyCellars": {
       "newest": "2026-12-06",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 59
+      "daysSinceMoved": 60
     }
   },
   "sports": {
@@ -168,17 +168,17 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 38,
-    "lastSyncAt": "2026-12-06T16:51:16.446Z"
+    "lastSyncAt": "2026-12-07T13:51:20.857Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-06T16:53:18.218Z"
+    "checkedAt": "2026-12-07T13:53:27.241Z"
   },
   "artsmuMerge": {
-    "fetched": 39,
-    "merged": 38,
+    "fetched": 38,
+    "merged": 37,
     "standalone": 1
   },
   "sourceHealth": {
@@ -188,28 +188,28 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 359,
+        "value": 358,
         "min": 45,
         "skipped": false
       },
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 172,
+        "value": 171,
         "min": 60,
         "skipped": false
       },
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 340,
+        "value": 339,
         "min": 30,
         "skipped": false
       },
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 329,
+        "value": 328,
         "min": 21,
         "skipped": false
       },
@@ -258,67 +258,67 @@
   },
   "recentlyAdded": [
     {
-      "key": "Creed Fisher|2026-12-06T00:00:00.000Z",
-      "firstSeenAt": "2026-12-06T16:53:21.606Z",
-      "title": "Creed Fisher",
-      "source": "Other",
-      "date": "2026-12-06T00:00:00.000Z"
+      "key": "Trans Day of Remembrance|2026-11-20T16:00:00",
+      "firstSeenAt": "2026-12-07T00:53:19.431Z",
+      "title": "Trans Day of Remembrance",
+      "source": "MU",
+      "date": "2026-11-20T16:00:00"
+    },
+    {
+      "key": "Kutztown Versus Millersville -The Ville Vendetta|2026-12-05T17:00:00.000Z",
+      "firstSeenAt": "2026-12-07T00:53:19.431Z",
+      "title": "Kutztown Versus Millersville -The Ville Vendetta",
+      "source": "MU",
+      "date": "2026-12-05T17:00:00.000Z"
     },
     {
       "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T16:53:21.606Z",
+      "firstSeenAt": "2026-12-06T18:53:45.640Z",
       "title": "Supervisors Meeting",
       "source": "Manor",
       "date": "2027-10-04T23:00:00.000Z"
     },
     {
       "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T16:53:21.606Z",
+      "firstSeenAt": "2026-12-06T18:53:45.640Z",
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-10-06T23:00:00.000Z"
     },
     {
       "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-06T16:53:21.606Z",
+      "firstSeenAt": "2026-12-06T18:53:45.640Z",
       "title": "Traffic Commission Meeting",
       "source": "Manor",
       "date": "2027-10-27T12:30:00.000Z"
     },
     {
       "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T16:53:21.606Z",
+      "firstSeenAt": "2026-12-06T18:53:45.640Z",
       "title": "Supervisors Meeting",
       "source": "Manor",
       "date": "2027-11-01T23:00:00.000Z"
     },
     {
       "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-06T16:53:21.606Z",
+      "firstSeenAt": "2026-12-06T18:53:45.640Z",
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-11-03T23:00:00.000Z"
     },
     {
       "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-06T16:53:21.606Z",
+      "firstSeenAt": "2026-12-06T18:53:45.640Z",
       "title": "Traffic Commission Meeting",
       "source": "Manor",
       "date": "2027-11-24T13:30:00.000Z"
     },
     {
       "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-06T16:53:21.606Z",
+      "firstSeenAt": "2026-12-06T18:53:45.640Z",
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-12-02T00:00:00.000Z"
-    },
-    {
-      "key": "Office Closed|2026-09-07T12:00:00.000Z",
-      "firstSeenAt": "2026-12-06T13:54:36.310Z",
-      "title": "Office Closed",
-      "source": "Borough",
-      "date": "2026-09-07T12:00:00.000Z"
     },
     {
       "key": "Borough Council Meeting|2026-09-08T22:00:00.000Z",
@@ -328,7 +328,7 @@
       "date": "2026-09-08T22:00:00.000Z"
     }
   ],
-  "addedLastRun": 8,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 470,
     "reasons": {
@@ -341,10 +341,10 @@
     }
   },
   "gatedToStudents": {
-    "rows": 103,
-    "titles": 45,
+    "rows": 102,
+    "titles": 44,
     "rules": {
-      "default-closed": 65,
+      "default-closed": 64,
       "club-keyword": 5,
       "practice": 9,
       "academic-internal": 15,
@@ -355,9 +355,9 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-06T16:52:21.662Z",
+    "generatedAt": "2026-12-07T13:52:37.414Z",
     "toleranceMin": 15,
-    "hudlEntries": 98,
+    "hudlEntries": 99,
     "teamsLeveled": 3,
     "checked": 28,
     "agree": 25,

@@ -3454,19 +3454,19 @@
     },
     {
       "date": "2026-12-06",
-      "ts": "2026-12-06T23:54:16.233Z",
-      "totalEvents": 1883,
+      "ts": "2026-12-07T00:53:19.434Z",
+      "totalEvents": 1879,
       "sources": {
         "muAthletics": 364,
-        "muCalendar": 201,
+        "muCalendar": 200,
         "artsmu": 39,
         "eckert": 3,
         "campsAlumni": 9,
         "muGetInvolved": 444,
         "pennManor": 629,
-        "borough": 43,
+        "borough": 41,
         "vfw": 9,
-        "phantomPower": 23,
+        "phantomPower": 22,
         "community": 13,
         "manor": 37,
         "raneyCellars": 6,
@@ -3489,15 +3489,15 @@
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 21,
+      "runs": 22,
       "misses": {
         "manor": {
           "label": "Manor Township",
-          "count": 3,
+          "count": 4,
           "partial": 3,
-          "lastTs": "2026-12-06T17:53:22.105Z",
-          "lastError": "page 1: Request failed with status code 403",
-          "lastCarried": 30
+          "lastTs": "2026-12-07T00:53:25.824Z",
+          "lastError": "page 1: Request failed with status code 503",
+          "lastCarried": 37
         },
         "borough": {
           "label": "Borough",
@@ -3509,5 +3509,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-06T23:54:16.233Z"
+  "lastUpdated": "2026-12-07T00:53:19.434Z"
 }

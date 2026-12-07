@@ -26,174 +26,107 @@
     ]
   },
   "sevenDay": {
-    "issued": "Sunday, December 06, 2026 at 08:43 AM (Corman, Funk, Stamper)",
+    "issued": "Monday, December 07, 2026 at 07:53 AM (Harris, Muller)",
     "days": [
       {
-        "period": "Sunday",
-        "sky": "Mostly Cloudy",
-        "weather": "Cooler",
-        "pop": "20%",
-        "temp": "52",
-        "conf": "5"
-      },
-      {
-        "period": "Sunday night",
-        "sky": "Mostly Cloudy",
-        "weather": "Periods of Rain",
-        "pop": ">90%",
-        "temp": "50↑",
-        "conf": "5"
-      },
-      {
         "period": "Monday",
-        "sky": "Decreasing Clouds",
-        "weather": "Windy",
-        "pop": "20%",
-        "temp": "64↓",
-        "conf": "5"
+        "sky": "SELECT",
+        "weather": "SELECT",
+        "pop": "<10%",
+        "temp": "",
+        "conf": "3"
       },
       {
         "period": "Monday night",
-        "sky": "Mainly Clear",
-        "weather": "Breezy",
+        "sky": "SELECT",
+        "weather": "SELECT",
         "pop": "<10%",
-        "temp": "34",
-        "conf": "5"
+        "temp": "",
+        "conf": "3"
       },
       {
         "period": "Tuesday",
-        "sky": "Sunny",
-        "weather": "Cooler",
+        "sky": "SELECT",
+        "weather": "SELECT",
         "pop": "<10%",
-        "temp": "50",
-        "conf": "5"
+        "temp": "",
+        "conf": "3"
       },
       {
         "period": "Tuesday night",
-        "sky": "Mainly Clear",
-        "weather": "Fair",
+        "sky": "SELECT",
+        "weather": "SELECT",
         "pop": "<10%",
-        "temp": "28",
-        "conf": "5"
+        "temp": "",
+        "conf": "3"
       },
       {
         "period": "Wednesday",
-        "sky": "Mostly Sunny",
-        "weather": "Pleasant",
+        "sky": "SELECT",
+        "weather": "SELECT",
         "pop": "<10%",
-        "temp": "52",
-        "conf": "4"
+        "temp": "",
+        "conf": "3"
       },
       {
         "period": "Wednesday night",
-        "sky": "Partly Cloudy",
-        "weather": "Fair",
+        "sky": "SELECT",
+        "weather": "SELECT",
         "pop": "<10%",
-        "temp": "30",
-        "conf": "4"
+        "temp": "",
+        "conf": "3"
       },
       {
         "period": "Thursday",
-        "sky": "Mostly Cloudy",
-        "weather": "Seasonable",
-        "pop": "20%",
-        "temp": "48",
+        "sky": "SELECT",
+        "weather": "SELECT",
+        "pop": "<10%",
+        "temp": "",
         "conf": "3"
       },
       {
         "period": "Thursday night",
-        "sky": "Partly Cloudy",
-        "weather": "Fair",
-        "pop": "20%",
-        "temp": "36",
+        "sky": "SELECT",
+        "weather": "SELECT",
+        "pop": "<10%",
+        "temp": "",
         "conf": "3"
       },
       {
         "period": "Friday",
-        "sky": "Clouds & Sun",
-        "weather": "Seasonable",
+        "sky": "SELECT",
+        "weather": "SELECT",
         "pop": "<10%",
-        "temp": "mid 40s",
+        "temp": "",
+        "conf": "3"
+      },
+      {
+        "period": "Friday night",
+        "sky": "SELECT",
+        "weather": "SELECT",
+        "pop": "<10%",
+        "temp": "",
         "conf": "3"
       },
       {
         "period": "Saturday",
-        "sky": "Mostly Sunny",
-        "weather": "Pleasant",
+        "sky": "SELECT",
+        "weather": "SELECT",
         "pop": "<10%",
-        "temp": "low 50s",
+        "temp": "SELECT",
+        "conf": "3"
+      },
+      {
+        "period": "Sunday",
+        "sky": "SELECT",
+        "weather": "SELECT",
+        "pop": "<10%",
+        "temp": "SELECT",
         "conf": "3"
       }
     ]
   },
-  "observations": [
-    {
-      "time": "07:00",
-      "temp": "62",
-      "dewpoint": "59",
-      "rh": "90",
-      "windDir": "SW",
-      "windSpeed": "5",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "06:00",
-      "temp": "63",
-      "dewpoint": "60",
-      "rh": "91",
-      "windDir": "SW",
-      "windSpeed": "4",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "05:00",
-      "temp": "62",
-      "dewpoint": "61",
-      "rh": "94",
-      "windDir": "SW",
-      "windSpeed": "5",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "04:00",
-      "temp": "62",
-      "dewpoint": "61",
-      "rh": "96",
-      "windDir": "SW",
-      "windSpeed": "7",
-      "precip": "0.00",
-      "visibility": "3.4",
-      "condition": "None"
-    },
-    {
-      "time": "03:00",
-      "temp": "61",
-      "dewpoint": "60",
-      "rh": "95",
-      "windDir": "SSW",
-      "windSpeed": "5",
-      "precip": "0.01",
-      "visibility": "12 +",
-      "condition": "Light Showers Rain"
-    },
-    {
-      "time": "02:00",
-      "temp": "60",
-      "dewpoint": "59",
-      "rh": "94",
-      "windDir": "SSW",
-      "windSpeed": "6",
-      "precip": "0.08",
-      "visibility": "12 +",
-      "condition": "Light Rain"
-    }
-  ],
+  "observations": [],
   "dailySummary": {
     "monthLabel": "December 2026",
     "days": [
@@ -312,5 +245,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-07T12:51:26.458Z"
+  "updated": "2026-12-07T13:00:59.872Z"
 }

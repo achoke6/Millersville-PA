@@ -1568,6 +1568,34 @@ function pmCarryForward(prevEvents, lastGoodIso, kind, nowMs, maxMs = PM_CARRY_M
     return { rows, lastGood: lastGoodIso, reason: null };
 }
 
+// ---- Event-source carry-forward plan (2026-12-08) ---------------------------------
+// Pure and harness-testable. Decides whether a source failed this run and whether its
+// previous rows may stand in. A source fails when (1) its block recorded an outright
+// miss, or a partial miss and no rows at all; (2) it recorded a partial miss and returned
+// fewer rows than on its last good run; or (3) with NO miss recorded, it returned fewer
+// than half the rows of its last good run (a challenge page, a changed format) -- rule 3
+// needs 8+ rows last time and is off for hand-edited sources (opts.soft === false).
+// last = { good: ISO of the last good run, n: rows that run } from events-snapshot.json.
+// Returns { fail:false } or { fail:true, silent, why, carry, reason }.
+function feedCarryPlan(freshN, prevRowCount, last, miss, nowMs, opts = {}) {
+    const maxMs = opts.maxMs || PM_CARRY_MAX_MS, minPrev = opts.minPrev || 8, floor = opts.floor || 0.5;
+    const lastN = (last && Number(last.n)) || 0;
+    // miss: 'hard' (outright miss), 'partial' (the block reported trouble) or '' (no miss recorded).
+    const hard = miss === 'hard' || (miss === 'partial' && freshN === 0);
+    const partial = !hard && miss === 'partial' && freshN < lastN;
+    const silent = !hard && !partial && opts.soft !== false && lastN >= minPrev && freshN < Math.floor(lastN * floor);
+    if (!hard && !partial && !silent) return { fail: false };
+    const why = hard ? 'fetch failed'
+        : partial ? `partial failure, ${freshN} row(s) against ${lastN} on the last good run`
+        : `only ${freshN} row(s) against ${lastN} on the last good run`;
+    const hours = Math.round(maxMs / 3600000);
+    if (!last || !last.good) return { fail: true, silent, why, carry: false, reason: 'no last-good stamp for this source yet' };
+    const age = nowMs - new Date(last.good).getTime();
+    if (!(age >= 0 && age <= maxMs)) return { fail: true, silent, why, carry: false, reason: `last good ${last.good} is more than ${hours}h old` };
+    if (!prevRowCount) return { fail: true, silent, why, carry: false, reason: 'previous events.json has no rows stamped for this source' };
+    return { fail: true, silent, why, carry: true };
+}
+
 // ---- Penn Manor RESULT carry-forward (2026-12-08) ---------------------------------
 // Pure and harness-testable. Results are rebuilt from scratch every run, so a score
 // source that fails (District 3 challenge page, wrestling relay unreachable, Hudl
@@ -2237,6 +2265,42 @@ async function runScraper() {
         console.log(`  📊 Live Stats probe: ${muLiveStatsCache.size} of ${probeCodes.length} codes live`);
     }
 
+    // ---- Event-source carry-forward (2026-12-08) ----
+    // feedMark(key) before a source block and feedGuard(key, label) after it. The guard
+    // stamps the block's new rows with srcFeed = key (the miss key), then asks
+    // feedCarryPlan whether the source failed; on a failure inside the 24h cap this run's
+    // rows are set aside and the previous build's rows for that source stand in. Carried
+    // runs keep the feeds.carried health check RED -- the source failed even if the display
+    // did not. Rows are found by identity, not position, so a block may remove rows freely.
+    const feedState = { marks: {}, last: {}, ok: {}, carried: {} };
+    try {
+        const snap = JSON.parse(fs.readFileSync(path.join(__dirname, '../events-snapshot.json'), 'utf8'));
+        if (snap && snap.feedLastGood && typeof snap.feedLastGood === 'object') feedState.last = { ...snap.feedLastGood };
+    } catch (_) { /* no snapshot yet */ }
+    const feedMark = (key) => { feedState.marks[key] = { seen: new Set(events), misses: sourceMisses.length }; };
+    const feedGuard = (key, label, opts = {}) => {
+        try {
+            const mk = feedState.marks[key];
+            if (!mk) return;
+            const fresh = events.filter(e => !mk.seen.has(e));
+            for (const r of fresh) { if (r && !r.srcFeed) r.srcFeed = key; }
+            const mine = sourceMisses.slice(mk.misses).filter(m => m.key === key);
+            const miss = mine.some(m => !m.partial) ? 'hard' : mine.length ? 'partial' : '';
+            const prevRows = pmPrevLoad().prevEvents.filter(e => e && e.srcFeed === key);
+            const plan = feedCarryPlan(fresh.length, prevRows.length, feedState.last[key], miss, Date.now(), opts);
+            if (!plan.fail) { feedState.ok[key] = fresh.length; return; }
+            if (plan.silent) recordMiss(key, label, plan.why, { partial: true });
+            if (!plan.carry) { console.log(`♻️ ${label}: ${plan.why} — no carry-forward (${plan.reason})`); return; }
+            const drop = new Set(fresh);
+            for (let i = events.length - 1; i >= 0; i--) { if (drop.has(events[i])) events.splice(i, 1); }
+            // Reused rows drop their stale `interests` so the interests pass re-classifies them (as pmCarryApply does).
+            for (const row of prevRows) { delete row.interests; events.push(row); }
+            feedState.carried[key] = prevRows.length;
+            console.log(`♻️ ${label}: ${plan.why} — carried forward ${prevRows.length} row(s) from last good run (${feedState.last[key].good})${fresh.length ? `; ${fresh.length} row(s) from this run set aside` : ''}`);
+        } catch (e) { console.log(`  ⚠️ ${label} carry-forward error: ${e.message}`); }
+    };
+
+    feedMark('muAthletics');
     // ===== 1. MU ATHLETICS (SIDEARM iCAL) =====
     try {
         console.log("📡 Fetching MU Athletics (Sidearm iCal)...");
@@ -2713,6 +2777,7 @@ async function runScraper() {
         }
     };
 
+    feedGuard('muAthletics', 'MU Athletics');
     // ===== 2. PENN MANOR GENERAL CALENDAR (TEC REST — past + future in one window) =====
     // Every category; athletics rows are skipped in the loop below because block 2a
     // emits them from the pre-filtered athletics query. The zero-record throw stays
@@ -3882,6 +3947,7 @@ async function runScraper() {
         console.log(`  📺 MU matched ${muHudlMatchCount} broadcasts to events (${muHudlOpponentMatches} via opponent+time, title had no sport word)`);
     } catch (e) { console.log(`  ⚠️ MU Hudl broadcast check error: ${e.message}`); recordMiss('muHudlBroadcasts', 'Hudl broadcasts (MU)', e); }
 
+    feedMark('muCalendar');
     // ===== 3. MU CALENDAR (NON-SPORT EVENTS ONLY) =====
     try {
         console.log("📡 Fetching MU Calendar (non-sport events)...");
@@ -4300,6 +4366,8 @@ async function runScraper() {
         checkAcademicMilestones(data.data);
     } catch (e) { console.error("❌ MU Calendar error:", e.message); recordMiss('muCalendar', 'MU Calendar', e); }
 
+    feedGuard('muCalendar', 'MU Calendar');
+    feedMark('artsmu');
     // ===== 3b. ARTSMU.COM (WARE CENTER / WINTER CENTER — supplements MU Calendar) =====
     // Rows the feed DELIVERED this run (2026-11-05). The status dashboard used
     // to count post-merge survivors, and once MU Calendar started carrying the
@@ -4472,6 +4540,7 @@ async function runScraper() {
         }
         console.log(`✅ artsmu.com: ${artsCount} new events (${artsSkipped} skipped, ${artsFailed} failed)`);
     } catch (e) { console.error("❌ artsmu.com error:", e.message); recordMiss('artsmu', 'MU Arts (artsmu.com)', e); }
+    feedGuard('artsmu', 'MU Arts (artsmu.com)');
     // ===== 3c. ECKERT ART GALLERY (current-season page — receptions + gallery talks) =====
     // The gallery in the Winter Center runs 3–4 exhibitions a year, each with a
     // reception (and usually a gallery talk) announced on its season page, often
@@ -4602,6 +4671,7 @@ async function runScraper() {
         }
     } catch (e) { console.error("❌ camps.json error:", e.message); }
 
+    feedMark('muGetInvolved');
     // ===== 4. CLUBS/ORGS (ANTHOLOGY / GETINVOLVED API) =====
     try {
         console.log("📡 Fetching Clubs/Orgs...");
@@ -4822,6 +4892,8 @@ async function runScraper() {
         console.log(`✅ Clubs/Orgs: ${clubCount} events (${publicCount} public, ${muOnlyCount} MU-only)`);
     } catch (e) { console.error("❌ Clubs/Orgs error:", e.message); recordMiss('muGetInvolved', 'MU GetInvolved', e); }
 
+    feedGuard('muGetInvolved', 'MU GetInvolved');
+    feedMark('phantomPower');
     // ===== 5. PHANTOM POWER (JamBase primary + Eventbrite enrichment) =====
     //
     // Phantom Power's own website only promotes 1-3 featured shows at a time and
@@ -5022,6 +5094,8 @@ async function runScraper() {
         }
     } catch (e) { console.error("❌ Phantom Power error:", e.message); recordMiss('phantomPower', 'Phantom Power', e); }
 
+    feedGuard('phantomPower', 'Phantom Power');
+    feedMark('borough');
     // ===== 6. MILLERSVILLE BOROUGH (Google Calendar iCal — with recurring event expansion) =====
     try {
         console.log("📡 Fetching Borough Calendar...");
@@ -5386,6 +5460,7 @@ async function runScraper() {
     } catch (e) { console.error("❌ Borough Calendar error:", e.message); recordMiss('borough', 'Borough', e); }
 
 
+    feedGuard('borough', 'Borough');
     // ===== 6d. MANOR TOWNSHIP (The Events Calendar iCal — municipal meetings) =====
     // Manor Township is the other municipality covering part of the area; its public
     // calendar is government meetings (Supervisors, Planning Commission, Zoning Hearing
@@ -5537,6 +5612,7 @@ async function runScraper() {
     } catch (e) { console.log(`  ⚠️ Manor overrides error: ${e.message}`); }
 
 
+    feedMark('raneyCellars');
     // ===== 6e. RANEY CELLARS BREWING (The Events Calendar iCal) =====
     // Raney Cellars is a local brewery at 11 Manor Ave, Millersville. Their
     // WordPress site runs The Events Calendar plugin (same platform as Penn Manor
@@ -5613,6 +5689,8 @@ async function runScraper() {
         console.log(`✅ Raney Cellars: ${raneyCount} events${raneyAllDayCount ? ` (${raneyAllDayCount} all-day)` : ''}`);
     } catch (e) { console.error("❌ Raney Cellars error:", e.message); recordMiss('raneyCellars', 'Raney Cellars', e); }
 
+    feedGuard('raneyCellars', 'Raney Cellars');
+    feedMark('theBackyard');
     // ===== 6f. THE BACKYARD (Google Calendar iCal — with recurring event expansion) =====
     // On-campus pop-up spot (directory row: audience Marauders) hosting free
     // food for MU students — food trucks, themed food days, and (TBD) bigger
@@ -5739,6 +5817,7 @@ async function runScraper() {
 
 
 
+    feedGuard('theBackyard', 'The Backyard');
     // ===== 6b. PENN MANOR COMMUNITY EVENTS — hand-curated overrides =====
     //
     // Penn Manor's community page (https://www.pennmanor.net/community/) lists
@@ -6051,6 +6130,7 @@ async function runScraper() {
         }
     } catch (e) { console.log(`  ⚠️ Youth sports registration error: ${e.message}`); }
 	
+    feedMark('dseRec');
 	// ===== 6c-2. INTRAMURAL SIGNUPS (DSE Rec API) =====
     //
     // MU intramural signups, fetched live from the DSE Rec portal's public
@@ -6164,6 +6244,7 @@ async function runScraper() {
     } catch (e) { console.log(`  ⚠️ Intramural signups (DSE Rec) error: ${e.message}`); recordMiss('dseRec', 'Intramural signups (DSE Rec)', e); }
 
 
+    feedGuard('dseRec', 'Intramural signups (DSE Rec)');
     // ===== 7. VFW POST 7294 — hand-maintained via vfw.json + Cowork =====
     //
     // The old Vision pipeline (Google Sheet of image URLs → Anthropic Vision
@@ -6535,6 +6616,7 @@ async function runScraper() {
     // submissions sheet's twin of candidates-status. Set inside §8; null if it didn't run.
     let submissionsQueue = null;
 
+    feedMark('community');
     // ===== 8. COMMUNITY EVENT SUBMISSIONS (Google Sheet) =====
     // Sheet columns (expected order, based on the Google Form):
     //   0: Timestamp  1: Event Name  2: Date  3: Time  4: Location
@@ -6912,6 +6994,7 @@ async function runScraper() {
         }
     } catch (e) { console.log(`  ⚠️ Community submissions error: ${e.message}`); recordMiss('community', 'Community submissions sheet', e); }
 
+    feedGuard('community', 'Community submissions sheet', { soft: false });   // hand-edited sheet: a shorter list is a decision, not a failure
     // ===== FAMILY-FRIENDLY TAGGING =====
     const familyKeywords = /\bfamily\b|families|\bkids?\b|\bchild(ren)?\b|\byouth\b|\ball ages\b|\bopen house\b|\bparade\b|\bfestival\b|\bfun run\b|\begg hunt\b|\btrick.or.treat\b|\btrunk.or.treat\b|\bstory ?time\b|\bfun fest\b|\bdoodle\b|\bpuppet\b|\bmagic show\b|\barts smarts\b|\bsalsa\b.*\b5\+/i;
     const familyDescKeywords = /\bfamily[- ]friendly\b|\bfor (kids|children|families)\b|\ball ages\b|\bages?\s*\d+\s*(\+|and up|and older)\b|\byoung audiences?\b|\bkids?\s*(welcome|invited|event)\b|\bnon[- ]verbal show\b|\binteractive\b.*\b(kids|children|animation)\b|\bfamily fun\b/i;
@@ -7267,7 +7350,7 @@ async function runScraper() {
     try {
         const pawNowMs = Date.now();
         const pawIsRow = (ev, gender) => { const t = ev.tags || []; return t.includes('PM') && t.includes('Athletics') && t.includes('Wrestling') && t.includes(gender) && !t.includes('JV') && !t.includes('Jr High'); };
-        const pawInSeason = events.some(ev => (pawIsRow(ev, 'Boys') || pawIsRow(ev, 'Girls')) && Math.abs(new Date(ev.date).getTime() - pawNowMs) <= 45 * 864e5);
+        const pawInSeason = events.some(ev => (pawIsRow(ev, 'Boys') || pawIsRow(ev, 'Girls')) && new Date(ev.date).getTime() - pawNowMs <= 45 * 864e5);   // 2026-12-08: was ±45 days -- every placement would have vanished 6 weeks after the season
         if (pawInSeason) {
             console.log('📡 Fetching Penn Manor wrestling results from PA-Wrestling.com...');
             // 2026-12-07: Cloudflare answers 403 to GitHub's build servers, so the page is
@@ -8915,6 +8998,13 @@ async function runScraper() {
                 manor: pmCarry.ok.manor ? nowIsoForLastGood : (prevLastGood.manor || null),   // 2026-10-07
                 eckert: pmCarry.ok.eckert ? nowIsoForLastGood : (prevLastGood.eckert || null)   // 2026-11-09
             },
+            // feedLastGood (2026-12-08): per event source, the last GOOD run and how many rows it
+            // added ({ good, n }). A failed source keeps its old entry, so the 24h cap is absolute.
+            feedLastGood: (() => {
+                const o = { ...feedState.last };
+                for (const [k, n] of Object.entries(feedState.ok)) o[k] = { good: nowIsoForLastGood, n };
+                return o;
+            })(),
             // resultLastGood (2026-12-08): ISO of the last GOOD fetch per Penn Manor score source
             // (District 3 per sport, wrestling per page, Hudl). A failed source keeps its old stamp.
             resultLastGood: (() => {
@@ -9266,6 +9356,9 @@ async function runScraper() {
                 const ratio = muHudlInWindow ? muHudlMatchCount / muHudlInWindow : null;
                 add('muHudl.pairRatio', muHudlInWindow < 10 || ratio >= 0.5, { matched: muHudlMatchCount, inWindow: muHudlInWindow, value: ratio === null ? null : Number(ratio.toFixed(2)), min: 0.5 });
                 add('pmHudl.matched', pmHudlWithBroadcasts === 0 || pmHudlMatched > 0, { matched: pmHudlMatched, withBroadcasts: pmHudlWithBroadcasts });
+                // Event sources (2026-12-08): a carried source keeps its rows on the site, but its FEED
+                // failed -- stay red, like the Penn Manor / Manor / Eckert carries above.
+                add('feeds.carried', Object.keys(feedState.carried).length === 0, { value: Object.keys(feedState.carried).length, ...(Object.keys(feedState.carried).length ? { carriedForward: { ...feedState.carried } } : {}) });
                 // Penn Manor results (2026-12-08): carried-forward results keep the display whole, but a
                 // score SOURCE failed -- stay red, like the carried feeds above.
                 const pmResCarried = deduped.filter(e => e.resultCarried).length;
@@ -9928,7 +10021,7 @@ async function runScraper() {
 
     // Source-miss tally (2026-11-24): fold this run's recordMiss() calls into today's
     // status-history.json entry. Last thing before the ping so the news feeds count.
-    flushSourceMisses({ pennManorGeneral: pmCarry.general, pennManorAthletics: pmCarry.athletics, manor: pmCarry.manor, eckert: pmCarry.eckert, district3: pmRes.bySource.D3 || 0, paWrestling: pmRes.bySource.PAW || 0, pmHudl: pmRes.bySource.Hudl || 0 });
+    flushSourceMisses({ pennManorGeneral: pmCarry.general, pennManorAthletics: pmCarry.athletics, manor: pmCarry.manor, eckert: pmCarry.eckert, ...feedState.carried, district3: pmRes.bySource.D3 || 0, paWrestling: pmRes.bySource.PAW || 0, pmHudl: pmRes.bySource.Hudl || 0 });
 
     // Dead-man switch ping. If the GitHub Action secret HEALTHCHECK_URL is set, ping it
     // when the scrape completes. If the scrape never finishes (hang, crash, GitHub Actions

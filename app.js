@@ -889,8 +889,9 @@ const SOURCE_UNLOCK_IDS = {
     'Borough': ['borough-all'],
     'Manor':   ['manor-all'],
     'VFW':     ['other-vfw'],
-    // Other-family sources gated for marauders 2026-07-27 (were always-visible;
-    // Phantom Power confirmed off-campus / not MU-affiliated — Adam's call):
+    // Other-family sources gated for marauders 2026-07-27 (were always-visible).
+    // Phantom Power was un-gated again 2026-12-08 (isSourceHiddenByAffiliation);
+    // its entry stays so the key keeps resolving, but it no longer hides anything:
     'Phantom':   ['other-phantom'],
     'Community': ['other-community'],
     'Raney':     ['raney-cellars-all'],
@@ -978,13 +979,13 @@ function isSourceHiddenByAffiliation(source) {
         // only -- muSportsEventHidden). Reverses the 09-18 "Option 2" mixed list.
         return source === 'GetInvolved' || source === 'SP_Clubs' || source === 'SP_MU';
     }
-    // Marauder OR unset/default: hide PM, Borough, Manor Twp., the whole Other
-    // family (VFW, Phantom Power, Community, Raney Cellars, Jack's Tavern),
-    // PM sports, and PM/Borough news. Phantom gated 2026-07-27 — it's
-    // off-campus and not MU-affiliated (supersedes the old "campus venue"
-    // carve-out that kept the Other pill always-visible).
+    // Marauder OR unset/default: hide PM, Borough, Manor Twp., the Other family
+    // EXCEPT Phantom Power (VFW, Community, Raney Cellars, Jack's Tavern),
+    // PM sports, and PM/Borough news. Phantom Power was gated 2026-07-27 and
+    // UN-gated 2026-12-08 (Adam: list its shows for Marauders) -- it is shown
+    // to both audiences by default, so its Events-page chip is a plain filter.
     return source === 'PM' || source === 'Borough' || source === 'Manor' || source === 'VFW' || source === 'SP_PM'
-        || source === 'Phantom' || source === 'Community' || source === 'Raney' || source === 'Jacks'
+        || source === 'Community' || source === 'Raney' || source === 'Jacks'
         || source === 'PM_NEWS' || source === 'BOROUGH_NEWS';
 }
 // Does the user have a favorite that "unlocks" this hidden source?

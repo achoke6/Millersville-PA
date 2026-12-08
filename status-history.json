@@ -3515,8 +3515,8 @@
     },
     {
       "date": "2026-12-08",
-      "ts": "2026-12-08T05:53:55.951Z",
-      "totalEvents": 1845,
+      "ts": "2026-12-08T06:58:16.531Z",
+      "totalEvents": 1852,
       "sources": {
         "muAthletics": 361,
         "muCalendar": 199,
@@ -3529,7 +3529,7 @@
         "vfw": 8,
         "phantomPower": 21,
         "community": 13,
-        "manor": 30,
+        "manor": 37,
         "raneyCellars": 6,
         "theBackyard": 23,
         "muHudlBroadcasts": 102
@@ -3546,11 +3546,11 @@
         "vfw": "2026-12-24",
         "phantomPower": "2027-04-30",
         "community": "2027-05-16",
-        "manor": "2027-10-04",
+        "manor": "2027-12-07",
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 1,
+      "runs": 2,
       "misses": {
         "manor": {
           "label": "Manor Township",
@@ -3561,13 +3561,20 @@
         },
         "dseRec": {
           "label": "Intramural signups (DSE Rec)",
-          "count": 1,
+          "count": 2,
           "partial": 0,
-          "lastTs": "2026-12-08T05:54:04.543Z",
+          "lastTs": "2026-12-08T06:58:21.290Z",
           "lastError": "unexpected payload shape"
+        },
+        "weather": {
+          "label": "Weather",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-08T06:58:21.290Z",
+          "lastError": "Open-Meteo: fetch failed"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-08T05:53:55.951Z"
+  "lastUpdated": "2026-12-08T06:58:16.531Z"
 }

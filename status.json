@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T05:53:55.951Z",
-  "totalEvents": 1845,
+  "generatedAt": "2026-12-08T06:58:16.531Z",
+  "totalEvents": 1852,
   "withDescription": 716,
   "withImage": 139,
   "familyFriendly": 50,
   "interests": {
     "causes": 27,
     "arts": 91,
-    "civic": 83,
+    "civic": 88,
     "greek": 19,
     "music": 98,
     "learn": 64,
@@ -29,7 +29,7 @@
     "vfw": 8,
     "phantomPower": 21,
     "community": 13,
-    "manor": 30,
+    "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 23,
     "muHudlBroadcasts": 102
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-15T00:00:00.000Z",
-      "latest": "2027-10-04T23:00:00.000Z"
+      "latest": "2027-12-07T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 28
     },
     "manor": {
-      "newest": "2027-10-04",
-      "daysSinceMoved": 65
+      "newest": "2027-12-07",
+      "daysSinceMoved": 1
     },
     "raneyCellars": {
       "newest": "2026-12-06",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 41,
-    "lastSyncAt": "2026-12-08T05:51:21.033Z"
+    "lastSyncAt": "2026-12-08T06:51:22.931Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T05:53:51.871Z"
+    "checkedAt": "2026-12-08T06:58:12.213Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -202,7 +202,7 @@
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 339,
+        "value": 338,
         "min": 30,
         "skipped": false
       },
@@ -237,7 +237,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 30,
+        "value": 37,
         "min": 10
       },
       {
@@ -258,6 +258,55 @@
   },
   "recentlyAdded": [
     {
+      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
+      "firstSeenAt": "2026-12-08T06:58:16.528Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-10-06T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
+      "firstSeenAt": "2026-12-08T06:58:16.528Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-10-27T12:30:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-08T06:58:16.528Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-08T06:58:16.528Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-08T06:58:16.528Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-08T06:58:16.528Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-08T06:58:16.528Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-12-07T00:00:00.000Z"
+    },
+    {
       "key": "Girls Varsity Wrestling @ Hempfield High School|2026-12-09T23:30:00.000Z",
       "firstSeenAt": "2026-12-07T22:54:00.393Z",
       "title": "Girls Varsity Wrestling @ Hempfield High School",
@@ -277,58 +326,9 @@
       "title": "Boys JV Wrestling @ Hempfield High School",
       "source": "PM",
       "date": "2026-12-10T00:30:00.000Z"
-    },
-    {
-      "key": "Millersville University Field Hockey at #3 East Stroudsburg|2026-11-07T18:00:00.000Z",
-      "firstSeenAt": "2026-12-07T18:53:50.928Z",
-      "title": "Millersville University Field Hockey at #3 East Stroudsburg",
-      "source": "MU",
-      "date": "2026-11-07T18:00:00.000Z"
-    },
-    {
-      "key": "Redefined|2027-01-09T01:00:00.000Z",
-      "firstSeenAt": "2026-12-07T18:16:34.657Z",
-      "title": "Redefined",
-      "source": "Other",
-      "date": "2027-01-09T01:00:00.000Z"
-    },
-    {
-      "key": "Dot Dot Curve|2027-01-10T01:00:00.000Z",
-      "firstSeenAt": "2026-12-07T18:16:34.657Z",
-      "title": "Dot Dot Curve",
-      "source": "Other",
-      "date": "2027-01-10T01:00:00.000Z"
-    },
-    {
-      "key": "Year Zero|2027-01-17T01:00:00.000Z",
-      "firstSeenAt": "2026-12-07T18:16:34.657Z",
-      "title": "Year Zero",
-      "source": "Other",
-      "date": "2027-01-17T01:00:00.000Z"
-    },
-    {
-      "key": "White Beast|2027-01-24T01:00:00.000Z",
-      "firstSeenAt": "2026-12-07T18:16:34.657Z",
-      "title": "White Beast",
-      "source": "Other",
-      "date": "2027-01-24T01:00:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-10-04T23:00:00.000Z",
-      "firstSeenAt": "2026-12-07T17:55:19.736Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-10-04T23:00:00.000Z"
-    },
-    {
-      "key": "Eckert Art Gallery Reception: “Of the Land”|2027-01-28T22:30:00.000Z",
-      "firstSeenAt": "2026-12-07T15:18:17.880Z",
-      "title": "Eckert Art Gallery Reception: “Of the Land”",
-      "source": "MU",
-      "date": "2027-01-28T22:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 7,
   "skippedByRule": {
     "total": 464,
     "reasons": {
@@ -355,7 +355,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T05:52:38.646Z",
+    "generatedAt": "2026-12-08T06:52:55.322Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,

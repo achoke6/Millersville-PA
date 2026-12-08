@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T01:53:48.252Z",
-  "totalEvents": 1853,
+  "generatedAt": "2026-12-08T02:54:01.557Z",
+  "totalEvents": 1852,
   "withDescription": 716,
   "withImage": 139,
   "familyFriendly": 50,
   "interests": {
     "causes": 27,
     "arts": 91,
-    "civic": 89,
+    "civic": 88,
     "greek": 19,
     "music": 98,
     "learn": 64,
@@ -16,7 +16,7 @@
     "active": 5,
     "reshall": 2
   },
-  "eventsToday": 16,
+  "eventsToday": 15,
   "sources": {
     "muAthletics": 361,
     "muCalendar": 199,
@@ -29,7 +29,7 @@
     "vfw": 8,
     "phantomPower": 21,
     "community": 13,
-    "manor": 38,
+    "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 23,
     "muHudlBroadcasts": 102
@@ -80,7 +80,7 @@
       "latest": "2027-05-16T03:59:00.000Z"
     },
     "manor": {
-      "earliest": "2026-12-08T00:00:00.000Z",
+      "earliest": "2026-12-15T00:00:00.000Z",
       "latest": "2027-12-07T00:00:00.000Z"
     },
     "raneyCellars": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 41,
-    "lastSyncAt": "2026-12-08T01:51:19.925Z"
+    "lastSyncAt": "2026-12-08T02:51:18.906Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T01:53:43.887Z"
+    "checkedAt": "2026-12-08T02:53:40.825Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -238,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
-        "value": 38,
-        "min": 10,
-        "carriedForward": 38
+        "ok": true,
+        "value": 37,
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -358,7 +355,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T01:52:25.088Z",
+    "generatedAt": "2026-12-08T02:52:20.617Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,

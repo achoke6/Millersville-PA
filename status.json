@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T12:53:19.961Z",
-  "totalEvents": 1852,
-  "withDescription": 716,
-  "withImage": 139,
+  "generatedAt": "2026-12-08T13:53:17.003Z",
+  "totalEvents": 1853,
+  "withDescription": 717,
+  "withImage": 140,
   "familyFriendly": 50,
   "interests": {
     "causes": 27,
@@ -16,14 +16,14 @@
     "active": 5,
     "reshall": 2
   },
-  "eventsToday": 21,
+  "eventsToday": 22,
   "sources": {
     "muAthletics": 361,
     "muCalendar": 199,
     "artsmu": 38,
     "eckert": 5,
     "campsAlumni": 9,
-    "muGetInvolved": 431,
+    "muGetInvolved": 432,
     "pennManor": 621,
     "borough": 40,
     "vfw": 8,
@@ -152,10 +152,10 @@
   },
   "sports": {
     "total": 882,
-    "scored": 190,
-    "wins": 89,
-    "losses": 89,
-    "ties": 12
+    "scored": 134,
+    "wins": 59,
+    "losses": 70,
+    "ties": 5
   },
   "registrations": {
     "open": 2,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 41,
-    "lastSyncAt": "2026-12-08T12:51:25.908Z"
+    "lastSyncAt": "2026-12-08T13:51:22.997Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T12:53:09.576Z"
+    "checkedAt": "2026-12-08T13:53:11.407Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -236,9 +238,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -257,6 +260,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Finals Week Self-Care: Final Stretch|2026-12-08T16:00:00.000Z",
+      "firstSeenAt": "2026-12-08T13:53:17.000Z",
+      "title": "Finals Week Self-Care: Final Stretch",
+      "source": "MU",
+      "date": "2026-12-08T16:00:00.000Z"
+    },
     {
       "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
       "firstSeenAt": "2026-12-08T06:58:16.528Z",
@@ -319,16 +329,9 @@
       "title": "Boys Varsity Wrestling @ Hempfield High School",
       "source": "PM",
       "date": "2026-12-10T00:30:00.000Z"
-    },
-    {
-      "key": "Boys JV Wrestling @ Hempfield High School|2026-12-10T00:30:00.000Z",
-      "firstSeenAt": "2026-12-07T22:54:00.393Z",
-      "title": "Boys JV Wrestling @ Hempfield High School",
-      "source": "PM",
-      "date": "2026-12-10T00:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 464,
     "reasons": {
@@ -341,10 +344,11 @@
     }
   },
   "gatedToStudents": {
-    "rows": 94,
-    "titles": 36,
+    "rows": 95,
+    "titles": 37,
     "rules": {
       "default-closed": 58,
+      "category": 1,
       "club-keyword": 3,
       "practice": 9,
       "academic-internal": 15,
@@ -355,7 +359,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T12:52:28.002Z",
+    "generatedAt": "2026-12-08T13:52:39.263Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,
@@ -396,14 +400,13 @@
   },
   "pmResults": {
     "played": 117,
-    "withResult": 83,
+    "withResult": 27,
     "teams": [
       {
         "team": "Girls Field Hockey",
         "played": 23,
-        "withResult": 17,
+        "withResult": 3,
         "sources": {
-          "District 3": 14,
           "Playoff file": 3
         },
         "lastPlayed": "2026-11-17"
@@ -411,37 +414,31 @@
       {
         "team": "Girls Soccer",
         "played": 16,
-        "withResult": 14,
-        "sources": {
-          "District 3": 14
-        },
+        "withResult": 0,
+        "sources": {},
         "lastPlayed": "2026-10-27"
       },
       {
         "team": "Boys Soccer",
         "played": 15,
-        "withResult": 13,
-        "sources": {
-          "District 3": 13
-        },
+        "withResult": 0,
+        "sources": {},
         "lastPlayed": "2026-10-27"
       },
       {
         "team": "Girls Volleyball",
         "played": 15,
-        "withResult": 13,
+        "withResult": 8,
         "sources": {
-          "District 3": 13
+          "Hudl": 8
         },
         "lastPlayed": "2026-10-15"
       },
       {
         "team": "Girls Tennis",
         "played": 11,
-        "withResult": 10,
-        "sources": {
-          "District 3": 10
-        },
+        "withResult": 0,
+        "sources": {},
         "lastPlayed": "2026-10-15"
       },
       {
@@ -449,8 +446,7 @@
         "played": 9,
         "withResult": 9,
         "sources": {
-          "District 3": 8,
-          "Hudl": 1
+          "Hudl": 9
         },
         "lastPlayed": "2026-11-06"
       },
@@ -482,8 +478,7 @@
         "played": 3,
         "withResult": 2,
         "sources": {
-          "District 3": 1,
-          "Hudl": 1
+          "Hudl": 2
         },
         "lastPlayed": "2026-12-05"
       },

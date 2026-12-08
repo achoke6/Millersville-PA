@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:53:44.765Z",
+  "generatedAt": "2026-12-08T20:59:16.716Z",
   "totalEvents": 1854,
   "withDescription": 720,
   "withImage": 141,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 43,
-    "lastSyncAt": "2026-12-08T20:51:16.578Z"
+    "lastSyncAt": "2026-12-08T20:55:01.548Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T20:53:41.606Z"
+    "checkedAt": "2026-12-08T20:58:52.705Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -261,8 +263,13 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 3,
+        "carriedForward": 3,
+        "sources": [
+          "PAW:Boys",
+          "PAW:Girls"
+        ]
       }
     ]
   },
@@ -366,7 +373,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T20:52:23.146Z",
+    "generatedAt": "2026-12-08T20:57:32.378Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,
@@ -559,7 +566,10 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 3,
+    "carriedFrom": [
+      "PAW:Boys",
+      "PAW:Girls"
+    ]
   }
 }

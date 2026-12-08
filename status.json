@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T13:53:17.003Z",
-  "totalEvents": 1853,
-  "withDescription": 717,
+  "generatedAt": "2026-12-08T14:53:24.133Z",
+  "totalEvents": 1854,
+  "withDescription": 718,
   "withImage": 140,
   "familyFriendly": 50,
   "interests": {
@@ -19,7 +19,7 @@
   "eventsToday": 22,
   "sources": {
     "muAthletics": 361,
-    "muCalendar": 199,
+    "muCalendar": 200,
     "artsmu": 38,
     "eckert": 5,
     "campsAlumni": 9,
@@ -152,10 +152,10 @@
   },
   "sports": {
     "total": 882,
-    "scored": 134,
-    "wins": 59,
-    "losses": 70,
-    "ties": 5
+    "scored": 190,
+    "wins": 89,
+    "losses": 89,
+    "ties": 12
   },
   "registrations": {
     "open": 2,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 41,
-    "lastSyncAt": "2026-12-08T13:51:22.997Z"
+    "lastSyncAt": "2026-12-08T14:51:18.804Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T13:53:11.407Z"
+    "checkedAt": "2026-12-08T14:53:19.942Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -238,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -260,6 +257,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Happy Hanukkah!|2026-12-04T00:00:00",
+      "firstSeenAt": "2026-12-08T14:53:24.130Z",
+      "title": "Happy Hanukkah!",
+      "source": "MU",
+      "date": "2026-12-04T00:00:00"
+    },
     {
       "key": "Finals Week Self-Care: Final Stretch|2026-12-08T16:00:00.000Z",
       "firstSeenAt": "2026-12-08T13:53:17.000Z",
@@ -322,13 +326,6 @@
       "title": "Girls Varsity Wrestling @ Hempfield High School",
       "source": "PM",
       "date": "2026-12-09T23:30:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Wrestling @ Hempfield High School|2026-12-10T00:30:00.000Z",
-      "firstSeenAt": "2026-12-07T22:54:00.393Z",
-      "title": "Boys Varsity Wrestling @ Hempfield High School",
-      "source": "PM",
-      "date": "2026-12-10T00:30:00.000Z"
     }
   ],
   "addedLastRun": 1,
@@ -359,7 +356,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T13:52:39.263Z",
+    "generatedAt": "2026-12-08T14:52:35.093Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,
@@ -400,13 +397,14 @@
   },
   "pmResults": {
     "played": 117,
-    "withResult": 27,
+    "withResult": 83,
     "teams": [
       {
         "team": "Girls Field Hockey",
         "played": 23,
-        "withResult": 3,
+        "withResult": 17,
         "sources": {
+          "District 3": 14,
           "Playoff file": 3
         },
         "lastPlayed": "2026-11-17"
@@ -414,31 +412,37 @@
       {
         "team": "Girls Soccer",
         "played": 16,
-        "withResult": 0,
-        "sources": {},
+        "withResult": 14,
+        "sources": {
+          "District 3": 14
+        },
         "lastPlayed": "2026-10-27"
       },
       {
         "team": "Boys Soccer",
         "played": 15,
-        "withResult": 0,
-        "sources": {},
+        "withResult": 13,
+        "sources": {
+          "District 3": 13
+        },
         "lastPlayed": "2026-10-27"
       },
       {
         "team": "Girls Volleyball",
         "played": 15,
-        "withResult": 8,
+        "withResult": 13,
         "sources": {
-          "Hudl": 8
+          "District 3": 13
         },
         "lastPlayed": "2026-10-15"
       },
       {
         "team": "Girls Tennis",
         "played": 11,
-        "withResult": 0,
-        "sources": {},
+        "withResult": 10,
+        "sources": {
+          "District 3": 10
+        },
         "lastPlayed": "2026-10-15"
       },
       {
@@ -446,7 +450,8 @@
         "played": 9,
         "withResult": 9,
         "sources": {
-          "Hudl": 9
+          "District 3": 8,
+          "Hudl": 1
         },
         "lastPlayed": "2026-11-06"
       },
@@ -478,7 +483,8 @@
         "played": 3,
         "withResult": 2,
         "sources": {
-          "Hudl": 2
+          "District 3": 1,
+          "Hudl": 1
         },
         "lastPlayed": "2026-12-05"
       },

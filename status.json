@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:54:04.037Z",
+  "generatedAt": "2026-12-08T23:55:14.188Z",
   "totalEvents": 1854,
   "withDescription": 720,
   "withImage": 141,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 43,
-    "lastSyncAt": "2026-12-08T22:51:21.041Z"
+    "lastSyncAt": "2026-12-08T23:51:29.734Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T22:53:58.831Z"
+    "checkedAt": "2026-12-08T23:55:10.613Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -252,7 +252,7 @@
         "key": "pmHudl.matched",
         "ok": true,
         "matched": 42,
-        "withBroadcasts": 42
+        "withBroadcasts": 43
       },
       {
         "key": "feeds.carried",
@@ -366,7 +366,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T22:52:37.624Z",
+    "generatedAt": "2026-12-08T23:53:57.200Z",
     "toleranceMin": 15,
     "hudlEntries": 98,
     "teamsLeveled": 3,
@@ -406,7 +406,7 @@
     ]
   },
   "pmResults": {
-    "played": 117,
+    "played": 119,
     "withResult": 83,
     "teams": [
       {
@@ -506,6 +506,13 @@
         "lastPlayed": "2026-10-06"
       },
       {
+        "team": "Boys Bowling",
+        "played": 2,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-12-08"
+      },
+      {
         "team": "Boys Wrestling",
         "played": 2,
         "withResult": 2,
@@ -522,6 +529,13 @@
         "lastPlayed": "2026-10-16"
       },
       {
+        "team": "Girls Bowling",
+        "played": 2,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-12-08"
+      },
+      {
         "team": "Girls Wrestling",
         "played": 2,
         "withResult": 1,
@@ -531,25 +545,11 @@
         "lastPlayed": "2026-12-05"
       },
       {
-        "team": "Boys Bowling",
-        "played": 1,
-        "withResult": 0,
-        "sources": {},
-        "lastPlayed": "2026-12-03"
-      },
-      {
         "team": "Boys Swimming",
         "played": 1,
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-12-07"
-      },
-      {
-        "team": "Girls Bowling",
-        "played": 1,
-        "withResult": 0,
-        "sources": {},
-        "lastPlayed": "2026-12-03"
       },
       {
         "team": "Girls Swimming",

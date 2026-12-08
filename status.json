@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:36:35.563Z",
+  "generatedAt": "2026-12-08T19:01:03.605Z",
   "totalEvents": 1852,
   "withDescription": 718,
   "withImage": 140,
@@ -152,10 +152,10 @@
   },
   "sports": {
     "total": 882,
-    "scored": 134,
-    "wins": 59,
-    "losses": 70,
-    "ties": 5
+    "scored": 190,
+    "wins": 89,
+    "losses": 89,
+    "ties": 12
   },
   "registrations": {
     "open": 2,
@@ -170,13 +170,13 @@
       "Campus Life": 1
     },
     "stalePast": 43,
-    "lastSyncAt": "2026-12-08T18:34:33.203Z"
+    "lastSyncAt": "2026-12-08T18:58:45.362Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T18:36:11.701Z"
+    "checkedAt": "2026-12-08T19:00:58.934Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -361,7 +361,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T18:35:42.713Z",
+    "generatedAt": "2026-12-08T19:00:01.752Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,
@@ -402,13 +402,14 @@
   },
   "pmResults": {
     "played": 117,
-    "withResult": 24,
+    "withResult": 83,
     "teams": [
       {
         "team": "Girls Field Hockey",
         "played": 23,
-        "withResult": 3,
+        "withResult": 17,
         "sources": {
+          "District 3": 14,
           "Playoff file": 3
         },
         "lastPlayed": "2026-11-17"
@@ -416,31 +417,37 @@
       {
         "team": "Girls Soccer",
         "played": 16,
-        "withResult": 0,
-        "sources": {},
+        "withResult": 14,
+        "sources": {
+          "District 3": 14
+        },
         "lastPlayed": "2026-10-27"
       },
       {
         "team": "Boys Soccer",
         "played": 15,
-        "withResult": 0,
-        "sources": {},
+        "withResult": 13,
+        "sources": {
+          "District 3": 13
+        },
         "lastPlayed": "2026-10-27"
       },
       {
         "team": "Girls Volleyball",
         "played": 15,
-        "withResult": 8,
+        "withResult": 13,
         "sources": {
-          "Hudl": 8
+          "District 3": 13
         },
         "lastPlayed": "2026-10-15"
       },
       {
         "team": "Girls Tennis",
         "played": 11,
-        "withResult": 0,
-        "sources": {},
+        "withResult": 10,
+        "sources": {
+          "District 3": 10
+        },
         "lastPlayed": "2026-10-15"
       },
       {
@@ -448,7 +455,8 @@
         "played": 9,
         "withResult": 9,
         "sources": {
-          "Hudl": 9
+          "District 3": 8,
+          "Hudl": 1
         },
         "lastPlayed": "2026-11-06"
       },
@@ -480,7 +488,8 @@
         "played": 3,
         "withResult": 2,
         "sources": {
-          "Hudl": 2
+          "District 3": 1,
+          "Hudl": 1
         },
         "lastPlayed": "2026-12-05"
       },
@@ -494,8 +503,10 @@
       {
         "team": "Boys Wrestling",
         "played": 2,
-        "withResult": 0,
-        "sources": {},
+        "withResult": 2,
+        "sources": {
+          "PA-Wrestling": 2
+        },
         "lastPlayed": "2026-12-05"
       },
       {
@@ -508,8 +519,10 @@
       {
         "team": "Girls Wrestling",
         "played": 2,
-        "withResult": 0,
-        "sources": {},
+        "withResult": 1,
+        "sources": {
+          "PA-Wrestling": 1
+        },
         "lastPlayed": "2026-12-05"
       },
       {

@@ -715,7 +715,7 @@ async function render() {
             return metric(escH(r.team), r.withResult + ' of ' + r.played, { status: none ? 'warn' : undefined, hint: (src || 'no result source') + (r.lastPlayed ? ' \u00b7 last played ' + escH(r.lastPlayed) : '') });
         }).join('');
         pmResultsCard = card('Penn Manor Results (played events on the site)',
-            metric('Events with a result', pr.withResult + ' of ' + pr.played, { hint: (pr.played ? Math.round(100 * pr.withResult / pr.played) : 0) + '% \u00b7 varsity only \u00b7 a tournament placement counts' }) +
+            metric('Events with a result', pr.withResult + ' of ' + pr.played, { status: pr.carried ? 'warn' : undefined, hint: (pr.played ? Math.round(100 * pr.withResult / pr.played) : 0) + '% \u00b7 varsity only \u00b7 a tournament placement counts' + (pr.carried ? ' \u00b7 ' + pr.carried + ' carried from the last good run (' + escH((pr.carriedFrom || []).join(', ')) + ')' : '') }) +
             (prRows || '<div class="status-metric muted"><span class="status-metric-label">No played Penn Manor events in the window</span></div>')
         );
     }

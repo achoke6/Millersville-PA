@@ -1568,6 +1568,50 @@ function pmCarryForward(prevEvents, lastGoodIso, kind, nowMs, maxMs = PM_CARRY_M
     return { rows, lastGood: lastGoodIso, reason: null };
 }
 
+// ---- Penn Manor RESULT carry-forward (2026-12-08) ---------------------------------
+// Pure and harness-testable. Results are rebuilt from scratch every run, so a score
+// source that fails (District 3 challenge page, wrestling relay unreachable, Hudl
+// error) used to blank every result it supplied until the next good run. For each
+// Penn Manor athletics row with NO result this run, the same row in the previous
+// committed events.json lends its result back -- but only when failedKeyFor() says
+// the source that supplied it FAILED this run for that row (a source that answered
+// is always believed, so a withdrawn score is not kept), and only within maxMs of
+// that source's last GOOD fetch (lastGood[key], absolute -- never sliding).
+// failedKeyFor(src, ev) -> '' or a stamp key ('D3:Soccer - Boys', 'PAW:Girls', 'Hudl').
+// only: optional list of sources this pass may carry.
+const PM_RESULT_FIELDS = ['gameResult', 'gameScore', 'scoreSource', 'placement', 'placementEvent', 'placementLink'];
+function pmResultCarry(events, prevEvents, failedKeyFor, lastGood, nowMs, maxMs = PM_CARRY_MAX_MS, only = null) {
+    const out = { carried: 0, bySource: {}, byKey: {}, stale: 0, staleKeys: [] };
+    const isPmAth = e => { const t = (e && e.tags) || []; return t.includes('PM') && t.includes('Athletics'); };
+    // Titles are compared case- and spacing-blind: the title-capitalization pass runs
+    // AFTER this point, so the previous file's titles may differ in case only.
+    const keyOf = e => String(e.title || '').toLowerCase().replace(/\s+/g, ' ').trim() + '|' + (e.date || '');
+    const prevByKey = new Map();
+    for (const p of (Array.isArray(prevEvents) ? prevEvents : [])) {
+        if (!isPmAth(p) || (!p.gameResult && !p.placement)) continue;
+        prevByKey.set(keyOf(p), p);
+    }
+    if (!prevByKey.size) return out;
+    for (const ev of (Array.isArray(events) ? events : [])) {
+        if (!isPmAth(ev) || ev.gameResult || ev.placement) continue;
+        const p = prevByKey.get(keyOf(ev));
+        if (!p || p === ev) continue;
+        const src = p.gameResult ? (p.scoreSource || '') : 'PAW';
+        if (!src || (only && !only.includes(src))) continue;
+        const key = failedKeyFor(src, ev);
+        if (!key) continue;
+        const iso = lastGood ? lastGood[key] : null;
+        const age = iso ? nowMs - new Date(iso).getTime() : NaN;
+        if (!(age >= 0 && age <= maxMs)) { out.stale++; if (!out.staleKeys.includes(key)) out.staleKeys.push(key); continue; }
+        for (const f of PM_RESULT_FIELDS) { if (p[f] !== undefined && p[f] !== null && p[f] !== '') ev[f] = p[f]; }
+        ev.resultCarried = true;
+        out.carried++;
+        out.bySource[src] = (out.bySource[src] || 0) + 1;
+        out.byKey[key] = (out.byKey[key] || 0) + 1;
+    }
+    return out;
+}
+
 // ---- Eckert Art Gallery season-page parser (2026-11-09) ----------------------
 // Pure and harness-testable. millersville.edu/eckertartgallery/current-season/ is a
 // hand-edited page: one block per exhibition -- a heading, "Exhibition Dates: <Month D>
@@ -7052,6 +7096,48 @@ async function runScraper() {
     // MaxPreps). Score-fill ONLY — never creates rows; runs BEFORE MaxPreps/Hudl so the
     // precedence is D3 → MaxPreps → Hudl (both later blocks skip rows that already carry
     // gameResult). No page for Cross Country or Wrestling (MaxPreps stays their source).
+    // ---- Penn Manor result carry-forward state (2026-12-08) ----
+    // The three score blocks below record what they TRIED and what FAILED; pmResCarryRun()
+    // then lends back last run's results for the failed ones (see pmResultCarry). Stamps
+    // (resultLastGood in events-snapshot.json) are per District 3 sport / wrestling page /
+    // Hudl. First run after the patch has no stamps: the previous snapshot's own time
+    // stands in once, and is then written back so the 24h cap stays absolute.
+    const pmRes = { d3Tried: new Set(), d3Failed: new Set(), d3All: false, d3NameFor: null,
+                    pawTried: false, pawFailed: new Set(), pawAll: false, hudlFailed: false, hudlOk: false,
+                    lastGood: {}, boot: null, carried: 0, bySource: {}, byKey: {} };
+    try {
+        const snap = JSON.parse(fs.readFileSync(path.join(__dirname, '../events-snapshot.json'), 'utf8'));
+        if (snap && snap.resultLastGood && typeof snap.resultLastGood === 'object' && Object.keys(snap.resultLastGood).length) pmRes.lastGood = { ...snap.resultLastGood };
+        else if (snap && snap.lastSnapshotAt) pmRes.boot = snap.lastSnapshotAt;
+    } catch (_) { /* no snapshot yet -- nothing to carry from */ }
+    // A row reused whole from the previous file (Penn Manor feed carry-forward) must not keep a stale flag.
+    for (const ev of events) { if (ev && ev.resultCarried) delete ev.resultCarried; }
+    const pmResFailedKey = (src, ev) => {
+        const t = ev.tags || [];
+        let key = '';
+        if (src === 'D3') {
+            const name = pmRes.d3NameFor ? pmRes.d3NameFor(ev) : '';
+            if (name && (pmRes.d3All || pmRes.d3Failed.has(name))) key = 'D3:' + name;
+        } else if (src === 'PAW') {
+            const g = t.includes('Girls') ? 'Girls' : 'Boys';
+            if (t.includes('Wrestling') && (pmRes.pawAll || pmRes.pawFailed.has(g))) key = 'PAW:' + g;
+        } else if (src === 'Hudl') {
+            if (pmRes.hudlFailed) key = 'Hudl';
+        }
+        if (key && !pmRes.lastGood[key] && pmRes.boot) pmRes.lastGood[key] = pmRes.boot;
+        return key;
+    };
+    const pmResCarryRun = (only) => {
+        try {
+            const r = pmResultCarry(events, pmPrevLoad().prevEvents, pmResFailedKey, pmRes.lastGood, Date.now(), PM_CARRY_MAX_MS, only);
+            pmRes.carried += r.carried;
+            for (const [k, n] of Object.entries(r.bySource)) pmRes.bySource[k] = (pmRes.bySource[k] || 0) + n;
+            for (const [k, n] of Object.entries(r.byKey)) pmRes.byKey[k] = (pmRes.byKey[k] || 0) + n;
+            if (r.carried) console.log(`♻️ PM results: carried forward ${r.carried} result(s) from the last good run — ${Object.entries(r.byKey).map(([k, n]) => `${k} ×${n}`).join(', ')}`);
+            if (r.stale) console.log(`♻️ PM results: ${r.stale} result(s) NOT carried — last good fetch is unknown or older than ${Math.round(PM_CARRY_MAX_MS / 3600000)}h for ${r.staleKeys.join(', ')}`);
+        } catch (e) { console.log(`  ⚠️ PM result carry-forward error: ${e.message}`); }
+    };
+
     try {
         const D3_BASE = 'https://powerranking.gimpsoftware.com/';
         // PM sport tag + gender tag -> D3 sport name (file & ranking page share it).
@@ -7070,6 +7156,7 @@ async function runScraper() {
         const isVarsityRow = ev => { const t = ev.tags || []; return t.includes('PM') && t.includes('Athletics') && !t.includes('JV') && !t.includes('Jr High'); };
         const rowGender = ev => { const t = ev.tags || []; return t.includes('Girls') ? 'Girls' : t.includes('Boys') ? 'Boys' : ''; };
         const rowSport = ev => (ev.tags || []).find(t => sportsList.includes(t)) || '';
+        pmRes.d3NameFor = ev => { const s = rowSport(ev), g = rowGender(ev); const d = D3_SPORTS.find(x => x.sport === s && (!x.gender || x.gender === g)); return d ? d.d3 : ''; };   // 2026-12-08 result carry
         const oppNorm = s => String(s || '').toLowerCase().replace(/\(\d+\)/g, '').replace(/\b(high school|senior high school|senior|jr\/sr|junior|area|hs)\b/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim().split(' ')[0] || '';
         const stripHtml = h => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
         // 2026-12-07: a sport is fetched for as long as it has a PLAYED game on the site (the
@@ -7091,19 +7178,26 @@ async function runScraper() {
                 const fileUrl = D3_BASE + 'Schedules/' + encodeURIComponent('Penn_Manor' + d.d3.replace(/ /g, '_') + '.html');
                 const rankUrl = D3_BASE + 'Rankings/' + encodeURIComponent(d.d3 + '3Ranking.html');
                 const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 10000);
+                pmRes.d3Tried.add(d.d3);
                 try {
                     const r = await fetch(fileUrl, { headers: baseHeaders, signal: ctrl.signal });
                     if (!r.ok) {
                         console.log(`  ⚠️ D3 ${d.d3}: HTTP ${r.status} on schedule file`);
                         // 2026-12-07: a 404 is the standing "no schedule file" (Golf - Boys); anything else is a miss.
-                        if (r.status !== 404) recordMiss('district3', 'District 3 results', d.d3 + ': HTTP ' + r.status, { partial: true });
+                        if (r.status !== 404) { recordMiss('district3', 'District 3 results', d.d3 + ': HTTP ' + r.status, { partial: true }); pmRes.d3Failed.add(d.d3); }
                         continue;
                     }
                     const text = stripHtml(await r.text());
                     // "2026-09-23 A vs Cedar Crest(3) T 1-1"  (upcoming rows read "0-0" with no letter)
                     const games = [...text.matchAll(/(\d{4}-\d{2}-\d{2})\s+([HAN])\s+(?:vs|at)\s+(.+?)\s+([WLT])\s+(\d+)\s*-\s*(\d+)\b/g)]
                         .map(m => ({ date: m[1], ha: m[2], opp: m[3].trim(), result: m[4], score: `${m[5]}-${m[6]}` }));
-                    if (!games.length) { console.log(`  ⚠️ D3 ${d.d3}: 0 played games parsed — first 200 chars: ${text.slice(0, 200)}`); continue; }
+                    if (!games.length) {
+                        console.log(`  ⚠️ D3 ${d.d3}: 0 played games parsed — first 200 chars: ${text.slice(0, 200)}`);
+                        // 2026-12-08: a real schedule file always carries dated rows, played or not ("2026-12-08 A vs
+                        // Exeter Township(3) 0-0"). None at all = not the file (the "One moment, please..." wall).
+                        if (!/\d{4}-\d{2}-\d{2}\s+[HAN]\s+(?:vs|at)\s/.test(text)) { pmRes.d3Failed.add(d.d3); recordMiss('district3', 'District 3 results', d.d3 + ': no schedule rows in the answer (challenge page?)', { partial: true }); }
+                        continue;
+                    }
                     // Stale-season guard (2026-11-04): the D3 site keeps LAST season's
                     // schedule file + ranking row until this season's first result
                     // posts (Boys Basketball: 22 games, all 2025-12..2026-03, "rows
@@ -7141,6 +7235,7 @@ async function runScraper() {
                 } catch (e) {
                     console.log(`  ⚠️ D3 ${d.d3}: ${e.name === 'AbortError' ? 'timeout after 10s' : e.message}`);
                     recordMiss('district3', 'District 3 results', d.d3 + ': ' + (e.name === 'AbortError' ? 'timeout after 10s' : e.message), { partial: true });
+                    pmRes.d3Failed.add(d.d3);
                 } finally { clearTimeout(timer); }
             }
             console.log(`🏆 D3 results applied: ${d3Filled} game(s) across ${active.length} sport(s)`);
@@ -7149,7 +7244,7 @@ async function runScraper() {
             else if (d3Filled === 0) console.log(`  ⚠️ D3: 0 games parsed across all sports (challenge page or feed change?) — records check skipped; MaxPreps/Hudl fill scores this run`);   // 2026-10-07: the 17:45Z "One moment, please" wall printed a vacuous ✓
             else console.log(`  ✓ PM records match District 3 for every active sport`);
         }
-    } catch (e) { console.log(`  ⚠️ District 3 results error: ${e.message}`); recordMiss('district3', 'District 3 results', e); }
+    } catch (e) { console.log(`  ⚠️ District 3 results error: ${e.message}`); recordMiss('district3', 'District 3 results', e); pmRes.d3All = true; }
 
     // ===== PENN MANOR WRESTLING FROM PA-WRESTLING.COM (2026-12-07) =====
     // District 3 publishes no wrestling file and MaxPreps refuses the build, so wrestling
@@ -7290,12 +7385,16 @@ async function runScraper() {
                     pawFails.push(team.gender + ': ' + why);
                 }
             }
+            pmRes.pawTried = true; for (const f of pawFails) pmRes.pawFailed.add(String(f).split(':')[0]);   // 2026-12-08 result carry
             // One miss per run: a full miss when BOTH pages failed, partial when one did.
             if (pawFails.length) recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', pawFails.join(' | '), { partial: pawFails.length < PAW_TEAMS.length });
             console.log(`🤼 PA-Wrestling applied: ${pawDuals} dual result(s), ${pawPlaced} placement row(s)`);
             if (pawNotes.length) { console.log('  ℹ️ PA-Wrestling rows not applied:'); pawNotes.forEach(n => console.log(`     • ${n}`)); }
         }
-    } catch (e) { console.log(`  ⚠️ PA-Wrestling error: ${e.message}`); recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', e); }
+    } catch (e) { console.log(`  ⚠️ PA-Wrestling error: ${e.message}`); recordMiss('paWrestling', 'PA-Wrestling (Penn Manor wrestling)', e); pmRes.pawAll = true; }
+    // Result carry, pass 1 (2026-12-08): District 3 and wrestling results whose source failed
+    // this run. Runs BEFORE Hudl so a carried District 3 score is not replaced by Hudl's.
+    pmResCarryRun(['D3', 'PAW']);
 
     // ===== PENN MANOR SCORES FROM MAXPREPS =====
     // RETIRED 2026-12-07 (Adam's go). MaxPreps answers HTTP 403 to GitHub's build servers
@@ -7527,7 +7626,16 @@ async function runScraper() {
             }
             console.log(`📺 Hudl scores filled: ${hudlScoreMatches} games (gaps District 3 and PA-Wrestling left)`);
         }
-    } catch (e) { console.log(`  ⚠️ Hudl scores error: ${e.message}`); }
+    } catch (e) { console.log(`  ⚠️ Hudl scores error: ${e.message}`); pmRes.hudlFailed = true; }
+    // Result carry, pass 2 (2026-12-08): Hudl-supplied scores when the Penn Manor Hudl fetch
+    // missed (any pmHudl source miss) or returned no scores at all.
+    try {
+        const hudlMissed = sourceMisses.some(m => m.key === 'pmHudl');
+        const hudlHas = !!(global._hudlScores && global._hudlScores.size > 0);
+        if (hudlMissed || !hudlHas) pmRes.hudlFailed = true;
+        pmRes.hudlOk = !pmRes.hudlFailed;
+    } catch (_) { pmRes.hudlFailed = true; }
+    pmResCarryRun(['Hudl']);
 
     // Score order (2026-11-11): Penn Manor rows read Comets-FIRST everywhere. D3 posts some
     // losses winner-first ("L 7-0" at Lower Dauphin, "L 4-1" vs Manheim Central) while MaxPreps
@@ -8806,7 +8914,16 @@ async function runScraper() {
                 athletics: pmCarry.ok.athletics ? nowIsoForLastGood : (prevLastGood.athletics || null),
                 manor: pmCarry.ok.manor ? nowIsoForLastGood : (prevLastGood.manor || null),   // 2026-10-07
                 eckert: pmCarry.ok.eckert ? nowIsoForLastGood : (prevLastGood.eckert || null)   // 2026-11-09
-            }
+            },
+            // resultLastGood (2026-12-08): ISO of the last GOOD fetch per Penn Manor score source
+            // (District 3 per sport, wrestling per page, Hudl). A failed source keeps its old stamp.
+            resultLastGood: (() => {
+                const o = { ...pmRes.lastGood };
+                if (!pmRes.d3All) for (const n of pmRes.d3Tried) if (!pmRes.d3Failed.has(n)) o['D3:' + n] = nowIsoForLastGood;
+                if (pmRes.pawTried && !pmRes.pawAll) for (const g of ['Boys', 'Girls']) if (!pmRes.pawFailed.has(g)) o['PAW:' + g] = nowIsoForLastGood;
+                if (pmRes.hudlOk) o.Hudl = nowIsoForLastGood;
+                return o;
+            })()
         };
         fs.writeFileSync(snapshotPath, JSON.stringify(snapshot));
 
@@ -9149,6 +9266,10 @@ async function runScraper() {
                 const ratio = muHudlInWindow ? muHudlMatchCount / muHudlInWindow : null;
                 add('muHudl.pairRatio', muHudlInWindow < 10 || ratio >= 0.5, { matched: muHudlMatchCount, inWindow: muHudlInWindow, value: ratio === null ? null : Number(ratio.toFixed(2)), min: 0.5 });
                 add('pmHudl.matched', pmHudlWithBroadcasts === 0 || pmHudlMatched > 0, { matched: pmHudlMatched, withBroadcasts: pmHudlWithBroadcasts });
+                // Penn Manor results (2026-12-08): carried-forward results keep the display whole, but a
+                // score SOURCE failed -- stay red, like the carried feeds above.
+                const pmResCarried = deduped.filter(e => e.resultCarried).length;
+                add('pmResults.carried', pmResCarried === 0, { value: pmResCarried, ...(pmResCarried ? { carriedForward: pmResCarried, sources: Object.keys(pmRes.byKey) } : {}) });
                 const failing = checks.filter(c => !c.ok).map(c => c.key);
                 return { ok: failing.length === 0, failing, checks };
             })(),
@@ -9200,7 +9321,9 @@ async function runScraper() {
                     const list = Object.values(teams).sort((a, b) => b.played - a.played || a.team.localeCompare(b.team));
                     const played = list.reduce((a, r) => a + r.played, 0), withResult = list.reduce((a, r) => a + r.withResult, 0);
                     console.log(`🏅 PM results coverage: ${withResult} of ${played} played varsity event(s) carry a result` + (list.filter(r => r.played >= 3 && !r.withResult).length ? ` — none for: ${list.filter(r => r.played >= 3 && !r.withResult).map(r => r.team + ' (' + r.played + ')').join(', ')}` : ''));
-                    return { played, withResult, teams: list };
+                    const carriedRows = deduped.filter(e => e.resultCarried);
+                    if (carriedRows.length) console.log(`♻️ PM results: ${carriedRows.length} result(s) on the site this run are carried from the last good run`);
+                    return { played, withResult, teams: list, carried: carriedRows.length, carriedFrom: Object.keys(pmRes.byKey) };
                 } catch (e) { console.log(`  ⚠️ PM results coverage error: ${e.message}`); return null; }
             })()
         };
@@ -9805,7 +9928,7 @@ async function runScraper() {
 
     // Source-miss tally (2026-11-24): fold this run's recordMiss() calls into today's
     // status-history.json entry. Last thing before the ping so the news feeds count.
-    flushSourceMisses({ pennManorGeneral: pmCarry.general, pennManorAthletics: pmCarry.athletics, manor: pmCarry.manor, eckert: pmCarry.eckert });
+    flushSourceMisses({ pennManorGeneral: pmCarry.general, pennManorAthletics: pmCarry.athletics, manor: pmCarry.manor, eckert: pmCarry.eckert, district3: pmRes.bySource.D3 || 0, paWrestling: pmRes.bySource.PAW || 0, pmHudl: pmRes.bySource.Hudl || 0 });
 
     // Dead-man switch ping. If the GitHub Action secret HEALTHCHECK_URL is set, ping it
     // when the scrape completes. If the scrape never finishes (hang, crash, GitHub Actions

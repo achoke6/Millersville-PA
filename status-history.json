@@ -3515,21 +3515,21 @@
     },
     {
       "date": "2026-12-08",
-      "ts": "2026-12-08T16:25:02.531Z",
-      "totalEvents": 1847,
+      "ts": "2026-12-08T17:53:40.517Z",
+      "totalEvents": 1852,
       "sources": {
         "muAthletics": 361,
         "muCalendar": 200,
         "artsmu": 38,
         "eckert": 5,
         "campsAlumni": 9,
-        "muGetInvolved": 432,
+        "muGetInvolved": 430,
         "pennManor": 621,
         "borough": 40,
         "vfw": 9,
         "phantomPower": 21,
         "community": 13,
-        "manor": 30,
+        "manor": 37,
         "raneyCellars": 6,
         "theBackyard": 23,
         "muHudlBroadcasts": 102
@@ -3546,24 +3546,24 @@
         "vfw": "2027-01-08",
         "phantomPower": "2027-04-30",
         "community": "2027-05-16",
-        "manor": "2027-10-04",
+        "manor": "2027-12-07",
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 13,
+      "runs": 18,
       "misses": {
         "manor": {
           "label": "Manor Township",
-          "count": 1,
-          "partial": 3,
-          "lastTs": "2026-12-08T16:25:14.739Z",
+          "count": 3,
+          "partial": 4,
+          "lastTs": "2026-12-08T17:05:14.206Z",
           "lastError": "page 2: Request failed with status code 500"
         },
         "dseRec": {
           "label": "Intramural signups (DSE Rec)",
-          "count": 13,
+          "count": 18,
           "partial": 0,
-          "lastTs": "2026-12-08T16:25:14.739Z",
+          "lastTs": "2026-12-08T17:54:01.559Z",
           "lastError": "unexpected payload shape"
         },
         "weather": {
@@ -3575,13 +3575,20 @@
         },
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
+          "count": 3,
+          "partial": 0,
+          "lastTs": "2026-12-08T16:54:41.915Z",
+          "lastError": "Boys: fetch failed | Girls: fetch failed"
+        },
+        "newsBorough": {
+          "label": "News: Borough",
           "count": 1,
           "partial": 0,
-          "lastTs": "2026-12-08T11:54:04.495Z",
-          "lastError": "Boys: fetch failed | Girls: fetch failed"
+          "lastTs": "2026-12-08T17:54:01.559Z",
+          "lastError": "fetch failed"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-08T16:25:02.531Z"
+  "lastUpdated": "2026-12-08T17:53:40.517Z"
 }

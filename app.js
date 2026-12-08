@@ -1401,6 +1401,12 @@ const eventMatchesFeed = (e) => window.eventMatchModule.eventMatchesFeed(e, feed
 function getEventKey(e) {
     return (e.title || '') + '|' + (e.date || '');
 }
+// 2026-12-08: an event key written into the page. Escaping & first keeps the browser from
+// decoding entity text in a title ("JIMMIE&#x27;S") before the click handler reads it --
+// that mismatch left the row unopenable. evKeyAttr = plain attribute value; evKeyJs = a
+// quoted script value for use inside a double-quoted on* attribute.
+function evKeyAttr(key) { return String(key ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+function evKeyJs(key) { return evKeyAttr(JSON.stringify(String(key ?? ''))); }
 
 // A registration event (youth sports signups; PM community events that carry a
 // deadline) asks people to REGISTER, not buy a ticket — so the UI shows a
@@ -1542,7 +1548,7 @@ function signupDeadlineRow(e, nowMs) {
     // Ticket packages get a 🎟 marker so the row reads as a purchase, not a
     // registration (2026-08-06); the popup's CTA is the matching "🎟 Buy Tickets".
     const rowIcon = isTicketPackage(e) ? '🎟 ' : '';
-    return `<a href="#" class="home-signup-item${urgency}" onclick="event.preventDefault();window.openEventDetails(${JSON.stringify(signupKey).replace(/"/g, '&quot;')})">
+    return `<a href="#" class="home-signup-item${urgency}" onclick="event.preventDefault();window.openEventDetails(${evKeyJs(signupKey)})">
         <div class="home-signup-main">
             <span class="home-signup-org">${rowIcon}${escHtml(cleanTitle)}</span>
             ${sub ? `<span class="home-signup-sub">${escHtml(sub)}</span>` : ''}
@@ -1589,7 +1595,7 @@ function signupProgramRow(e, nowMs) {
     const url = getRegisterUrl(e);
     const openTag = e._synthetic
         ? `<a href="${escHtml(url)}" target="_blank" rel="noopener" class="home-signup-item">`
-        : `<a href="#" class="home-signup-item" onclick="event.preventDefault();window.openEventDetails(${JSON.stringify(getEventKey(e)).replace(/"/g, '&quot;')})">`;
+        : `<a href="#" class="home-signup-item" onclick="event.preventDefault();window.openEventDetails(${evKeyJs(getEventKey(e))})">`;
     return `${openTag}
         <div class="home-signup-main">
             <span class="home-signup-org">${escHtml(cleanTitle)}</span>
@@ -5096,7 +5102,7 @@ function spReporterId() {
 }
 function spReportedScore(key) { try { return (JSON.parse(localStorage.getItem('mapp_reported') || '{}'))[key] || null; } catch (_) { return null; } }
 function spRememberReport(key, score) { try { const m = JSON.parse(localStorage.getItem('mapp_reported') || '{}'); m[key] = score; localStorage.setItem('mapp_reported', JSON.stringify(m)); } catch (_) {} }
-function spKeyAttr(key) { return JSON.stringify(key).replace(/"/g, '&quot;'); }
+function spKeyAttr(key) { return evKeyJs(key); }
 // The row's right-hand cell for an ended, unscored game: "Final", or the Report control
 // when the game can take reports (stopPropagation keeps the row's own popup closed).
 function spFinalCell(e) {
@@ -5193,7 +5199,7 @@ function spGameRow(e, mode) {
     const home = spIsHome(e);
     const lvl = spLevelWord(e);
     const icon = info ? info.icon : (SPORT_ICON[sportsList.find(s => (e.tags || []).includes(s))] || '🏅');
-    const key = JSON.stringify(getEventKey(e)).replace(/"/g, '&quot;');
+    const key = evKeyJs(getEventKey(e));
     const venue = (e.location && e.location !== 'TBD') ? e.location : '';
     const hints = spRowHints(e);
 
@@ -6352,7 +6358,7 @@ function buildEventCard(e,isSportsPage){
     // Card-level identifier that addToCalendar uses to find the event in allEvents.
     // Uses sourceLink when available; otherwise title+date as a fallback (matches the
     // composite key strategy used by openEventDetails and search hit-handling).
-    const cardKey = getEventKey(e).replace(/"/g, '&quot;');
+    const cardKey = evKeyAttr(getEventKey(e));
     const calBtn = '';   // 📥 RETIRED 2026-08-07 (declutter).
     // Share button — uses Web Share API on mobile (native share sheet with
     // iMessage/AirDrop/Slack/etc.) and falls back to clipboard copy on
@@ -6365,7 +6371,7 @@ function buildEventCard(e,isSportsPage){
     // tickets, stream, description more/less) call stopPropagation so their
     // action wins over the card-level click.
     const modalKey = cardKey; // same composite key as cardKey
-    const cardOnclick = `onclick="window.openEventDetails(&quot;${modalKey}&quot;)" style="cursor:pointer;"`;
+    const cardOnclick = `onclick="window.openEventDetails(${evKeyJs(getEventKey(e))})" style="cursor:pointer;"`;
 
     // Star renders inline before the title so it's visually anchored to the
     // event name rather than floating in the corner. Older layout used
@@ -6907,7 +6913,7 @@ function buildTimelineItem(e, now, opts = {}) {
     // Wrap badges + stream icon in a single flex cluster so they stay
     // right-anchored and never wrap to a new line below the title.
     // Empty cluster is hidden via `.tl-badges:empty { display: none; }` in CSS.
-    return `<div class="tl-item${typeClass}${tlFavClass}" data-event-key="${eventKey.replace(/"/g, '&quot;')}" onclick="window.openEventDetails(${JSON.stringify(eventKey).replace(/"/g, '&quot;')})">
+    return `<div class="tl-item${typeClass}${tlFavClass}" data-event-key="${evKeyAttr(eventKey)}" onclick="window.openEventDetails(${evKeyJs(eventKey)})">
         <span class="tl-time">${timeStr}</span>
         ${locLine ? `<div class="tl-stack">${content}${locLine}</div>` : content}
     </div>`;
@@ -9706,7 +9712,7 @@ function renderFoodPage(){
         if (next){
             const nd = new Date(next._dateMs);
             const ndTxt = nd.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
-            const nk = JSON.stringify(getEventKey(next)).replace(/"/g, '&quot;');
+            const nk = evKeyJs(getEventKey(next));
             html += `<p role="button" tabindex="0" onclick="window.openEventDetails(${nk})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.openEventDetails(${nk})}" style="grid-column:1/-1;cursor:pointer;font-size:0.82rem;color:var(--text-muted);margin:2px 0 14px;">🍕 Free food returns <strong>${ndTxt}</strong> · ${escHtml(next.title || '')} →</p>`;
         } else if (muAffiliation !== 'townie'){
             html += `<p style="grid-column:1/-1;font-size:0.8rem;color:var(--text-muted);margin:2px 0 12px;">🍕 No free-food events scheduled — they return with the semester.</p>`;
@@ -10046,8 +10052,8 @@ function runSearch(q) {
         eventHits.forEach(e => {
             const d = new Date(e.date);
             const src = (e.tags||[])[0] || '';
-            const eventKey = getEventKey(e).replace(/"/g, '&quot;').replace(/'/g, "\\'");
-            const clickAction = `document.getElementById('search-overlay').remove();window.openEventDetails('${eventKey}');`;
+            const eventKey = evKeyJs(getEventKey(e));
+            const clickAction = `document.getElementById('search-overlay').remove();window.openEventDetails(${eventKey});`;
             html += `<div class="search-result" onclick="${clickAction}">
                 <span style="font-size:0.7rem;color:var(--text-muted);">${src}</span>
                 <p style="font-weight:600;margin:2px 0;">${e.title}</p>
@@ -10073,8 +10079,8 @@ function runSearch(q) {
         sportHits.forEach(e => {
             const d = new Date(e.date);
             const src = (e.tags||[])[0] || '';
-            const eventKey = getEventKey(e).replace(/"/g, '&quot;').replace(/'/g, "\\'");
-            const clickAction = `document.getElementById('search-overlay').remove();window.openEventDetails('${eventKey}');`;
+            const eventKey = evKeyJs(getEventKey(e));
+            const clickAction = `document.getElementById('search-overlay').remove();window.openEventDetails(${eventKey});`;
             html += `<div class="search-result" onclick="${clickAction}">
                 <span style="font-size:0.7rem;color:var(--text-muted);">${src}</span>
                 <p style="font-weight:600;margin:2px 0;">${e.title}</p>

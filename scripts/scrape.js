@@ -956,6 +956,7 @@ function decodeEntities(str) {
         .replace(/&mdash;|&#8212;/g, '\u2014')
         .replace(/&hellip;|&#8230;/g, '\u2026')
         .replace(/&#0?160;/g, ' ')
+        .replace(/&#(x[0-9a-fA-F]{1,6}|\d{1,7});/g, (m, n) => { const cp = /^x/i.test(n) ? parseInt(n.slice(1), 16) : parseInt(n, 10); if (cp === 38) return '&#38;'; return (cp >= 32 && cp <= 0x10FFFF && !(cp >= 0xD800 && cp <= 0xDFFF) && !(cp >= 127 && cp <= 159)) ? String.fromCodePoint(cp) : m; })
         .replace(/&#0?38;|&amp;/g, '&');
 }
 

@@ -8496,7 +8496,13 @@ async function runScraper() {
             // listing at showtime, crafts stay in the MU description.
             const familyFunFest = /^family fun fest\b/i.test(winner.title || '');
             let timeMerged = false;
-            if ((candidates[0].ensembleAlias || familyFunFest) && isArtsmuEvent(loser.event) && !isArtsmuEvent(winner)
+            // AM/PM slip (2026-12-08): MU Calendar listed Rivers & Big Sky Quartet at 7:30 AM,
+            // the box office (and the description) at 7:30 PM. An artsmu twin EXACTLY 12 hours
+            // later than the MU Calendar winner is that slip -- take the box office time. Any
+            // other gap is left alone (a room booking vs a showtime is not this).
+            const amPmSlip = isArtsmuEvent(loser.event) && !isArtsmuEvent(winner) && !!loser.event.date
+                && parseEventInstant(loser.event.date) - parseEventInstant(winner.date) === 12 * 3600e3;
+            if ((candidates[0].ensembleAlias || familyFunFest || amPmSlip) && isArtsmuEvent(loser.event) && !isArtsmuEvent(winner)
                 && loser.event.date && parseEventInstant(loser.event.date) !== parseEventInstant(winner.date)) {
                 winner.date = loser.event.date;
                 delete winner.allDay;   // 2026-12-01: an MU Calendar all-day (12:00 AM) winner that takes artsmu's real showtime is not all-day any more

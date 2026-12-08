@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:54:01.557Z",
+  "generatedAt": "2026-12-08T03:53:56.725Z",
   "totalEvents": 1852,
   "withDescription": 716,
   "withImage": 139,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 41,
-    "lastSyncAt": "2026-12-08T02:51:18.906Z"
+    "lastSyncAt": "2026-12-08T03:51:24.137Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T02:53:40.825Z"
+    "checkedAt": "2026-12-08T03:53:53.140Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -355,7 +355,7 @@
     "other": 91
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T02:52:20.617Z",
+    "generatedAt": "2026-12-08T03:52:23.607Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,
@@ -395,7 +395,7 @@
     ]
   },
   "pmResults": {
-    "played": 115,
+    "played": 117,
     "withResult": 83,
     "teams": [
       {
@@ -527,11 +527,25 @@
         "lastPlayed": "2026-12-03"
       },
       {
+        "team": "Boys Swimming",
+        "played": 1,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-12-07"
+      },
+      {
         "team": "Girls Bowling",
         "played": 1,
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-12-03"
+      },
+      {
+        "team": "Girls Swimming",
+        "played": 1,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-12-07"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:25:02.531Z",
+  "generatedAt": "2026-12-08T16:34:55.405Z",
   "totalEvents": 1847,
   "withDescription": 718,
   "withImage": 140,
@@ -170,13 +170,13 @@
       "Campus Life": 1
     },
     "stalePast": 41,
-    "lastSyncAt": "2026-12-08T16:22:49.527Z"
+    "lastSyncAt": "2026-12-08T16:32:48.148Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T16:24:58.565Z"
+    "checkedAt": "2026-12-08T16:34:51.896Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -184,8 +184,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -238,9 +240,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 30,
-        "min": 10
+        "min": 10,
+        "carriedForward": 30
       },
       {
         "key": "muHudl.pairRatio",
@@ -259,6 +262,20 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "JIMMIE'S CHICKEN SHACK w/ The Kozaks|2026-12-19T01:00:00.000Z",
+      "firstSeenAt": "2026-12-08T16:34:55.403Z",
+      "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks",
+      "source": "Other",
+      "date": "2026-12-19T01:00:00.000Z"
+    },
+    {
+      "key": "MENTALIA'S STUPID DRAG SHOW|2026-12-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-08T16:34:55.403Z",
+      "title": "MENTALIA'S STUPID DRAG SHOW",
+      "source": "Other",
+      "date": "2026-12-24T01:00:00.000Z"
+    },
     {
       "key": "Moose Ultimate Formal|2026-12-04T21:00:00.000Z",
       "firstSeenAt": "2026-12-08T16:25:02.529Z",
@@ -314,23 +331,9 @@
       "title": "Boys JV Wrestling @ Hempfield High School",
       "source": "PM",
       "date": "2026-12-10T00:30:00.000Z"
-    },
-    {
-      "key": "Millersville University Field Hockey at #3 East Stroudsburg|2026-11-07T18:00:00.000Z",
-      "firstSeenAt": "2026-12-07T18:53:50.928Z",
-      "title": "Millersville University Field Hockey at #3 East Stroudsburg",
-      "source": "MU",
-      "date": "2026-11-07T18:00:00.000Z"
-    },
-    {
-      "key": "Redefined|2027-01-09T01:00:00.000Z",
-      "firstSeenAt": "2026-12-07T18:16:34.657Z",
-      "title": "Redefined",
-      "source": "Other",
-      "date": "2027-01-09T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 3,
+  "addedLastRun": 2,
   "skippedByRule": {
     "total": 464,
     "reasons": {
@@ -358,7 +361,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T16:24:00.925Z",
+    "generatedAt": "2026-12-08T16:34:17.464Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,

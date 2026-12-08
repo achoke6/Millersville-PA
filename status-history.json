@@ -3515,7 +3515,7 @@
     },
     {
       "date": "2026-12-08",
-      "ts": "2026-12-08T16:25:02.531Z",
+      "ts": "2026-12-08T16:34:55.405Z",
       "totalEvents": 1847,
       "sources": {
         "muAthletics": 361,
@@ -3550,20 +3550,21 @@
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 13,
+      "runs": 14,
       "misses": {
         "manor": {
           "label": "Manor Township",
-          "count": 1,
+          "count": 2,
           "partial": 3,
-          "lastTs": "2026-12-08T16:25:14.739Z",
-          "lastError": "page 2: Request failed with status code 500"
+          "lastTs": "2026-12-08T16:35:06.996Z",
+          "lastError": "page 1: Request failed with status code 500",
+          "lastCarried": 30
         },
         "dseRec": {
           "label": "Intramural signups (DSE Rec)",
-          "count": 13,
+          "count": 14,
           "partial": 0,
-          "lastTs": "2026-12-08T16:25:14.739Z",
+          "lastTs": "2026-12-08T16:35:06.996Z",
           "lastError": "unexpected payload shape"
         },
         "weather": {
@@ -3583,5 +3584,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T16:25:02.531Z"
+  "lastUpdated": "2026-12-08T16:34:55.405Z"
 }

@@ -1928,6 +1928,26 @@ async function runScraper() {
         }, null, 2));
         console.log(`✅ Weather saved: ${muTemp || '--'}°F, ${condition}`);
     } catch (e) { console.error("❌ Weather error:", e.message); recordMiss('weather', 'Weather', e); }
+    // ---- Side-file and link carry-forward stamps (2026-12-08, phase 3) ----
+    // sideLastGood in events-snapshot.json: ISO of the last GOOD fetch per key ('wx:forecast',
+    // 'link:pmHudl', 'news:newsBorough', 'clubs'...). The main snapshot writer saves it; blocks
+    // that run after that writer (clubs directory, news) are covered by sideSave() at the end.
+    const sideState = { last: {}, carried: {} };
+    try {
+        const snap = JSON.parse(fs.readFileSync(path.join(__dirname, '../events-snapshot.json'), 'utf8'));
+        if (snap && snap.sideLastGood && typeof snap.sideLastGood === 'object') sideState.last = { ...snap.sideLastGood };
+    } catch (_) { /* no snapshot yet */ }
+    const sideFresh = (key, maxMs = PM_CARRY_MAX_MS) => { const iso = sideState.last[key]; const age = iso ? Date.now() - new Date(iso).getTime() : NaN; return age >= 0 && age <= maxMs; };
+    const sideGood = (key) => { sideState.last[key] = new Date().toISOString(); };
+    const sideSave = () => {
+        try {
+            const p = path.join(__dirname, '../events-snapshot.json');
+            const snap = JSON.parse(fs.readFileSync(p, 'utf8'));
+            snap.sideLastGood = { ...sideState.last };
+            fs.writeFileSync(p, JSON.stringify(snap));
+        } catch (e) { console.log(`  ⚠️ carry-forward stamps not saved: ${e.message}`); }
+    };
+
     // ===== MU WEATHER CENTER (forecast, 7-day, observations, discussion, images, videos) =====
     // Scrapes the Millersville University Weather Information Center — plain
     // server-rendered HTML with stable table IDs — and writes weather-mu.json
@@ -2094,6 +2114,34 @@ async function runScraper() {
             }
         } catch (e) { console.log(`  ⚠️ MU videos unavailable: ${e.message}`); recordMiss('muWeatherCenter', 'MU Weather Center', 'videos: ' + e.message, { partial: true }); }
 
+        // Section carry-forward (2026-12-08, phase 3): when part of the Weather Center failed this
+        // run, an empty section takes the previous file's copy -- 24h for the forecast, 7-day,
+        // daily summary and discussion (each shows its own issue time), 3h for observations, 7 days
+        // for videos. Only when a Weather Center miss was recorded: an empty section on a clean run
+        // (no videos posted, a new month's summary) is real and is left empty.
+        try {
+            let prevWx = null;
+            try { prevWx = JSON.parse(fs.readFileSync(path.join(__dirname, '../weather-mu.json'), 'utf8')); } catch (_) { prevWx = null; }
+            const WX_SECTIONS = [
+                ['forecast', w => !!(w.forecast && w.forecast.periods && w.forecast.periods.length), PM_CARRY_MAX_MS],
+                ['sevenDay', w => !!(w.sevenDay && w.sevenDay.days && w.sevenDay.days.length), PM_CARRY_MAX_MS],
+                ['observations', w => !!(w.observations && w.observations.length), 3 * 3600000],
+                ['dailySummary', w => !!(w.dailySummary && w.dailySummary.days && w.dailySummary.days.length), PM_CARRY_MAX_MS],
+                ['discussion', w => !!(w.discussion && w.discussion.excerpt), PM_CARRY_MAX_MS],
+                ['videos', w => !!(w.videos && w.videos.length), 7 * PM_CARRY_MAX_MS]
+            ];
+            const wxMissed = sourceMisses.some(m => m.key === 'muWeatherCenter');
+            const wxCarried = [];
+            for (const [sec, has, maxMs] of WX_SECTIONS) {
+                if (has(muWx)) { sideGood('wx:' + sec); continue; }
+                if (wxMissed && prevWx && has(prevWx) && sideFresh('wx:' + sec, maxMs)) { muWx[sec] = prevWx[sec]; wxCarried.push(sec); }
+            }
+            if (wxCarried.length) {
+                muWx.carried = wxCarried;
+                sideState.carried.muWeatherCenter = wxCarried.length;
+                console.log(`♻️ MU Weather Center: carried forward ${wxCarried.join(', ')} from the last good run`);
+            }
+        } catch (e) { console.log(`  ⚠️ MU Weather Center carry-forward error: ${e.message}`); }
         fs.writeFileSync(path.join(__dirname, '../weather-mu.json'), JSON.stringify(muWx, null, 2));
         console.log(`✅ MU Weather Center saved (forecast ${muWx.forecast.periods.length}, 7-day ${muWx.sevenDay.days.length}, obs ${muWx.observations.length}, daily ${muWx.dailySummary ? muWx.dailySummary.days.length : 0}, videos ${muWx.videos.length})`);
     } catch (e) { console.error('❌ MU Weather Center error:', e.message); recordMiss('muWeatherCenter', 'MU Weather Center', e); }
@@ -2272,12 +2320,19 @@ async function runScraper() {
     // rows are set aside and the previous build's rows for that source stand in. Carried
     // runs keep the feeds.carried health check RED -- the source failed even if the display
     // did not. Rows are found by identity, not position, so a block may remove rows freely.
-    const feedState = { marks: {}, last: {}, ok: {}, carried: {} };
+    const feedState = { marks: {}, last: {}, ok: {}, carried: {}, store: {}, rows: {} };
     try {
         const snap = JSON.parse(fs.readFileSync(path.join(__dirname, '../events-snapshot.json'), 'utf8'));
         if (snap && snap.feedLastGood && typeof snap.feedLastGood === 'object') feedState.last = { ...snap.feedLastGood };
+        if (snap && snap.feedRows && typeof snap.feedRows === 'object') feedState.store = { ...snap.feedRows };   // phase 3: opts.keepRows sources
     } catch (_) { /* no snapshot yet */ }
     const feedMark = (key) => { feedState.marks[key] = { seen: new Set(events), misses: sourceMisses.length }; };
+    // opts (phase 3): alsoMiss = other miss keys that count as a partial failure of this source
+    // (MU Athletics is built from the schedule pages too); keepRows = keep this run's rows, as
+    // fetched, in events-snapshot.json and carry THOSE -- for a source whose rows mostly merge
+    // into another source's rows and so never appear in events.json under its own stamp (MU Arts:
+    // 38 fetched, 1 surviving row; the other 37 hand their ticket link, price and time to a
+    // calendar twin).
     const feedGuard = (key, label, opts = {}) => {
         try {
             const mk = feedState.marks[key];
@@ -2285,10 +2340,16 @@ async function runScraper() {
             const fresh = events.filter(e => !mk.seen.has(e));
             for (const r of fresh) { if (r && !r.srcFeed) r.srcFeed = key; }
             const mine = sourceMisses.slice(mk.misses).filter(m => m.key === key);
-            const miss = mine.some(m => !m.partial) ? 'hard' : mine.length ? 'partial' : '';
-            const prevRows = pmPrevLoad().prevEvents.filter(e => e && e.srcFeed === key);
+            const also = Array.isArray(opts.alsoMiss) && sourceMisses.some(m => opts.alsoMiss.includes(m.key));
+            const miss = mine.some(m => !m.partial) ? 'hard' : (mine.length || also) ? 'partial' : '';
+            const stored = opts.keepRows && Array.isArray(feedState.store[key]) && feedState.store[key].length ? feedState.store[key] : null;
+            const prevRows = stored || pmPrevLoad().prevEvents.filter(e => e && e.srcFeed === key);
             const plan = feedCarryPlan(fresh.length, prevRows.length, feedState.last[key], miss, Date.now(), opts);
-            if (!plan.fail) { feedState.ok[key] = fresh.length; return; }
+            if (!plan.fail) {
+                feedState.ok[key] = fresh.length;
+                if (opts.keepRows) feedState.rows[key] = JSON.parse(JSON.stringify(fresh));
+                return;
+            }
             if (plan.silent) recordMiss(key, label, plan.why, { partial: true });
             if (!plan.carry) { console.log(`♻️ ${label}: ${plan.why} — no carry-forward (${plan.reason})`); return; }
             const drop = new Set(fresh);
@@ -2777,7 +2838,7 @@ async function runScraper() {
         }
     };
 
-    feedGuard('muAthletics', 'MU Athletics');
+    feedGuard('muAthletics', 'MU Athletics', { alsoMiss: ['muSchedulePages'] });
     // ===== 2. PENN MANOR GENERAL CALENDAR (TEC REST — past + future in one window) =====
     // Every category; athletics rows are skipped in the loop below because block 2a
     // emits them from the pre-filtered athletics query. The zero-record throw stays
@@ -3947,6 +4008,40 @@ async function runScraper() {
         console.log(`  📺 MU matched ${muHudlMatchCount} broadcasts to events (${muHudlOpponentMatches} via opponent+time, title had no sport word)`);
     } catch (e) { console.log(`  ⚠️ MU Hudl broadcast check error: ${e.message}`); recordMiss('muHudlBroadcasts', 'Hudl broadcasts (MU)', e); }
 
+    // ---- Stream / recap link carry-forward (2026-12-08, phase 3) ----
+    // The Watch link on a game comes from Hudl (Penn Manor), the PSAC network via Hudl (MU), or
+    // the MU schedule pages; the MU recap link comes from the schedule pages. When one of those
+    // recorded a miss this run, a game that had a link in the previous build and has none now
+    // keeps the old one (24h cap from that source's last clean run). A source that answered is
+    // believed: a link it no longer lists is not kept.
+    try {
+        for (const ev of events) { if (ev && ev.linkCarried) delete ev.linkCarried; }
+        const linkMissed = k => sourceMisses.some(m => m.key === k);
+        const isAthRow = e => { const t = (e && e.tags) || []; return t.includes('Athletics') || t.includes('Athletic Competitions'); };
+        const linkKey = e => String(e.title || '').toLowerCase().replace(/\s+/g, ' ').trim() + '|' + (e.date || '');
+        const linkSrc = (u, isPM) => /fan\.hudl\.com/.test(u) ? 'pmHudl' : /psacsportsdigitalnetwork\.com/.test(u) ? 'muHudlBroadcasts' : isPM ? '' : 'muSchedulePages';
+        const SCHED_RE = /\/schedule(\/\d{4})?$/;
+        const prevBy = new Map();
+        for (const p of pmPrevLoad().prevEvents) { if (isAthRow(p) && (p.streamLink || p.sourceLink)) prevBy.set(linkKey(p), p); }
+        const lent = {};
+        for (const ev of events) {
+            if (!isAthRow(ev)) continue;
+            const p = prevBy.get(linkKey(ev));
+            if (!p || p === ev) continue;
+            const isPM = (ev.tags || []).includes('PM');
+            if (!ev.streamLink && p.streamLink) {
+                const src = linkSrc(String(p.streamLink), isPM);
+                if (src && linkMissed(src) && sideFresh('link:' + src)) { ev.streamLink = p.streamLink; ev.linkCarried = true; lent[src] = (lent[src] || 0) + 1; }
+            }
+            if (!isPM && linkMissed('muSchedulePages') && sideFresh('link:muSchedulePages')
+                && SCHED_RE.test(ev.sourceLink || '') && /^https:\/\/millersvilleathletics\.com\//.test(p.sourceLink || '') && !SCHED_RE.test(p.sourceLink)) {
+                ev.sourceLink = p.sourceLink; ev.linkCarried = true; lent.muSchedulePages = (lent.muSchedulePages || 0) + 1;
+            }
+        }
+        for (const k of ['pmHudl', 'muHudlBroadcasts', 'muSchedulePages']) { if (!linkMissed(k)) sideGood('link:' + k); }
+        for (const [k, n] of Object.entries(lent)) feedState.carried['links:' + k] = n;
+        if (Object.keys(lent).length) console.log(`♻️ Game links: carried forward ${Object.entries(lent).map(([k, n]) => `${k} ×${n}`).join(', ')} from the last good run`);
+    } catch (e) { console.log(`  ⚠️ Game link carry-forward error: ${e.message}`); }
     feedMark('muCalendar');
     // ===== 3. MU CALENDAR (NON-SPORT EVENTS ONLY) =====
     try {
@@ -4540,7 +4635,7 @@ async function runScraper() {
         }
         console.log(`✅ artsmu.com: ${artsCount} new events (${artsSkipped} skipped, ${artsFailed} failed)`);
     } catch (e) { console.error("❌ artsmu.com error:", e.message); recordMiss('artsmu', 'MU Arts (artsmu.com)', e); }
-    feedGuard('artsmu', 'MU Arts (artsmu.com)');
+    feedGuard('artsmu', 'MU Arts (artsmu.com)', { keepRows: true });
     // ===== 3c. ECKERT ART GALLERY (current-season page — receptions + gallery talks) =====
     // The gallery in the Winter Center runs 3–4 exhibitions a year, each with a
     // reception (and usually a gallery talk) announced on its season page, often
@@ -8998,6 +9093,10 @@ async function runScraper() {
                 manor: pmCarry.ok.manor ? nowIsoForLastGood : (prevLastGood.manor || null),   // 2026-10-07
                 eckert: pmCarry.ok.eckert ? nowIsoForLastGood : (prevLastGood.eckert || null)   // 2026-11-09
             },
+            // sideLastGood / feedRows (2026-12-08, phase 3): side-file and link stamps, and the
+            // fetched rows of keepRows sources (a failed source keeps its previous stored rows).
+            sideLastGood: { ...sideState.last },
+            feedRows: { ...feedState.store, ...feedState.rows },
             // feedLastGood (2026-12-08): per event source, the last GOOD run and how many rows it
             // added ({ good, n }). A failed source keeps its old entry, so the 24h cap is absolute.
             feedLastGood: (() => {
@@ -9801,9 +9900,29 @@ async function runScraper() {
         }
         orgs = dedupedOrgs;
 
-        fs.writeFileSync(path.join(__dirname, '../clubs.json'), JSON.stringify(orgs, null, 2));
+        // Directory carry-forward (2026-12-08, phase 3): when GetInvolved returns no organizations
+        // the file used to be rewritten from event-mined names only, dropping every API-backed
+        // entry. Keep the previous file instead, for up to 7 days from the last good fetch.
+        let clubsKeep = false;
+        try {
+            if (apiCount > 0) sideGood('clubs');
+            else {
+                let prevClubs = [];
+                try { prevClubs = JSON.parse(fs.readFileSync(path.join(__dirname, '../clubs.json'), 'utf8')); } catch (_) { prevClubs = []; }
+                const prevApi = (Array.isArray(prevClubs) ? prevClubs : []).filter(o => o && o.id).length;
+                if (prevApi > 0) {
+                    recordMiss('clubsDirectory', 'Clubs directory', `GetInvolved returned 0 organizations (previous file has ${prevApi})`, { partial: true });
+                    if (sideFresh('clubs', 7 * PM_CARRY_MAX_MS)) {
+                        clubsKeep = true;
+                        sideState.carried.clubsDirectory = prevClubs.length;
+                        console.log(`♻️ Clubs directory: GetInvolved returned 0 organizations — kept the previous file (${prevClubs.length} organizations)`);
+                    } else console.log('♻️ Clubs directory: GetInvolved returned 0 organizations — no carry-forward (last good fetch unknown or more than 7 days ago)');
+                }
+            }
+        } catch (e) { console.log(`  ⚠️ Clubs directory carry-forward error: ${e.message}`); }
+        if (!clubsKeep) fs.writeFileSync(path.join(__dirname, '../clubs.json'), JSON.stringify(orgs, null, 2));
         const eventDerivedCount = orgs.length - apiCount - manualCount;
-        console.log(`✅ Clubs directory: ${orgs.length} organizations saved (${apiCount} from API + ${eventDerivedCount} from events + ${manualCount} manual, ${dedupedCount} merged)`);
+        if (!clubsKeep) console.log(`✅ Clubs directory: ${orgs.length} organizations saved (${apiCount} from API + ${eventDerivedCount} from events + ${manualCount} manual, ${dedupedCount} merged)`);
     } catch (e) {
         console.error("❌ Clubs directory error:", e.message); recordMiss('clubsDirectory', 'Clubs directory', e);
     }
@@ -9992,6 +10111,35 @@ async function runScraper() {
             console.log(`  ✅ MU Review: ${Math.min(10, (xml.match(/<item>/g)||[]).length)} articles`);
         } catch (e) { console.error("❌ The Review RSS error:", e.message); recordMiss('newsReview', 'News: MU Review', e); }
 
+        // Per-feed carry-forward (2026-12-08, phase 3): a feed that returned nothing this run, or
+        // fewer than half of what the previous file holds for it, keeps the previous file's
+        // articles for that feed (24h cap from its last good run). news.json is written after
+        // status.json, so a news carry shows on the Source Misses card, not the health banner.
+        try {
+            let prevNews = [];
+            try { prevNews = JSON.parse(fs.readFileSync(path.join(__dirname, '../news.json'), 'utf8')); } catch (_) { prevNews = []; }
+            if (!Array.isArray(prevNews)) prevNews = [];
+            const NEWS_FEEDS = [
+                ['Millersville News', 'newsMU', 'News: MU'], ['The Snapper', 'newsSnapper', 'News: The Snapper'],
+                ['Millersville Borough', 'newsBorough', 'News: Borough'], ['Penn Manor News', 'newsPM', 'News: Penn Manor'],
+                ['MU Athletics', 'newsMUAthletics', 'News: MU Athletics'], ['MU Review', 'newsReview', 'News: MU Review']
+            ];
+            for (const [source, missKey, label] of NEWS_FEEDS) {
+                const have = news.filter(n => n && n.source === source).length;
+                const prevItems = prevNews.filter(n => n && n.source === source);
+                const failed = have === 0 ? prevItems.length > 0 : (prevItems.length >= 6 && have < Math.floor(prevItems.length / 2));
+                if (!failed) { if (have) sideGood('news:' + missKey); continue; }
+                if (!sourceMisses.some(m => m.key === missKey)) recordMiss(missKey, label, `only ${have} article(s) against ${prevItems.length} in the previous file`, { partial: true });
+                if (sideFresh('news:' + missKey)) {
+                    news = news.filter(n => !(n && n.source === source)).concat(prevItems);
+                    sideState.carried[missKey] = prevItems.length;
+                    console.log(`♻️ ${label}: carried forward ${prevItems.length} article(s) from the last good run`);
+                } else {
+                    console.log(`♻️ ${label}: failed — no carry-forward (last good run unknown or more than 24h ago)`);
+                }
+            }
+        } catch (e) { console.log(`  ⚠️ News carry-forward error: ${e.message}`); }
+
         // Deduplicate news by link
         const seenLinks = new Set();
         news = news.filter(n => {
@@ -10021,7 +10169,8 @@ async function runScraper() {
 
     // Source-miss tally (2026-11-24): fold this run's recordMiss() calls into today's
     // status-history.json entry. Last thing before the ping so the news feeds count.
-    flushSourceMisses({ pennManorGeneral: pmCarry.general, pennManorAthletics: pmCarry.athletics, manor: pmCarry.manor, eckert: pmCarry.eckert, ...feedState.carried, district3: pmRes.bySource.D3 || 0, paWrestling: pmRes.bySource.PAW || 0, pmHudl: pmRes.bySource.Hudl || 0 });
+    sideSave();   // 2026-12-08 phase 3: clubs + news stamps are set after the snapshot was written
+    flushSourceMisses({ pennManorGeneral: pmCarry.general, pennManorAthletics: pmCarry.athletics, manor: pmCarry.manor, eckert: pmCarry.eckert, ...sideState.carried, ...feedState.carried, district3: pmRes.bySource.D3 || 0, paWrestling: pmRes.bySource.PAW || 0, pmHudl: pmRes.bySource.Hudl || 0 });
 
     // Dead-man switch ping. If the GitHub Action secret HEALTHCHECK_URL is set, ping it
     // when the scrape completes. If the scrape never finishes (hang, crash, GitHub Actions

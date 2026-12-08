@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:55:00.291Z",
+  "generatedAt": "2026-12-08T11:53:55.764Z",
   "totalEvents": 1852,
   "withDescription": 716,
   "withImage": 139,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 41,
-    "lastSyncAt": "2026-12-08T10:51:19.082Z"
+    "lastSyncAt": "2026-12-08T11:51:32.368Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T10:54:55.985Z"
+    "checkedAt": "2026-12-08T11:53:32.154Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -355,7 +355,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T10:52:23.079Z",
+    "generatedAt": "2026-12-08T11:52:42.719Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,
@@ -396,7 +396,7 @@
   },
   "pmResults": {
     "played": 117,
-    "withResult": 83,
+    "withResult": 80,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -497,10 +497,8 @@
       {
         "team": "Boys Wrestling",
         "played": 2,
-        "withResult": 2,
-        "sources": {
-          "PA-Wrestling": 2
-        },
+        "withResult": 0,
+        "sources": {},
         "lastPlayed": "2026-12-05"
       },
       {
@@ -513,10 +511,8 @@
       {
         "team": "Girls Wrestling",
         "played": 2,
-        "withResult": 1,
-        "sources": {
-          "PA-Wrestling": 1
-        },
+        "withResult": 0,
+        "sources": {},
         "lastPlayed": "2026-12-05"
       },
       {

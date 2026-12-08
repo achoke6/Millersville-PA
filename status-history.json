@@ -3515,7 +3515,7 @@
     },
     {
       "date": "2026-12-08",
-      "ts": "2026-12-08T10:55:00.291Z",
+      "ts": "2026-12-08T11:53:55.764Z",
       "totalEvents": 1852,
       "sources": {
         "muAthletics": 361,
@@ -3550,7 +3550,7 @@
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 6,
+      "runs": 7,
       "misses": {
         "manor": {
           "label": "Manor Township",
@@ -3561,9 +3561,9 @@
         },
         "dseRec": {
           "label": "Intramural signups (DSE Rec)",
-          "count": 6,
+          "count": 7,
           "partial": 0,
-          "lastTs": "2026-12-08T10:55:08.528Z",
+          "lastTs": "2026-12-08T11:54:04.495Z",
           "lastError": "unexpected payload shape"
         },
         "weather": {
@@ -3572,9 +3572,16 @@
           "partial": 1,
           "lastTs": "2026-12-08T06:58:21.290Z",
           "lastError": "Open-Meteo: fetch failed"
+        },
+        "paWrestling": {
+          "label": "PA-Wrestling (Penn Manor wrestling)",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-08T11:54:04.495Z",
+          "lastError": "Boys: fetch failed | Girls: fetch failed"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-08T10:55:00.291Z"
+  "lastUpdated": "2026-12-08T11:53:55.764Z"
 }

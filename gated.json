@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T19:39:46.885Z",
+ "generatedAt": "2026-12-08T19:58:13.993Z",
  "scope": "upcoming mu-only rows (hidden from Locals), grouped by the classifier rule that gated them; repeats collapsed per title; club sports listed by ruling; non-classifier mu-only rows counted under other",
  "itemCap": 200,
  "order": [
@@ -28,8 +28,8 @@
  },
  "counts": {
   "default-closed": {
-   "rows": 58,
-   "titles": 26
+   "rows": 59,
+   "titles": 27
   },
   "category": {
    "rows": 1,
@@ -196,6 +196,15 @@
     "count": 6,
     "key": "Real Talk, Real Skills|2027-02-04T17:00:00.000Z",
     "link": "https://getinvolved.millersville.edu/event/12832494"
+   },
+   {
+    "title": "UAB and Campus Rec Ski and Snow Boarding Trip",
+    "org": "Campus Recreation",
+    "source": "GetInvolved",
+    "next": "2027-02-11",
+    "count": 1,
+    "key": "UAB and Campus Rec Ski and Snow Boarding Trip|2027-02-11T18:30:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/13022209"
    },
    {
     "title": "Academic Resilience Speaker Series",
@@ -412,9 +421,9 @@
   ]
  },
  "other": {
-  "total": 87,
+  "total": 88,
   "bySource": {
-   "MU Calendar / sheet": 5,
+   "MU Calendar / sheet": 6,
    "HUB": 51,
    "Jesus Dogs": 18,
    "The Backyard": 12,

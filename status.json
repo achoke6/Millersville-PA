@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:58:14.242Z",
+  "generatedAt": "2026-12-08T20:53:44.765Z",
   "totalEvents": 1854,
   "withDescription": 720,
   "withImage": 141,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 43,
-    "lastSyncAt": "2026-12-08T19:55:30.889Z"
+    "lastSyncAt": "2026-12-08T20:51:16.578Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T19:58:10.263Z"
+    "checkedAt": "2026-12-08T20:53:41.606Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -268,6 +268,20 @@
   },
   "recentlyAdded": [
     {
+      "key": "Planning Commission-CANCELED|2026-12-15T00:00:00.000Z",
+      "firstSeenAt": "2026-12-08T20:29:39.517Z",
+      "title": "Planning Commission-CANCELED",
+      "source": "Manor",
+      "date": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting-CANCELED|2026-12-30T13:30:00.000Z",
+      "firstSeenAt": "2026-12-08T20:29:39.517Z",
+      "title": "Traffic Commission Meeting-CANCELED",
+      "source": "Manor",
+      "date": "2026-12-30T13:30:00.000Z"
+    },
+    {
       "key": "Holiday Resin Crafts Round 2|2026-12-10T15:00:00.000Z",
       "firstSeenAt": "2026-12-08T19:58:14.239Z",
       "title": "Holiday Resin Crafts Round 2",
@@ -322,23 +336,9 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-12-02T00:00:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
-      "firstSeenAt": "2026-12-08T17:53:40.514Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-12-07T00:00:00.000Z"
-    },
-    {
-      "key": "JIMMIE'S CHICKEN SHACK w/ The Kozaks|2026-12-19T01:00:00.000Z",
-      "firstSeenAt": "2026-12-08T16:34:55.403Z",
-      "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks",
-      "source": "Other",
-      "date": "2026-12-19T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 2,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 464,
     "reasons": {
@@ -366,7 +366,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T19:56:37.257Z",
+    "generatedAt": "2026-12-08T20:52:23.146Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,

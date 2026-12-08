@@ -6047,14 +6047,19 @@ async function runScraper() {
         });
         if (!dseRes.ok) throw new Error(`HTTP ${dseRes.status}`);
         const dseJson = await dseRes.json();
-        if (dseJson.status !== 'success' || !Array.isArray(dseJson?.data?.sports)) {
+        // 2026-12-08: sports arrives as a keyed object ({"0":..,"1":..,"2":..,"4":..}) once the
+        // feed's list has a gap (PHP json_encode) -- same quirk as events_groups. Accept both.
+        const dseSportsRaw = dseJson?.data?.sports;
+        const dseSports = Array.isArray(dseSportsRaw) ? dseSportsRaw
+            : (dseSportsRaw && typeof dseSportsRaw === 'object') ? Object.values(dseSportsRaw) : null;
+        if (dseJson.status !== 'success' || !dseSports) {
             throw new Error('unexpected payload shape');
         }
         const seasonName = dseJson.data.active_season?.name || '';
         const IM_MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
         const nowMs = Date.now();
         let added = 0, closedSports = 0, divisionsSeen = 0;
-        for (const sport of dseJson.data.sports) {
+        for (const sport of dseSports) {
             const divisions = Object.values(sport.events_groups || {}).flat();
             divisionsSeen += divisions.length;
             const open = [];

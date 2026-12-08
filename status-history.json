@@ -3515,8 +3515,8 @@
     },
     {
       "date": "2026-12-08",
-      "ts": "2026-12-08T15:53:27.610Z",
-      "totalEvents": 1854,
+      "ts": "2026-12-08T16:25:02.531Z",
+      "totalEvents": 1847,
       "sources": {
         "muAthletics": 361,
         "muCalendar": 200,
@@ -3526,10 +3526,10 @@
         "muGetInvolved": 432,
         "pennManor": 621,
         "borough": 40,
-        "vfw": 8,
+        "vfw": 9,
         "phantomPower": 21,
         "community": 13,
-        "manor": 37,
+        "manor": 30,
         "raneyCellars": 6,
         "theBackyard": 23,
         "muHudlBroadcasts": 102
@@ -3543,28 +3543,27 @@
         "muGetInvolved": "2027-10-27",
         "pennManor": "2027-11-30",
         "borough": "2027-10-31",
-        "vfw": "2026-12-24",
+        "vfw": "2027-01-08",
         "phantomPower": "2027-04-30",
         "community": "2027-05-16",
-        "manor": "2027-12-07",
+        "manor": "2027-10-04",
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 12,
+      "runs": 13,
       "misses": {
         "manor": {
           "label": "Manor Township",
           "count": 1,
-          "partial": 2,
-          "lastTs": "2026-12-08T13:53:26.798Z",
-          "lastError": "page 1: Request failed with status code 403",
-          "lastCarried": 37
+          "partial": 3,
+          "lastTs": "2026-12-08T16:25:14.739Z",
+          "lastError": "page 2: Request failed with status code 500"
         },
         "dseRec": {
           "label": "Intramural signups (DSE Rec)",
-          "count": 12,
+          "count": 13,
           "partial": 0,
-          "lastTs": "2026-12-08T15:53:30.972Z",
+          "lastTs": "2026-12-08T16:25:14.739Z",
           "lastError": "unexpected payload shape"
         },
         "weather": {
@@ -3584,5 +3583,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T15:53:27.610Z"
+  "lastUpdated": "2026-12-08T16:25:02.531Z"
 }

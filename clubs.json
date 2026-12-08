@@ -178,9 +178,9 @@
   },
   {
     "name": "Bard Hall Residence Hall",
-    "category": "Social",
+    "category": "Service",
     "categories": [
-      "Social"
+      "Service"
     ],
     "shortName": "Bard Hall",
     "id": ""
@@ -267,10 +267,8 @@
   },
   {
     "name": "Campus Life",
-    "category": "Final Stretch",
-    "categories": [
-      "Final Stretch"
-    ],
+    "category": "",
+    "categories": [],
     "shortName": "",
     "id": ""
   },
@@ -381,14 +379,14 @@
     "id": "millersvilleclubbaseball"
   },
   {
-    "name": "Club Cheerleading",
-    "category": "Sports and Leisure",
+    "name": "Club cheerleading",
+    "category": "Meeting",
     "categories": [
-      "Sports and Leisure",
-      "Meeting"
+      "Meeting",
+      "Social"
     ],
     "shortName": "Club Cheerleading",
-    "id": "na"
+    "id": ""
   },
   {
     "name": "Club Softball of Millersville University",
@@ -1088,11 +1086,8 @@
   },
   {
     "name": "Men's Club Soccer",
-    "category": "Competition",
-    "categories": [
-      "Competition",
-      "Sporting"
-    ],
+    "category": "",
+    "categories": [],
     "shortName": "Men's Club Soccer",
     "id": ""
   },
@@ -1190,13 +1185,13 @@
   },
   {
     "name": "Millersville University Marauder Marching Band",
-    "category": "Fundraiser",
+    "category": "Academic",
     "categories": [
-      "Fundraiser",
-      "Social"
+      "Academic",
+      "Arts & Culture"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "\"Marauder\" Marching Band",
+    "id": "mummb"
   },
   {
     "name": "Mixed Martial Arts Club",

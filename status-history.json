@@ -1,42 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-09",
-      "ts": "2026-09-10T00:53:17.325Z",
-      "totalEvents": 1656,
-      "sources": {
-        "muAthletics": 317,
-        "muCalendar": 158,
-        "artsmu": 22,
-        "campsAlumni": 41,
-        "muGetInvolved": 401,
-        "pennManor": 412,
-        "borough": 66,
-        "vfw": 12,
-        "phantomPower": 11,
-        "community": 22,
-        "manor": 41,
-        "raneyCellars": 7,
-        "theBackyard": 12,
-        "muHudlBroadcasts": 61
-      },
-      "newestDates": {
-        "muAthletics": "2027-05-27",
-        "muCalendar": "2027-06-04",
-        "artsmu": "2027-05-02",
-        "campsAlumni": "2027-04-03",
-        "muGetInvolved": "2027-04-29",
-        "pennManor": "2027-09-09",
-        "borough": "2026-12-25",
-        "vfw": "2026-10-22",
-        "phantomPower": "2026-10-04",
-        "community": "2027-04-16",
-        "manor": "2027-09-06",
-        "raneyCellars": "2026-09-11",
-        "theBackyard": "2026-10-12"
-      }
-    },
-    {
       "date": "2026-09-10",
       "ts": "2026-09-11T03:03:55.764Z",
       "totalEvents": 1667,
@@ -3474,19 +3438,19 @@
     },
     {
       "date": "2026-12-07",
-      "ts": "2026-12-07T17:55:19.797Z",
-      "totalEvents": 1876,
+      "ts": "2026-12-08T04:53:00.830Z",
+      "totalEvents": 1852,
       "sources": {
         "muAthletics": 361,
-        "muCalendar": 200,
+        "muCalendar": 199,
         "artsmu": 38,
         "eckert": 5,
         "campsAlumni": 9,
-        "muGetInvolved": 444,
-        "pennManor": 629,
-        "borough": 41,
+        "muGetInvolved": 431,
+        "pennManor": 621,
+        "borough": 40,
         "vfw": 8,
-        "phantomPower": 22,
+        "phantomPower": 21,
         "community": 13,
         "manor": 37,
         "raneyCellars": 6,
@@ -3505,11 +3469,11 @@
         "vfw": "2026-12-24",
         "phantomPower": "2027-04-30",
         "community": "2027-05-16",
-        "manor": "2027-12-02",
+        "manor": "2027-12-07",
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 21,
+      "runs": 34,
       "misses": {
         "newsBorough": {
           "label": "News: Borough",
@@ -3520,10 +3484,11 @@
         },
         "manor": {
           "label": "Manor Township",
-          "count": 1,
-          "partial": 5,
-          "lastTs": "2026-12-07T17:55:22.703Z",
-          "lastError": "page 3: Request failed with status code 500"
+          "count": 4,
+          "partial": 6,
+          "lastTs": "2026-12-08T04:53:06.502Z",
+          "lastError": "page 1: Request failed with status code 403",
+          "lastCarried": 37
         },
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
@@ -3538,9 +3503,86 @@
           "partial": 0,
           "lastTs": "2026-12-07T16:54:35.467Z",
           "lastError": "18 of 18 pages refused (HTTP 403 ×18)"
+        },
+        "dseRec": {
+          "label": "Intramural signups (DSE Rec)",
+          "count": 11,
+          "partial": 0,
+          "lastTs": "2026-12-08T04:53:06.502Z",
+          "lastError": "unexpected payload shape"
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "ts": "2026-12-08T15:53:27.610Z",
+      "totalEvents": 1854,
+      "sources": {
+        "muAthletics": 361,
+        "muCalendar": 200,
+        "artsmu": 38,
+        "eckert": 5,
+        "campsAlumni": 9,
+        "muGetInvolved": 432,
+        "pennManor": 621,
+        "borough": 40,
+        "vfw": 8,
+        "phantomPower": 21,
+        "community": 13,
+        "manor": 37,
+        "raneyCellars": 6,
+        "theBackyard": 23,
+        "muHudlBroadcasts": 102
+      },
+      "newestDates": {
+        "muAthletics": "2027-05-27",
+        "muCalendar": "2027-11-11",
+        "artsmu": "2027-06-04",
+        "eckert": "2027-03-23",
+        "campsAlumni": "2027-08-20",
+        "muGetInvolved": "2027-10-27",
+        "pennManor": "2027-11-30",
+        "borough": "2027-10-31",
+        "vfw": "2026-12-24",
+        "phantomPower": "2027-04-30",
+        "community": "2027-05-16",
+        "manor": "2027-12-07",
+        "raneyCellars": "2026-12-06",
+        "theBackyard": "2027-04-28"
+      },
+      "runs": 12,
+      "misses": {
+        "manor": {
+          "label": "Manor Township",
+          "count": 1,
+          "partial": 2,
+          "lastTs": "2026-12-08T13:53:26.798Z",
+          "lastError": "page 1: Request failed with status code 403",
+          "lastCarried": 37
+        },
+        "dseRec": {
+          "label": "Intramural signups (DSE Rec)",
+          "count": 12,
+          "partial": 0,
+          "lastTs": "2026-12-08T15:53:30.972Z",
+          "lastError": "unexpected payload shape"
+        },
+        "weather": {
+          "label": "Weather",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-08T06:58:21.290Z",
+          "lastError": "Open-Meteo: fetch failed"
+        },
+        "paWrestling": {
+          "label": "PA-Wrestling (Penn Manor wrestling)",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-08T11:54:04.495Z",
+          "lastError": "Boys: fetch failed | Girls: fetch failed"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-07T17:55:19.797Z"
+  "lastUpdated": "2026-12-08T15:53:27.610Z"
 }

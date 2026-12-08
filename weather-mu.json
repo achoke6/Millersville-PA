@@ -1,49 +1,33 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Monday, December 07, 2026 at 12:03 PM (Neidlinger, Nornhold, Student Meteorologists)",
+    "issued": "Tuesday, December 08, 2026 at 07:43 AM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
-        "period": "This afternoon",
-        "text": "Mostly sunny, windy and turning cooler. High: 56-60↓"
-      },
-      {
-        "period": "Tonight",
-        "text": "Clear with winds subsiding in the evening. Low: 30-34"
-      },
-      {
-        "period": "Tuesday",
+        "period": "Today",
         "text": "Sunny and seasonable. High: 48-52"
       },
       {
-        "period": "Tuesday Night",
+        "period": "Tonight",
         "text": "Clear skies. Low: 26-30"
       },
       {
         "period": "Wednesday",
         "text": "Mostly sunny and pleasant. High: 48-52"
+      },
+      {
+        "period": "Wednesday Night",
+        "text": "Partly cloudy. Low: 28-32"
+      },
+      {
+        "period": "Thursday",
+        "text": "Partly sunny and seasonable. High: 48-52"
       }
     ]
   },
   "sevenDay": {
-    "issued": "Monday, December 07, 2026 at 08:17 AM (Harris, Muller)",
+    "issued": "Tuesday, December 08, 2026 at 08:01 AM (Kyle Elliott)",
     "days": [
-      {
-        "period": "Monday",
-        "sky": "Partly Sunny",
-        "weather": "Windy",
-        "pop": "<10%",
-        "temp": "64↓",
-        "conf": "5"
-      },
-      {
-        "period": "Monday night",
-        "sky": "Clear Skies",
-        "weather": "Breezy",
-        "pop": "<10%",
-        "temp": "32",
-        "conf": "5"
-      },
       {
         "period": "Tuesday",
         "sky": "Sunny",
@@ -82,22 +66,22 @@
         "weather": "Seasonable",
         "pop": "<10%",
         "temp": "50",
-        "conf": "5"
+        "conf": "4"
       },
       {
         "period": "Thursday night",
         "sky": "Mostly Cloudy",
-        "weather": "Fair",
-        "pop": "20%",
+        "weather": "Isolated Shower",
+        "pop": "30%",
         "temp": "36",
         "conf": "4"
       },
       {
         "period": "Friday",
-        "sky": "Mostly Cloudy",
-        "weather": "Breezy",
+        "sky": "Clouds & Sun",
+        "weather": "Blustery",
         "pop": "20%",
-        "temp": "46",
+        "temp": "48",
         "conf": "4"
       },
       {
@@ -113,7 +97,15 @@
         "sky": "Mostly Sunny",
         "weather": "Seasonable",
         "pop": "<10%",
-        "temp": "upper 40s",
+        "temp": "48",
+        "conf": "4"
+      },
+      {
+        "period": "Saturday night",
+        "sky": "Mainly Clear",
+        "weather": "Fair",
+        "pop": "<10%",
+        "temp": "30",
         "conf": "4"
       },
       {
@@ -123,72 +115,80 @@
         "pop": "<10%",
         "temp": "mid 50s",
         "conf": "3"
+      },
+      {
+        "period": "Monday",
+        "sky": "Mostly Cloudy",
+        "weather": "Chance of Rain",
+        "pop": "40%",
+        "temp": "mid 50s",
+        "conf": "3"
       }
     ]
   },
   "observations": [
     {
-      "time": "12:00",
-      "temp": "59",
-      "dewpoint": "39",
-      "rh": "47",
-      "windDir": "NW",
-      "windSpeed": "12",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "11:00",
-      "temp": "58",
-      "dewpoint": "41",
-      "rh": "54",
-      "windDir": "NW",
-      "windSpeed": "14",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
       "time": "10:00",
-      "temp": "62",
-      "dewpoint": "48",
-      "rh": "60",
-      "windDir": "WNW",
-      "windSpeed": "9",
+      "temp": "43",
+      "dewpoint": "27",
+      "rh": "54",
+      "windDir": "WSW",
+      "windSpeed": "7",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
     },
     {
       "time": "09:00",
-      "temp": "63",
-      "dewpoint": "53",
-      "rh": "70",
+      "temp": "38",
+      "dewpoint": "26",
+      "rh": "61",
       "windDir": "WSW",
-      "windSpeed": "11",
+      "windSpeed": "3",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
     },
     {
       "time": "08:00",
-      "temp": "63",
-      "dewpoint": "56",
-      "rh": "76",
+      "temp": "35",
+      "dewpoint": "26",
+      "rh": "70",
       "windDir": "WSW",
-      "windSpeed": "11",
+      "windSpeed": "2",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
     },
     {
       "time": "07:00",
-      "temp": "62",
-      "dewpoint": "59",
-      "rh": "90",
-      "windDir": "SW",
-      "windSpeed": "5",
+      "temp": "33",
+      "dewpoint": "26",
+      "rh": "74",
+      "windDir": "WSW",
+      "windSpeed": "3",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "06:00",
+      "temp": "33",
+      "dewpoint": "26",
+      "rh": "72",
+      "windDir": "WNW",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "05:00",
+      "temp": "35",
+      "dewpoint": "25",
+      "rh": "66",
+      "windDir": "WNW",
+      "windSpeed": "2",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
@@ -262,19 +262,30 @@
         "windSpeed": "24",
         "windTime": "23:22",
         "rain": "0.28"
+      },
+      {
+        "date": "12/07",
+        "max": "64",
+        "maxTime": "08:44",
+        "min": "38",
+        "minTime": "23:58",
+        "windDir": "308",
+        "windSpeed": "31",
+        "windTime": "10:21",
+        "rain": "0.09"
       }
     ],
-    "totalRain": "0.69",
-    "ytdRain": "35.29",
+    "totalRain": "0.78",
+    "ytdRain": "35.38",
     "yearMax": "102",
     "yearMaxDate": "July 03",
     "yearMin": "1",
     "yearMinDate": "January 21"
   },
   "discussion": {
-    "headline": "wet and mild conditions to rule the roost this december",
-    "dateLine": "11:30 a.m. Friday, December 4, 2026, Update",
-    "excerpt": "The first few days of December have been tranquil and pleasantly mild across the Lower Susquehanna Valley. Southerly winds on the backside of a high pressure system over the western Atlantic ushered milder air into the region on Wednesday and Thursday. Under sunny skies, high temperatures reached the low 50s Wednesday afternoon. Despite a veil of high clouds on Thursday, temperatures were even higher and peaked in the upper 50s.. some 10-15°F above normal. …",
+    "headline": "quiet and seasonable pattern through 2nd weekend of december",
+    "dateLine": "11:30 a.m. Tuesday, December 8, 2026",
+    "excerpt": "The second week of December kicked off on a windy and mild note across northern MD and southeastern PA. However, a strong cold front moved through the region Monday morning. Behind it, west-northwesterly winds of 15-30 mph with gusts up to 50 mph ushered a much cooler and drier air mass into the Lower Susquehanna Valley Monday afternoon. After a morning high in the 60s, temperatures fell into the mid-to-upper 40s by sunset. …",
     "url": "https://www.millersville.edu/weathercenter/forecasts/weather-discussion.php"
   },
   "images": {
@@ -312,5 +323,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-07T17:51:33.834Z"
+  "updated": "2026-12-08T15:51:26.467Z"
 }

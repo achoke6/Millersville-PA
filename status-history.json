@@ -1,42 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-09",
-      "ts": "2026-09-10T00:53:17.325Z",
-      "totalEvents": 1656,
-      "sources": {
-        "muAthletics": 317,
-        "muCalendar": 158,
-        "artsmu": 22,
-        "campsAlumni": 41,
-        "muGetInvolved": 401,
-        "pennManor": 412,
-        "borough": 66,
-        "vfw": 12,
-        "phantomPower": 11,
-        "community": 22,
-        "manor": 41,
-        "raneyCellars": 7,
-        "theBackyard": 12,
-        "muHudlBroadcasts": 61
-      },
-      "newestDates": {
-        "muAthletics": "2027-05-27",
-        "muCalendar": "2027-06-04",
-        "artsmu": "2027-05-02",
-        "campsAlumni": "2027-04-03",
-        "muGetInvolved": "2027-04-29",
-        "pennManor": "2027-09-09",
-        "borough": "2026-12-25",
-        "vfw": "2026-10-22",
-        "phantomPower": "2026-10-04",
-        "community": "2027-04-16",
-        "manor": "2027-09-06",
-        "raneyCellars": "2026-09-11",
-        "theBackyard": "2026-10-12"
-      }
-    },
-    {
       "date": "2026-09-10",
       "ts": "2026-09-11T03:03:55.764Z",
       "totalEvents": 1667,
@@ -3548,7 +3512,62 @@
           "lastError": "unexpected payload shape"
         }
       }
+    },
+    {
+      "date": "2026-12-08",
+      "ts": "2026-12-08T05:53:55.951Z",
+      "totalEvents": 1845,
+      "sources": {
+        "muAthletics": 361,
+        "muCalendar": 199,
+        "artsmu": 38,
+        "eckert": 5,
+        "campsAlumni": 9,
+        "muGetInvolved": 431,
+        "pennManor": 621,
+        "borough": 40,
+        "vfw": 8,
+        "phantomPower": 21,
+        "community": 13,
+        "manor": 30,
+        "raneyCellars": 6,
+        "theBackyard": 23,
+        "muHudlBroadcasts": 102
+      },
+      "newestDates": {
+        "muAthletics": "2027-05-27",
+        "muCalendar": "2027-11-11",
+        "artsmu": "2027-06-04",
+        "eckert": "2027-03-23",
+        "campsAlumni": "2027-08-20",
+        "muGetInvolved": "2027-10-27",
+        "pennManor": "2027-11-30",
+        "borough": "2027-10-31",
+        "vfw": "2026-12-24",
+        "phantomPower": "2027-04-30",
+        "community": "2027-05-16",
+        "manor": "2027-10-04",
+        "raneyCellars": "2026-12-06",
+        "theBackyard": "2027-04-28"
+      },
+      "runs": 1,
+      "misses": {
+        "manor": {
+          "label": "Manor Township",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-08T05:54:04.543Z",
+          "lastError": "page 2: Request failed with status code 500"
+        },
+        "dseRec": {
+          "label": "Intramural signups (DSE Rec)",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-08T05:54:04.543Z",
+          "lastError": "unexpected payload shape"
+        }
+      }
     }
   ],
-  "lastUpdated": "2026-12-08T04:53:00.830Z"
+  "lastUpdated": "2026-12-08T05:53:55.951Z"
 }

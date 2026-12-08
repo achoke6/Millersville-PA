@@ -3474,7 +3474,7 @@
     },
     {
       "date": "2026-12-07",
-      "ts": "2026-12-08T03:53:56.725Z",
+      "ts": "2026-12-08T04:22:50.068Z",
       "totalEvents": 1852,
       "sources": {
         "muAthletics": 361,
@@ -3509,7 +3509,7 @@
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 32,
+      "runs": 33,
       "misses": {
         "newsBorough": {
           "label": "News: Borough",
@@ -3521,10 +3521,9 @@
         "manor": {
           "label": "Manor Township",
           "count": 3,
-          "partial": 5,
-          "lastTs": "2026-12-08T01:54:00.881Z",
-          "lastError": "page 1: Request failed with status code 503",
-          "lastCarried": 38
+          "partial": 6,
+          "lastTs": "2026-12-08T04:22:55.363Z",
+          "lastError": "page 3: Request failed with status code 500"
         },
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
@@ -3542,13 +3541,13 @@
         },
         "dseRec": {
           "label": "Intramural signups (DSE Rec)",
-          "count": 9,
+          "count": 10,
           "partial": 0,
-          "lastTs": "2026-12-08T03:53:59.136Z",
+          "lastTs": "2026-12-08T04:22:55.363Z",
           "lastError": "unexpected payload shape"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-08T03:53:56.725Z"
+  "lastUpdated": "2026-12-08T04:22:50.068Z"
 }

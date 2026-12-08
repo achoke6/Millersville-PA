@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T15:53:27.610Z",
-  "totalEvents": 1854,
+  "generatedAt": "2026-12-08T16:25:02.531Z",
+  "totalEvents": 1847,
   "withDescription": 718,
   "withImage": 140,
-  "familyFriendly": 50,
+  "familyFriendly": 51,
   "interests": {
     "causes": 27,
     "arts": 91,
-    "civic": 88,
+    "civic": 83,
     "greek": 19,
     "music": 98,
     "learn": 64,
@@ -16,7 +16,7 @@
     "active": 5,
     "reshall": 2
   },
-  "eventsToday": 22,
+  "eventsToday": 21,
   "sources": {
     "muAthletics": 361,
     "muCalendar": 200,
@@ -26,10 +26,10 @@
     "muGetInvolved": 432,
     "pennManor": 621,
     "borough": 40,
-    "vfw": 8,
+    "vfw": 9,
     "phantomPower": 21,
     "community": 13,
-    "manor": 37,
+    "manor": 30,
     "raneyCellars": 6,
     "theBackyard": 23,
     "muHudlBroadcasts": 102
@@ -69,7 +69,7 @@
     },
     "vfw": {
       "earliest": "2026-11-25T22:00:00.000Z",
-      "latest": "2026-12-24T21:00:00.000Z"
+      "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
       "earliest": "2026-12-09T01:00:00.000Z",
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-15T00:00:00.000Z",
-      "latest": "2027-12-07T00:00:00.000Z"
+      "latest": "2027-10-04T23:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -126,8 +126,8 @@
       "daysSinceMoved": 38
     },
     "vfw": {
-      "newest": "2026-12-24",
-      "daysSinceMoved": 6
+      "newest": "2027-01-08",
+      "daysSinceMoved": 0
     },
     "phantomPower": {
       "newest": "2027-04-30",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 28
     },
     "manor": {
-      "newest": "2027-12-07",
-      "daysSinceMoved": 1
+      "newest": "2027-10-04",
+      "daysSinceMoved": 65
     },
     "raneyCellars": {
       "newest": "2026-12-06",
@@ -164,17 +164,19 @@
     "openNoDeadline": 0
   },
   "reviewQueue": {
-    "pendingFuture": 0,
+    "pendingFuture": 1,
     "pendingPast": 16,
-    "pendingBySource": {},
+    "pendingBySource": {
+      "Campus Life": 1
+    },
     "stalePast": 41,
-    "lastSyncAt": "2026-12-08T15:51:24.515Z"
+    "lastSyncAt": "2026-12-08T16:22:49.527Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T15:53:21.987Z"
+    "checkedAt": "2026-12-08T16:24:58.565Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -237,7 +239,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 37,
+        "value": 30,
         "min": 10
       },
       {
@@ -258,6 +260,27 @@
   },
   "recentlyAdded": [
     {
+      "key": "Moose Ultimate Formal|2026-12-04T21:00:00.000Z",
+      "firstSeenAt": "2026-12-08T16:25:02.529Z",
+      "title": "Moose Ultimate Formal",
+      "source": "MU",
+      "date": "2026-12-04T21:00:00.000Z"
+    },
+    {
+      "key": "Family & Friends Christmas Party with Santa|2027-01-08T23:00:00.000Z",
+      "firstSeenAt": "2026-12-08T16:25:02.529Z",
+      "title": "Family & Friends Christmas Party with Santa",
+      "source": "Other",
+      "date": "2027-01-08T23:00:00.000Z"
+    },
+    {
+      "key": "MU Field Hockey RAD Talent ID Showcase|2027-02-14T13:00:00.000Z",
+      "firstSeenAt": "2026-12-08T16:25:02.529Z",
+      "title": "MU Field Hockey RAD Talent ID Showcase",
+      "source": "MU",
+      "date": "2027-02-14T13:00:00.000Z"
+    },
+    {
       "key": "Happy Hanukkah!|2026-12-04T00:00:00",
       "firstSeenAt": "2026-12-08T14:53:24.130Z",
       "title": "Happy Hanukkah!",
@@ -272,63 +295,42 @@
       "date": "2026-12-08T16:00:00.000Z"
     },
     {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-08T06:58:16.528Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-08T06:58:16.528Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-08T06:58:16.528Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-08T06:58:16.528Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-08T06:58:16.528Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-08T06:58:16.528Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-12-02T00:00:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
-      "firstSeenAt": "2026-12-08T06:58:16.528Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-12-07T00:00:00.000Z"
-    },
-    {
       "key": "Girls Varsity Wrestling @ Hempfield High School|2026-12-09T23:30:00.000Z",
       "firstSeenAt": "2026-12-07T22:54:00.393Z",
       "title": "Girls Varsity Wrestling @ Hempfield High School",
       "source": "PM",
       "date": "2026-12-09T23:30:00.000Z"
+    },
+    {
+      "key": "Boys Varsity Wrestling @ Hempfield High School|2026-12-10T00:30:00.000Z",
+      "firstSeenAt": "2026-12-07T22:54:00.393Z",
+      "title": "Boys Varsity Wrestling @ Hempfield High School",
+      "source": "PM",
+      "date": "2026-12-10T00:30:00.000Z"
+    },
+    {
+      "key": "Boys JV Wrestling @ Hempfield High School|2026-12-10T00:30:00.000Z",
+      "firstSeenAt": "2026-12-07T22:54:00.393Z",
+      "title": "Boys JV Wrestling @ Hempfield High School",
+      "source": "PM",
+      "date": "2026-12-10T00:30:00.000Z"
+    },
+    {
+      "key": "Millersville University Field Hockey at #3 East Stroudsburg|2026-11-07T18:00:00.000Z",
+      "firstSeenAt": "2026-12-07T18:53:50.928Z",
+      "title": "Millersville University Field Hockey at #3 East Stroudsburg",
+      "source": "MU",
+      "date": "2026-11-07T18:00:00.000Z"
+    },
+    {
+      "key": "Redefined|2027-01-09T01:00:00.000Z",
+      "firstSeenAt": "2026-12-07T18:16:34.657Z",
+      "title": "Redefined",
+      "source": "Other",
+      "date": "2027-01-09T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 3,
   "skippedByRule": {
     "total": 464,
     "reasons": {
@@ -353,10 +355,10 @@
       "club-org": 5,
       "title-meeting-tabling": 2
     },
-    "other": 88
+    "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T15:52:35.517Z",
+    "generatedAt": "2026-12-08T16:24:00.925Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T17:05:11.875Z",
-  "totalEvents": 1845,
+  "generatedAt": "2026-12-08T17:53:40.517Z",
+  "totalEvents": 1852,
   "withDescription": 718,
   "withImage": 140,
   "familyFriendly": 51,
   "interests": {
     "causes": 27,
     "arts": 91,
-    "civic": 83,
+    "civic": 88,
     "greek": 19,
     "music": 98,
     "learn": 64,
@@ -29,7 +29,7 @@
     "vfw": 9,
     "phantomPower": 21,
     "community": 13,
-    "manor": 30,
+    "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 23,
     "muHudlBroadcasts": 102
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-15T00:00:00.000Z",
-      "latest": "2027-10-04T23:00:00.000Z"
+      "latest": "2027-12-07T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 28
     },
     "manor": {
-      "newest": "2027-10-04",
-      "daysSinceMoved": 65
+      "newest": "2027-12-07",
+      "daysSinceMoved": 1
     },
     "raneyCellars": {
       "newest": "2026-12-06",
@@ -170,13 +170,13 @@
       "Campus Life": 1
     },
     "stalePast": 43,
-    "lastSyncAt": "2026-12-08T17:02:32.635Z"
+    "lastSyncAt": "2026-12-08T17:51:23.685Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T17:05:08.897Z"
+    "checkedAt": "2026-12-08T17:53:31.799Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -239,7 +239,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 30,
+        "value": 37,
         "min": 10
       },
       {
@@ -260,6 +260,55 @@
   },
   "recentlyAdded": [
     {
+      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
+      "firstSeenAt": "2026-12-08T17:53:40.514Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-10-06T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
+      "firstSeenAt": "2026-12-08T17:53:40.514Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-10-27T12:30:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-08T17:53:40.514Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-08T17:53:40.514Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-08T17:53:40.514Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-08T17:53:40.514Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-08T17:53:40.514Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-12-07T00:00:00.000Z"
+    },
+    {
       "key": "JIMMIE'S CHICKEN SHACK w/ The Kozaks|2026-12-19T01:00:00.000Z",
       "firstSeenAt": "2026-12-08T16:34:55.403Z",
       "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks",
@@ -279,58 +328,9 @@
       "title": "Moose Ultimate Formal",
       "source": "MU",
       "date": "2026-12-04T21:00:00.000Z"
-    },
-    {
-      "key": "Family & Friends Christmas Party with Santa|2027-01-08T23:00:00.000Z",
-      "firstSeenAt": "2026-12-08T16:25:02.529Z",
-      "title": "Family & Friends Christmas Party with Santa",
-      "source": "Other",
-      "date": "2027-01-08T23:00:00.000Z"
-    },
-    {
-      "key": "MU Field Hockey RAD Talent ID Showcase|2027-02-14T13:00:00.000Z",
-      "firstSeenAt": "2026-12-08T16:25:02.529Z",
-      "title": "MU Field Hockey RAD Talent ID Showcase",
-      "source": "MU",
-      "date": "2027-02-14T13:00:00.000Z"
-    },
-    {
-      "key": "Happy Hanukkah!|2026-12-04T00:00:00",
-      "firstSeenAt": "2026-12-08T14:53:24.130Z",
-      "title": "Happy Hanukkah!",
-      "source": "MU",
-      "date": "2026-12-04T00:00:00"
-    },
-    {
-      "key": "Finals Week Self-Care: Final Stretch|2026-12-08T16:00:00.000Z",
-      "firstSeenAt": "2026-12-08T13:53:17.000Z",
-      "title": "Finals Week Self-Care: Final Stretch",
-      "source": "MU",
-      "date": "2026-12-08T16:00:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Wrestling @ Hempfield High School|2026-12-09T23:30:00.000Z",
-      "firstSeenAt": "2026-12-07T22:54:00.393Z",
-      "title": "Girls Varsity Wrestling @ Hempfield High School",
-      "source": "PM",
-      "date": "2026-12-09T23:30:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Wrestling @ Hempfield High School|2026-12-10T00:30:00.000Z",
-      "firstSeenAt": "2026-12-07T22:54:00.393Z",
-      "title": "Boys Varsity Wrestling @ Hempfield High School",
-      "source": "PM",
-      "date": "2026-12-10T00:30:00.000Z"
-    },
-    {
-      "key": "Boys JV Wrestling @ Hempfield High School|2026-12-10T00:30:00.000Z",
-      "firstSeenAt": "2026-12-07T22:54:00.393Z",
-      "title": "Boys JV Wrestling @ Hempfield High School",
-      "source": "PM",
-      "date": "2026-12-10T00:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 7,
   "skippedByRule": {
     "total": 464,
     "reasons": {
@@ -358,7 +358,7 @@
     "other": 87
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T17:03:39.870Z",
+    "generatedAt": "2026-12-08T17:52:44.982Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,

@@ -1,11 +1,11 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Wednesday, December 09, 2026 at 12:07 PM (Kyle Elliott, Meteorologist)",
+    "issued": "Wednesday, December 09, 2026 at 01:37 PM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
         "period": "This afternoon",
-        "text": "Mostly sunny and pleasant. High: 48-52"
+        "text": "Mostly sunny and pleasant. High: 50-54"
       },
       {
         "period": "Tonight",
@@ -126,74 +126,7 @@
       }
     ]
   },
-  "observations": [
-    {
-      "time": "12:00",
-      "temp": "49",
-      "dewpoint": "30",
-      "rh": "49",
-      "windDir": "N",
-      "windSpeed": "6",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "11:00",
-      "temp": "47",
-      "dewpoint": "29",
-      "rh": "49",
-      "windDir": "NNW",
-      "windSpeed": "7",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "10:00",
-      "temp": "43",
-      "dewpoint": "32",
-      "rh": "64",
-      "windDir": "WSW",
-      "windSpeed": "3",
-      "precip": "0.00",
-      "visibility": "10.6",
-      "condition": "None"
-    },
-    {
-      "time": "09:00",
-      "temp": "37",
-      "dewpoint": "30",
-      "rh": "76",
-      "windDir": "SSW",
-      "windSpeed": "2",
-      "precip": "0.00",
-      "visibility": "8.9",
-      "condition": "None"
-    },
-    {
-      "time": "08:00",
-      "temp": "28",
-      "dewpoint": "27",
-      "rh": "94",
-      "windDir": "SSW",
-      "windSpeed": "2",
-      "precip": "0.00",
-      "visibility": "8.3",
-      "condition": "None"
-    },
-    {
-      "time": "07:00",
-      "temp": "27",
-      "dewpoint": "26",
-      "rh": "96",
-      "windDir": "SSW",
-      "windSpeed": "0",
-      "precip": "0.00",
-      "visibility": "7.7",
-      "condition": "None"
-    }
-  ],
+  "observations": [],
   "dailySummary": {
     "monthLabel": "December 2026",
     "days": [
@@ -334,5 +267,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-09T17:51:28.413Z"
+  "updated": "2026-12-09T18:51:20.342Z"
 }

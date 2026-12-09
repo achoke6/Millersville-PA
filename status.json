@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:53:48.261Z",
+  "generatedAt": "2026-12-09T01:54:02.433Z",
   "totalEvents": 1836,
   "withDescription": 712,
   "withImage": 138,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 21,
+  "eventsToday": 20,
   "sources": {
     "muAthletics": 358,
     "muCalendar": 197,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 44,
-    "lastSyncAt": "2026-12-09T00:51:25.277Z"
+    "lastSyncAt": "2026-12-09T01:51:18.555Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-09T00:53:44.584Z"
+    "checkedAt": "2026-12-09T01:53:54.090Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -239,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,22 +261,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 71,
-        "carriedForward": 71,
-        "sources": [
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Football",
-          "D3:Field Hockey",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Trivia Night|2026-12-30T01:00:00.000Z",
+      "firstSeenAt": "2026-12-09T01:54:02.398Z",
+      "title": "Trivia Night",
+      "source": "Jack's Tavern",
+      "date": "2026-12-30T01:00:00.000Z"
+    },
     {
       "key": "Lancaster Loves... Rivers & Big Sky Quartet|2026-12-12T00:30:00.000Z",
       "firstSeenAt": "2026-12-08T21:24:05.184Z",
@@ -343,16 +336,9 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-11-03T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-08T17:53:40.514Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 457,
     "reasons": {
@@ -380,7 +366,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-09T00:52:47.653Z",
+    "generatedAt": "2026-12-09T01:52:32.556Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,
@@ -411,7 +397,7 @@
     ]
   },
   "pmResults": {
-    "played": 117,
+    "played": 118,
     "withResult": 81,
     "teams": [
       {
@@ -478,6 +464,16 @@
         "lastPlayed": "2026-10-15"
       },
       {
+        "team": "Girls Basketball",
+        "played": 4,
+        "withResult": 2,
+        "sources": {
+          "District 3": 1,
+          "Hudl": 1
+        },
+        "lastPlayed": "2026-12-08"
+      },
+      {
         "team": "Boys Basketball",
         "played": 3,
         "withResult": 2,
@@ -492,16 +488,6 @@
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-09-16"
-      },
-      {
-        "team": "Girls Basketball",
-        "played": 3,
-        "withResult": 2,
-        "sources": {
-          "District 3": 1,
-          "Hudl": 1
-        },
-        "lastPlayed": "2026-12-05"
       },
       {
         "team": "Girls Cross Country",
@@ -564,15 +550,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 71,
-    "carriedFrom": [
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Football",
-      "D3:Field Hockey",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

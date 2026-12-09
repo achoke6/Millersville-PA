@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T22:53:48.466Z",
-  "totalEvents": 1838,
+  "generatedAt": "2026-12-09T23:54:28.423Z",
+  "totalEvents": 1831,
   "withDescription": 714,
   "withImage": 140,
   "familyFriendly": 52,
   "interests": {
-    "civic": 87,
+    "civic": 82,
     "greek": 19,
     "music": 99,
     "arts": 90,
@@ -29,7 +29,7 @@
     "vfw": 9,
     "phantomPower": 22,
     "community": 13,
-    "manor": 37,
+    "manor": 30,
     "raneyCellars": 6,
     "theBackyard": 22,
     "muHudlBroadcasts": 100
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-15T00:00:00.000Z",
-      "latest": "2027-12-07T00:00:00.000Z"
+      "latest": "2027-10-04T23:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 29
     },
     "manor": {
-      "newest": "2027-12-07",
-      "daysSinceMoved": 2
+      "newest": "2027-10-04",
+      "daysSinceMoved": 66
     },
     "raneyCellars": {
       "newest": "2026-12-06",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 45,
-    "lastSyncAt": "2026-12-09T22:51:17.385Z"
+    "lastSyncAt": "2026-12-09T23:51:23.352Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-09T22:53:45.390Z"
+    "checkedAt": "2026-12-09T23:54:24.232Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -237,7 +237,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 37,
+        "value": 30,
         "min": 10
       },
       {
@@ -366,7 +366,7 @@
     "other": 85
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-09T22:52:25.349Z",
+    "generatedAt": "2026-12-09T23:52:37.283Z",
     "toleranceMin": 15,
     "hudlEntries": 98,
     "teamsLeveled": 3,

@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T06:53:38.349Z",
-  "totalEvents": 1837,
+  "generatedAt": "2026-12-09T07:53:45.420Z",
+  "totalEvents": 1836,
   "withDescription": 712,
-  "withImage": 139,
+  "withImage": 138,
   "familyFriendly": 51,
   "interests": {
     "civic": 87,
     "greek": 19,
-    "music": 99,
-    "arts": 90,
+    "music": 98,
+    "arts": 89,
     "learn": 64,
     "causes": 26,
     "food": 118,
@@ -27,7 +27,7 @@
     "pennManor": 616,
     "borough": 40,
     "vfw": 9,
-    "phantomPower": 22,
+    "phantomPower": 21,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 44,
-    "lastSyncAt": "2026-12-09T06:51:16.867Z"
+    "lastSyncAt": "2026-12-09T07:51:17.363Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-09T06:53:34.557Z"
+    "checkedAt": "2026-12-09T07:53:41.167Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -268,13 +268,6 @@
   },
   "recentlyAdded": [
     {
-      "key": "GIMME GIMME DISCO - Abba Inspired NYE Dance Party|2027-01-01T02:30:00.000Z",
-      "firstSeenAt": "2026-12-09T06:53:38.347Z",
-      "title": "GIMME GIMME DISCO - Abba Inspired NYE Dance Party",
-      "source": "Other",
-      "date": "2027-01-01T02:30:00.000Z"
-    },
-    {
       "key": "Trivia Night|2026-12-30T01:00:00.000Z",
       "firstSeenAt": "2026-12-09T01:54:02.398Z",
       "title": "Trivia Night",
@@ -336,9 +329,16 @@
       "title": "Supervisors Meeting",
       "source": "Manor",
       "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-08T17:53:40.514Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 457,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 85
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-09T06:52:21.978Z",
+    "generatedAt": "2026-12-09T07:52:25.948Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,

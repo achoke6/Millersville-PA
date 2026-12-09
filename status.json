@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:37:10.283Z",
+  "generatedAt": "2026-12-09T02:53:59.941Z",
   "totalEvents": 1836,
   "withDescription": 712,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 44,
-    "lastSyncAt": "2026-12-09T02:34:07.808Z"
+    "lastSyncAt": "2026-12-09T02:51:20.052Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-09T02:36:37.380Z"
+    "checkedAt": "2026-12-09T02:53:52.442Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -366,7 +366,7 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-09T02:35:18.358Z",
+    "generatedAt": "2026-12-09T02:52:21.239Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,
@@ -397,7 +397,7 @@
     ]
   },
   "pmResults": {
-    "played": 118,
+    "played": 119,
     "withResult": 81,
     "teams": [
       {
@@ -464,6 +464,15 @@
         "lastPlayed": "2026-10-15"
       },
       {
+        "team": "Boys Basketball",
+        "played": 4,
+        "withResult": 2,
+        "sources": {
+          "Hudl": 2
+        },
+        "lastPlayed": "2026-12-08"
+      },
+      {
         "team": "Girls Basketball",
         "played": 4,
         "withResult": 2,
@@ -472,15 +481,6 @@
           "Hudl": 1
         },
         "lastPlayed": "2026-12-08"
-      },
-      {
-        "team": "Boys Basketball",
-        "played": 3,
-        "withResult": 2,
-        "sources": {
-          "Hudl": 2
-        },
-        "lastPlayed": "2026-12-05"
       },
       {
         "team": "Boys Golf",

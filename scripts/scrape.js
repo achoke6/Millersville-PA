@@ -4588,7 +4588,15 @@ async function runScraper() {
                     || evBody.match(/\$\d+(?:\.\d+)?/);
                 // "$12 to $15" -> "$12 - $15": the etix sweep writes ranges with a
                 // dash, so a standalone artsmu row and an enriched one read alike.
-                const price = priceMatch ? priceMatch[0].replace(/\s+to\s+/i, ' - ') : '';
+                let price = priceMatch ? priceMatch[0].replace(/\s+to\s+/i, ' - ') : '';
+                // Bare price box (2026-12-09): many pages print the price box with no "$"
+                // (<div class="... eventCost ..."> ... <span> 10.00 </span>) -- Jazz at the
+                // 'Ville read 'Open To Public'. Only when the body has no "$" price at all.
+                if (!price) {
+                    const box = /eventCost[^>]*>[\s\S]{0,200}?<span[^>]*>\s*(\d{1,3}(?:\.\d{1,2})?)(?:\s*(?:to|-)\s*(\d{1,3}(?:\.\d{1,2})?))?\s*<\/span>/i.exec(evHtml);
+                    const boxFmt = s => { const v = parseFloat(s); return '$' + (Number.isInteger(v) ? String(v) : v.toFixed(2)); };
+                    if (box && parseFloat(box[1]) > 0) price = boxFmt(box[1]) + (box[2] && parseFloat(box[2]) > parseFloat(box[1]) ? ' - ' + boxFmt(box[2]) : '');
+                }
 
                 // Ticket link: Etix URL
                 const etixMatch = evHtml.match(/https:\/\/www\.etix\.com\/ticket\/p\/\d+\/[^"\s?&<]+/);

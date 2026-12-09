@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T08:57:29.947Z",
-  "totalEvents": 1836,
+  "generatedAt": "2026-12-09T09:56:42.426Z",
+  "totalEvents": 1837,
   "withDescription": 712,
-  "withImage": 138,
+  "withImage": 139,
   "familyFriendly": 51,
   "interests": {
     "civic": 87,
     "greek": 19,
-    "music": 98,
-    "arts": 89,
+    "music": 99,
+    "arts": 90,
     "learn": 64,
     "causes": 26,
     "food": 118,
@@ -27,7 +27,7 @@
     "pennManor": 616,
     "borough": 40,
     "vfw": 9,
-    "phantomPower": 21,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 44,
-    "lastSyncAt": "2026-12-09T08:51:21.383Z"
+    "lastSyncAt": "2026-12-09T09:51:26.727Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-09T08:57:24.809Z"
+    "checkedAt": "2026-12-09T09:56:38.879Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -188,7 +188,7 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 357,
+        "value": 356,
         "min": 45,
         "skipped": false
       },
@@ -268,6 +268,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "GIMME GIMME DISCO - Abba Inspired NYE Dance Party|2027-01-01T02:30:00.000Z",
+      "firstSeenAt": "2026-12-09T09:56:42.424Z",
+      "title": "GIMME GIMME DISCO - Abba Inspired NYE Dance Party",
+      "source": "Other",
+      "date": "2027-01-01T02:30:00.000Z"
+    },
+    {
       "key": "Trivia Night|2026-12-30T01:00:00.000Z",
       "firstSeenAt": "2026-12-09T01:54:02.398Z",
       "title": "Trivia Night",
@@ -329,16 +336,9 @@
       "title": "Supervisors Meeting",
       "source": "Manor",
       "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-08T17:53:40.514Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 457,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 85
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-09T08:52:32.429Z",
+    "generatedAt": "2026-12-09T09:52:25.290Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,

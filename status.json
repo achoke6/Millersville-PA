@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-08T23:55:14.188Z",
-  "totalEvents": 1854,
-  "withDescription": 720,
-  "withImage": 141,
+  "generatedAt": "2026-12-09T00:53:48.261Z",
+  "totalEvents": 1836,
+  "withDescription": 712,
+  "withImage": 138,
   "familyFriendly": 51,
   "interests": {
-    "causes": 27,
-    "arts": 91,
-    "civic": 88,
+    "civic": 87,
     "greek": 19,
     "music": 98,
+    "arts": 89,
     "learn": 64,
+    "causes": 26,
     "food": 118,
     "crafts": 13,
-    "active": 5,
+    "active": 4,
     "reshall": 2
   },
   "eventsToday": 21,
   "sources": {
-    "muAthletics": 361,
-    "muCalendar": 200,
+    "muAthletics": 358,
+    "muCalendar": 197,
     "artsmu": 38,
-    "eckert": 5,
+    "eckert": 4,
     "campsAlumni": 9,
-    "muGetInvolved": 432,
-    "pennManor": 621,
+    "muGetInvolved": 426,
+    "pennManor": 616,
     "borough": 40,
     "vfw": 9,
     "phantomPower": 21,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
-    "theBackyard": 23,
-    "muHudlBroadcasts": 102
+    "theBackyard": 22,
+    "muHudlBroadcasts": 100
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-09T19:30:00.000Z",
+      "earliest": "2026-09-11T15:00:00.000Z",
       "latest": "2027-05-27T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-09T07:00:00.000Z",
+      "earliest": "2026-09-10T16:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -48,7 +48,7 @@
       "latest": "2027-06-04T22:30:00.000Z"
     },
     "eckert": {
-      "earliest": "2026-09-09T21:00:00.000Z",
+      "earliest": "2026-10-15T21:30:00.000Z",
       "latest": "2027-03-23T21:30:00.000Z"
     },
     "campsAlumni": {
@@ -56,11 +56,11 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-09T18:00:00.000Z",
+      "earliest": "2026-09-10T11:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-09T21:30:00.000Z",
+      "earliest": "2026-09-10T20:00:00.000Z",
       "latest": "2027-11-30T21:00:00.000Z"
     },
     "borough": {
@@ -88,7 +88,7 @@
       "latest": "2026-12-06T18:00:00.000Z"
     },
     "theBackyard": {
-      "earliest": "2026-09-09T15:00:00.000Z",
+      "earliest": "2026-09-16T14:00:00.000Z",
       "latest": "2027-04-28T15:00:00.000Z"
     }
   },
@@ -151,10 +151,10 @@
     }
   },
   "sports": {
-    "total": 882,
-    "scored": 190,
-    "wins": 89,
-    "losses": 89,
+    "total": 875,
+    "scored": 185,
+    "wins": 85,
+    "losses": 88,
     "ties": 12
   },
   "registrations": {
@@ -167,14 +167,14 @@
     "pendingFuture": 0,
     "pendingPast": 16,
     "pendingBySource": {},
-    "stalePast": 43,
-    "lastSyncAt": "2026-12-08T23:51:29.734Z"
+    "stalePast": 44,
+    "lastSyncAt": "2026-12-09T00:51:25.277Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-08T23:55:10.613Z"
+    "checkedAt": "2026-12-09T00:53:44.584Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count",
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -216,35 +219,36 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 521,
+        "value": 517,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 361,
+        "value": 358,
         "min": 100,
         "skipped": false
       },
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 100,
+        "value": 99,
         "min": 10,
         "skipped": false
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 102,
-        "inWindow": 111,
+        "matched": 100,
+        "inWindow": 109,
         "value": 0.92,
         "min": 0.5
       },
@@ -252,7 +256,7 @@
         "key": "pmHudl.matched",
         "ok": true,
         "matched": 42,
-        "withBroadcasts": 43
+        "withBroadcasts": 44
       },
       {
         "key": "feeds.carried",
@@ -261,8 +265,18 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 71,
+        "carriedForward": 71,
+        "sources": [
+          "D3:Tennis - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Football",
+          "D3:Field Hockey",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
@@ -340,10 +354,10 @@
   ],
   "addedLastRun": 0,
   "skippedByRule": {
-    "total": 464,
+    "total": 457,
     "reasons": {
-      "pm-sub-varsity": 302,
-      "mu-calendar-athletics": 103,
+      "pm-sub-varsity": 296,
+      "mu-calendar-athletics": 102,
       "camps-skipped": 28,
       "borough-collection": 13,
       "borough-reservation": 17,
@@ -366,25 +380,16 @@
     "other": 88
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-08T23:53:57.200Z",
+    "generatedAt": "2026-12-09T00:52:47.653Z",
     "toleranceMin": 15,
-    "hudlEntries": 98,
+    "hudlEntries": 97,
     "teamsLeveled": 3,
-    "checked": 28,
-    "agree": 25,
+    "checked": 26,
+    "agree": 24,
     "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 3,
+    "flagCount": 2,
     "flags": [
-      {
-        "kind": "time",
-        "team": "Girls Varsity Basketball",
-        "title": "Girls Varsity Basketball @ Exeter Township High School – .",
-        "key": "Girls Varsity Basketball @ Exeter Township High School – .|2026-12-08T22:30:00.000Z",
-        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-exeter-township-high-school/",
-        "site": "Tue, Dec 8, 5:30 PM · Exeter Township High School – .",
-        "hudl": "Tue, Dec 8, 7:15 PM · Exeter Township High School"
-      },
       {
         "kind": "time",
         "team": "Girls Varsity Basketball",
@@ -406,8 +411,8 @@
     ]
   },
   "pmResults": {
-    "played": 119,
-    "withResult": 83,
+    "played": 117,
+    "withResult": 81,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -421,15 +426,6 @@
       },
       {
         "team": "Girls Soccer",
-        "played": 16,
-        "withResult": 14,
-        "sources": {
-          "District 3": 14
-        },
-        "lastPlayed": "2026-10-27"
-      },
-      {
-        "team": "Boys Soccer",
         "played": 15,
         "withResult": 13,
         "sources": {
@@ -445,6 +441,15 @@
           "District 3": 13
         },
         "lastPlayed": "2026-10-15"
+      },
+      {
+        "team": "Boys Soccer",
+        "played": 14,
+        "withResult": 12,
+        "sources": {
+          "District 3": 12
+        },
+        "lastPlayed": "2026-10-27"
       },
       {
         "team": "Girls Tennis",
@@ -559,7 +564,15 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 71,
+    "carriedFrom": [
+      "D3:Tennis - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Football",
+      "D3:Field Hockey",
+      "D3:Basketball - Girls"
+    ]
   }
 }

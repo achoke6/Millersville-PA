@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-09T20:54:05.414Z",
-  "totalEvents": 1827,
-  "withDescription": 713,
-  "withImage": 139,
-  "familyFriendly": 51,
+  "generatedAt": "2026-12-09T21:53:56.262Z",
+  "totalEvents": 1838,
+  "withDescription": 714,
+  "withImage": 140,
+  "familyFriendly": 52,
   "interests": {
     "civic": 87,
     "greek": 19,
-    "music": 90,
+    "music": 99,
     "arts": 90,
     "learn": 64,
     "causes": 26,
@@ -16,18 +16,18 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 12,
+  "eventsToday": 13,
   "sources": {
     "muAthletics": 358,
     "muCalendar": 197,
     "artsmu": 38,
     "eckert": 4,
     "campsAlumni": 9,
-    "muGetInvolved": 425,
-    "pennManor": 616,
+    "muGetInvolved": 426,
+    "pennManor": 617,
     "borough": 40,
     "vfw": 9,
-    "phantomPower": 13,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-09T01:00:00.000Z",
-      "latest": "2027-01-01T02:30:00.000Z"
+      "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 1
     },
     "phantomPower": {
-      "newest": "2027-01-01",
-      "daysSinceMoved": 0
+      "newest": "2027-04-30",
+      "daysSinceMoved": 7
     },
     "community": {
       "newest": "2027-05-16",
@@ -167,14 +167,14 @@
     "pendingFuture": 0,
     "pendingPast": 16,
     "pendingBySource": {},
-    "stalePast": 44,
-    "lastSyncAt": "2026-12-09T20:51:23.715Z"
+    "stalePast": 45,
+    "lastSyncAt": "2026-12-09T21:51:17.552Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-09T20:53:42.925Z"
+    "checkedAt": "2026-12-09T21:53:51.123Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -233,16 +230,15 @@
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 99,
+        "value": 100,
         "min": 10,
         "skipped": false
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,95 +261,84 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 74,
-        "carriedForward": 74,
-        "sources": [
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Football",
-          "D3:Field Hockey",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "'Ville Women's Club Basketball vs Bloomsburg University Doubleheader Games|2027-02-07T10:00:00",
-      "firstSeenAt": "2026-12-09T17:54:01.182Z",
-      "title": "'Ville Women's Club Basketball vs Bloomsburg University Doubleheader Games",
+      "key": "Winter Grab and Go|2026-12-09T21:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Winter Grab and Go",
       "source": "MU",
-      "date": "2027-02-07T10:00:00"
+      "date": "2026-12-09T21:00:00.000Z"
     },
     {
-      "key": "Christmas Trivia|2026-12-16T23:00:00.000Z",
-      "firstSeenAt": "2026-12-09T15:25:41.005Z",
-      "title": "Christmas Trivia",
+      "key": "Redefined|2027-01-09T01:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Redefined",
       "source": "Other",
-      "date": "2026-12-16T23:00:00.000Z"
+      "date": "2027-01-09T01:00:00.000Z"
     },
     {
-      "key": "GIMME GIMME DISCO - Abba Inspired NYE Dance Party|2027-01-01T02:30:00.000Z",
-      "firstSeenAt": "2026-12-09T09:56:42.424Z",
-      "title": "GIMME GIMME DISCO - Abba Inspired NYE Dance Party",
+      "key": "Dot Dot Curve|2027-01-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Dot Dot Curve",
       "source": "Other",
-      "date": "2027-01-01T02:30:00.000Z"
+      "date": "2027-01-10T01:00:00.000Z"
     },
     {
-      "key": "Trivia Night|2026-12-30T01:00:00.000Z",
-      "firstSeenAt": "2026-12-09T01:54:02.398Z",
-      "title": "Trivia Night",
-      "source": "Jack's Tavern",
-      "date": "2026-12-30T01:00:00.000Z"
+      "key": "Year Zero|2027-01-17T01:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Year Zero",
+      "source": "Other",
+      "date": "2027-01-17T01:00:00.000Z"
     },
     {
-      "key": "Lancaster Loves... Rivers & Big Sky Quartet|2026-12-12T00:30:00.000Z",
-      "firstSeenAt": "2026-12-08T21:24:05.184Z",
-      "title": "Lancaster Loves... Rivers & Big Sky Quartet",
-      "source": "MU",
-      "date": "2026-12-12T00:30:00.000Z"
+      "key": "Hambright Elementary HM PTO Game Night|2027-01-22T22:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Hambright Elementary HM PTO Game Night",
+      "source": "PM",
+      "date": "2027-01-22T22:00:00.000Z"
     },
     {
-      "key": "Planning Commission-CANCELED|2026-12-15T00:00:00.000Z",
-      "firstSeenAt": "2026-12-08T20:29:39.517Z",
-      "title": "Planning Commission-CANCELED",
-      "source": "Manor",
-      "date": "2026-12-15T00:00:00.000Z"
+      "key": "White Beast|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "White Beast",
+      "source": "Other",
+      "date": "2027-01-24T01:00:00.000Z"
     },
     {
-      "key": "Traffic Commission Meeting-CANCELED|2026-12-30T13:30:00.000Z",
-      "firstSeenAt": "2026-12-08T20:29:39.517Z",
-      "title": "Traffic Commission Meeting-CANCELED",
-      "source": "Manor",
-      "date": "2026-12-30T13:30:00.000Z"
+      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "The Filthy Heathens",
+      "source": "Other",
+      "date": "2027-03-22T00:00:00.000Z"
     },
     {
-      "key": "Holiday Resin Crafts Round 2|2026-12-10T15:00:00.000Z",
-      "firstSeenAt": "2026-12-08T19:58:14.239Z",
-      "title": "Holiday Resin Crafts Round 2",
-      "source": "MU",
-      "date": "2026-12-10T15:00:00.000Z"
+      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "L.A. Guns",
+      "source": "Other",
+      "date": "2027-04-02T00:00:00.000Z"
     },
     {
-      "key": "UAB and Campus Rec Ski and Snow Boarding Trip|2027-02-11T18:30:00.000Z",
-      "firstSeenAt": "2026-12-08T19:58:14.239Z",
-      "title": "UAB and Campus Rec Ski and Snow Boarding Trip",
-      "source": "MU",
-      "date": "2027-02-11T18:30:00.000Z"
+      "key": "Gutalax|2027-04-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Gutalax",
+      "source": "Other",
+      "date": "2027-04-04T00:00:00.000Z"
     },
     {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-08T17:53:40.514Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
+      "key": "Cursive|2027-04-29T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Cursive",
+      "source": "Other",
+      "date": "2027-04-29T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 11,
   "skippedByRule": {
     "total": 457,
     "reasons": {
@@ -366,10 +351,11 @@
     }
   },
   "gatedToStudents": {
-    "rows": 91,
-    "titles": 34,
+    "rows": 92,
+    "titles": 35,
     "rules": {
       "default-closed": 55,
+      "category": 1,
       "practice": 9,
       "academic-internal": 15,
       "club-sports": 3,
@@ -380,14 +366,14 @@
     "other": 85
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-09T20:52:43.660Z",
+    "generatedAt": "2026-12-09T21:52:36.854Z",
     "toleranceMin": 15,
     "hudlEntries": 98,
     "teamsLeveled": 3,
     "checked": 26,
     "agree": 24,
     "unlisted": 1,
-    "skippedTeams": 1,
+    "skippedTeams": 0,
     "flagCount": 2,
     "flags": [
       {
@@ -564,16 +550,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 74,
-    "carriedFrom": [
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Football",
-      "D3:Field Hockey",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

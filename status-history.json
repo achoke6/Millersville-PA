@@ -3565,8 +3565,8 @@
     },
     {
       "date": "2026-12-09",
-      "ts": "2026-12-09T19:57:08.068Z",
-      "totalEvents": 1836,
+      "ts": "2026-12-09T20:54:05.414Z",
+      "totalEvents": 1827,
       "sources": {
         "muAthletics": 358,
         "muCalendar": 197,
@@ -3577,7 +3577,7 @@
         "pennManor": 616,
         "borough": 40,
         "vfw": 9,
-        "phantomPower": 22,
+        "phantomPower": 13,
         "community": 13,
         "manor": 37,
         "raneyCellars": 6,
@@ -3594,23 +3594,32 @@
         "pennManor": "2027-11-30",
         "borough": "2027-10-31",
         "vfw": "2027-01-08",
-        "phantomPower": "2027-04-30",
+        "phantomPower": "2027-01-01",
         "community": "2027-05-16",
         "manor": "2027-12-07",
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 18,
+      "runs": 19,
       "misses": {
         "manor": {
           "label": "Manor Township",
-          "count": 0,
+          "count": 1,
           "partial": 2,
-          "lastTs": "2026-12-09T19:57:17.952Z",
-          "lastError": "page 10: Request failed with status code 500"
+          "lastTs": "2026-12-09T20:54:13.901Z",
+          "lastError": "page 1: Request failed with status code 403",
+          "lastCarried": 37
+        },
+        "district3": {
+          "label": "District 3 results",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-09T20:54:13.901Z",
+          "lastError": "Football: no schedule rows in the answer (challenge page?)",
+          "lastCarried": 74
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-09T19:57:08.068Z"
+  "lastUpdated": "2026-12-09T20:54:05.414Z"
 }

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T16:58:47.656Z",
-  "totalEvents": 1837,
-  "withDescription": 712,
+  "generatedAt": "2026-12-09T17:54:01.185Z",
+  "totalEvents": 1836,
+  "withDescription": 713,
   "withImage": 139,
   "familyFriendly": 51,
   "interests": {
@@ -23,7 +23,7 @@
     "artsmu": 38,
     "eckert": 4,
     "campsAlumni": 9,
-    "muGetInvolved": 426,
+    "muGetInvolved": 425,
     "pennManor": 616,
     "borough": 40,
     "vfw": 9,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 44,
-    "lastSyncAt": "2026-12-09T16:56:18.450Z"
+    "lastSyncAt": "2026-12-09T17:51:25.936Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-09T16:58:41.723Z"
+    "checkedAt": "2026-12-09T17:53:56.944Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -268,6 +268,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "'Ville Women's Club Basketball vs Bloomsburg University Doubleheader Games|2027-02-07T10:00:00",
+      "firstSeenAt": "2026-12-09T17:54:01.182Z",
+      "title": "'Ville Women's Club Basketball vs Bloomsburg University Doubleheader Games",
+      "source": "MU",
+      "date": "2027-02-07T10:00:00"
+    },
+    {
       "key": "Christmas Trivia|2026-12-16T23:00:00.000Z",
       "firstSeenAt": "2026-12-09T15:25:41.005Z",
       "title": "Christmas Trivia",
@@ -329,16 +336,9 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-10-06T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-08T17:53:40.514Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 457,
     "reasons": {
@@ -351,13 +351,13 @@
     }
   },
   "gatedToStudents": {
-    "rows": 90,
-    "titles": 33,
+    "rows": 91,
+    "titles": 34,
     "rules": {
       "default-closed": 55,
       "practice": 9,
       "academic-internal": 15,
-      "club-sports": 2,
+      "club-sports": 3,
       "club-org": 5,
       "club-keyword": 2,
       "title-meeting-tabling": 2
@@ -365,7 +365,7 @@
     "other": 85
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-09T16:57:23.787Z",
+    "generatedAt": "2026-12-09T17:52:40.890Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 3,

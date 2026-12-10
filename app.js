@@ -4906,6 +4906,29 @@ function spSetTeamChrome(on) {
     if (noSrc && on) noSrc.style.display = 'none';
 }
 
+// ---- Short school names (2026-12-10) --------------------------------------
+// Display-only: "Lampeter Strasburg High School" -> "Lampeter-Strasburg",
+// "Ephrata Area High School" -> "Ephrata", "Wilson High School (West Lawn)" ->
+// "Wilson". Only trims when a school word is present, so MU's college opponents
+// pass through unchanged. Never used for keys or matching.
+const SCHOOL_SHORT_ALIASES = { 'lampeter strasburg': 'Lampeter-Strasburg', 'kennard dale': 'Kennard-Dale' };
+function shortSchoolName(name) {
+    const orig = String(name || '').trim();
+    let s = orig
+        .replace(/(School(?:\s+District)?)\s+[\u2013\u2014-]\s+.*$/i, '$1')   // "... High School \u2013 Varsity Unified Bocce"
+        .replace(/(School)\s+\([^)]*\)$/i, '$1');                           // "... High School (West Lawn)"
+    const cut = s
+        .replace(/\s+School District$/i, '')
+        .replace(/\s+(?:Senior|Junior\/Senior|Jr\.?\/Sr\.?|Jr\.?|Sr\.?)\s+High School$/i, '')
+        .replace(/\s+High\/Middle School$/i, '')
+        .replace(/\s+High School$/i, '')
+        .replace(/\s+School$/i, '');
+    if (cut !== s) s = cut.replace(/\s+Area$/i, '');
+    s = s.trim();
+    if (!s) return orig;
+    return SCHOOL_SHORT_ALIASES[s.toLowerCase()] || s;
+}
+
 // ---- Matchup parsing -------------------------------------------------------
 // "Millersville University Football at Glenville State" → { opp: "Glenville State" }
 // "Boys Varsity Soccer vs J P McCaskey High School"    → { opp: "J P McCaskey" }
@@ -4915,10 +4938,7 @@ function spParseMatchup(e) {
     const title = (e.title || '').replace(/^Millersville University\s+/i, '');
     const m = title.match(/\s(?:vs\.?|at|@)\s+(.+)$/i);
     if (!m) return { opp: null, rest: title };
-    let opp = m[1].trim()
-        .replace(/\s+(?:Senior|Junior\/Senior|Jr\.?\/Sr\.?|Jr\.?|Sr\.?)\s+High School$/i, '')
-        .replace(/\s+High School$/i, '')
-        .replace(/\s+\((?:Game\s*\d+|DH)\)$/i, '');
+    let opp = shortSchoolName(m[1].trim().replace(/\s+\((?:Game\s*\d+|DH)\)$/i, ''));
     return { opp, rest: title.slice(0, m.index).trim() };
 }
 function spIsHome(e) { const t = e.tags || []; return t.includes('Home Game Mode') || t.includes('H Games'); }
@@ -6571,7 +6591,7 @@ function renderHomeUI(){
                     html += '<div class="tl-day-divider">' + fmtDateLabel(evDate) + '</div>';
                     lastDateStr = dStr;
                 }
-                html += buildTimelineItem(e, now);
+                html += buildTimelineItem(e, now, { showLocation: true, noGlyphs: true });
             }
             timeline.innerHTML = html;
         } else {
@@ -6584,15 +6604,15 @@ function renderHomeUI(){
         let html = '';
         if (favs.length > 0) {
             html += '<div class="feed-pinned-header"><span>⚡ My Favorites</span></div>';
-            html += favs.map(e => buildTimelineItem(e, now)).join('');
+            html += favs.map(e => buildTimelineItem(e, now, { showLocation: true, noGlyphs: true })).join('');
             if (others.length > 0) html += '<div class="feed-divider"><span>' + allLabel + '</span></div>';
         }
         // 2026-11-12: no favorites on this day → no "No favorites scheduled" line and no
         // All-day divider; the list just starts (same look as a viewer with no favorites).
-        html += others.map(e => buildTimelineItem(e, now)).join('');
+        html += others.map(e => buildTimelineItem(e, now, { showLocation: true, noGlyphs: true })).join('');
         timeline.innerHTML = html;
     } else {
-        timeline.innerHTML = dayEvents.map(e => buildTimelineItem(e, now)).join('');
+        timeline.innerHTML = dayEvents.map(e => buildTimelineItem(e, now, { showLocation: true, noGlyphs: true })).join('');
     }
 
     // ===== LATEST NEWS (compact text links) =====
@@ -6773,6 +6793,8 @@ function buildTimelineItem(e, now, opts = {}) {
     // Clean title — strip "Millersville University" prefix and redundant gender
     let title = e.title || '';
     title = cleanSportTitle(title.replace(/^Millersville University\s+/i, '').replace(/ - (Girls|Boys)\s+(vs |@ )/i, ' $2'), e.tags || []);
+    // 2026-12-10: Penn Manor game rows name the opponent by its short school name (display only).
+    if (isSport && tags.includes('PM')) title = title.replace(/(\s(?:vs\.?|@)\s+)(.+)$/i, (m0, sep, opp) => sep + shortSchoolName(opp));
 
     // For marauders: when the org pill already shows the org name, strip the
     // org name out of the title to avoid redundant display. The scraper's
@@ -6901,7 +6923,7 @@ function buildTimelineItem(e, now, opts = {}) {
     const tlFavClass = '';
     const tlFavStar = (typeof isEventFavorited === 'function' && isEventFavorited(e)) ? '<span class="tl-fav-star" title="Favorite">★</span>' : '';
     // Interest glyphs (2026-11-12): Events-page rows only — up to two, beside 🎟️. Empty on the home timeline.
-    const tlInt = (opts.showLocation && typeof evRowGlyphs === 'function') ? evRowGlyphs(e) : '';
+    const tlInt = (opts.showLocation && !opts.noGlyphs && typeof evRowGlyphs === 'function') ? evRowGlyphs(e) : '';   // noGlyphs: Home rows (2026-12-10)
 
     // The row body; hoisted so the Events-page variant can stack a venue line
     // under it. Indentation kept so the no-opts output stays byte-identical.

@@ -362,10 +362,6 @@
                     <button id="home-day-next" class="home-day-btn" aria-label="Next day (or press →)" title="Next day (or press →)" onclick="shiftHomeDay(1)">›</button>
                     <button id="home-day-today" class="home-day-today-btn" onclick="resetHomeDay()" style="display:none;">Today</button>
                 </div>
-                <div style="display:flex;gap:12px;">
-                    <a href="#" onclick="event.preventDefault();switchView('events');" class="home-more-link" style="color:#a04508;">Events →</a>
-                    <a href="#" onclick="event.preventDefault();switchView('sports');" class="home-more-link" style="color:var(--navy);">Sports →</a>
-                </div>
             </div>
             <div id="home-timeline">
                 <!-- Skeleton placeholders shown during events.json fetch.

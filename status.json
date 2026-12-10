@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:53:36.447Z",
+  "generatedAt": "2026-12-10T23:54:01.330Z",
   "totalEvents": 1819,
   "withDescription": 701,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-10T22:51:25.660Z"
+    "lastSyncAt": "2026-12-10T23:51:22.081Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T22:53:17.155Z"
+    "checkedAt": "2026-12-10T23:53:52.261Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -239,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,19 +261,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 72,
-        "carriedForward": 72,
-        "sources": [
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Tennis - Girls",
-          "D3:Football",
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -380,25 +365,16 @@
     "other": 83
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T22:52:24.386Z",
+    "generatedAt": "2026-12-10T23:52:33.262Z",
     "toleranceMin": 15,
     "hudlEntries": 96,
     "teamsLeveled": 4,
-    "checked": 27,
-    "agree": 24,
+    "checked": 25,
+    "agree": 23,
     "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 3,
+    "flagCount": 2,
     "flags": [
-      {
-        "kind": "time",
-        "team": "Girls Varsity Basketball",
-        "title": "Girls Varsity Basketball vs Lampeter Strasburg High School",
-        "key": "Girls Varsity Basketball vs Lampeter Strasburg High School|2026-12-11T00:30:00.000Z",
-        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-vs-lampeter-strasburg-high-school/",
-        "site": "Thu, Dec 10, 7:30 PM · Lampeter Strasburg High School",
-        "hudl": "Thu, Dec 10, 5:55 PM · Lampeter-Strasburg High School"
-      },
       {
         "kind": "time",
         "team": "Girls Varsity Basketball",
@@ -420,7 +396,7 @@
     ]
   },
   "pmResults": {
-    "played": 119,
+    "played": 121,
     "withResult": 82,
     "teams": [
       {
@@ -506,6 +482,13 @@
         "lastPlayed": "2026-12-08"
       },
       {
+        "team": "Boys Bowling",
+        "played": 3,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-12-10"
+      },
+      {
         "team": "Boys Golf",
         "played": 3,
         "withResult": 0,
@@ -520,6 +503,13 @@
           "PA-Wrestling": 3
         },
         "lastPlayed": "2026-12-09"
+      },
+      {
+        "team": "Girls Bowling",
+        "played": 3,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-12-10"
       },
       {
         "team": "Girls Cross Country",
@@ -538,25 +528,11 @@
         "lastPlayed": "2026-12-09"
       },
       {
-        "team": "Boys Bowling",
-        "played": 2,
-        "withResult": 0,
-        "sources": {},
-        "lastPlayed": "2026-12-08"
-      },
-      {
         "team": "Cheerleading",
         "played": 2,
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-10-16"
-      },
-      {
-        "team": "Girls Bowling",
-        "played": 2,
-        "withResult": 0,
-        "sources": {},
-        "lastPlayed": "2026-12-08"
       },
       {
         "team": "Boys Swimming",
@@ -573,16 +549,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 72,
-    "carriedFrom": [
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Tennis - Girls",
-      "D3:Football",
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

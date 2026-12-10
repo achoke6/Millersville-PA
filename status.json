@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T17:01:05.756Z",
-  "totalEvents": 1820,
+  "generatedAt": "2026-12-10T17:53:38.496Z",
+  "totalEvents": 1821,
   "withDescription": 701,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
     "greek": 17,
-    "music": 97,
+    "music": 98,
     "arts": 90,
     "learn": 62,
     "causes": 26,
@@ -27,12 +27,12 @@
     "pennManor": 614,
     "borough": 40,
     "vfw": 8,
-    "phantomPower": 21,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 22,
-    "muHudlBroadcasts": 100
+    "muHudlBroadcasts": 108
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-12T01:00:00.000Z",
+      "earliest": "2026-12-10T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-10T16:58:27.220Z"
+    "lastSyncAt": "2026-12-10T17:51:20.752Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T17:01:03.273Z"
+    "checkedAt": "2026-12-10T17:53:34.846Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -243,8 +243,8 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 100,
-        "inWindow": 109,
+        "matched": 108,
+        "inWindow": 117,
         "value": 0.92,
         "min": 0.5
       },
@@ -267,6 +267,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "The Koffin Kats|2026-12-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-10T17:53:38.493Z",
+      "title": "The Koffin Kats",
+      "source": "Other",
+      "date": "2026-12-10T01:00:00.000Z"
+    },
     {
       "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
       "firstSeenAt": "2026-12-10T13:53:40.229Z",
@@ -329,16 +336,9 @@
       "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks & Skinmag",
       "source": "Other",
       "date": "2026-12-19T01:00:00.000Z"
-    },
-    {
-      "key": "Karaoke Night|2026-12-31T03:00:00.000Z",
-      "firstSeenAt": "2026-12-10T03:54:10.822Z",
-      "title": "Karaoke Night",
-      "source": "Jack's Tavern",
-      "date": "2026-12-31T03:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 83
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T16:59:49.620Z",
+    "generatedAt": "2026-12-10T17:52:24.550Z",
     "toleranceMin": 15,
     "hudlEntries": 96,
     "teamsLeveled": 4,

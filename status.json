@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-10T15:53:48.839Z",
-  "totalEvents": 1823,
-  "withDescription": 704,
+  "generatedAt": "2026-12-10T16:53:46.276Z",
+  "totalEvents": 1821,
+  "withDescription": 701,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
     "greek": 17,
-    "music": 97,
+    "music": 98,
     "arts": 90,
     "learn": 62,
     "causes": 26,
     "civic": 86,
-    "food": 118,
+    "food": 115,
     "crafts": 13,
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 11,
+  "eventsToday": 10,
   "sources": {
     "muAthletics": 358,
     "muCalendar": 194,
@@ -26,8 +26,8 @@
     "muGetInvolved": 418,
     "pennManor": 614,
     "borough": 40,
-    "vfw": 9,
-    "phantomPower": 21,
+    "vfw": 8,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -68,11 +68,11 @@
       "latest": "2027-10-31T22:00:00.000Z"
     },
     "vfw": {
-      "earliest": "2026-11-25T22:00:00.000Z",
+      "earliest": "2026-11-27T23:00:00.000Z",
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-12T01:00:00.000Z",
+      "earliest": "2026-12-10T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-10T15:51:30.606Z"
+    "lastSyncAt": "2026-12-10T16:51:21.075Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T15:53:43.249Z"
+    "checkedAt": "2026-12-10T16:53:43.555Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -239,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,23 +261,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 72,
-        "carriedForward": 72,
-        "sources": [
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Tennis - Girls",
-          "D3:Football",
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "The Koffin Kats|2026-12-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-10T16:44:38.982Z",
+      "title": "The Koffin Kats",
+      "source": "Other",
+      "date": "2026-12-10T01:00:00.000Z"
+    },
     {
       "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
       "firstSeenAt": "2026-12-10T13:53:40.229Z",
@@ -344,13 +336,6 @@
       "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks & Skinmag",
       "source": "Other",
       "date": "2026-12-19T01:00:00.000Z"
-    },
-    {
-      "key": "Karaoke Night|2026-12-31T03:00:00.000Z",
-      "firstSeenAt": "2026-12-10T03:54:10.822Z",
-      "title": "Karaoke Night",
-      "source": "Jack's Tavern",
-      "date": "2026-12-31T03:00:00.000Z"
     }
   ],
   "addedLastRun": 0,
@@ -377,10 +362,10 @@
       "club-keyword": 2,
       "title-meeting-tabling": 2
     },
-    "other": 84
+    "other": 83
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T15:52:47.259Z",
+    "generatedAt": "2026-12-10T16:52:29.804Z",
     "toleranceMin": 15,
     "hudlEntries": 96,
     "teamsLeveled": 4,
@@ -573,16 +558,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 72,
-    "carriedFrom": [
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Tennis - Girls",
-      "D3:Football",
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

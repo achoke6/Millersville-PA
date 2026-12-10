@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T04:53:41.771Z",
-  "totalEvents": 1823,
+  "generatedAt": "2026-12-10T05:53:37.886Z",
+  "totalEvents": 1825,
   "withDescription": 704,
-  "withImage": 137,
+  "withImage": 138,
   "familyFriendly": 52,
   "interests": {
     "greek": 17,
-    "music": 98,
+    "music": 99,
     "arts": 90,
     "learn": 62,
     "causes": 26,
@@ -16,18 +16,18 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 12,
+  "eventsToday": 11,
   "sources": {
     "muAthletics": 358,
     "muCalendar": 194,
-    "artsmu": 38,
+    "artsmu": 37,
     "eckert": 4,
     "campsAlumni": 9,
     "muGetInvolved": 418,
     "pennManor": 614,
     "borough": 40,
     "vfw": 9,
-    "phantomPower": 21,
+    "phantomPower": 23,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -99,55 +99,55 @@
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 15
+      "daysSinceMoved": 16
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 34
+      "daysSinceMoved": 35
     },
     "eckert": {
       "newest": "2027-03-23",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 51
+      "daysSinceMoved": 52
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 36
+      "daysSinceMoved": 37
     },
     "pennManor": {
       "newest": "2027-12-09",
-      "daysSinceMoved": 0
+      "daysSinceMoved": 1
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 39
+      "daysSinceMoved": 40
     },
     "vfw": {
       "newest": "2027-01-08",
-      "daysSinceMoved": 1
+      "daysSinceMoved": 2
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 7
+      "daysSinceMoved": 8
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 29
+      "daysSinceMoved": 30
     },
     "manor": {
       "newest": "2027-12-07",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "raneyCellars": {
       "newest": "2026-12-06",
-      "daysSinceMoved": 5
+      "daysSinceMoved": 6
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 62
+      "daysSinceMoved": 63
     }
   },
   "sports": {
@@ -168,17 +168,17 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 45,
-    "lastSyncAt": "2026-12-10T04:51:27.837Z"
+    "lastSyncAt": "2026-12-10T05:51:27.453Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T04:53:36.273Z"
+    "checkedAt": "2026-12-10T05:53:33.911Z"
   },
   "artsmuMerge": {
-    "fetched": 38,
-    "merged": 37,
+    "fetched": 37,
+    "merged": 36,
     "standalone": 1
   },
   "sourceHealth": {
@@ -195,7 +195,7 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 169,
+        "value": 168,
         "min": 60,
         "skipped": false
       },
@@ -268,6 +268,27 @@
   },
   "recentlyAdded": [
     {
+      "key": "The Koffin Kats|2026-12-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-10T05:53:37.883Z",
+      "title": "The Koffin Kats",
+      "source": "Other",
+      "date": "2026-12-10T01:00:00.000Z"
+    },
+    {
+      "key": "JIMMIE'S CHICKEN SHACK w/ The Kozaks & Skinmag|2026-12-19T01:00:00.000Z",
+      "firstSeenAt": "2026-12-10T05:53:37.883Z",
+      "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks & Skinmag",
+      "source": "Other",
+      "date": "2026-12-19T01:00:00.000Z"
+    },
+    {
+      "key": "GHOULS NIGHT OUT - Drag Show|2027-01-08T01:00:00.000Z",
+      "firstSeenAt": "2026-12-10T05:53:37.883Z",
+      "title": "GHOULS NIGHT OUT - Drag Show",
+      "source": "Other",
+      "date": "2027-01-08T01:00:00.000Z"
+    },
+    {
       "key": "Karaoke Night|2026-12-31T03:00:00.000Z",
       "firstSeenAt": "2026-12-10T03:54:10.822Z",
       "title": "Karaoke Night",
@@ -315,30 +336,9 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-12-02T00:00:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-12-07T00:00:00.000Z"
-    },
-    {
-      "key": "Girls JV Basketball @ Lampeter Strasburg High School|2027-12-09T22:30:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Girls JV Basketball @ Lampeter Strasburg High School",
-      "source": "PM",
-      "date": "2027-12-09T22:30:00.000Z"
-    },
-    {
-      "key": "Winter Grab and Go|2026-12-09T21:00:00.000Z",
-      "firstSeenAt": "2026-12-09T21:53:56.259Z",
-      "title": "Winter Grab and Go",
-      "source": "MU",
-      "date": "2026-12-09T21:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 3,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -351,11 +351,10 @@
     }
   },
   "gatedToStudents": {
-    "rows": 92,
-    "titles": 35,
+    "rows": 88,
+    "titles": 32,
     "rules": {
-      "default-closed": 55,
-      "category": 1,
+      "default-closed": 52,
       "practice": 9,
       "academic-internal": 15,
       "club-sports": 3,
@@ -363,10 +362,10 @@
       "club-keyword": 2,
       "title-meeting-tabling": 2
     },
-    "other": 85
+    "other": 84
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T04:52:28.395Z",
+    "generatedAt": "2026-12-10T05:52:26.197Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 4,

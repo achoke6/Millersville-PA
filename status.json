@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:53:44.059Z",
+  "generatedAt": "2026-12-10T03:54:10.824Z",
   "totalEvents": 1823,
   "withDescription": 704,
   "withImage": 137,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 13,
+  "eventsToday": 12,
   "sources": {
     "muAthletics": 358,
     "muCalendar": 194,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 45,
-    "lastSyncAt": "2026-12-10T02:51:20.765Z"
+    "lastSyncAt": "2026-12-10T03:51:29.300Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T02:53:38.824Z"
+    "checkedAt": "2026-12-10T03:53:54.786Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -268,6 +268,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "Karaoke Night|2026-12-31T03:00:00.000Z",
+      "firstSeenAt": "2026-12-10T03:54:10.822Z",
+      "title": "Karaoke Night",
+      "source": "Jack's Tavern",
+      "date": "2026-12-31T03:00:00.000Z"
+    },
+    {
       "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
       "firstSeenAt": "2026-12-10T00:54:07.494Z",
       "title": "Zoning Hearing Board",
@@ -329,16 +336,9 @@
       "title": "Winter Grab and Go",
       "source": "MU",
       "date": "2026-12-09T21:00:00.000Z"
-    },
-    {
-      "key": "Redefined|2027-01-09T01:00:00.000Z",
-      "firstSeenAt": "2026-12-09T21:53:56.259Z",
-      "title": "Redefined",
-      "source": "Other",
-      "date": "2027-01-09T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -366,7 +366,7 @@
     "other": 85
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T02:52:25.728Z",
+    "generatedAt": "2026-12-10T03:52:42.526Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 4,
@@ -397,7 +397,7 @@
     ]
   },
   "pmResults": {
-    "played": 118,
+    "played": 119,
     "withResult": 81,
     "teams": [
       {
@@ -490,6 +490,15 @@
         "lastPlayed": "2026-09-16"
       },
       {
+        "team": "Boys Wrestling",
+        "played": 3,
+        "withResult": 2,
+        "sources": {
+          "PA-Wrestling": 2
+        },
+        "lastPlayed": "2026-12-09"
+      },
+      {
         "team": "Girls Cross Country",
         "played": 3,
         "withResult": 0,
@@ -511,15 +520,6 @@
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-12-08"
-      },
-      {
-        "team": "Boys Wrestling",
-        "played": 2,
-        "withResult": 2,
-        "sources": {
-          "PA-Wrestling": 2
-        },
-        "lastPlayed": "2026-12-05"
       },
       {
         "team": "Cheerleading",

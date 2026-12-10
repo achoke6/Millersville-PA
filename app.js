@@ -7903,7 +7903,7 @@ function buildNewsCard(n) {
     // without one (Snapper, pre-patch news.json) render exactly as before.
     const summary = (n.summary || '').trim();
     const summaryHtml = summary ? `<p class="card-desc-text" style="margin-top:6px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;">${escHtml(summary)}</p>` : '';
-    return `<div class="app-card">${tagHtml}<p class="card-meta">${escHtml(n.date)}</p><h3 class="card-title">${escHtml(decodeEntities(n.title))}</h3>${summaryHtml}<a href="${escHtml(n.link)}" target="_blank" class="btn btn-sm btn-outline" style="margin-top:12px;">Read ➔</a></div>`;
+    return `<div class="app-card news-card">${tagHtml}<p class="card-meta">${escHtml(n.date)}</p><h3 class="card-title">${escHtml(decodeEntities(n.title))}</h3>${summaryHtml}<a href="${escHtml(n.link)}" target="_blank" class="btn btn-sm btn-outline news-read" style="margin-top:12px;">Read ➔</a></div>`;
 }
 
 // Hide PM/Borough news source pills for marauders who haven't favorited them.
@@ -9457,6 +9457,8 @@ function buildFoodCard(p, specials, dayName, previewIso) {   // previewIso: /foo
 // Rule 2); the only shared rule is `.place-list` in index.html's
 // places-list-css block. `opts` lets the synthesized Cupboard card pass its
 // own glyph/status (it has no sheet row to read hours from).
+// 2026-12-10: the one specials marker, shared by the Food and Map rows (.specials-tag, index.html).
+const SPECIALS_TAG_HTML = '<span class="specials-tag">Specials</span>';
 function placeRowHtml(p, cardHtml, opts){
     opts = opts || {};
     const slug = p.slug || placeSlug(p);
@@ -9466,10 +9468,10 @@ function placeRowHtml(p, cardHtml, opts){
     const sub = opts.status || placeHoursText(p)
         || `<span style="color:var(--text-muted);">${escHtml(p.cuisine || p.category || '')}</span>`;
     const hints = [];
-    if (hasSp) hints.push('🏷️ Specials');
     if (evT.length) hints.push(`📅 ${evT.length} today`);
     if (p.services && p.services.length) hints.push(`🏢 ${p.services.length} services`);
-    const hintHtml = hints.length ? `<span style="font-size:0.72rem;color:var(--text-muted);white-space:nowrap;">${hints.join(' · ')}</span>` : '';
+    const hintText = hints.length ? `<span style="font-size:0.72rem;color:var(--text-muted);white-space:nowrap;">${hints.join(' · ')}</span>` : '';
+    const hintHtml = (hasSp || hintText) ? `<span style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;">${hasSp ? SPECIALS_TAG_HTML : ''}${hintText}</span>` : '';
     const border = hasSp ? 'var(--gold)' : 'var(--border)';
     return `<details class="place-row" data-place="${slug}" style="border:1px solid ${border};border-radius:var(--radius-sm);background:var(--surface);margin:6px 0;scroll-margin-top:calc(var(--header-h,60px) + var(--places-map-h,0px) + 90px);">`
         + `<summary style="cursor:pointer;padding:10px 12px;list-style:none;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;">`
@@ -9782,7 +9784,7 @@ function renderFoodPage(){
     {
         const days = []; for (let i = 0; i < 7; i++) days.push(isoAddDays(todayIso, i));
         const pill = iso => { const [y, m, d] = iso.split('-').map(Number); const dt = new Date(y, m - 1, d); const on = iso === selIso;
-            return `<button type="button" onclick="foodPickDay('${iso}')" aria-pressed="${on}" aria-label="${dt.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}" style="flex:1 1 0;min-width:0;max-width:120px;border:1px solid ${on ? 'var(--gold)' : 'var(--border)'};background:${on ? 'var(--gold)' : 'var(--surface)'};color:${on ? 'var(--navy)' : 'var(--text)'};border-radius:var(--radius-sm);padding:5px 2px;font-size:0.9rem;font-weight:700;line-height:1.1;text-align:center;cursor:pointer;"><span style="display:block;font-size:0.66rem;font-weight:600;${on ? '' : 'color:var(--text-muted);'}">${iso === todayIso ? 'Today' : dt.toLocaleDateString('en-US',{weekday:'short'})}</span>${d}</button>`; };
+            return `<button type="button" onclick="foodPickDay('${iso}')" aria-pressed="${on}" aria-label="${dt.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}" style="flex:1 1 0;min-width:0;max-width:120px;border:1px solid ${on ? 'var(--navy)' : 'var(--border)'};background:${on ? 'var(--navy)' : 'var(--surface)'};color:${on ? '#fff' : 'var(--text)'};border-radius:var(--radius-sm);padding:5px 2px;font-size:0.9rem;font-weight:700;line-height:1.1;text-align:center;cursor:pointer;"><span style="display:block;font-size:0.66rem;font-weight:600;${on ? '' : 'color:var(--text-muted);'}">${iso === todayIso ? 'Today' : dt.toLocaleDateString('en-US',{weekday:'short'})}</span>${d}</button>`; };
         const stripHtml = `<div style="display:flex;gap:6px;justify-content:center;padding:8px 16px 8px;">${days.map(pill).join('')}</div>`;
         const bar = document.getElementById('food-day-bar');
         if (bar) bar.innerHTML = stripHtml;
@@ -9810,13 +9812,14 @@ function renderFoodPage(){
       : st.rank === 1 ? `<span style="color:#b45309;font-weight:700;">Opens ${hoursFmtMins(st.opensAt)}</span>`
       : st.rank === 2 ? `<span style="color:#b91c1c;font-weight:700;">Closed</span> ${previewIso ? dayShort : 'today'}`
       : `<span style="color:var(--text-muted);">Hours unlisted</span>`;
-    const sumRow = (label, st) => `<summary style="cursor:pointer;padding:10px 12px;font-size:0.9rem;"><span style="display:inline-flex;width:calc(100% - 22px);justify-content:space-between;align-items:center;gap:8px;vertical-align:middle;"><span style="font-weight:600;">${label}</span><span style="font-size:0.78rem;white-space:nowrap;">${stTxt(st)}</span></span></summary>`;
+    // 2026-12-10: same shape as the Map rows - name, hours underneath, Specials tag at the right.
+    const sumRow = (label, st, tagHtml) => `<summary style="cursor:pointer;padding:10px 12px;font-size:0.9rem;"><span style="display:inline-flex;width:calc(100% - 22px);justify-content:space-between;align-items:center;gap:8px;vertical-align:middle;"><span style="min-width:0;flex:1 1 auto;"><span style="display:block;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${label}</span><span style="display:block;font-size:0.78rem;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${stTxt(st)}</span></span>${tagHtml || ''}</span></summary>`;
     const rowFor = p => {
         // Gold border/dot: specials items on the SELECTED day (same predicate as
         // the card box). Week-list places read as today via placeSpecialsSectionHtml,
         // but their border follows the same rule — their items are the same all week.
         const hasSp = placesSpecialsItems(placeSlug(p), dayName, previewIso).length > 0;
-        return `<details data-place="${placeSlug(p)}" style="border:1px solid ${hasSp ? 'var(--gold)' : 'var(--border)'};border-radius:var(--radius-sm);background:var(--surface);margin:6px 0;">${sumRow(`${p.name}${hasSp ? ' 🏷️' : ''}`, stOf(p))}<div style="padding:0 8px 10px;">${buildFoodCard(p, specials, dayName, previewIso)}</div></details>`;
+        return `<details data-place="${placeSlug(p)}" style="border:1px solid ${hasSp ? 'var(--gold)' : 'var(--border)'};border-radius:var(--radius-sm);background:var(--surface);margin:6px 0;">${sumRow(p.name, stOf(p), hasSp ? SPECIALS_TAG_HTML : '')}<div style="padding:0 8px 10px;">${buildFoodCard(p, specials, dayName, previewIso)}</div></details>`;
     };
     // Cupboard: pinned <details> card RETIRED in v4 (2026-07-31) -- the
     // Cupboard now rides the section-1.5 specials strip like every other

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:54:01.033Z",
+ "generatedAt": "2026-12-10T12:55:02.001Z",
  "scope": "upcoming mu-only rows (hidden from Locals), grouped by the classifier rule that gated them; repeats collapsed per title; club sports listed by ruling; non-classifier mu-only rows counted under other",
  "itemCap": 200,
  "order": [
@@ -28,8 +28,8 @@
  },
  "counts": {
   "default-closed": {
-   "rows": 55,
-   "titles": 24
+   "rows": 52,
+   "titles": 22
   },
   "practice": {
    "rows": 9,
@@ -40,8 +40,8 @@
    "titles": 1
   },
   "club-sports": {
-   "rows": 2,
-   "titles": 2
+   "rows": 3,
+   "titles": 3
   },
   "club-org": {
    "rows": 5,
@@ -58,33 +58,6 @@
  },
  "items": {
   "default-closed": [
-   {
-    "title": "Cocoa Before Commencement",
-    "org": "Campus Life",
-    "source": "GetInvolved",
-    "next": "2026-12-09",
-    "count": 1,
-    "key": "Cocoa Before Commencement|2026-12-09T19:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12992429"
-   },
-   {
-    "title": "Frosty Friends: Stuff-A-Plush Giveaway",
-    "org": "Campus Life",
-    "source": "GetInvolved",
-    "next": "2026-12-09",
-    "count": 1,
-    "key": "Frosty Friends: Stuff-A-Plush Giveaway|2026-12-09T14:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12992386"
-   },
-   {
-    "title": "Wednesday Night Dinner",
-    "org": "John Newman Association",
-    "source": "GetInvolved",
-    "next": "2026-12-09",
-    "count": 16,
-    "key": "Wednesday Night Dinner|2026-12-09T23:00:00.000Z",
-    "link": "https://getinvolved.millersville.edu/event/12398961"
-   },
    {
     "title": "Winter Term - Classes Begin",
     "org": "Registrar's Office",
@@ -129,6 +102,15 @@
     "count": 1,
     "key": "Spring Term - Classes Begin|2027-01-19T00:00:00",
     "link": "https://www.millersville.edu/calendar/events/vF6J34AJQ9A4MtTHlMei"
+   },
+   {
+    "title": "Wednesday Night Dinner",
+    "org": "John Newman Association",
+    "source": "GetInvolved",
+    "next": "2027-01-20",
+    "count": 15,
+    "key": "Wednesday Night Dinner|2027-01-20T23:00:00.000Z",
+    "link": "https://getinvolved.millersville.edu/event/12398962"
    },
    {
     "title": "LAST DAY to... Courses",
@@ -315,6 +297,15 @@
     "count": 1,
     "key": "Game vs Bucknell|2027-01-23T15:00:00.000Z",
     "link": "https://getinvolved.millersville.edu/event/13007603"
+   },
+   {
+    "title": "'Ville Women's Club Basketball vs Bloomsburg University Doubleheader Games",
+    "org": "Women's Club Basketball",
+    "source": "MU Calendar",
+    "next": "2027-02-07",
+    "count": 1,
+    "key": "'Ville Women's Club Basketball vs Bloomsburg University Doubleheader Games|2027-02-07T10:00:00",
+    "link": "https://www.millersville.edu/calendar/events/Z6QdPT4cK9gPd00UPML8"
    }
   ],
   "club-org": [
@@ -370,9 +361,9 @@
   ]
  },
  "other": {
-  "total": 85,
+  "total": 84,
   "bySource": {
-   "MU Calendar / sheet": 3,
+   "MU Calendar / sheet": 2,
    "HUB": 51,
    "Jesus Dogs": 18,
    "The Backyard": 12,

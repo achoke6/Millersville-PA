@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:53:47.748Z",
+  "generatedAt": "2026-12-10T22:53:36.447Z",
   "totalEvents": 1819,
   "withDescription": 701,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-10T21:51:18.411Z"
+    "lastSyncAt": "2026-12-10T22:51:25.660Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T21:53:41.340Z"
+    "checkedAt": "2026-12-10T22:53:17.155Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count",
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -236,9 +239,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -261,8 +265,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 72,
+        "carriedForward": 72,
+        "sources": [
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Tennis - Girls",
+          "D3:Football",
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
@@ -365,7 +380,7 @@
     "other": 83
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T21:52:23.361Z",
+    "generatedAt": "2026-12-10T22:52:24.386Z",
     "toleranceMin": 15,
     "hudlEntries": 96,
     "teamsLeveled": 4,
@@ -558,7 +573,16 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 72,
+    "carriedFrom": [
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Tennis - Girls",
+      "D3:Football",
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

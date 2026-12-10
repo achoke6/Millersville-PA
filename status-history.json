@@ -3593,7 +3593,7 @@
     },
     {
       "date": "2026-12-10",
-      "ts": "2026-12-10T21:53:47.748Z",
+      "ts": "2026-12-10T22:53:36.447Z",
       "totalEvents": 1819,
       "sources": {
         "muAthletics": 358,
@@ -3628,22 +3628,22 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 23,
+      "runs": 24,
       "misses": {
         "manor": {
           "label": "Manor Township",
-          "count": 2,
+          "count": 3,
           "partial": 1,
-          "lastTs": "2026-12-10T15:53:57.617Z",
+          "lastTs": "2026-12-10T22:53:43.527Z",
           "lastError": "page 1: Request failed with status code 403",
           "lastCarried": 37
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 3,
-          "lastTs": "2026-12-10T20:01:56.574Z",
-          "lastError": "Football: HTTP 403",
+          "partial": 4,
+          "lastTs": "2026-12-10T22:53:43.527Z",
+          "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 72
         },
         "paWrestling": {
@@ -3657,5 +3657,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T21:53:47.748Z"
+  "lastUpdated": "2026-12-10T22:53:36.447Z"
 }

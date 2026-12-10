@@ -151,6 +151,11 @@
     .int-chip.int-link { color: var(--navy); background: var(--navy-soft); border-color: transparent; }
     .int-chip.int-link .int-arr { font-size: 1rem; font-weight: 800; margin-left: -2px; }
     .int-chip.int-more { border-style: dashed; color: var(--text-muted); font-size: 1.05rem; }
+    /* 2026-12-10: "+" stays pinned at the row's right edge with a fade to its left, so a narrow
+       screen shows the row scrolls (and More filters is always reachable). The 14px left margin
+       keeps the fade off the last chip when the row fits and nothing is scrolling. */
+    .int-chip.int-more { position: sticky; right: 0; z-index: 2; margin-left: 14px; }
+    .int-chip.int-more::before { content: ""; position: absolute; top: -8px; bottom: -4px; right: calc(100% + 1.5px); width: 20px; background: linear-gradient(to right, rgba(240, 242, 245, 0), var(--bg)); pointer-events: none; }
     .int-sep { flex: 0 0 1px; height: 22px; background: var(--border); margin: 0 2px; }
     .int-badge { display: inline-block; font-size: .82rem; font-weight: 900; line-height: 1; letter-spacing: .04em; paint-order: stroke fill; -webkit-text-stroke: .7px #eaab00; text-shadow: 0 0 2px rgba(234,171,0,.95), 0 0 5px rgba(234,171,0,.75), 0 0 9px rgba(234,171,0,.45); }
     .int-badge-pm { color: #1e3a8a; }

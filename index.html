@@ -326,6 +326,19 @@
     .sp-tile-label, .sp-lvl, .sp-school, .specials-tag, #food-day-bar button > span,
     #view-sports .sp-pinned .sp-strip-row[data-lv]::before { font-size: 0.7rem !important; }
     .tl-loc, .home-signup-days, .home-strip-label small, .sp-row-tag { font-size: 0.75rem !important; }
+    /* 2026-12-10 scan pass (impeccable, every page).
+       Bright gold TEXT on a light background is 2:1 - text uses --gold-text (5.3:1). Gold stays for
+       borders, fills and gold-on-navy. (style.css sets .nav-advertise with !important, hence here too.) */
+    .nav-advertise { color: var(--gold-text) !important; }
+    .feed-pinned-header { color: var(--gold-text); }
+    /* Weather: small-print floor, and a readable line length for the discussion */
+    #mu-weather-extra td > span { font-size: 0.7rem !important; }
+    .weather-source, .cam-time { font-size: 0.75rem !important; }
+    #mu-weather-extra .app-card > p { max-width: 75ch; }
+    /* Headlines wrap evenly instead of leaving one word alone on the last line */
+    .card-title { text-wrap: balance; }
+    /* Screen-reader-only headings (Food, News) so the outline runs h1 > h2 > h3 */
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
     </style>
 </head>
 <body>
@@ -589,6 +602,7 @@
 
     <!-- FOOD (took the Board nav slot 2026-07-28; all rendering in app.js renderFoodPage) -->
     <section id="view-food" class="app-view">
+        <h2 class="sr-only">Places to eat</h2>
         <!-- Date strip host (2026-10-05, plan-ahead v2): renderFoodPage() fills this with the
              seven day pills; .sticky-nav-bar pins it under the header like the Sports/Events bars. -->
         <div class="sticky-nav-bar" id="food-day-bar" aria-label="Pick a day"></div>
@@ -597,6 +611,7 @@
 
     <!-- NEWS -->
     <section id="view-news" class="app-view">
+        <h2 class="sr-only">Latest news</h2>
         <div class="filter-bar">
             <div class="filter-group" id="news-source-group">
                 <button class="src-btn active" onclick="setNewsSource('All', this)">All</button>

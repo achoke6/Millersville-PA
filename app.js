@@ -6255,7 +6255,7 @@ function buildEventCard(e,isSportsPage){
     if(isCurrentlyLive && e.streamLink){
         actionHtml=`<a href="${e.streamLink}" target="_blank" class="btn btn-sm btn-live">📺 Watch</a>`;
     } else if(isFuture && e.streamLink){
-        actionHtml=`<a href="${e.streamLink}" target="_blank" class="btn btn-sm btn-outline" style="border-color:var(--gold);color:var(--gold);">📺 Live Stream</a>`;
+        actionHtml=`<a href="${e.streamLink}" target="_blank" class="btn btn-sm btn-outline" style="border-color:var(--gold);color:var(--gold-text);">📺 Live Stream</a>`;
     } else if(isPast && e.streamLink){
         actionHtml=`<a href="${e.streamLink}" target="_blank" class="btn btn-sm btn-outline">📺 Replay</a>`;
     } else if(!isSportsPage && e.streamLink){
@@ -9328,7 +9328,7 @@ function placeSpecialsSectionHtml(pslug, dayName, previewIso){
     if(items.length === 0 && !has21) return '';
     if(items.length === 0) return `<div class="specials-section">${line21}</div>`;
     const note = sp.note ? `<p style="font-size:0.7rem;color:var(--text-muted);margin-bottom:4px;font-style:italic;">${sp.note}</p>` : '';
-    const dateRange = (!isGrocery && sp.weeklyDateRange) ? `<p style="font-size:0.7rem;color:var(--gold);font-weight:600;margin-bottom:4px;">${sp.weeklyDateRange}</p>` : '';
+    const dateRange = (!isGrocery && sp.weeklyDateRange) ? `<p style="font-size:0.7rem;color:var(--gold-text);font-weight:600;margin-bottom:4px;">${sp.weeklyDateRange}</p>` : '';
     const isVFW = pslug === 'vfw-post-7294';
     const heading = isGrocery ? '🏷️ Top Weekly Deals:' : (isVFW || previewIso) ? `Specials (${dayName}):` : `Today's Specials (${dayName}):`;
     const weekNote = (isWeekList && previewIso) ? `<p style="font-size:0.7rem;color:var(--text-muted);font-style:italic;margin-top:4px;">Weekly list — same every day this week.</p>` : '';
@@ -9994,10 +9994,10 @@ window.showGroceryDeals = function(e) {
     const dateRange = allGroceryDeals[0]?.dateRange || '';
     modal.innerHTML = `<button onclick="this.closest('div[style*=fixed]').remove()" class="modal-close-btn">✕</button>
         <h3 style="margin-bottom:4px;">🏷️ John Herr's Weekly Deals</h3>
-        ${dateRange ? `<p style="font-size:0.8rem;color:var(--gold);font-weight:600;margin-bottom:12px;">${dateRange}</p>` : ''}
+        ${dateRange ? `<p style="font-size:0.8rem;color:var(--gold-text);font-weight:600;margin-bottom:12px;">${dateRange}</p>` : ''}
         ${allGroceryDeals.map((d,i) => `<div style="padding:8px 0;${i>0?'border-top:1px solid var(--border);':''}">
             <span style="font-weight:600;">${d.item}</span>
-            <span style="color:var(--gold);font-weight:700;float:right;">${d.salePrice}</span>
+            <span style="color:var(--gold-text);font-weight:700;float:right;">${d.salePrice}</span>
             ${d.regularPrice ? `<br><span style="font-size:0.75rem;color:var(--text-muted);text-decoration:line-through;">${d.regularPrice}</span>` : ''}
             ${d.savings ? `<span style="font-size:0.75rem;color:#16a34a;margin-left:6px;">${d.savings}</span>` : ''}
         </div>`).join('')}

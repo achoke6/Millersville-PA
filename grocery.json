@@ -2,76 +2,80 @@
     "_comment": "Hand-maintained John Herr's Village Market weekly deals. Maintained weekly via Claude Cowork — circular runs Thursday-Wednesday. Transcribe ~15 top deals from the weekly circular. Update validThrough to one day past the last valid day so deals auto-disappear when the new week starts (Thursday morning).",
     "_format": "dateRange: human-readable string shown in UI (e.g. 'Thursday, May 7 through Wednesday, May 13'). validThrough: ISO date (YYYY-MM-DD), exclusive end. deals: array of { item, salePrice, regularPrice (optional), savings (optional) }. salePrice can be flexible — '$2.99/lb', '2 for $5', 'BOGO Free', etc.",
     "_source": "Circular page typically at https://www.familyownedmarkets.com/print-weekly-specials/?circularstoreidentifier=54348 or via the store's main page.",
-    "dateRange": "Thursday, December 3 through Wednesday, December 9",
-    "validThrough": "2026-12-10",
+    "dateRange": "Thursday, December 10 through Wednesday, December 16",
+    "validThrough": "2026-12-17",
     "deals": [
         {
-            "item": "Whole Boneless Pork Loin (cut into chops or roast at no extra cost)",
-            "salePrice": "$1.99/lb"
+            "item": "Premium Smoked Ham Butt or Shank Portion (Spiraled Sliced Half Ham $2.48/lb)",
+            "salePrice": "$1.98/lb",
+            "savings": "$8 digital coupon off one ham (valid 11/27-12/25) — pay as low as $0.98/lb with additional $35 purchase"
         },
         {
-            "item": "Boneless & Skinless Chicken Breasts (Fresh Grade A, All Natural — sold in 10-lb bag only @ $19.90)",
-            "salePrice": "$1.99/lb"
+            "item": "Fresh Bone-In Center Cut Pork Loin Roast (sold as roast only)",
+            "salePrice": "$1.79/lb"
         },
         {
-            "item": "Peter Pan Peanut Butter (28-oz, Selected)",
-            "salePrice": "Buy 1 Get 1 FREE"
-        },
-        {
-            "item": "Single Serve K-Cup Coffee (10-ct, Selected: McCafe, Green Mountain, Newman's Own, Krispy Kreme, Lavazza or Donut Shop)",
-            "salePrice": "Buy 1 Get 1 FREE"
-        },
-        {
-            "item": "Snow Crab Clusters (4 ct. and up, sold in 10-lb box only — about $9.90/lb)",
-            "salePrice": "$99.00/box"
-        },
-        {
-            "item": "Fresh Ground Sirloin (Value Pack, Our Own Store Made, Certified Angus Beef)",
-            "salePrice": "$6.99/lb",
-            "regularPrice": "$7.99/lb (less amount)",
+            "item": "Boneless Ribeye Steaks / Delmonicos (Value Pack, Select Beef)",
+            "salePrice": "$17.99/lb",
+            "regularPrice": "$18.99/lb (less amount)",
             "savings": "$1.00/lb"
         },
         {
-            "item": "Boneless New York Strip Steaks (Value Pack, Select Beef)",
-            "salePrice": "$12.99/lb",
-            "regularPrice": "$13.99/lb (less amount)",
-            "savings": "$1.00/lb"
+            "item": "Bone-In Center Cut Pork Loin Chops (Value Pack, Fresh)",
+            "salePrice": "$1.99/lb",
+            "regularPrice": "$2.49/lb (less amount)",
+            "savings": "$0.50/lb"
         },
         {
-            "item": "Boneless Center Cut Pork Loin Roast ($2.29/lb) or Pork Loin Chops (Value Pack)",
-            "salePrice": "$2.29-$2.49/lb"
+            "item": "Martin's Popcorn (7 to 10.5-oz, Selected) — Weekly Door Buster (limit 4 per Rewards card)",
+            "salePrice": "Buy 1 Get 1 FREE"
         },
         {
-            "item": "Whole Fresh Atlantic Salmon Fillets",
-            "salePrice": "$8.49/lb"
-        },
-        {
-            "item": "Southern Seas 26/30 Ct. EZ Peel Raw Shrimp (1-lb bag)",
-            "salePrice": "$6.99"
-        },
-        {
-            "item": "Acorn, Butternut or Spaghetti Squash (Fresh)",
-            "salePrice": "$0.99/lb"
-        },
-        {
-            "item": "Extra Large Red Seedless Grapes",
-            "salePrice": "$2.29/lb"
-        },
-        {
-            "item": "Herr's Family Size Potato Chips (7 to 8.5-oz, Selected) — Weekly Door Buster (limit 4 per Rewards card)",
+            "item": "Martin's Original Potato Chips (8.5-oz, Selected) — Weekly Door Buster (limit 4 per Rewards card)",
             "salePrice": "$1.99"
         },
         {
-            "item": "John F. Martin Deli Ham Off The Bone — Weekly Door Buster (limit 4 per Rewards card)",
+            "item": "Southern Seas 16/20 Ct. EZ Peel Raw Shrimp (1-lb bag)",
+            "salePrice": "$6.99"
+        },
+        {
+            "item": "Lobster Tails (9-oz)",
+            "salePrice": "$14.49"
+        },
+        {
+            "item": "Canada Dry, 7UP, A&W Root Beer or Sunkist Orange (Selected 2-Liter)",
+            "salePrice": "Buy 1 Get 1 FREE"
+        },
+        {
+            "item": "Sara Lee Round Top Bread (20-oz, Selected)",
+            "salePrice": "Buy 1 Get 1 FREE"
+        },
+        {
+            "item": "Entenmann's Little Bites Mini Muffins (7.5-oz, Selected)",
+            "salePrice": "Buy 1 Get 1 FREE"
+        },
+        {
+            "item": "Certified Angus Beef Boneless Bottom Round Roast",
             "salePrice": "$5.49/lb"
         },
         {
-            "item": "Campbell's Chicken Noodle or Tomato Soup (10.75-oz)",
-            "salePrice": "5 for $5"
+            "item": "Boneless & Skinless Chicken Thighs (Value Pack, Fresh)",
+            "salePrice": "$2.99/lb",
+            "regularPrice": "$3.49/lb (less amount)",
+            "savings": "$0.50/lb"
         },
         {
-            "item": "Mueller's Pasta (12 to 16-oz, Selected)",
-            "salePrice": "5 for $5"
+            "item": "Food Club Canned Vegetables (14.5 to 15.25-oz, Selected) — Weekly Door Buster (limit 10 per Rewards card)",
+            "salePrice": "2 for $1"
+        },
+        {
+            "item": "Sweet Florida Navel Oranges (8-lb bag)",
+            "salePrice": "$6.98",
+            "savings": "$3.00 digital coupon off one — net $3.98"
+        },
+        {
+            "item": "Food Club Butter Quarters (16-oz, Salted or Unsalted)",
+            "salePrice": "2 for $4"
         }
     ]
 }

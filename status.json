@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T05:53:37.886Z",
-  "totalEvents": 1825,
+  "generatedAt": "2026-12-10T06:52:48.275Z",
+  "totalEvents": 1824,
   "withDescription": 704,
   "withImage": 138,
   "familyFriendly": 52,
   "interests": {
     "greek": 17,
     "music": 99,
-    "arts": 90,
+    "arts": 89,
     "learn": 62,
     "causes": 26,
     "civic": 86,
@@ -27,7 +27,7 @@
     "pennManor": 614,
     "borough": 40,
     "vfw": 9,
-    "phantomPower": 23,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 45,
-    "lastSyncAt": "2026-12-10T05:51:27.453Z"
+    "lastSyncAt": "2026-12-10T06:50:14.325Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T05:53:33.911Z"
+    "checkedAt": "2026-12-10T06:52:25.414Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count",
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -202,7 +205,7 @@
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 337,
+        "value": 336,
         "min": 30,
         "skipped": false
       },
@@ -236,9 +239,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -261,16 +265,29 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 76,
+        "carriedForward": 76,
+        "sources": [
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Tennis - Girls",
+          "D3:Football",
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "PAW:Boys",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls",
+          "PAW:Girls"
+        ]
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "The Koffin Kats|2026-12-10T01:00:00.000Z",
-      "firstSeenAt": "2026-12-10T05:53:37.883Z",
-      "title": "The Koffin Kats",
+      "key": "KOFFIN KATS w. VOODOO GLOW SKULLS|2026-12-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-10T06:52:48.273Z",
+      "title": "KOFFIN KATS w. VOODOO GLOW SKULLS",
       "source": "Other",
       "date": "2026-12-10T01:00:00.000Z"
     },
@@ -280,13 +297,6 @@
       "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks & Skinmag",
       "source": "Other",
       "date": "2026-12-19T01:00:00.000Z"
-    },
-    {
-      "key": "GHOULS NIGHT OUT - Drag Show|2027-01-08T01:00:00.000Z",
-      "firstSeenAt": "2026-12-10T05:53:37.883Z",
-      "title": "GHOULS NIGHT OUT - Drag Show",
-      "source": "Other",
-      "date": "2027-01-08T01:00:00.000Z"
     },
     {
       "key": "Karaoke Night|2026-12-31T03:00:00.000Z",
@@ -336,9 +346,16 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T00:54:07.494Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-12-07T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 3,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -365,7 +382,7 @@
     "other": 84
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T05:52:26.197Z",
+    "generatedAt": "2026-12-10T06:51:29.352Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 4,
@@ -549,7 +566,18 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 76,
+    "carriedFrom": [
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Tennis - Girls",
+      "D3:Football",
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "PAW:Boys",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls",
+      "PAW:Girls"
+    ]
   }
 }

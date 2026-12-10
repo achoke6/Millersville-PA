@@ -32,15 +32,6 @@
     "id": ""
   },
   {
-    "name": "All Campus Musical Organization",
-    "category": "Performance",
-    "categories": [
-      "Performance"
-    ],
-    "shortName": "",
-    "id": ""
-  },
-  {
     "name": "All Greek Council",
     "category": "Social",
     "categories": [
@@ -48,6 +39,16 @@
     ],
     "shortName": "",
     "id": ""
+  },
+  {
+    "name": "All-Campus Musical Organization",
+    "category": "Arts & Culture",
+    "categories": [
+      "Arts & Culture",
+      "Performance"
+    ],
+    "shortName": "ACMO",
+    "id": "acmo"
   },
   {
     "name": "Alliance for Social Change",
@@ -593,9 +594,11 @@
   },
   {
     "name": "Delta Sigma Theta Sorority, Inc.",
-    "category": "Meeting",
+    "category": "Educational Program",
     "categories": [
-      "Meeting"
+      "Educational Program",
+      "Social",
+      "Tabling"
     ],
     "shortName": "",
     "id": ""
@@ -1122,10 +1125,9 @@
     "id": ""
   },
   {
-    "name": "Men's Rugby Club",
-    "category": "Meeting",
+    "name": "Men's Rugby Club of Millersville University",
+    "category": "Fundraiser",
     "categories": [
-      "Meeting",
       "Fundraiser"
     ],
     "shortName": "Men's Rugby Club",
@@ -1655,10 +1657,8 @@
   },
   {
     "name": "Students for Life",
-    "category": "Tabling",
-    "categories": [
-      "Tabling"
-    ],
+    "category": "",
+    "categories": [],
     "shortName": "",
     "id": ""
   },
@@ -1824,10 +1824,8 @@
   },
   {
     "name": "University College",
-    "category": "Lecture or Speaker",
-    "categories": [
-      "Lecture or Speaker"
-    ],
+    "category": "",
+    "categories": [],
     "shortName": "",
     "id": ""
   },

@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-09T23:54:28.423Z",
-  "totalEvents": 1831,
-  "withDescription": 714,
-  "withImage": 140,
+  "generatedAt": "2026-12-10T00:54:07.497Z",
+  "totalEvents": 1823,
+  "withDescription": 704,
+  "withImage": 137,
   "familyFriendly": 52,
   "interests": {
-    "civic": 82,
-    "greek": 19,
-    "music": 99,
+    "greek": 17,
+    "music": 98,
     "arts": 90,
-    "learn": 64,
+    "learn": 62,
     "causes": 26,
+    "civic": 86,
     "food": 118,
     "crafts": 13,
     "active": 4,
@@ -19,17 +19,17 @@
   "eventsToday": 13,
   "sources": {
     "muAthletics": 358,
-    "muCalendar": 197,
+    "muCalendar": 194,
     "artsmu": 38,
     "eckert": 4,
     "campsAlumni": 9,
-    "muGetInvolved": 426,
-    "pennManor": 617,
+    "muGetInvolved": 418,
+    "pennManor": 614,
     "borough": 40,
     "vfw": 9,
-    "phantomPower": 22,
+    "phantomPower": 21,
     "community": 13,
-    "manor": 30,
+    "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 22,
     "muHudlBroadcasts": 100
@@ -40,7 +40,7 @@
       "latest": "2027-05-27T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-10T16:00:00.000Z",
+      "earliest": "2026-09-11T00:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,12 +56,12 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-10T11:00:00.000Z",
+      "earliest": "2026-09-11T19:30:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-10T20:00:00.000Z",
-      "latest": "2027-11-30T21:00:00.000Z"
+      "earliest": "2026-09-11T16:30:00.000Z",
+      "latest": "2027-12-09T22:30:00.000Z"
     },
     "borough": {
       "earliest": "2026-09-12T12:00:00.000Z",
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-09T01:00:00.000Z",
+      "earliest": "2026-12-10T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-15T00:00:00.000Z",
-      "latest": "2027-10-04T23:00:00.000Z"
+      "latest": "2027-12-07T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -118,8 +118,8 @@
       "daysSinceMoved": 36
     },
     "pennManor": {
-      "newest": "2027-11-30",
-      "daysSinceMoved": 9
+      "newest": "2027-12-09",
+      "daysSinceMoved": 0
     },
     "borough": {
       "newest": "2027-10-31",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 29
     },
     "manor": {
-      "newest": "2027-10-04",
-      "daysSinceMoved": 66
+      "newest": "2027-12-07",
+      "daysSinceMoved": 2
     },
     "raneyCellars": {
       "newest": "2026-12-06",
@@ -151,9 +151,9 @@
     }
   },
   "sports": {
-    "total": 875,
-    "scored": 186,
-    "wins": 85,
+    "total": 873,
+    "scored": 184,
+    "wins": 83,
     "losses": 89,
     "ties": 12
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 45,
-    "lastSyncAt": "2026-12-09T23:51:23.352Z"
+    "lastSyncAt": "2026-12-10T00:51:21.220Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-09T23:54:24.232Z"
+    "checkedAt": "2026-12-10T00:54:02.585Z"
   },
   "artsmuMerge": {
     "fetched": 38,
@@ -188,7 +188,7 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 356,
+        "value": 365,
         "min": 45,
         "skipped": false
       },
@@ -216,7 +216,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 517,
+        "value": 515,
         "min": 150,
         "skipped": false
       },
@@ -230,14 +230,14 @@
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 100,
+        "value": 99,
         "min": 10,
         "skipped": false
       },
       {
         "key": "manor.count",
         "ok": true,
-        "value": 30,
+        "value": 37,
         "min": 10
       },
       {
@@ -251,8 +251,8 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 42,
-        "withBroadcasts": 44
+        "matched": 40,
+        "withBroadcasts": 41
       },
       {
         "key": "feeds.carried",
@@ -268,6 +268,62 @@
   },
   "recentlyAdded": [
     {
+      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
+      "firstSeenAt": "2026-12-10T00:54:07.494Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-10-06T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
+      "firstSeenAt": "2026-12-10T00:54:07.494Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-10-27T12:30:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-10T00:54:07.494Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-10T00:54:07.494Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-10T00:54:07.494Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T00:54:07.494Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T00:54:07.494Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "Girls JV Basketball @ Lampeter Strasburg High School|2027-12-09T22:30:00.000Z",
+      "firstSeenAt": "2026-12-10T00:54:07.494Z",
+      "title": "Girls JV Basketball @ Lampeter Strasburg High School",
+      "source": "PM",
+      "date": "2027-12-09T22:30:00.000Z"
+    },
+    {
       "key": "Winter Grab and Go|2026-12-09T21:00:00.000Z",
       "firstSeenAt": "2026-12-09T21:53:56.259Z",
       "title": "Winter Grab and Go",
@@ -280,69 +336,13 @@
       "title": "Redefined",
       "source": "Other",
       "date": "2027-01-09T01:00:00.000Z"
-    },
-    {
-      "key": "Dot Dot Curve|2027-01-10T01:00:00.000Z",
-      "firstSeenAt": "2026-12-09T21:53:56.259Z",
-      "title": "Dot Dot Curve",
-      "source": "Other",
-      "date": "2027-01-10T01:00:00.000Z"
-    },
-    {
-      "key": "Year Zero|2027-01-17T01:00:00.000Z",
-      "firstSeenAt": "2026-12-09T21:53:56.259Z",
-      "title": "Year Zero",
-      "source": "Other",
-      "date": "2027-01-17T01:00:00.000Z"
-    },
-    {
-      "key": "Hambright Elementary HM PTO Game Night|2027-01-22T22:00:00.000Z",
-      "firstSeenAt": "2026-12-09T21:53:56.259Z",
-      "title": "Hambright Elementary HM PTO Game Night",
-      "source": "PM",
-      "date": "2027-01-22T22:00:00.000Z"
-    },
-    {
-      "key": "White Beast|2027-01-24T01:00:00.000Z",
-      "firstSeenAt": "2026-12-09T21:53:56.259Z",
-      "title": "White Beast",
-      "source": "Other",
-      "date": "2027-01-24T01:00:00.000Z"
-    },
-    {
-      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
-      "firstSeenAt": "2026-12-09T21:53:56.259Z",
-      "title": "The Filthy Heathens",
-      "source": "Other",
-      "date": "2027-03-22T00:00:00.000Z"
-    },
-    {
-      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-09T21:53:56.259Z",
-      "title": "L.A. Guns",
-      "source": "Other",
-      "date": "2027-04-02T00:00:00.000Z"
-    },
-    {
-      "key": "Gutalax|2027-04-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-09T21:53:56.259Z",
-      "title": "Gutalax",
-      "source": "Other",
-      "date": "2027-04-04T00:00:00.000Z"
-    },
-    {
-      "key": "Cursive|2027-04-29T00:00:00.000Z",
-      "firstSeenAt": "2026-12-09T21:53:56.259Z",
-      "title": "Cursive",
-      "source": "Other",
-      "date": "2027-04-29T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 8,
   "skippedByRule": {
-    "total": 457,
+    "total": 449,
     "reasons": {
-      "pm-sub-varsity": 296,
+      "pm-sub-varsity": 288,
       "mu-calendar-athletics": 102,
       "camps-skipped": 28,
       "borough-collection": 13,
@@ -366,10 +366,10 @@
     "other": 85
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-09T23:52:37.283Z",
+    "generatedAt": "2026-12-10T00:52:51.505Z",
     "toleranceMin": 15,
-    "hudlEntries": 98,
-    "teamsLeveled": 3,
+    "hudlEntries": 95,
+    "teamsLeveled": 4,
     "checked": 26,
     "agree": 24,
     "unlisted": 1,
@@ -397,8 +397,8 @@
     ]
   },
   "pmResults": {
-    "played": 119,
-    "withResult": 82,
+    "played": 117,
+    "withResult": 80,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -420,15 +420,6 @@
         "lastPlayed": "2026-10-27"
       },
       {
-        "team": "Girls Volleyball",
-        "played": 15,
-        "withResult": 13,
-        "sources": {
-          "District 3": 13
-        },
-        "lastPlayed": "2026-10-15"
-      },
-      {
         "team": "Boys Soccer",
         "played": 14,
         "withResult": 12,
@@ -438,11 +429,20 @@
         "lastPlayed": "2026-10-27"
       },
       {
-        "team": "Girls Tennis",
-        "played": 11,
-        "withResult": 10,
+        "team": "Girls Volleyball",
+        "played": 14,
+        "withResult": 12,
         "sources": {
-          "District 3": 10
+          "District 3": 12
+        },
+        "lastPlayed": "2026-10-15"
+      },
+      {
+        "team": "Girls Tennis",
+        "played": 10,
+        "withResult": 9,
+        "sources": {
+          "District 3": 9
         },
         "lastPlayed": "2026-10-15"
       },

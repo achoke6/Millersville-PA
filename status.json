@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T11:53:37.479Z",
-  "totalEvents": 1824,
+  "generatedAt": "2026-12-10T12:55:02.171Z",
+  "totalEvents": 1823,
   "withDescription": 704,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
     "greek": 17,
-    "music": 98,
+    "music": 97,
     "arts": 90,
     "learn": 62,
     "causes": 26,
@@ -27,7 +27,7 @@
     "pennManor": 614,
     "borough": 40,
     "vfw": 9,
-    "phantomPower": 22,
+    "phantomPower": 21,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-10T01:00:00.000Z",
+      "earliest": "2026-12-12T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 45,
-    "lastSyncAt": "2026-12-10T11:51:26.486Z"
+    "lastSyncAt": "2026-12-10T12:51:27.975Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T11:53:32.180Z"
+    "checkedAt": "2026-12-10T12:54:42.161Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -251,8 +251,8 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 40,
-        "withBroadcasts": 41
+        "matched": 41,
+        "withBroadcasts": 42
       },
       {
         "key": "feeds.carried",
@@ -267,13 +267,6 @@
     ]
   },
   "recentlyAdded": [
-    {
-      "key": "The Koffin Kats|2026-12-10T01:00:00.000Z",
-      "firstSeenAt": "2026-12-10T07:04:57.479Z",
-      "title": "The Koffin Kats",
-      "source": "Other",
-      "date": "2026-12-10T01:00:00.000Z"
-    },
     {
       "key": "GHOULS NIGHT OUT - Drag Show|2027-01-08T01:00:00.000Z",
       "firstSeenAt": "2026-12-10T07:04:57.479Z",
@@ -336,6 +329,13 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T00:54:07.494Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-12-07T00:00:00.000Z"
     }
   ],
   "addedLastRun": 0,
@@ -365,16 +365,25 @@
     "other": 84
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T11:52:26.437Z",
+    "generatedAt": "2026-12-10T12:53:32.226Z",
     "toleranceMin": 15,
-    "hudlEntries": 95,
+    "hudlEntries": 96,
     "teamsLeveled": 4,
-    "checked": 26,
+    "checked": 27,
     "agree": 24,
     "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 2,
+    "flagCount": 3,
     "flags": [
+      {
+        "kind": "time",
+        "team": "Girls Varsity Basketball",
+        "title": "Girls Varsity Basketball vs Lampeter Strasburg High School",
+        "key": "Girls Varsity Basketball vs Lampeter Strasburg High School|2026-12-11T00:30:00.000Z",
+        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-vs-lampeter-strasburg-high-school/",
+        "site": "Thu, Dec 10, 7:30 PM · Lampeter Strasburg High School",
+        "hudl": "Thu, Dec 10, 5:55 PM · Lampeter-Strasburg High School"
+      },
       {
         "kind": "time",
         "team": "Girls Varsity Basketball",

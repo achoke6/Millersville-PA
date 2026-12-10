@@ -1,27 +1,27 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Wednesday, December 09, 2026 at 01:37 PM (Kyle Elliott, Meteorologist)",
+    "issued": "Thursday, December 10, 2026 at 07:44 AM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
-        "period": "This afternoon",
-        "text": "Mostly sunny and pleasant. High: 50-54"
-      },
-      {
-        "period": "Tonight",
-        "text": "Partly cloudy. Low: 28-32"
-      },
-      {
-        "period": "Thursday",
+        "period": "Today",
         "text": "Seasonable with clouds and a few breaks of sun. High: 48-52"
       },
       {
-        "period": "Thursday Night",
-        "text": "Mostly cloudy with an isolated shower or two. Low: 34-38"
+        "period": "Tonight",
+        "text": "Mostly cloudy with a few brief showers. Low: 34-38"
       },
       {
         "period": "Friday",
-        "text": "Blustery and seasonable with intervals of clouds and sunshine. High: 46-50"
+        "text": "Breezy with intervals of clouds and sunshine and a stray shower. High: 46-50"
+      },
+      {
+        "period": "Friday Night",
+        "text": "Mainly clear and breezy. Low: 30-34"
+      },
+      {
+        "period": "Saturday",
+        "text": "Mostly sunny and seasonable. High: 46-50"
       }
     ]
   },
@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "07:00",
+      "temp": "28",
+      "dewpoint": "28",
+      "rh": "98",
+      "windDir": "NNW",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "3.4",
+      "condition": "None"
+    },
+    {
       "time": "06:00",
       "temp": "29",
       "dewpoint": "28",
@@ -180,17 +191,6 @@
       "windSpeed": "1",
       "precip": "0.00",
       "visibility": "4.9",
-      "condition": "None"
-    },
-    {
-      "time": "01:00",
-      "temp": "33",
-      "dewpoint": "31",
-      "rh": "93",
-      "windDir": "SW",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "6.2",
       "condition": "None"
     }
   ],
@@ -345,5 +345,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-10T11:51:27.929Z"
+  "updated": "2026-12-10T12:51:30.405Z"
 }

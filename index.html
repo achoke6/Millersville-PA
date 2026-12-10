@@ -95,26 +95,28 @@
     .src-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
     .family-toggle.today-toggle.active { background: var(--navy); color: #fff; border-color: var(--navy); }
     /* Inline "add" buttons that replaced the floating .fab-submit buttons */
-    .tb-add-btn { height: 34px; padding: 0 10px; display: inline-flex; align-items: center; gap: 4px; background: var(--surface); border: 1.5px solid var(--navy); color: var(--navy); border-radius: var(--radius-sm); font-family: inherit; font-size: 0.78rem; font-weight: 700; white-space: nowrap; cursor: pointer; flex-shrink: 0; }
+    .tb-add-btn { height: 34px; padding: 0 8px; display: inline-flex; align-items: center; gap: 4px; background: var(--surface); border: 1.5px solid var(--navy); color: var(--navy); border-radius: var(--radius-sm); font-family: inherit; font-size: 0.78rem; font-weight: 700; white-space: nowrap; cursor: pointer; flex-shrink: 0; }
     .tb-add-btn:hover { background: var(--navy-soft); }
     @media (max-width: 420px) { .tb-add-long { display: none; } }
     @media (max-width: 380px) { .tb-add-short { display: none; } }
+    /* Home specials cards: full gold border, no side bar (2026-12-10). style.css sets border-left: 3px. */
+    .home-special-card { border-left-width: 1px; }
     /* The one specials marker (Food + Map rows) */
     .specials-tag { display: inline-block; font-size: 0.68rem; font-weight: 700; color: #7a4f00; background: rgba(234,171,0,0.18); border-radius: 999px; padding: 2px 9px; white-space: nowrap; flex-shrink: 0; }
     /* News: compact rows on phones; cards stay above 640px */
     @media (max-width: 640px) {
         #news-container.card-grid { gap: 0; }
         #news-container > :not(.news-card) { margin-bottom: 10px; }
-        #news-container .news-card { position: relative; display: flex; flex-flow: row wrap; align-items: center; justify-content: flex-start; column-gap: 6px; row-gap: 0; margin: 0; padding: 10px 34px 10px 14px; border-radius: 0; border-width: 0 1px 1px; box-shadow: none; }
+        #news-container .news-card { position: relative; display: grid; grid-template-columns: minmax(0, auto) auto minmax(0, 1fr); align-items: center; column-gap: 6px; row-gap: 0; margin: 0; padding: 10px 34px 10px 14px; border-radius: 0; border-width: 0 1px 1px; box-shadow: none; }
         #news-container .news-card:hover { transform: none; box-shadow: none; background: var(--gold-soft); }
         #news-container :not(.news-card) + .news-card, #news-container .news-card:first-child { border-top-width: 1px; border-radius: var(--radius-sm) var(--radius-sm) 0 0; }
         #news-container .news-card:last-child { border-radius: 0 0 var(--radius-sm) var(--radius-sm); }
         #news-container .news-card .card-tags { display: flex; flex-wrap: nowrap; gap: 4px; margin: 0; min-width: 0; overflow: hidden; }
-        #news-container .news-card .card-tag { font-size: 0.6rem; padding: 2px 6px 0; }
+        #news-container .news-card .card-tag { padding: 2px 6px 0; letter-spacing: 0; }
         #news-container .news-card .card-meta { font-size: 0.72rem; white-space: nowrap; }
-        #news-container .news-card .card-title { flex: 0 0 100%; min-width: 0; font-size: 0.92rem; line-height: 1.28; margin: 4px 0 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-        #news-container .news-card .card-desc-text { flex: 0 0 100%; min-width: 0; margin-top: 0 !important; font-size: 0.78rem; color: var(--text-muted); white-space: normal; -webkit-line-clamp: 1 !important; }
-        #news-container .news-card .news-read { display: block; flex: 0 0 100%; height: 0; position: static; margin: 0 !important; padding: 0; border: 0; background: none; font-size: 0; line-height: 0; }
+        #news-container .news-card .card-title { grid-column: 1 / -1; min-width: 0; font-size: 0.92rem; line-height: 1.28; margin: 4px 0 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        #news-container .news-card .card-desc-text { grid-column: 1 / -1; min-width: 0; margin-top: 0 !important; font-size: 0.78rem; color: var(--text-muted); white-space: normal; -webkit-line-clamp: 1 !important; }
+        #news-container .news-card .news-read { display: block; grid-column: 1 / -1; height: 0; position: static; margin: 0 !important; padding: 0; border: 0; background: none; font-size: 0; line-height: 0; }
         #news-container .news-card .news-read::before { content: ""; position: absolute; inset: 0; }
         #news-container .news-card .news-read::after { content: "\203A"; position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-size: 1.3rem; line-height: 1; color: var(--text-muted); }
     }
@@ -313,6 +315,17 @@
     .sp-next-divider { display: flex; align-items: center; gap: 10px; padding: 8px 14px; background: #fffbeb; border: 1px solid #fde68a; border-left: 1px solid var(--border); border-right: 1px solid var(--border); }
     .sp-next-divider > span:first-child, .sp-next-divider > span:last-child { flex: 1; height: 1px; background: #f59e0b; }
     .sp-next-label { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; color: #92400e; white-space: nowrap; }
+    </style>
+    <style id="text-floor-css">
+    /* 2026-12-10 text floor. No label under 11.2px (0.7rem), no reading line under 12px (0.75rem).
+       LAST block in <head> and !important on purpose: it has to beat style.css (Hard Rule 2 - not
+       edited), the blocks above, and inline sizes written by app.js. To let something go smaller
+       again, take its selector out of this list. */
+    .tl-src, .tl-badge, .tl-free, .tl-item .badge-live, .home-news-src, .home-special-note,
+    .spotlight-tagline, .card-tag, .badge-members-only,
+    .sp-tile-label, .sp-lvl, .sp-school, .specials-tag, #food-day-bar button > span,
+    #view-sports .sp-pinned .sp-strip-row[data-lv]::before { font-size: 0.7rem !important; }
+    .tl-loc, .home-signup-days, .home-strip-label small, .sp-row-tag { font-size: 0.75rem !important; }
     </style>
 </head>
 <body>

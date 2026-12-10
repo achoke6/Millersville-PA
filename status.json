@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T17:53:38.496Z",
-  "totalEvents": 1821,
+  "generatedAt": "2026-12-10T18:55:20.574Z",
+  "totalEvents": 1820,
   "withDescription": 701,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
     "greek": 17,
-    "music": 98,
+    "music": 97,
     "arts": 90,
     "learn": 62,
     "causes": 26,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 10,
+  "eventsToday": 12,
   "sources": {
     "muAthletics": 358,
     "muCalendar": 194,
@@ -27,12 +27,12 @@
     "pennManor": 614,
     "borough": 40,
     "vfw": 8,
-    "phantomPower": 22,
+    "phantomPower": 21,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 22,
-    "muHudlBroadcasts": 108
+    "muHudlBroadcasts": 124
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-10T01:00:00.000Z",
+      "earliest": "2026-12-12T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -85,7 +85,7 @@
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
-      "latest": "2026-12-06T18:00:00.000Z"
+      "latest": "2026-12-10T23:00:00.000Z"
     },
     "theBackyard": {
       "earliest": "2026-09-16T14:00:00.000Z",
@@ -142,8 +142,8 @@
       "daysSinceMoved": 3
     },
     "raneyCellars": {
-      "newest": "2026-12-06",
-      "daysSinceMoved": 6
+      "newest": "2026-12-10",
+      "daysSinceMoved": 0
     },
     "theBackyard": {
       "newest": "2027-04-28",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-10T17:51:20.752Z"
+    "lastSyncAt": "2026-12-10T18:51:20.959Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T17:53:34.846Z"
+    "checkedAt": "2026-12-10T18:55:14.275Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -243,9 +243,9 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 108,
-        "inWindow": 117,
-        "value": 0.92,
+        "matched": 124,
+        "inWindow": 133,
+        "value": 0.93,
         "min": 0.5
       },
       {
@@ -268,11 +268,25 @@
   },
   "recentlyAdded": [
     {
-      "key": "The Koffin Kats|2026-12-10T01:00:00.000Z",
-      "firstSeenAt": "2026-12-10T17:53:38.493Z",
-      "title": "The Koffin Kats",
-      "source": "Other",
-      "date": "2026-12-10T01:00:00.000Z"
+      "key": "Walk O Taco|2026-12-10T21:00:00.000Z",
+      "firstSeenAt": "2026-12-10T18:55:20.570Z",
+      "title": "Walk O Taco",
+      "source": "Raney Cellars",
+      "date": "2026-12-10T21:00:00.000Z"
+    },
+    {
+      "key": "Thurday Trivia 6PM|2026-12-10T23:00:00.000Z",
+      "firstSeenAt": "2026-12-10T18:55:20.570Z",
+      "title": "Thurday Trivia 6PM",
+      "source": "Raney Cellars",
+      "date": "2026-12-10T23:00:00.000Z"
+    },
+    {
+      "key": "Borough Council Meeting - Cancelled|2026-12-22T23:00:00.000Z",
+      "firstSeenAt": "2026-12-10T18:55:20.570Z",
+      "title": "Borough Council Meeting - Cancelled",
+      "source": "Borough",
+      "date": "2026-12-22T23:00:00.000Z"
     },
     {
       "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
@@ -322,23 +336,9 @@
       "title": "Supervisors Meeting",
       "source": "Manor",
       "date": "2027-12-07T00:00:00.000Z"
-    },
-    {
-      "key": "GHOULS NIGHT OUT - Drag Show|2027-01-08T01:00:00.000Z",
-      "firstSeenAt": "2026-12-10T07:04:57.479Z",
-      "title": "GHOULS NIGHT OUT - Drag Show",
-      "source": "Other",
-      "date": "2027-01-08T01:00:00.000Z"
-    },
-    {
-      "key": "JIMMIE'S CHICKEN SHACK w/ The Kozaks & Skinmag|2026-12-19T01:00:00.000Z",
-      "firstSeenAt": "2026-12-10T05:53:37.883Z",
-      "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks & Skinmag",
-      "source": "Other",
-      "date": "2026-12-19T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 3,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 83
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T17:52:24.550Z",
+    "generatedAt": "2026-12-10T18:53:39.170Z",
     "toleranceMin": 15,
     "hudlEntries": 96,
     "teamsLeveled": 4,

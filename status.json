@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T12:55:02.171Z",
-  "totalEvents": 1823,
+  "generatedAt": "2026-12-10T13:22:55.717Z",
+  "totalEvents": 1816,
   "withDescription": 704,
   "withImage": 137,
   "familyFriendly": 52,
@@ -10,7 +10,7 @@
     "arts": 90,
     "learn": 62,
     "causes": 26,
-    "civic": 86,
+    "civic": 81,
     "food": 118,
     "crafts": 13,
     "active": 4,
@@ -29,7 +29,7 @@
     "vfw": 9,
     "phantomPower": 21,
     "community": 13,
-    "manor": 37,
+    "manor": 30,
     "raneyCellars": 6,
     "theBackyard": 22,
     "muHudlBroadcasts": 100
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-15T00:00:00.000Z",
-      "latest": "2027-12-07T00:00:00.000Z"
+      "latest": "2027-10-04T23:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 30
     },
     "manor": {
-      "newest": "2027-12-07",
-      "daysSinceMoved": 3
+      "newest": "2027-10-04",
+      "daysSinceMoved": 67
     },
     "raneyCellars": {
       "newest": "2026-12-06",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 45,
-    "lastSyncAt": "2026-12-10T12:51:27.975Z"
+    "lastSyncAt": "2026-12-10T13:19:32.783Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T12:54:42.161Z"
+    "checkedAt": "2026-12-10T13:22:48.513Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -237,7 +237,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 37,
+        "value": 30,
         "min": 10
       },
       {
@@ -289,53 +289,53 @@
       "date": "2026-12-31T03:00:00.000Z"
     },
     {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
+      "key": "Girls JV Basketball @ Lampeter Strasburg High School|2027-12-09T22:30:00.000Z",
       "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
+      "title": "Girls JV Basketball @ Lampeter Strasburg High School",
+      "source": "PM",
+      "date": "2027-12-09T22:30:00.000Z"
     },
     {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
+      "key": "Winter Grab and Go|2026-12-09T21:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Winter Grab and Go",
+      "source": "MU",
+      "date": "2026-12-09T21:00:00.000Z"
     },
     {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
+      "key": "Redefined|2027-01-09T01:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Redefined",
+      "source": "Other",
+      "date": "2027-01-09T01:00:00.000Z"
     },
     {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
+      "key": "Dot Dot Curve|2027-01-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Dot Dot Curve",
+      "source": "Other",
+      "date": "2027-01-10T01:00:00.000Z"
     },
     {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
+      "key": "Year Zero|2027-01-17T01:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Year Zero",
+      "source": "Other",
+      "date": "2027-01-17T01:00:00.000Z"
     },
     {
-      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-12-02T00:00:00.000Z"
+      "key": "Hambright Elementary HM PTO Game Night|2027-01-22T22:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "Hambright Elementary HM PTO Game Night",
+      "source": "PM",
+      "date": "2027-01-22T22:00:00.000Z"
     },
     {
-      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-12-07T00:00:00.000Z"
+      "key": "White Beast|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-09T21:53:56.259Z",
+      "title": "White Beast",
+      "source": "Other",
+      "date": "2027-01-24T01:00:00.000Z"
     }
   ],
   "addedLastRun": 0,
@@ -365,7 +365,7 @@
     "other": 84
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T12:53:32.226Z",
+    "generatedAt": "2026-12-10T13:20:48.000Z",
     "toleranceMin": 15,
     "hudlEntries": 96,
     "teamsLeveled": 4,

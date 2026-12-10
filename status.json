@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T12:55:02.171Z",
-  "totalEvents": 1823,
+  "generatedAt": "2026-12-10T14:54:16.374Z",
+  "totalEvents": 1824,
   "withDescription": 704,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
     "greek": 17,
-    "music": 97,
+    "music": 98,
     "arts": 90,
     "learn": 62,
     "causes": 26,
@@ -27,7 +27,7 @@
     "pennManor": 614,
     "borough": 40,
     "vfw": 9,
-    "phantomPower": 21,
+    "phantomPower": 22,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-12T01:00:00.000Z",
+      "earliest": "2026-12-10T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -158,9 +158,9 @@
     "ties": 12
   },
   "registrations": {
-    "open": 3,
-    "next2Weeks": 1,
-    "nextClose": "2026-12-10",
+    "open": 2,
+    "next2Weeks": 0,
+    "nextClose": "2027-01-17",
     "openNoDeadline": 0
   },
   "reviewQueue": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 45,
-    "lastSyncAt": "2026-12-10T12:51:27.975Z"
+    "lastSyncAt": "2026-12-10T14:51:23.351Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T12:54:42.161Z"
+    "checkedAt": "2026-12-10T14:53:51.837Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -268,6 +268,62 @@
   },
   "recentlyAdded": [
     {
+      "key": "The Koffin Kats|2026-12-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-10T14:54:16.371Z",
+      "title": "The Koffin Kats",
+      "source": "Other",
+      "date": "2026-12-10T01:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
+      "firstSeenAt": "2026-12-10T13:53:40.229Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-10-06T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
+      "firstSeenAt": "2026-12-10T13:53:40.229Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-10-27T12:30:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-10T13:53:40.229Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-10T13:53:40.229Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-10T13:53:40.229Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T13:53:40.229Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T13:53:40.229Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-12-07T00:00:00.000Z"
+    },
+    {
       "key": "GHOULS NIGHT OUT - Drag Show|2027-01-08T01:00:00.000Z",
       "firstSeenAt": "2026-12-10T07:04:57.479Z",
       "title": "GHOULS NIGHT OUT - Drag Show",
@@ -280,65 +336,9 @@
       "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks & Skinmag",
       "source": "Other",
       "date": "2026-12-19T01:00:00.000Z"
-    },
-    {
-      "key": "Karaoke Night|2026-12-31T03:00:00.000Z",
-      "firstSeenAt": "2026-12-10T03:54:10.822Z",
-      "title": "Karaoke Night",
-      "source": "Jack's Tavern",
-      "date": "2026-12-31T03:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-12-02T00:00:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
-      "firstSeenAt": "2026-12-10T00:54:07.494Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-12-07T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 84
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T12:53:32.226Z",
+    "generatedAt": "2026-12-10T14:52:36.121Z",
     "toleranceMin": 15,
     "hudlEntries": 96,
     "teamsLeveled": 4,

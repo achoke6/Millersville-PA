@@ -3565,7 +3565,7 @@
     },
     {
       "date": "2026-12-09",
-      "ts": "2026-12-10T00:54:07.497Z",
+      "ts": "2026-12-10T01:54:23.320Z",
       "totalEvents": 1823,
       "sources": {
         "muAthletics": 358,
@@ -3600,7 +3600,7 @@
         "raneyCellars": "2026-12-06",
         "theBackyard": "2027-04-28"
       },
-      "runs": 23,
+      "runs": 24,
       "misses": {
         "manor": {
           "label": "Manor Township",
@@ -3616,9 +3616,17 @@
           "lastTs": "2026-12-09T20:54:13.901Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 74
+        },
+        "paWrestling": {
+          "label": "PA-Wrestling (Penn Manor wrestling)",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-10T01:54:27.177Z",
+          "lastError": "Boys: fetch failed | Girls: fetch failed",
+          "lastCarried": 3
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-10T00:54:07.497Z"
+  "lastUpdated": "2026-12-10T01:54:23.320Z"
 }

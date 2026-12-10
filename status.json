@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T14:54:16.374Z",
-  "totalEvents": 1824,
+  "generatedAt": "2026-12-10T15:53:48.839Z",
+  "totalEvents": 1823,
   "withDescription": 704,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
     "greek": 17,
-    "music": 98,
+    "music": 97,
     "arts": 90,
     "learn": 62,
     "causes": 26,
@@ -27,7 +27,7 @@
     "pennManor": 614,
     "borough": 40,
     "vfw": 9,
-    "phantomPower": 22,
+    "phantomPower": 21,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-10T01:00:00.000Z",
+      "earliest": "2026-12-12T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -152,9 +152,9 @@
   },
   "sports": {
     "total": 873,
-    "scored": 185,
+    "scored": 186,
     "wins": 83,
-    "losses": 90,
+    "losses": 91,
     "ties": 12
   },
   "registrations": {
@@ -167,14 +167,14 @@
     "pendingFuture": 0,
     "pendingPast": 16,
     "pendingBySource": {},
-    "stalePast": 45,
-    "lastSyncAt": "2026-12-10T14:51:23.351Z"
+    "stalePast": 46,
+    "lastSyncAt": "2026-12-10T15:51:30.606Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-10T14:53:51.837Z"
+    "checkedAt": "2026-12-10T15:53:43.249Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count",
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -236,9 +239,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -261,19 +265,23 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 72,
+        "carriedForward": 72,
+        "sources": [
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Tennis - Girls",
+          "D3:Football",
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
   "recentlyAdded": [
-    {
-      "key": "The Koffin Kats|2026-12-10T01:00:00.000Z",
-      "firstSeenAt": "2026-12-10T14:54:16.371Z",
-      "title": "The Koffin Kats",
-      "source": "Other",
-      "date": "2026-12-10T01:00:00.000Z"
-    },
     {
       "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
       "firstSeenAt": "2026-12-10T13:53:40.229Z",
@@ -336,9 +344,16 @@
       "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks & Skinmag",
       "source": "Other",
       "date": "2026-12-19T01:00:00.000Z"
+    },
+    {
+      "key": "Karaoke Night|2026-12-31T03:00:00.000Z",
+      "firstSeenAt": "2026-12-10T03:54:10.822Z",
+      "title": "Karaoke Night",
+      "source": "Jack's Tavern",
+      "date": "2026-12-31T03:00:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -365,7 +380,7 @@
     "other": 84
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-10T14:52:36.121Z",
+    "generatedAt": "2026-12-10T15:52:47.259Z",
     "toleranceMin": 15,
     "hudlEntries": 96,
     "teamsLeveled": 4,
@@ -406,7 +421,7 @@
   },
   "pmResults": {
     "played": 119,
-    "withResult": 81,
+    "withResult": 82,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -500,9 +515,9 @@
       {
         "team": "Boys Wrestling",
         "played": 3,
-        "withResult": 2,
+        "withResult": 3,
         "sources": {
-          "PA-Wrestling": 2
+          "PA-Wrestling": 3
         },
         "lastPlayed": "2026-12-09"
       },
@@ -558,7 +573,16 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 72,
+    "carriedFrom": [
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Tennis - Girls",
+      "D3:Football",
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

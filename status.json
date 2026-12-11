@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:13:24.761Z",
+  "generatedAt": "2026-12-11T20:51:34.957Z",
   "totalEvents": 1798,
   "withDescription": 698,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T20:11:25.530Z"
+    "lastSyncAt": "2026-12-11T20:49:23.529Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T20:13:22.206Z"
+    "checkedAt": "2026-12-11T20:51:11.638Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -251,7 +251,7 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 41,
+        "matched": 39,
         "withBroadcasts": 42
       },
       {
@@ -267,6 +267,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
+      "firstSeenAt": "2026-12-11T20:51:34.955Z",
+      "title": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.",
+      "source": "Other",
+      "date": "2026-12-14T00:00:00.000Z"
+    },
     {
       "key": "Girls Varsity Softball @ Wilson High School (West Lawn)|2027-03-26T20:15:00.000Z",
       "firstSeenAt": "2026-12-11T19:53:02.738Z",
@@ -329,16 +336,9 @@
       "title": "Millersville University Football at California (PA)",
       "source": "MU",
       "date": "2027-09-11T17:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Football at Slippery Rock|2027-09-18T17:00:00.000Z",
-      "firstSeenAt": "2026-12-11T15:57:40.009Z",
-      "title": "Millersville University Football at Slippery Rock",
-      "source": "MU",
-      "date": "2027-09-18T17:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 81
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T20:12:38.013Z",
+    "generatedAt": "2026-12-11T20:50:30.450Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,

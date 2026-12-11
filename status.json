@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T14:02:54.750Z",
-  "totalEvents": 1807,
-  "withDescription": 698,
+  "generatedAt": "2026-12-11T14:21:58.691Z",
+  "totalEvents": 1790,
+  "withDescription": 699,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
@@ -11,12 +11,12 @@
     "learn": 62,
     "causes": 26,
     "civic": 86,
-    "food": 114,
+    "food": 115,
     "crafts": 13,
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 13,
+  "eventsToday": 5,
   "sources": {
     "muAthletics": 355,
     "muCalendar": 193,
@@ -24,9 +24,9 @@
     "eckert": 4,
     "campsAlumni": 9,
     "muGetInvolved": 416,
-    "pennManor": 608,
+    "pennManor": 590,
     "borough": 40,
-    "vfw": 8,
+    "vfw": 9,
     "phantomPower": 21,
     "community": 13,
     "manor": 37,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 864,
+    "total": 846,
     "scored": 181,
     "wins": 84,
     "losses": 85,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T14:01:11.478Z"
+    "lastSyncAt": "2026-12-11T14:20:10.101Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T14:02:50.823Z"
+    "checkedAt": "2026-12-11T14:21:35.461Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -219,7 +219,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 509,
+        "value": 491,
         "min": 150,
         "skipped": false
       },
@@ -285,6 +285,48 @@
   },
   "recentlyAdded": [
     {
+      "key": "Boys JV Wrestling Tournament|2026-12-11T14:00:00.000Z",
+      "firstSeenAt": "2026-12-11T14:21:58.688Z",
+      "title": "Boys JV Wrestling Tournament",
+      "source": "PM",
+      "date": "2026-12-11T14:00:00.000Z"
+    },
+    {
+      "key": "Boys Varsity Wrestling Tournament|2026-12-11T14:00:00.000Z",
+      "firstSeenAt": "2026-12-11T14:21:58.688Z",
+      "title": "Boys Varsity Wrestling Tournament",
+      "source": "PM",
+      "date": "2026-12-11T14:00:00.000Z"
+    },
+    {
+      "key": "Boys JV Wrestling Tournament|2026-12-12T13:30:00.000Z",
+      "firstSeenAt": "2026-12-11T14:21:58.688Z",
+      "title": "Boys JV Wrestling Tournament",
+      "source": "PM",
+      "date": "2026-12-12T13:30:00.000Z"
+    },
+    {
+      "key": "Boys Varsity Wrestling Tournament|2026-12-12T14:00:00.000Z",
+      "firstSeenAt": "2026-12-11T14:21:58.688Z",
+      "title": "Boys Varsity Wrestling Tournament",
+      "source": "PM",
+      "date": "2026-12-12T14:00:00.000Z"
+    },
+    {
+      "key": "Army-Navy Game Watch Party|2026-12-12T20:00:00.000Z",
+      "firstSeenAt": "2026-12-11T14:21:58.688Z",
+      "title": "Army-Navy Game Watch Party",
+      "source": "Other",
+      "date": "2026-12-12T20:00:00.000Z"
+    },
+    {
+      "key": "Girls Varsity Wrestling Tournament|2027-01-02T12:30:00.000Z",
+      "firstSeenAt": "2026-12-11T14:21:58.688Z",
+      "title": "Girls Varsity Wrestling Tournament",
+      "source": "PM",
+      "date": "2027-01-02T12:30:00.000Z"
+    },
+    {
       "key": "Girls Varsity Basketball @ Lampeter Strasburg High School|2027-12-10T00:00:00.000Z",
       "firstSeenAt": "2026-12-11T00:07:15.300Z",
       "title": "Girls Varsity Basketball @ Lampeter Strasburg High School",
@@ -311,51 +353,9 @@
       "title": "Borough Council Meeting - Cancelled",
       "source": "Borough",
       "date": "2026-12-22T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-10T13:53:40.229Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-10T13:53:40.229Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-10T13:53:40.229Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-10T13:53:40.229Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-10T13:53:40.229Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-10T13:53:40.229Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-12-02T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 6,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -382,7 +382,7 @@
     "other": 81
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T14:02:15.870Z",
+    "generatedAt": "2026-12-11T14:21:08.780Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
@@ -413,7 +413,7 @@
     ]
   },
   "pmResults": {
-    "played": 121,
+    "played": 118,
     "withResult": 80,
     "teams": [
       {
@@ -480,15 +480,6 @@
         "lastPlayed": "2026-10-15"
       },
       {
-        "team": "Boys Wrestling",
-        "played": 6,
-        "withResult": 3,
-        "sources": {
-          "PA-Wrestling": 3
-        },
-        "lastPlayed": "2026-12-11"
-      },
-      {
         "team": "Boys Basketball",
         "played": 5,
         "withResult": 4,
@@ -513,6 +504,15 @@
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-12-10"
+      },
+      {
+        "team": "Boys Wrestling",
+        "played": 3,
+        "withResult": 3,
+        "sources": {
+          "PA-Wrestling": 3
+        },
+        "lastPlayed": "2026-12-09"
       },
       {
         "team": "Girls Bowling",

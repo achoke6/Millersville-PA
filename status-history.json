@@ -3623,8 +3623,8 @@
     },
     {
       "date": "2026-12-11",
-      "ts": "2026-12-11T14:02:54.750Z",
-      "totalEvents": 1807,
+      "ts": "2026-12-11T14:21:58.691Z",
+      "totalEvents": 1790,
       "sources": {
         "muAthletics": 355,
         "muCalendar": 193,
@@ -3632,9 +3632,9 @@
         "eckert": 4,
         "campsAlumni": 9,
         "muGetInvolved": 416,
-        "pennManor": 608,
+        "pennManor": 590,
         "borough": 40,
-        "vfw": 8,
+        "vfw": 9,
         "phantomPower": 21,
         "community": 13,
         "manor": 37,
@@ -3658,14 +3658,14 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 11,
+      "runs": 12,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 11,
+          "count": 12,
           "partial": 0,
-          "lastTs": "2026-12-11T14:03:02.674Z",
-          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)",
+          "lastTs": "2026-12-11T14:22:00.199Z",
+          "lastError": "Boys: fetch failed | Girls: fetch failed",
           "lastCarried": 5
         },
         "dseRec": {
@@ -3677,22 +3677,22 @@
         },
         "manor": {
           "label": "Manor Township",
-          "count": 2,
+          "count": 3,
           "partial": 0,
-          "lastTs": "2026-12-11T14:03:02.674Z",
+          "lastTs": "2026-12-11T14:22:00.199Z",
           "lastError": "page 1: Request failed with status code 403",
           "lastCarried": 37
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 2,
-          "lastTs": "2026-12-11T14:03:02.674Z",
+          "partial": 3,
+          "lastTs": "2026-12-11T14:22:00.199Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 69
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-11T14:02:54.750Z"
+  "lastUpdated": "2026-12-11T14:21:58.691Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:06:04.210Z",
+  "generatedAt": "2026-12-11T21:53:04.716Z",
   "totalEvents": 1798,
   "withDescription": 698,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T21:02:04.051Z"
+    "lastSyncAt": "2026-12-11T21:51:16.607Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T21:05:51.391Z"
+    "checkedAt": "2026-12-11T21:53:01.385Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -239,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,20 +261,16 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 7,
-        "carriedForward": 7,
-        "sources": [
-          "D3:Football"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "LIVES LOST w. Iara, Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
-      "firstSeenAt": "2026-12-11T21:06:04.207Z",
-      "title": "LIVES LOST w. Iara, Making A Mockery, Scarlet Meridian, neversleep.",
+      "key": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
+      "firstSeenAt": "2026-12-11T21:53:04.713Z",
+      "title": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.",
       "source": "Other",
       "date": "2026-12-14T00:00:00.000Z"
     },
@@ -373,7 +365,7 @@
     "other": 81
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T21:03:05.669Z",
+    "generatedAt": "2026-12-11T21:52:17.707Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
@@ -556,9 +548,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 7,
-    "carriedFrom": [
-      "D3:Football"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

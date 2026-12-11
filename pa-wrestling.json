@@ -1,0 +1,35 @@
+{
+  "_comment": "Penn Manor wrestling schedule pages from pa-wrestling.com, read in a browser. scrape.js uses this ONLY when score-relay.php cannot get the page, and only while 'updated' is no more than 10 days old. Maintained by the Cowork task 'PA-Wrestling fallback' - do not hand-edit.",
+  "_format": "teams.<Boys|Girls>.rows[]: days = every date in the row's Date cell as YYYY-MM-DD (Aug-Dec = first year of the season, Jan-Jul = second); name = the event or opponent as printed, without a leading 'at'/'vs' and without the small L / P / PS boxes; cell = the result column exactly as printed ('6th place', 'L 36-33', '7:00 pm', 'TBA'); href = the result link's address relative to the page, only when the cell is a link; sub = true for a row with an empty Date cell (one dual inside the duals tournament above it; days copied from that row).",
+  "updated": "2026-12-11T15:10:00Z",
+  "teams": {
+    "Boys": { "season": "2026-2027", "rows": [
+      { "days": ["2026-12-04", "2026-12-05"], "name": "Solanco Mule Classic", "cell": "6th place", "href": "tournament_stats.htm?id=7494" },
+      { "days": ["2026-12-09"], "name": "Hempfield", "cell": "L 36-33", "href": "dual_meet_stats.htm?id=98288" },
+      { "days": ["2026-12-11", "2026-12-12"], "name": "Penn Manor Holiday Tournament", "cell": "9:00 am 9:00 am" },
+      { "days": ["2026-12-16"], "name": "J.P. McCaskey", "cell": "7:00 pm" },
+      { "days": ["2026-12-19"], "name": "ELCO Raider Duals", "cell": "9:00 am" },
+      { "days": ["2026-12-28", "2026-12-29"], "name": "Turner Holiday Classic", "cell": "TBA TBA" },
+      { "days": ["2027-01-05"], "name": "Conestoga Valley", "cell": "7:00 pm" },
+      { "days": ["2027-01-08", "2027-01-09"], "name": "Mid-Winter Mayhem", "cell": "TBA TBA" },
+      { "days": ["2027-01-13"], "name": "Solanco", "cell": "7:00 pm" },
+      { "days": ["2027-01-16"], "name": "Dallastown Duals", "cell": "2:00 pm" },
+      { "days": ["2027-01-20"], "name": "Manheim Township", "cell": "7:00 pm" },
+      { "days": ["2027-01-26"], "name": "Ephrata", "cell": "7:00 pm" },
+      { "days": ["2027-01-29", "2027-01-30"], "name": "Lancaster-Lebanon Championships", "cell": "TBA TBA" },
+      { "days": ["2027-02-26", "2027-02-27"], "name": "South Central AAA Regional", "cell": "TBA TBA" },
+      { "days": ["2027-03-11", "2027-03-12", "2027-03-13"], "name": "PIAA AAA Championships", "cell": "TBA TBA TBA" }
+    ] },
+    "Girls": { "season": "2026-2027", "rows": [
+      { "days": ["2026-12-05"], "name": "Pottstown Invitational", "cell": "3rd place", "href": "tournament_stats.htm?id=7582" },
+      { "days": ["2026-12-09"], "name": "Hempfield", "cell": "L 54-22", "href": "dual_meet_stats.htm?id=98512" },
+      { "days": ["2026-12-16"], "name": "J.P. McCaskey", "cell": "6:00 pm" },
+      { "days": ["2026-12-22"], "name": "Warwick", "cell": "6:00 pm" },
+      { "days": ["2027-01-02"], "name": "Penn Manor Girls New Years Rumble", "cell": "9:00 am" },
+      { "days": ["2027-01-09"], "name": "Abington Girls Duals", "cell": "8:00 am" },
+      { "days": ["2027-01-29", "2027-01-30"], "name": "Lancaster-Lebanon Championships", "cell": "4:00 pm 8:00 am" },
+      { "days": ["2027-03-06"], "name": "South Central Regional", "cell": "TBA" },
+      { "days": ["2027-03-11", "2027-03-12", "2027-03-13"], "name": "PIAA Girls Championships", "cell": "TBA TBA TBA" }
+    ] }
+  }
+}

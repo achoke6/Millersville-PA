@@ -1608,6 +1608,7 @@ function feedCarryPlan(freshN, prevRowCount, last, miss, nowMs, opts = {}) {
 // failedKeyFor(src, ev) -> '' or a stamp key ('D3:Soccer - Boys', 'PAW:Girls', 'Hudl').
 // only: optional list of sources this pass may carry.
 const PM_RESULT_FIELDS = ['gameResult', 'gameScore', 'scoreSource', 'placement', 'placementEvent', 'placementLink'];
+const PM_PAW_CARRY_DAYS = 7;   // 2026-12-11: PA-Wrestling keys carry this many times the normal 24h cap
 function pmResultCarry(events, prevEvents, failedKeyFor, lastGood, nowMs, maxMs = PM_CARRY_MAX_MS, only = null) {
     const out = { carried: 0, bySource: {}, byKey: {}, stale: 0, staleKeys: [] };
     const isPmAth = e => { const t = (e && e.tags) || []; return t.includes('PM') && t.includes('Athletics'); };
@@ -1630,7 +1631,9 @@ function pmResultCarry(events, prevEvents, failedKeyFor, lastGood, nowMs, maxMs 
         if (!key) continue;
         const iso = lastGood ? lastGood[key] : null;
         const age = iso ? nowMs - new Date(iso).getTime() : NaN;
-        if (!(age >= 0 && age <= maxMs)) { out.stale++; if (!out.staleKeys.includes(key)) out.staleKeys.push(key); continue; }
+        // 2026-12-11: a PA-Wrestling result is final once posted -- keep it PM_PAW_CARRY_DAYS, not 24h.
+        const capMs = /^PAW:/.test(key) ? maxMs * PM_PAW_CARRY_DAYS : maxMs;
+        if (!(age >= 0 && age <= capMs)) { out.stale++; if (!out.staleKeys.includes(key)) out.staleKeys.push(key); continue; }
         for (const f of PM_RESULT_FIELDS) { if (p[f] !== undefined && p[f] !== null && p[f] !== '') ev[f] = p[f]; }
         ev.resultCarried = true;
         out.carried++;
@@ -7406,7 +7409,7 @@ async function runScraper() {
             for (const [k, n] of Object.entries(r.bySource)) pmRes.bySource[k] = (pmRes.bySource[k] || 0) + n;
             for (const [k, n] of Object.entries(r.byKey)) pmRes.byKey[k] = (pmRes.byKey[k] || 0) + n;
             if (r.carried) console.log(`♻️ PM results: carried forward ${r.carried} result(s) from the last good run — ${Object.entries(r.byKey).map(([k, n]) => `${k} ×${n}`).join(', ')}`);
-            if (r.stale) console.log(`♻️ PM results: ${r.stale} result(s) NOT carried — last good fetch is unknown or older than ${Math.round(PM_CARRY_MAX_MS / 3600000)}h for ${r.staleKeys.join(', ')}`);
+            if (r.stale) console.log(`♻️ PM results: ${r.stale} result(s) NOT carried — last good fetch is unknown or older than ${Math.round(PM_CARRY_MAX_MS / 3600000)}h (${PM_PAW_CARRY_DAYS} days for PA-Wrestling) for ${r.staleKeys.join(', ')}`);
         } catch (e) { console.log(`  ⚠️ PM result carry-forward error: ${e.message}`); }
     };
 
@@ -7594,26 +7597,71 @@ async function runScraper() {
                 }
                 return { season: `${y1}-${y2}`, rows };
             };
+            // ---- pa-wrestling.json (2026-12-11): the two schedule pages as rows, read in a browser by
+            // the weekly Cowork task. Used ONLY when the relay cannot supply a team's page, and only
+            // while its "updated" stamp is at most PAW_FILE_MAX_DAYS old. Rows take the same shape
+            // pawParse() returns; the result column is classified by the same three patterns.
+            const PAW_FILE_MAX_DAYS = 10;
+            let pawFileCache;
+            const pawFromFile = (gender) => {
+                if (pawFileCache === undefined) {
+                    pawFileCache = null;
+                    try {
+                        const j = JSON.parse(fs.readFileSync(path.join(__dirname, '../pa-wrestling.json'), 'utf8').replace(/^\uFEFF/, ''));
+                        const age = Date.now() - new Date(j.updated).getTime();
+                        if (age >= -864e5 && age <= PAW_FILE_MAX_DAYS * 864e5) pawFileCache = j;
+                        else console.log(`  ⚠️ pa-wrestling.json: "updated" (${j.updated}) is missing or more than ${PAW_FILE_MAX_DAYS} days old -- not used`);
+                    } catch (e) { if (e.code !== 'ENOENT') console.log('  ⚠️ pa-wrestling.json: not readable -- ' + e.message); }
+                }
+                const t = pawFileCache && pawFileCache.teams && pawFileCache.teams[gender];
+                if (!t || !Array.isArray(t.rows)) return null;
+                const rows = [];
+                for (const r of t.rows) {
+                    const days = (Array.isArray(r && r.days) ? r.days : []).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d));
+                    const name = String((r && r.name) || '').replace(/^(?:at|vs\.?)\s+/i, '').trim();
+                    if (!days.length || !name) continue;
+                    const cell = String(r.cell || '').replace(/\s+/g, ' ').trim();
+                    const place = /^(\d{1,3}(?:st|nd|rd|th))\s+place$/i.exec(cell);
+                    const dual = /^([WLT])\s+(\d{1,3})\s*-\s*(\d{1,3})$/.exec(cell);
+                    const pending = !cell || /^details$/i.test(cell) || /^(?:(?:\d{1,2}:\d{2}\s*[ap]m|TBA)\s*)+$/i.test(cell);
+                    rows.push({
+                        days, sub: r.sub === true, name, cell,
+                        href: /^[a-z_]+\.htm\?id=\d+$/i.test(r.href || '') ? r.href : '',
+                        kind: place ? 'placement' : dual ? 'dual' : pending ? 'pending' : 'unknown',
+                        placement: place ? place[1].toLowerCase() + ' place' : '',
+                        result: dual ? dual[1] : '', score: dual ? `${dual[2]}-${dual[3]}` : ''
+                    });
+                }
+                return rows.length ? { season: String(t.season || 'file'), rows, updated: String(pawFileCache.updated) } : null;
+            };
             let pawPlaced = 0, pawDuals = 0;
             const pawNotes = [];
             for (const team of PAW_TEAMS) {
                 try {
-                    const res = await fetch(PAW_RELAY + team.key, { headers: baseHeaders, signal: AbortSignal.timeout(30000) });
+                    // 2026-12-11: a thrown fetch (timeout, DNS) is handled like an HTTP error so the
+                    // pa-wrestling.json fallback below covers it too.
+                    const res = await fetch(PAW_RELAY + team.key, { headers: baseHeaders, signal: AbortSignal.timeout(30000) })
+                        .catch(e => ({ ok: false, status: 0, headers: { get: () => null }, pawErr: e.name === 'TimeoutError' || e.name === 'AbortError' ? 'timeout after 30s' : e.message }));
                     if (!res.ok) {
                         // 404 = score-relay.php is not deployed yet; 502 = the relay could not get the page.
                         const up = res.headers.get('x-relay-upstream');
-                        const why = 'relay HTTP ' + res.status + (up ? ' (pa-wrestling.com answered ' + up + ')' : res.status === 404 ? ' (score-relay.php not on the site yet)' : '');
+                        const why = res.pawErr ? 'relay ' + res.pawErr : 'relay HTTP ' + res.status + (up ? ' (pa-wrestling.com answered ' + up + ')' : res.status === 404 ? ' (score-relay.php not on the site yet)' : '');
                         console.log(`  ⚠️ PA-Wrestling ${team.gender}: ${why}`);
                         pawFails.push(team.gender + ': ' + why);
-                        continue;
                     }
                     const pawSource = res.headers.get('x-relay-source') || '?';
                     if (pawSource === 'stale') console.log(`  ♻️ PA-Wrestling ${team.gender}: relay served its last good copy (${Math.round((+res.headers.get('x-relay-age') || 0) / 60)} min old)`);
-                    const parsed = pawParse(await res.text());
+                    let parsed = res.ok ? pawParse(await res.text()) : null;
                     if (!parsed || !parsed.rows.length) {
-                        console.log(`  ⚠️ PA-Wrestling ${team.gender}: schedule table not found or empty -- page markup changed?`);
-                        pawFails.push(team.gender + ': schedule table not found');
-                        continue;
+                        if (res.ok) {
+                            console.log(`  ⚠️ PA-Wrestling ${team.gender}: schedule table not found or empty -- page markup changed?`);
+                            pawFails.push(team.gender + ': schedule table not found');
+                        }
+                        // 2026-12-11: the browser-read copy (pa-wrestling.json). The miss stays recorded
+                        // above, so a result the file lacks is still carried from the last good run.
+                        parsed = pawFromFile(team.gender);
+                        if (!parsed) continue;
+                        console.log(`  📄 PA-Wrestling ${team.gender}: relay failed - using pa-wrestling.json (updated ${parsed.updated}, ${parsed.rows.length} rows)`);
                     }
                     let tPlaced = 0, tDuals = 0, tNamed = 0;
                     for (const r of parsed.rows) {

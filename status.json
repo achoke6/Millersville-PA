@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T15:25:10.796Z",
-  "totalEvents": 1789,
+  "generatedAt": "2026-12-11T15:53:27.015Z",
+  "totalEvents": 1790,
   "withDescription": 698,
   "withImage": 137,
   "familyFriendly": 52,
@@ -18,7 +18,7 @@
   },
   "eventsToday": 5,
   "sources": {
-    "muAthletics": 355,
+    "muAthletics": 356,
     "muCalendar": 193,
     "artsmu": 37,
     "eckert": 4,
@@ -32,12 +32,12 @@
     "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 22,
-    "muHudlBroadcasts": 124
+    "muHudlBroadcasts": 120
   },
   "sourceDateRanges": {
     "muAthletics": {
       "earliest": "2026-09-12T04:00:00.000Z",
-      "latest": "2027-05-27T17:00:00.000Z"
+      "latest": "2027-11-13T05:00:00.000Z"
     },
     "muCalendar": {
       "earliest": "2026-09-12T00:00:00.000Z",
@@ -94,8 +94,8 @@
   },
   "staleness": {
     "muAthletics": {
-      "newest": "2027-05-27",
-      "daysSinceMoved": 89
+      "newest": "2027-11-13",
+      "daysSinceMoved": 0
     },
     "muCalendar": {
       "newest": "2027-11-11",
@@ -151,10 +151,10 @@
     }
   },
   "sports": {
-    "total": 846,
-    "scored": 182,
-    "wins": 85,
-    "losses": 85,
+    "total": 847,
+    "scored": 173,
+    "wins": 84,
+    "losses": 77,
     "ties": 12
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T15:23:10.922Z"
+    "lastSyncAt": "2026-12-11T15:51:23.631Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T15:25:07.227Z"
+    "checkedAt": "2026-12-11T15:53:24.049Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -195,7 +197,7 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 167,
+        "value": 337,
         "min": 60,
         "skipped": false
       },
@@ -223,7 +225,7 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 355,
+        "value": 356,
         "min": 100,
         "skipped": false
       },
@@ -243,9 +245,9 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 124,
+        "matched": 120,
         "inWindow": 133,
-        "value": 0.93,
+        "value": 0.9,
         "min": 0.5
       },
       {
@@ -261,84 +263,89 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 7,
+        "carriedForward": 7,
+        "sources": [
+          "PAW:Boys",
+          "PAW:Girls"
+        ]
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "Boys JV Wrestling Tournament|2026-12-11T14:00:00.000Z",
-      "firstSeenAt": "2026-12-11T14:21:58.688Z",
-      "title": "Boys JV Wrestling Tournament",
-      "source": "PM",
-      "date": "2026-12-11T14:00:00.000Z"
+      "key": "Millersville University Football at California (PA)|2027-09-11T04:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:53:27.012Z",
+      "title": "Millersville University Football at California (PA)",
+      "source": "MU",
+      "date": "2027-09-11T04:00:00.000Z"
     },
     {
-      "key": "Boys Varsity Wrestling Tournament|2026-12-11T14:00:00.000Z",
-      "firstSeenAt": "2026-12-11T14:21:58.688Z",
-      "title": "Boys Varsity Wrestling Tournament",
-      "source": "PM",
-      "date": "2026-12-11T14:00:00.000Z"
+      "key": "Millersville University Football at Slippery Rock|2027-09-18T04:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:53:27.012Z",
+      "title": "Millersville University Football at Slippery Rock",
+      "source": "MU",
+      "date": "2027-09-18T04:00:00.000Z"
     },
     {
-      "key": "Boys JV Wrestling Tournament|2026-12-12T13:30:00.000Z",
-      "firstSeenAt": "2026-12-11T14:21:58.688Z",
-      "title": "Boys JV Wrestling Tournament",
-      "source": "PM",
-      "date": "2026-12-12T13:30:00.000Z"
+      "key": "Millersville University Football vs West Chester|2027-09-25T04:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:53:27.012Z",
+      "title": "Millersville University Football vs West Chester",
+      "source": "MU",
+      "date": "2027-09-25T04:00:00.000Z"
     },
     {
-      "key": "Boys Varsity Wrestling Tournament|2026-12-12T14:00:00.000Z",
-      "firstSeenAt": "2026-12-11T14:21:58.688Z",
-      "title": "Boys Varsity Wrestling Tournament",
-      "source": "PM",
-      "date": "2026-12-12T14:00:00.000Z"
+      "key": "Millersville University Football at Kutztown|2027-10-02T04:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:53:27.012Z",
+      "title": "Millersville University Football at Kutztown",
+      "source": "MU",
+      "date": "2027-10-02T04:00:00.000Z"
     },
     {
-      "key": "Army-Navy Game Watch Party|2026-12-12T20:00:00.000Z",
-      "firstSeenAt": "2026-12-11T14:21:58.688Z",
-      "title": "Army-Navy Game Watch Party",
-      "source": "Other",
-      "date": "2026-12-12T20:00:00.000Z"
+      "key": "Millersville University Football vs Bloomsburg|2027-10-09T04:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:53:27.012Z",
+      "title": "Millersville University Football vs Bloomsburg",
+      "source": "MU",
+      "date": "2027-10-09T04:00:00.000Z"
     },
     {
-      "key": "Girls Varsity Wrestling Tournament|2027-01-02T12:30:00.000Z",
-      "firstSeenAt": "2026-12-11T14:21:58.688Z",
-      "title": "Girls Varsity Wrestling Tournament",
-      "source": "PM",
-      "date": "2027-01-02T12:30:00.000Z"
+      "key": "Millersville University Football vs Lackawanna|2027-10-16T04:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:53:27.012Z",
+      "title": "Millersville University Football vs Lackawanna",
+      "source": "MU",
+      "date": "2027-10-16T04:00:00.000Z"
     },
     {
-      "key": "Girls Varsity Basketball @ Lampeter Strasburg High School|2027-12-10T00:00:00.000Z",
-      "firstSeenAt": "2026-12-11T00:07:15.300Z",
-      "title": "Girls Varsity Basketball @ Lampeter Strasburg High School",
-      "source": "PM",
-      "date": "2027-12-10T00:00:00.000Z"
+      "key": "Millersville University Football at East Stroudsburg|2027-10-23T04:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:53:27.012Z",
+      "title": "Millersville University Football at East Stroudsburg",
+      "source": "MU",
+      "date": "2027-10-23T04:00:00.000Z"
     },
     {
-      "key": "Walk O Taco|2026-12-10T21:00:00.000Z",
-      "firstSeenAt": "2026-12-10T18:55:20.570Z",
-      "title": "Walk O Taco",
-      "source": "Raney Cellars",
-      "date": "2026-12-10T21:00:00.000Z"
+      "key": "Millersville University Football vs Shepherd|2027-10-30T04:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:53:27.012Z",
+      "title": "Millersville University Football vs Shepherd",
+      "source": "MU",
+      "date": "2027-10-30T04:00:00.000Z"
     },
     {
-      "key": "Thurday Trivia 6PM|2026-12-10T23:00:00.000Z",
-      "firstSeenAt": "2026-12-10T18:55:20.570Z",
-      "title": "Thurday Trivia 6PM",
-      "source": "Raney Cellars",
-      "date": "2026-12-10T23:00:00.000Z"
+      "key": "Millersville University Football at Shippensburg|2027-11-06T04:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:53:27.012Z",
+      "title": "Millersville University Football at Shippensburg",
+      "source": "MU",
+      "date": "2027-11-06T04:00:00.000Z"
     },
     {
-      "key": "Borough Council Meeting - Cancelled|2026-12-22T23:00:00.000Z",
-      "firstSeenAt": "2026-12-10T18:55:20.570Z",
-      "title": "Borough Council Meeting - Cancelled",
-      "source": "Borough",
-      "date": "2026-12-22T23:00:00.000Z"
+      "key": "Millersville University Football vs Clarion|2027-11-13T05:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:53:27.012Z",
+      "title": "Millersville University Football vs Clarion",
+      "source": "MU",
+      "date": "2027-11-13T05:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 10,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -365,7 +372,7 @@
     "other": 81
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T15:24:23.610Z",
+    "generatedAt": "2026-12-11T15:52:36.577Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
@@ -548,7 +555,10 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 7,
+    "carriedFrom": [
+      "PAW:Boys",
+      "PAW:Girls"
+    ]
   }
 }

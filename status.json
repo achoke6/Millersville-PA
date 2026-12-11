@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:21:58.691Z",
+  "generatedAt": "2026-12-11T14:31:27.076Z",
   "totalEvents": 1790,
   "withDescription": 699,
   "withImage": 137,
@@ -152,8 +152,8 @@
   },
   "sports": {
     "total": 846,
-    "scored": 181,
-    "wins": 84,
+    "scored": 182,
+    "wins": 85,
     "losses": 85,
     "ties": 12
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T14:20:10.101Z"
+    "lastSyncAt": "2026-12-11T14:29:20.361Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T14:21:35.461Z"
+    "checkedAt": "2026-12-11T14:31:23.793Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -184,7 +184,6 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
       "pmResults.carried"
     ],
     "checks": [
@@ -239,10 +238,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -266,18 +264,10 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 74,
-        "carriedForward": 74,
+        "value": 5,
+        "carriedForward": 5,
         "sources": [
-          "D3:Field Hockey",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Boys",
-          "D3:Soccer - Girls",
-          "D3:Football",
           "PAW:Boys",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls",
           "PAW:Girls"
         ]
       }
@@ -355,7 +345,7 @@
       "date": "2026-12-22T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 6,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -382,7 +372,7 @@
     "other": 81
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T14:21:08.780Z",
+    "generatedAt": "2026-12-11T14:30:38.150Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
@@ -414,7 +404,7 @@
   },
   "pmResults": {
     "played": 118,
-    "withResult": 80,
+    "withResult": 81,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -491,10 +481,9 @@
       {
         "team": "Girls Basketball",
         "played": 5,
-        "withResult": 3,
+        "withResult": 4,
         "sources": {
-          "District 3": 1,
-          "Hudl": 2
+          "District 3": 4
         },
         "lastPlayed": "2026-12-10"
       },
@@ -566,17 +555,9 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 74,
+    "carried": 5,
     "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Boys",
-      "D3:Soccer - Girls",
-      "D3:Football",
       "PAW:Boys",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls",
       "PAW:Girls"
     ]
   }

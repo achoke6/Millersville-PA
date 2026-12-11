@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:53:14.746Z",
+  "generatedAt": "2026-12-11T13:53:26.580Z",
   "totalEvents": 1807,
   "withDescription": 698,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T12:51:19.685Z"
+    "lastSyncAt": "2026-12-11T13:51:23.867Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T12:53:11.386Z"
+    "checkedAt": "2026-12-11T13:53:03.827Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -184,6 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
+      "manor.count",
       "pmResults.carried"
     ],
     "checks": [
@@ -238,9 +239,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -264,10 +266,18 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 5,
-        "carriedForward": 5,
+        "value": 74,
+        "carriedForward": 74,
         "sources": [
+          "D3:Field Hockey",
+          "D3:Tennis - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Soccer - Boys",
+          "D3:Soccer - Girls",
+          "D3:Football",
           "PAW:Boys",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls",
           "PAW:Girls"
         ]
       }
@@ -372,7 +382,7 @@
     "other": 81
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T12:52:22.851Z",
+    "generatedAt": "2026-12-11T13:52:34.444Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
@@ -556,9 +566,17 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 5,
+    "carried": 74,
     "carriedFrom": [
+      "D3:Field Hockey",
+      "D3:Tennis - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Soccer - Boys",
+      "D3:Soccer - Girls",
+      "D3:Football",
       "PAW:Boys",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls",
       "PAW:Girls"
     ]
   }

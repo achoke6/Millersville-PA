@@ -1646,6 +1646,117 @@ function pmResultCarry(events, prevEvents, failedKeyFor, lastGood, nowMs, maxMs 
     return out;
 }
 
+// ---- Penn Manor highlight reels from Hudl (2026-12-11) ----------------------
+// Pure and harness-testable. reels = highlightReelSummaries nodes; schedItems = the
+// schedule entries this run already read (scheduleEntryId / teamId -> genderId).
+// A reel is tied to ONE Penn Manor athletics row: same Eastern day, same boys/girls,
+// and the opponent its title names ("Penn Manor at Hempfield • Game Recap • ..."). The
+// sport is NOT taken from Hudl's sportId on trust (sportMap has 6 as softball; the fall
+// 2026 reels show sport 6 is girls soccer): a Hudl team's sport is LEARNED from the reels
+// that match exactly one sport, and only breaks ties. Varsity row first; a second Hudl
+// team on the same game falls to the JV row. One clip per row (the auto "Game Recap",
+// then the longest). Sets highlightLink / highlightThumb / highlightDur (seconds).
+// dayOf(ms) -> 'YYYY-MM-DD' Eastern. Edits `events` in place.
+const PM_HL_WATCH = 'https://fan.hudl.com/usa/pa/millersville/organization/6727/penn-manor-high-school/watch';
+const PM_HL_MAX_PAGES = 3;
+function pmHighlightsAttach(events, reels, schedItems, sportMap, dayOf, minMs = 0) {
+    const out = { reels: 0, inWindow: 0, attached: 0, extra: 0, unmatched: [], byTeam: {} };
+    const META = new Set(['PM', 'Athletics', 'Home Game Mode', 'Varsity', 'JV', 'Boys', 'Girls']);
+    const norm = s => String(s || '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ')
+        .replace(/\b(high|school|area|junior|senior|jr|sr|hs|the)\b/g, ' ').replace(/\s+/g, ' ').trim();
+    const oppHit = (a, b) => !!a && !!b && (a === b || (' ' + b + ' ').includes(' ' + a + ' ') || (' ' + a + ' ').includes(' ' + b + ' '));
+    const isHudl = u => /^https:\/\/([a-z0-9-]+\.)*hudl\.com\//i.test(String(u || ''));
+    const rows = [];
+    for (const ev of (Array.isArray(events) ? events : [])) {
+        const t = (ev && ev.tags) || [];
+        if (!t.includes('PM') || !t.includes('Athletics')) continue;
+        const ms = new Date(ev.date).getTime();
+        if (isNaN(ms)) continue;
+        const m = /\s(vs\.?|@|at)\s+(.+)$/i.exec(String(ev.title || ''));
+        const sportTags = t.filter(x => !META.has(x));
+        rows.push({
+            ev, ms, day: dayOf(ms), girls: t.includes('Girls'), boys: t.includes('Boys'),
+            level: t.includes('Varsity') ? 'V' : t.includes('JV') ? 'J' : '',
+            sport: sportTags.slice().sort().join('+'), sportLow: sportTags.map(x => x.toLowerCase()),
+            home: m ? /^vs/i.test(m[1]) : null, opp: m ? norm(m[2]) : '', by: ''
+        });
+    }
+    const bySched = new Map(), teamGender = new Map();
+    for (const it of (Array.isArray(schedItems) ? schedItems : [])) {
+        if (!it) continue;
+        if (it.scheduleEntryId) bySched.set(it.scheduleEntryId, it);
+        if (it.teamId && !teamGender.has(it.teamId) && it.genderId != null) teamGender.set(it.teamId, it.genderId);
+    }
+    const parsed = [], perTeam = {};
+    for (const n of (Array.isArray(reels) ? reels : [])) {
+        if (!n) continue;
+        out.reels++;
+        const ti = (Array.isArray(n.teamInfo) ? n.teamInfo[0] : n.teamInfo) || {};
+        const g = (Array.isArray(ti.games) ? ti.games[0] : null) || {};
+        const si = bySched.get(g.scheduleEntryId);
+        const ms = Date.parse(n.gameDateUtc || (si && si.timeUtc) || '');
+        if (isNaN(ms) || ms < minMs || !n.id || !n.ownerId) continue;
+        out.inWindow++;
+        const title = String(n.title || '').replace(/\s+/g, ' ').trim();
+        const tm = /^Penn Manor\s+(at|vs\.?)\s+(.+?)\s*(?:\u2022.*)?$/i.exec(title);
+        const team = String(ti.teamId || n.ownerId);
+        perTeam[team] = (perTeam[team] || 0) + 1;
+        parsed.push({
+            n, ms, day: dayOf(ms), team, title,
+            gender: si && si.genderId != null ? si.genderId : teamGender.has(ti.teamId) ? teamGender.get(ti.teamId) : null,
+            sportName: String((sportMap && sportMap[ti.sportId]) || '').toLowerCase(),
+            home: tm ? /^vs/i.test(tm[1]) : null, opp: tm ? norm(tm[2]) : '',
+            dur: Math.round((+n.durationInMs || 0) / 1000)
+        });
+    }
+    const candsOf = r => rows.filter(w => w.day === r.day
+        && (r.gender == null || (Number(r.gender) === 1 ? w.girls : !w.girls))
+        && (r.opp ? oppHit(r.opp, w.opp) : true));
+    const sportsIn = c => [...new Set(c.map(w => w.sport))];
+    // Pass 1: learn each Hudl team's sport from reels that can only be one sport.
+    const votes = {};
+    for (const r of parsed) {
+        if (!r.opp) continue;
+        const s = sportsIn(candsOf(r));
+        if (s.length === 1) { (votes[r.team] = votes[r.team] || {})[s[0]] = (votes[r.team][s[0]] || 0) + 1; }
+    }
+    const teamSport = team => { const v = votes[team]; return v ? Object.keys(v).sort((a, b) => v[b] - v[a])[0] : ''; };
+    // Pass 2: busiest team first (the varsity team claims the Varsity row), recap before
+    // hand-cut clip, longer before shorter.
+    parsed.sort((a, b) => (perTeam[b.team] - perTeam[a.team]) || ((b.n.isAutoGen ? 1 : 0) - (a.n.isAutoGen ? 1 : 0)) || (b.dur - a.dur));
+    const miss = (r, why) => { out.unmatched.push(`${r.day} "${r.title.slice(0, 60)}" (${why})`); };
+    for (const r of parsed) {
+        let c = candsOf(r);
+        if (!c.length) { miss(r, 'no game that day'); continue; }
+        if (r.gender == null && c.some(w => w.girls) && c.some(w => !w.girls)) { miss(r, 'boys or girls not known'); continue; }
+        if (sportsIn(c).length > 1 || !r.opp) {
+            const ts = teamSport(r.team);
+            const viaTeam = ts ? c.filter(w => w.sport === ts) : [];
+            const viaMap = r.sportName ? c.filter(w => w.sportLow.includes(r.sportName)) : [];
+            if (viaTeam.length) c = viaTeam;
+            else if (viaMap.length) c = viaMap;
+            else if (!r.opp) { miss(r, 'title names no opponent'); continue; }
+            if (sportsIn(c).length > 1 && r.home !== null) { const h = c.filter(w => w.home === r.home); if (h.length) c = h; }
+            if (sportsIn(c).length > 1) { miss(r, 'two sports fit'); continue; }
+        }
+        const near = list => list.slice().sort((x, y) => Math.abs(x.ms - r.ms) - Math.abs(y.ms - r.ms));
+        const order = near(c.filter(w => w.level === 'V')).concat(near(c.filter(w => w.level === 'J')), near(c.filter(w => !w.level)));
+        const first = order[0];
+        let target = null;
+        if (!first.by) target = first;
+        else if (first.by !== r.team) target = order.find(w => !w.by && w.level === 'J') || null;
+        if (!target) { out.extra++; continue; }
+        target.by = r.team;
+        target.ev.highlightLink = `${PM_HL_WATCH}?hr=${encodeURIComponent(r.n.id)}&ot=${encodeURIComponent(r.n.ownerType || 'TEAM')}&oi=${encodeURIComponent(r.n.ownerId)}`;
+        if (isHudl(r.n.thumbnail)) target.ev.highlightThumb = String(r.n.thumbnail);
+        if (r.dur > 0) target.ev.highlightDur = r.dur;
+        out.attached++;
+        const label = ((target.girls ? 'Girls ' : target.boys ? 'Boys ' : '') + target.sport.replace(/\+/g, ' ')).trim();
+        out.byTeam[label] = (out.byTeam[label] || 0) + 1;
+    }
+    return out;
+}
+
 // ---- Penn Manor tournament days (2026-12-11) --------------------------------
 // Pure and harness-testable. The district enters a tournament it HOSTS as one
 // "<team> vs <school>" event per visiting school, per day, with arbitrary times (the
@@ -3456,7 +3567,7 @@ async function runScraper() {
 
                     for (const item of items) {
                         sportIdsSeen.add(`${item.sportId}:g${item.genderId}`);
-                        hudlItems.push({ timeUtc: item.timeUtc, sportId: item.sportId, genderId: item.genderId, teamId: item.teamId, opp: (item.opponentDetails && (item.opponentDetails.name || item.opponentDetails.shortName)) || '' });
+                        hudlItems.push({ timeUtc: item.timeUtc, sportId: item.sportId, genderId: item.genderId, teamId: item.teamId, scheduleEntryId: item.scheduleEntryId, opp: (item.opponentDetails && (item.opponentDetails.name || item.opponentDetails.shortName)) || '' });
                         const gameDate = new Date(item.timeUtc).toISOString().split('T')[0];
                         const key = `${gameDate}|${item.sportId}|${item.genderId}`;
 
@@ -3546,6 +3657,7 @@ async function runScraper() {
                 if (hudlEntry && new Date(ev.date) < now) {
                     const watchDate = new Date(hudlEntry.timeUtc).toISOString();
                     ev.streamLink = `https://fan.hudl.com/usa/pa/millersville/organization/6727/penn-manor-high-school/schedule?date=${encodeURIComponent(watchDate)}&range=Day&s=${encodeURIComponent(hudlEntry.id)}`;
+                    ev._hudlDayLink = true;   // 2026-12-11: generic day link; a real clip replaces it below
                     highlightCount++;
                 }
             }
@@ -3572,7 +3684,50 @@ async function runScraper() {
         global._hudlScores = hudlScores;
         global._hudlSportToId = sportToHudlId;
 
+        // Highlight reels (2026-12-11): the clips on the school's Hudl video page, tied to
+        // their game rows by pmHighlightsAttach(). Own try/catch and own miss key: a failure
+        // here never disturbs the broadcast/score matching above, and the link carry-forward
+        // below keeps the clips the last good run had.
+        try {
+            const hlQuery = `query Web_Fan_GetHighlightReelSummaries_r1($input: GetHighlightReelSummariesInput!) { highlightReelSummaries(input: $input) { edges { node { createdAt gameDateUtc durationInMs id isAutoGen ownerId ownerType teamInfo { games { gameId scheduleEntryId } sportId teamId } thumbnail title } } pageInfo { endCursor hasNextPage } totalCount } }`;
+            const hlReels = [];
+            let hlCursor = null, hlOk = true;
+            for (let page = 0; page < PM_HL_MAX_PAGES; page++) {
+                const hlInput = { excludePrivateTeamHighlights: true, first: 50, includeDeleted: false, includeDrafts: false, overridePrivacy: false, sortByAscending: false, sortType: 'HIGHLIGHT_CREATION_DATE', usePrimary: false, schoolIds: ['U2Nob29sNjcyNw=='], teamIds: [] };
+                if (hlCursor) hlInput.after = hlCursor;
+                const hlRes = await fetch('https://www.hudl.com/api/public/graphql/query', {
+                    method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(15000),
+                    body: JSON.stringify({ operationName: 'Web_Fan_GetHighlightReelSummaries_r1', variables: { input: hlInput }, query: hlQuery })
+                });
+                if (!hlRes.ok) { hlOk = false; console.log(`  ⚠️ PM Hudl highlights HTTP ${hlRes.status}`); recordMiss('pmHudlHighlights', 'Hudl highlights (Penn Manor)', 'HTTP ' + hlRes.status); break; }
+                const hlData = await hlRes.json();
+                if (hlData.errors && hlData.errors.length) {
+                    const summary = hlData.errors.map(er => er.message || JSON.stringify(er)).join(' | ');
+                    hlOk = false; console.log(`  ⚠️ PM Hudl highlights GraphQL errors: ${summary.substring(0, 300)}`);
+                    recordMiss('pmHudlHighlights', 'Hudl highlights (Penn Manor)', 'GraphQL errors: ' + summary); break;
+                }
+                const conn = hlData.data && hlData.data.highlightReelSummaries;
+                const nodes = ((conn && conn.edges) || []).map(ed => ed && ed.node).filter(Boolean);
+                hlReels.push(...nodes);
+                const oldest = nodes.reduce((mn, nd) => { const v = Date.parse(nd.gameDateUtc || nd.createdAt || ''); return isNaN(v) ? mn : Math.min(mn, v); }, Infinity);
+                if (!nodes.length || !(conn.pageInfo && conn.pageInfo.hasNextPage) || oldest < pastDate.getTime()) break;
+                hlCursor = conn.pageInfo.endCursor;
+            }
+            if (hlOk && !hlReels.length) { hlOk = false; console.log('  ⚠️ PM Hudl highlights: the feed answered with no reels at all'); recordMiss('pmHudlHighlights', 'Hudl highlights (Penn Manor)', 'no reels returned'); }
+            if (hlOk) {
+                for (const ev of events) { if (ev && (ev.highlightLink || ev.highlightThumb || ev.highlightDur)) { delete ev.highlightLink; delete ev.highlightThumb; delete ev.highlightDur; } }
+                const hl = pmHighlightsAttach(events, hlReels, hudlItems, hudlSportMap, deriveDayET, pastDate.getTime());
+                let dayLinksReplaced = 0;
+                for (const ev of events) { if (ev && ev._hudlDayLink && ev.highlightLink) { delete ev.streamLink; dayLinksReplaced++; } }
+                const teams = Object.entries(hl.byTeam).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(' · ');
+                console.log(`  🎬 Hudl highlights: ${hl.reels} reel(s) read, ${hl.inWindow} in the window, ${hl.attached} on game rows${teams ? ' (' + teams + ')' : ''}; ${hl.extra} second clip(s) for a game that already has one, ${hl.unmatched.length} with no matching game, ${dayLinksReplaced} generic Hudl day link(s) replaced`);
+                hl.unmatched.slice(0, 8).forEach(u => console.log(`     • ${u}`));
+            }
+        } catch (e) { console.log(`  ⚠️ PM Hudl highlights error: ${e.message}`); recordMiss('pmHudlHighlights', 'Hudl highlights (Penn Manor)', e); }
+
     } catch (e) { console.log(`  ⚠️ Hudl broadcast check error: ${e.message}`); recordMiss('pmHudl', 'Hudl broadcasts (Penn Manor)', e); }
+
+    for (const ev of events) { if (ev && ev._hudlDayLink) delete ev._hudlDayLink; }   // 2026-12-11: build-time mark only
 
     // ===== 2c. HUDL BROADCAST CHECK (Millersville University Athletics) =====
     //
@@ -4116,13 +4271,20 @@ async function runScraper() {
         const linkSrc = (u, isPM) => /fan\.hudl\.com/.test(u) ? 'pmHudl' : /psacsportsdigitalnetwork\.com/.test(u) ? 'muHudlBroadcasts' : isPM ? '' : 'muSchedulePages';
         const SCHED_RE = /\/schedule(\/\d{4})?$/;
         const prevBy = new Map();
-        for (const p of pmPrevLoad().prevEvents) { if (isAthRow(p) && (p.streamLink || p.sourceLink)) prevBy.set(linkKey(p), p); }
+        for (const p of pmPrevLoad().prevEvents) { if (isAthRow(p) && (p.streamLink || p.sourceLink || p.highlightLink)) prevBy.set(linkKey(p), p); }
         const lent = {};
         for (const ev of events) {
             if (!isAthRow(ev)) continue;
             const p = prevBy.get(linkKey(ev));
             if (!p || p === ev) continue;
             const isPM = (ev.tags || []).includes('PM');
+            // 2026-12-11: Hudl highlight clip -- kept when the highlights request missed this run.
+            if (isPM && !ev.highlightLink && p.highlightLink && linkMissed('pmHudlHighlights') && sideFresh('link:pmHudlHighlights')) {
+                ev.highlightLink = p.highlightLink;
+                if (p.highlightThumb) ev.highlightThumb = p.highlightThumb;
+                if (p.highlightDur) ev.highlightDur = p.highlightDur;
+                ev.linkCarried = true; lent.pmHudlHighlights = (lent.pmHudlHighlights || 0) + 1;
+            }
             if (!ev.streamLink && p.streamLink) {
                 const src = linkSrc(String(p.streamLink), isPM);
                 if (src && linkMissed(src) && sideFresh('link:' + src)) { ev.streamLink = p.streamLink; ev.linkCarried = true; lent[src] = (lent[src] || 0) + 1; }
@@ -4132,7 +4294,7 @@ async function runScraper() {
                 ev.sourceLink = p.sourceLink; ev.linkCarried = true; lent.muSchedulePages = (lent.muSchedulePages || 0) + 1;
             }
         }
-        for (const k of ['pmHudl', 'muHudlBroadcasts', 'muSchedulePages']) { if (!linkMissed(k)) sideGood('link:' + k); }
+        for (const k of ['pmHudl', 'pmHudlHighlights', 'muHudlBroadcasts', 'muSchedulePages']) { if (!linkMissed(k)) sideGood('link:' + k); }
         for (const [k, n] of Object.entries(lent)) feedState.carried['links:' + k] = n;
         if (Object.keys(lent).length) console.log(`♻️ Game links: carried forward ${Object.entries(lent).map(([k, n]) => `${k} ×${n}`).join(', ')} from the last good run`);
     } catch (e) { console.log(`  ⚠️ Game link carry-forward error: ${e.message}`); }

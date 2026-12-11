@@ -5080,6 +5080,7 @@ function spRowHints(e) {
     if (spIsLiveNow(e)) { h.push('🔴 Live'); if (e.liveStatsLink) h.push('📊 Stats'); }
     else if (e.streamLink && (spIsScored(e) || spGameEnded(e))) h.push('📺 Replay');
     else if (e.streamLink) h.push('📺 Stream');
+    if (spIsHudlUrl(e.highlightLink)) h.push('▶ Highlights');   // 2026-12-11 (no-break space: the arrow never wraps alone)
     if (spIsScored(e) && /millersvilleathletics\.com\/news\//i.test(e.sourceLink || '')) h.push('📊 Recap');
     if (e.ticketLink && !spIsScored(e) && !eventHasConcluded(e)) h.push(e.ticketStatus ? '🎟 ' + e.ticketStatus : '🎟 Tickets');
     return h;
@@ -5324,6 +5325,36 @@ function spRosterTeams(level) {
         });
     });
     return out;
+}
+// ---- Hudl highlight clips on a team page (2026-12-11) ------------------------
+// Rows the build stamped with highlightLink / highlightThumb / highlightDur. Every card
+// OPENS HUDL in a new tab (Adam, 2026-12-11) -- nothing plays here. Inline styles only:
+// style.css and index.html are untouched. No clips for the team = no strip.
+const SP_HL_MAX = 8;
+const SP_HL_ALL = 'https://fan.hudl.com/usa/pa/millersville/organization/6727/penn-manor-high-school/video';
+function spIsHudlUrl(u) { return /^https:\/\/([a-z0-9-]+\.)*hudl\.com\//i.test(String(u || '')); }
+function spFmtClipLen(s) { s = Math.round(+s || 0); return s > 0 ? Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') : ''; }
+function spHighlightStrip(pool, level) {
+    const clips = (pool || []).filter(e => spIsHudlUrl(e.highlightLink)).sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, SP_HL_MAX);
+    if (!clips.length) return '';
+    const cards = clips.map(e => {
+        const mu = spParseMatchup(e), lvl = spLevelWord(e);
+        const who = (lvl ? lvl + ' · ' : '') + (mu.opp ? (spIsHome(e) ? 'vs ' : '@ ') + mu.opp : mu.rest);
+        const when = new Date(e.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+        const res = e.gameResult && e.gameScore ? ' · ' + e.gameResult + ' ' + e.gameScore : '';
+        const len = spFmtClipLen(e.highlightDur);
+        const thumb = spIsHudlUrl(e.highlightThumb)
+            ? `<img src="${escHtml(e.highlightThumb)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">` : '';
+        return `<a href="${escHtml(e.highlightLink)}" target="_blank" rel="noopener" aria-label="${escHtml('Highlights: ' + who + ', ' + when + ' (opens Hudl)')}" style="flex:0 0 168px;scroll-snap-align:start;text-decoration:none;color:var(--text);">`
+            + `<span style="display:block;position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--navy);border:1px solid var(--border);">${thumb}`
+            + `<span aria-hidden="true" style="position:absolute;left:8px;bottom:6px;font-size:0.75rem;font-weight:800;color:#fff;background:rgba(0,0,0,0.72);border-radius:6px;padding:2px 7px;">▶${len ? ' ' + escHtml(len) : ''}</span></span>`
+            + `<span style="display:block;margin-top:6px;font-size:0.82rem;font-weight:700;line-height:1.25;">${escHtml(who)}</span>`
+            + `<span style="display:block;font-size:0.75rem;color:var(--text-muted);">${escHtml(when + res)}</span></a>`;
+    }).join('');
+    return `<div style="margin-bottom:12px;">`
+        + `<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 2px 8px;"><span style="font-size:0.75rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);">HIGHLIGHTS</span>`
+        + (level === 'pm' ? `<a href="${SP_HL_ALL}" target="_blank" rel="noopener" class="sp-team-link">All on Hudl ↗</a>` : '') + `</div>`
+        + `<div style="display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding-bottom:6px;">${cards}</div></div>`;
 }
 // Sidearm schedule pages by team label — the team view's "Schedule on MU
 // Athletics ↗" link for teams with no games in the feed yet. Genderless MU
@@ -5646,7 +5677,7 @@ function renderTeamView() {
         if (level === 'pm' && hasRecord) body += `<div class="load-more-note">Scores from District 3, PA-Wrestling &amp; Hudl${pool.some(spIsScrimmageZero) ? ' · scrimmages not counted' : ''}</div>`;
         // (Patch B's divider auto-scroll retired in Patch C — the collapsed results keep the divider in the first screen.)
     }
-    container.innerHTML = head + body;
+    container.innerHTML = head + spHighlightStrip(pool, level) + body;   // 2026-12-11: Hudl clips
 }
 
 // Canonical team label from a URL/pill string: "boys soccer" → "Boys Soccer",
@@ -7226,6 +7257,11 @@ window.openEventDetails = function(key) {
         else if (e.gameResult) streamLabel = '📺 Replay';
         else streamLabel = '📺 Live Stream';
         actions += `<a href="${e.streamLink}" target="_blank" class="btn btn-sm btn-outline" style="text-decoration:none;">${streamLabel}</a>`;
+    }
+    // Hudl highlight clip (2026-12-11): opens Hudl.
+    if (isSport && spIsHudlUrl(e.highlightLink)) {
+        const clipLen = spFmtClipLen(e.highlightDur);
+        actions += `<a href="${escHtml(e.highlightLink)}" target="_blank" rel="noopener" class="btn btn-sm btn-outline" style="text-decoration:none;">▶ Highlights${clipLen ? ' (' + clipLen + ')' : ''}</a>`;
     }
     // Live scoreboard line (2026-09-20, Step 2): proxy snapshot, day-gated, MU games only.
     // 2026-11-25: rendered in the SCORE slot under the where line (was atop the action row),

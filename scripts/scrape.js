@@ -2363,14 +2363,16 @@ async function runScraper() {
     // 60-day past horizon) still fall back to the schedule-page source link.
     {
         console.log("📡 Pre-fetching MU sport schedule pages for recap URLs...");
-        // 'womens-volleyball' / 'womens-swimming' (2026-09-28): the real Sidearm slugs. The short
-        // forms never decoded a payload and never matched the iCal mapper's recap/Live-Stats keys.
+        // 'womens-volleyball' (2026-09-28): the real Sidearm slug; the short form never decoded a
+        // payload. 2026-12-11: swimming is 'womens-swimming-and-diving', indoor track
+        // 'womens-indoor-track', outdoor track 'womens-track-and-field' (read from the site's own
+        // menu). A wrong slug does NOT 404 - Sidearm serves a generic "@sport" page with no payload.
         const allSlugs = ['baseball', 'softball', 'football', 'wrestling', 'womens-volleyball',
-            'field-hockey', 'womens-swimming', 'womens-basketball', 'mens-basketball',
+            'field-hockey', 'womens-swimming-and-diving', 'womens-basketball', 'mens-basketball',
             'womens-soccer', 'mens-soccer', 'womens-lacrosse', 'womens-tennis',
             'mens-tennis', 'womens-golf', 'mens-golf', 'womens-cross-country',
-            'mens-cross-country', 'womens-outdoor-track-and-field',
-            'womens-indoor-track-and-field', 'mens-track-and-field'];
+            'mens-cross-country', 'womens-track-and-field',
+            'womens-indoor-track', 'mens-track-and-field'];
         // Parallelize but cap concurrency at a reasonable number to avoid hammering the host
         const chunks = [];
         for (let i = 0; i < allSlugs.length; i += 4) chunks.push(allSlugs.slice(i, i + 4));
@@ -2591,17 +2593,17 @@ async function runScraper() {
             const scheduleSlugMap = {
                 'baseball': 'baseball', 'softball': 'softball', 'football': 'football',
                 'wrestling': 'wrestling', 'volleyball': 'womens-volleyball',
-                'field hockey': 'field-hockey', 'swimming': 'womens-swimming',
+                'field hockey': 'field-hockey', 'swimming': 'womens-swimming-and-diving',
                 "women's basketball": 'womens-basketball', "men's basketball": 'mens-basketball',
                 "women's soccer": 'womens-soccer', "men's soccer": 'mens-soccer',
                 "women's lacrosse": 'womens-lacrosse',
                 "women's tennis": 'womens-tennis', "men's tennis": 'mens-tennis',
                 "women's golf": 'womens-golf', "men's golf": 'mens-golf',
                 "women's cross country": 'womens-cross-country', "men's cross country": 'mens-cross-country',
-                "women's indoor track & field": 'womens-indoor-track-and-field',
-                "women's outdoor track & field": 'womens-outdoor-track-and-field',
-                "women's indoor track and field": 'womens-indoor-track-and-field',   // iCal meet titles spell it "and" (2026-10-01)
-                "women's outdoor track and field": 'womens-outdoor-track-and-field',
+                "women's indoor track & field": 'womens-indoor-track',
+                "women's outdoor track & field": 'womens-track-and-field',
+                "women's indoor track and field": 'womens-indoor-track',   // iCal meet titles spell it "and" (2026-10-01)
+                "women's outdoor track and field": 'womens-track-and-field',
                 "men's track and field": 'mens-track-and-field',
                 "women's track and field": 'womens-track-and-field'
             };

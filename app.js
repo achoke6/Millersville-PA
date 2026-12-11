@@ -5330,7 +5330,7 @@ function spRosterTeams(level) {
 // roster entries whose Sidearm pages are split by gender (XC, Track) are omitted.
 const SP_MU_SLUG = {
     'Baseball': 'baseball', 'Softball': 'softball', 'Football': 'football', 'Wrestling': 'wrestling',
-    'Volleyball': 'volleyball', 'Field Hockey': 'field-hockey', 'Swimming': 'swimming', 'Lacrosse': 'womens-lacrosse',
+    'Volleyball': 'womens-volleyball', 'Field Hockey': 'field-hockey', 'Swimming': 'womens-swimming-and-diving', 'Lacrosse': 'womens-lacrosse',
     "Men's Basketball": 'mens-basketball', "Women's Basketball": 'womens-basketball',
     "Men's Soccer": 'mens-soccer', "Women's Soccer": 'womens-soccer',
     "Men's Tennis": 'mens-tennis', "Women's Tennis": 'womens-tennis',

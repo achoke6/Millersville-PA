@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T02:54:34.035Z",
-  "totalEvents": 1808,
-  "withDescription": 699,
+  "generatedAt": "2026-12-11T03:54:09.777Z",
+  "totalEvents": 1807,
+  "withDescription": 698,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
@@ -11,12 +11,12 @@
     "learn": 62,
     "causes": 26,
     "civic": 86,
-    "food": 115,
+    "food": 114,
     "crafts": 13,
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 12,
+  "eventsToday": 11,
   "sources": {
     "muAthletics": 355,
     "muCalendar": 193,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T02:51:16.635Z"
+    "lastSyncAt": "2026-12-11T03:51:19.672Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T02:54:31.735Z"
+    "checkedAt": "2026-12-11T03:54:06.233Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -261,8 +263,13 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 5,
+        "carriedForward": 5,
+        "sources": [
+          "PAW:Boys",
+          "PAW:Girls"
+        ]
       }
     ]
   },
@@ -362,10 +369,10 @@
       "club-keyword": 2,
       "title-meeting-tabling": 2
     },
-    "other": 83
+    "other": 82
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T02:52:21.720Z",
+    "generatedAt": "2026-12-11T03:52:55.417Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
@@ -396,8 +403,8 @@
     ]
   },
   "pmResults": {
-    "played": 116,
-    "withResult": 78,
+    "played": 118,
+    "withResult": 79,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -464,22 +471,22 @@
       },
       {
         "team": "Boys Basketball",
-        "played": 4,
+        "played": 5,
         "withResult": 3,
         "sources": {
           "District 3": 3
         },
-        "lastPlayed": "2026-12-08"
+        "lastPlayed": "2026-12-10"
       },
       {
         "team": "Girls Basketball",
-        "played": 4,
-        "withResult": 2,
+        "played": 5,
+        "withResult": 3,
         "sources": {
           "District 3": 1,
-          "Hudl": 1
+          "Hudl": 2
         },
-        "lastPlayed": "2026-12-08"
+        "lastPlayed": "2026-12-10"
       },
       {
         "team": "Boys Bowling",
@@ -549,7 +556,10 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 5,
+    "carriedFrom": [
+      "PAW:Boys",
+      "PAW:Girls"
+    ]
   }
 }

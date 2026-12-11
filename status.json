@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:53:29.889Z",
+  "generatedAt": "2026-12-11T08:53:48.721Z",
   "totalEvents": 1807,
   "withDescription": 698,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T07:51:19.947Z"
+    "lastSyncAt": "2026-12-11T08:51:25.237Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T07:53:26.329Z"
+    "checkedAt": "2026-12-11T08:53:46.163Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -372,7 +372,7 @@
     "other": 81
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T07:52:18.280Z",
+    "generatedAt": "2026-12-11T08:52:37.254Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
@@ -403,7 +403,7 @@
     ]
   },
   "pmResults": {
-    "played": 118,
+    "played": 121,
     "withResult": 79,
     "teams": [
       {
@@ -470,6 +470,15 @@
         "lastPlayed": "2026-10-15"
       },
       {
+        "team": "Boys Wrestling",
+        "played": 6,
+        "withResult": 3,
+        "sources": {
+          "PA-Wrestling": 3
+        },
+        "lastPlayed": "2026-12-11"
+      },
+      {
         "team": "Boys Basketball",
         "played": 5,
         "withResult": 3,
@@ -494,15 +503,6 @@
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-12-10"
-      },
-      {
-        "team": "Boys Wrestling",
-        "played": 3,
-        "withResult": 3,
-        "sources": {
-          "PA-Wrestling": 3
-        },
-        "lastPlayed": "2026-12-09"
       },
       {
         "team": "Girls Bowling",

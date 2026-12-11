@@ -1449,6 +1449,133 @@ function crossCheckPmHudl(hudlItems, rowsIn, hudlSportMap, nowMs = Date.now()) {
     };
 }
 
+// ---- Penn Manor: pair Hudl schedule entries with game rows (2026-12-11) -------
+// Pure and harness-testable. Replaces the old "UTC date | sportId | boys-girls" key, which
+// (a) put an evening game on the WRONG day (7 PM Eastern is past midnight UTC), (b) could
+// not tell Varsity from JV, so one entry landed on both rows or on neither, and (c) let a
+// JV or freshman entry's score reach the Varsity row. An entry is paired with ONE row:
+//   - same Eastern day, same boys/girls, same sport, same opponent (pmOppSame)
+//   - sport: sportMap[sportId]; an id NOT in the table is learned from that Hudl team's
+//     entries that fit exactly one sport (2+), so a new sport heals itself
+//   - two entries for one game within 30 minutes are one entry (Hudl lists some twice);
+//     the one with a broadcast survives and keeps the other's score
+//   - level: Hudl has no Varsity/JV field and one Hudl team can carry both. Two entries
+//     vs one opponent on one day are matched to the JV and Varsity rows in time order.
+//     A single entry goes to the team's LEARNED level (its entries that sit within 15
+//     minutes of a row: 2+ and a majority); an unlearned team's entry
+//     must be within 90 minutes of a row (Varsity first) -- a freshman game is not
+//   - opponent spelled differently, or none on the row: the one unclaimed row of that
+//     level that day, within 90 minutes
+// A row is claimed once. Returns { pairs: Map(row -> entry), ... counts for the log }.
+// dayOf(ms) -> 'YYYY-MM-DD' Eastern. Never edits a row.
+const PM_HUDL_TWIN_MS = 30 * 60000, PM_HUDL_NEAR_MS = 90 * 60000;
+function pmHudlPair(events, hudlItems, sportMap, dayOf) {
+    const out = { pairs: new Map(), entries: 0, folded: 0, unpaired: 0, varsity: 0, jv: 0, levels: {}, learnedSports: {}, unknownSportIds: {} };
+    const META = new Set(['PM', 'Athletics', 'Home Game Mode', 'Varsity', 'JV', 'Boys', 'Girls']);
+    const rows = [];
+    for (const ev of (Array.isArray(events) ? events : [])) {
+        const t = (ev && ev.tags) || [];
+        if (!t.includes('PM') || !t.includes('Athletics')) continue;
+        const ms = new Date(ev.date).getTime();
+        const level = t.includes('Varsity') ? 'Varsity' : t.includes('JV') ? 'JV' : '';
+        if (isNaN(ms) || !level) continue;
+        const m = /^(.*?)\s(?:vs\.?|@|at)\s+(.+)$/i.exec(String(ev.title || ''));
+        const sportTags = t.filter(x => !META.has(x)).map(x => String(x).toLowerCase());
+        rows.push({ ev, ms, day: dayOf(ms), girls: t.includes('Girls'), level, sport: sportTags.slice().sort().join('+'), sportLow: sportTags, opp: m ? m[2].trim() : '', tba: !!(ev.timeTBA || ev.allDay), by: null });
+    }
+    const oppKey = s => pmOppWords(s).filter(w => w.length >= 3 && !PM_OPP_STOP.has(w)).join(' ');
+    const named = s => { const k = oppKey(s); return !!k && k !== 'tbd' && k !== 'tba'; };
+    // Stricter than pmOppSame (which accepts any shared word: "Central York" = "Central Dauphin"):
+    // every word of the shorter name must be in the longer one.
+    const oppSame = (p, q) => { const x = oppKey(p).split(' ').filter(Boolean), y = oppKey(q).split(' ').filter(Boolean); if (!x.length || !y.length) return false; const [sh, lg] = x.length <= y.length ? [x, y] : [y, x]; return sh.every(w => lg.includes(w)); };
+    let items = [];
+    for (const it of (Array.isArray(hudlItems) ? hudlItems : [])) {
+        const ms = Date.parse(it && it.timeUtc);
+        if (!it || isNaN(ms) || it.teamId == null) continue;
+        out.entries++;
+        items.push({ it, ms, day: dayOf(ms), girls: it.genderId === 1, team: String(it.teamId), opp: String(it.opp || '').trim(), sportId: it.sportId, known: String((sportMap && sportMap[it.sportId]) || '').toLowerCase(), cast: it.broadcastStatus !== null && it.broadcastStatus !== undefined });
+    }
+    // Fold twins: same team, day and opponent within 30 minutes.
+    items.sort((a, b) => a.ms - b.ms);
+    const kept = [];
+    for (const x of items) {
+        const twin = kept.find(k => k.team === x.team && k.day === x.day && oppKey(k.opp) === oppKey(x.opp) && Math.abs(k.ms - x.ms) <= PM_HUDL_TWIN_MS);
+        if (!twin) { kept.push(x); continue; }
+        out.folded++;
+        const win = (!twin.cast && x.cast) ? x : twin, lose = win === x ? twin : x;
+        if ((win.it.score1 == null || win.it.score2 == null) && lose.it.score1 != null && lose.it.score2 != null) win.it = { ...win.it, score1: lose.it.score1, score2: lose.it.score2, outcome: lose.it.outcome };
+        if (win === x) kept[kept.indexOf(twin)] = x;
+    }
+    items = kept;
+    const sameSide = (x, w) => w.day === x.day && w.girls === x.girls;
+    const sportOk = (x, w) => x.sport ? (x.byTag ? w.sportLow.includes(x.sport) : w.sport === x.sport) : false;
+    // Sport: the table, else learned per team.
+    const sVotes = {};
+    for (const x of items) {
+        if (x.known) { x.sport = x.known; x.byTag = true; continue; }
+        if (!named(x.opp)) continue;
+        const s = [...new Set(rows.filter(w => sameSide(x, w) && w.opp && oppSame(w.opp, x.opp)).map(w => w.sport))];
+        if (s.length === 1) { (sVotes[x.team] = sVotes[x.team] || {})[s[0]] = (sVotes[x.team][s[0]] || 0) + 1; }
+    }
+    for (const x of items) {
+        if (x.sport) continue;
+        const v = sVotes[x.team], top = v ? Object.keys(v).sort((a, b) => v[b] - v[a])[0] : '';
+        if (top && v[top] >= 2) { x.sport = top; x.byTag = false; out.learnedSports[x.sportId] = top; }
+        else out.unknownSportIds[x.sportId] = (out.unknownSportIds[x.sportId] || 0) + 1;
+    }
+    const cands = x => rows.filter(w => sameSide(x, w) && sportOk(x, w) && w.opp && named(x.opp) && oppSame(w.opp, x.opp));
+    const near = (list, ms) => list.slice().sort((a, b) => Math.abs(a.ms - ms) - Math.abs(b.ms - ms));
+    // Level: learned per team from entries that sit on a row's time.
+    const lVotes = {};
+    for (const x of items) {
+        if (!x.sport) continue;
+        const r = near(cands(x).filter(w => !w.tba), x.ms)[0];
+        if (r && Math.abs(r.ms - x.ms) <= PM_HUDL_TOLERANCE_MIN * 60000) { const v = (lVotes[x.team] = lVotes[x.team] || {}); v[r.level] = (v[r.level] || 0) + 1; }
+    }
+    for (const [team, v] of Object.entries(lVotes)) {
+        const total = Object.values(v).reduce((a, b) => a + b, 0);
+        const [lvl, n] = Object.entries(v).sort((a, b) => b[1] - a[1])[0];
+        if (n >= 2 && n / total > 0.5) out.levels[team] = lvl;   // majority: one Hudl team can carry a few JV games
+        out.levelVotes = out.levelVotes || {}; out.levelVotes[team] = v;
+    }
+    const claim = (w, x) => { if (!w || w.by) return false; w.by = x; out.pairs.set(w.ev, x.it); if (w.level === 'Varsity') out.varsity++; else out.jv++; return true; };
+    // Groups: one team, one day, one opponent.
+    const groups = new Map();
+    for (const x of items) {
+        if (!x.sport) { out.unpaired++; continue; }
+        const k = x.team + '|' + x.day + '|' + oppKey(x.opp);
+        if (!groups.has(k)) groups.set(k, []);
+        groups.get(k).push(x);
+    }
+    const order = [...groups.values()].sort((a, b) => ((out.levels[b[0].team] ? 1 : 0) - (out.levels[a[0].team] ? 1 : 0)) || (a[0].ms - b[0].ms));
+    for (const g of order) {
+        const lvl = out.levels[g[0].team] || '';
+        const c = cands(g[0]);
+        if (g.length >= 2 && c.some(w => w.level === 'Varsity') && c.some(w => w.level === 'JV')) {
+            // JV and Varsity the same day: match in time order (same listed time: JV first).
+            const rs = c.slice().sort((a, b) => (a.ms - b.ms) || (a.level === 'JV' ? -1 : 1));
+            const es = g.slice().sort((a, b) => a.ms - b.ms);
+            es.forEach((x, i) => { const w = rs[Math.min(i, rs.length - 1)]; if (!(i < rs.length && claim(w, x))) out.unpaired++; });
+            continue;
+        }
+        for (const x of g) {
+            let pick = null;
+            const free = c.filter(w => !w.by);
+            if (free.length) {
+                if (lvl) pick = near(free.filter(w => w.level === lvl), x.ms)[0] || near(free, x.ms).find(w => Math.abs(w.ms - x.ms) <= PM_HUDL_NEAR_MS) || null;
+                else pick = near(free.filter(w => w.level === 'Varsity'), x.ms).find(w => Math.abs(w.ms - x.ms) <= PM_HUDL_NEAR_MS) || near(free, x.ms).find(w => Math.abs(w.ms - x.ms) <= PM_HUDL_NEAR_MS) || null;
+            } else if (!c.length) {
+                // Opponent spelled differently, or the row names none: one free row of the level, close in time.
+                const want = lvl || 'Varsity';
+                const loose = rows.filter(w => sameSide(x, w) && sportOk(x, w) && !w.by && w.level === want && Math.abs(w.ms - x.ms) <= PM_HUDL_NEAR_MS);
+                if (loose.length === 1) pick = loose[0];
+            }
+            if (!claim(pick, x)) out.unpaired++;
+        }
+    }
+    return out;
+}
+
 // ---- Gated-rows register (2026-11-24; the follow-on Adam agreed on 2026-11-09) ----
 // The skip register above lists rows kept OFF the site. This one lists rows that are
 // ON the site but hidden from Locals: every UPCOMING row whose audience is mu-only,
@@ -3567,7 +3694,7 @@ async function runScraper() {
 
                     for (const item of items) {
                         sportIdsSeen.add(`${item.sportId}:g${item.genderId}`);
-                        hudlItems.push({ timeUtc: item.timeUtc, sportId: item.sportId, genderId: item.genderId, teamId: item.teamId, scheduleEntryId: item.scheduleEntryId, opp: (item.opponentDetails && (item.opponentDetails.name || item.opponentDetails.shortName)) || '' });
+                        hudlItems.push({ timeUtc: item.timeUtc, sportId: item.sportId, genderId: item.genderId, teamId: item.teamId, scheduleEntryId: item.scheduleEntryId, id: item.id, broadcastStatus: item.broadcastStatus, score1: item.score1, score2: item.score2, outcome: item.scheduleEntryOutcome, opp: (item.opponentDetails && (item.opponentDetails.name || item.opponentDetails.shortName)) || '' });
                         const gameDate = new Date(item.timeUtc).toISOString().split('T')[0];
                         const key = `${gameDate}|${item.sportId}|${item.genderId}`;
 
@@ -3623,45 +3750,36 @@ async function runScraper() {
 
         console.log(`  📺 Hudl: ${totalHudlEntries} schedule entries, ${broadcastCount} with broadcasts, ${scoreCount} with scores`);
 
-        // Hudl sportId mapping (confirmed: 2=basketball, 4=volleyball, 7=lacrosse)
+        // Hudl sportId -> sport tag. ONLY ids seen on Penn Manor's own Hudl teams (read from the
+        // team list 2026-12-11): 1 Football, 2 Basketball, 4 Volleyball, 6 Soccer, 7 Lacrosse,
+        // 14 Field Hockey. The old table guessed the rest and had 6 as softball and 14 as golf,
+        // so girls soccer and field hockey never matched. An id that is not here is LEARNED by
+        // pmHudlPair() from that team's opponents and named in the log -- add it here then.
         const hudlSportMap = {
-            1: 'football', 2: 'basketball', 3: 'soccer', 4: 'volleyball',
-            5: 'baseball', 6: 'softball', 7: 'lacrosse', 8: 'field hockey',
-            9: 'wrestling', 10: 'tennis', 11: 'track', 12: 'swimming',
-            13: 'cross country', 14: 'golf'
+            1: 'football', 2: 'basketball', 4: 'volleyball',
+            6: 'soccer', 7: 'lacrosse', 14: 'field hockey'
         };
         const sportToHudlId = {};
         for (const [id, name] of Object.entries(hudlSportMap)) sportToHudlId[name] = parseInt(id);
 
-        // Match broadcasts AND scores to PM events
+        // Pair each Hudl entry with ONE Penn Manor row (2026-12-11, pmHudlPair): Eastern day,
+        // boys/girls, sport, opponent, and the right level. Broadcast link, the generic day
+        // link for a past game, and (later, in the HUDL SCORES step) the score all follow
+        // that pairing.
+        const hudlPair = pmHudlPair(events, hudlItems, hudlSportMap, deriveDayET);
         let matchCount = 0, highlightCount = 0;
-        for (const ev of events) {
-            if (!ev.tags || !ev.tags.includes('PM')) continue;
-            const sportTag = ev.tags.find(t => sportToHudlId[t.toLowerCase()]);
-            if (!sportTag) continue;
-
-            const evDate = new Date(ev.date).toISOString().split('T')[0];
-            const gender = ev.tags.includes('Girls') ? 1 : 0;
-            const sportId = sportToHudlId[sportTag.toLowerCase()];
-            const key = `${evDate}|${sportId}|${gender}`;
-
-            // Broadcast link (actual stream / livestream)
-            const broadcast = hudlBroadcasts.get(key);
-            if (broadcast) {
-                const watchDate = new Date(broadcast.timeUtc).toISOString();
-                ev.streamLink = `https://fan.hudl.com/usa/pa/millersville/organization/6727/penn-manor-high-school/schedule?date=${encodeURIComponent(watchDate)}&range=Day&s=${encodeURIComponent(broadcast.id)}`;
+        for (const [ev, it] of hudlPair.pairs) {
+            const watchDate = new Date(it.timeUtc).toISOString();
+            const hudlLink = `https://fan.hudl.com/usa/pa/millersville/organization/6727/penn-manor-high-school/schedule?date=${encodeURIComponent(watchDate)}&range=Day&s=${encodeURIComponent(it.id)}`;
+            if (it.broadcastStatus !== null && it.broadcastStatus !== undefined) {
+                ev.streamLink = hudlLink;   // actual stream / livestream
                 matchCount++;
-            } else {
-                // No broadcast — only link past games for potential highlights
-                const hudlEntry = hudlAllEntries.get(key);
-                if (hudlEntry && new Date(ev.date) < now) {
-                    const watchDate = new Date(hudlEntry.timeUtc).toISOString();
-                    ev.streamLink = `https://fan.hudl.com/usa/pa/millersville/organization/6727/penn-manor-high-school/schedule?date=${encodeURIComponent(watchDate)}&range=Day&s=${encodeURIComponent(hudlEntry.id)}`;
-                    ev._hudlDayLink = true;   // 2026-12-11: generic day link; a real clip replaces it below
-                    highlightCount++;
-                }
+            } else if (new Date(ev.date) < now) {
+                // No broadcast -- only link past games for potential highlights
+                ev.streamLink = hudlLink;
+                ev._hudlDayLink = true;   // 2026-12-11: generic day link; a real clip replaces it below
+                highlightCount++;
             }
-
             // Update isLive if stream link was added and game is happening now
             if (ev.streamLink && !ev.isLive) {
                 const evStart = new Date(ev.date);
@@ -3672,6 +3790,13 @@ async function runScraper() {
             }
         }
         console.log(`  📺 Matched ${matchCount} broadcasts, ${highlightCount} highlight links`);
+        {
+            const learned = Object.entries(hudlPair.learnedSports).map(([id, s]) => `${id} = ${s}`).join(', ');
+            const unknown = Object.entries(hudlPair.unknownSportIds).map(([id, n]) => `${id} \u00d7${n}`).join(', ');
+            console.log(`  🔗 Hudl pairing: ${hudlPair.pairs.size} of ${hudlPair.entries} entries on a game row (${hudlPair.varsity} Varsity, ${hudlPair.jv} JV); ${hudlPair.folded} listed twice, ${hudlPair.unpaired} with no row (freshman games, scrimmages, other schools' games); ${Object.keys(hudlPair.levels).length} team level(s) learned`);
+            if (learned) console.log(`  ℹ️ Hudl sport id(s) learned from opponents, not in the table: ${learned} -- add to hudlSportMap`);
+            if (unknown) console.log(`  ⚠️ Hudl sport id(s) not in the table and not learnable yet: ${unknown} -- those entries were skipped`);
+        }
         pmHudlMatched = matchCount; pmHudlWithBroadcasts = broadcastCount;
         // Schedule cross-check (2026-11-24): Penn Manor calendar vs Hudl, log-only. Its own
         // try/catch: a failure here must never disturb the broadcast/score matching above.
@@ -3682,6 +3807,7 @@ async function runScraper() {
         } catch (e) { console.log(`  ⚠️ PM vs Hudl schedule check error: ${e.message}`); }
         // Store for score matching after MaxPreps
         global._hudlScores = hudlScores;
+        global._hudlPairs = hudlPair.pairs;
         global._hudlSportToId = sportToHudlId;
 
         // Highlight reels (2026-12-11): the clips on the school's Hudl video page, tied to
@@ -8132,30 +8258,20 @@ async function runScraper() {
 
     // ===== HUDL SCORES (fill gaps not covered by MaxPreps) =====
     try {
-        const hudlScores = global._hudlScores;
-        const sportToHudlId = global._hudlSportToId;
-        if (hudlScores && hudlScores.size > 0 && sportToHudlId) {
+        const hudlPairs = global._hudlPairs;   // 2026-12-11: the score follows the entry's own row (pmHudlPair)
+        if (hudlPairs && hudlPairs.size > 0) {
             let hudlScoreMatches = 0;
-            for (const ev of events) {
-                if (ev.gameResult) continue; // Already has a score from MaxPreps
-                if (!ev.tags || !ev.tags.includes('PM')) continue;
-                // Hudl scores are varsity-level — skip JV and Jr High
-                if (ev.tags.includes('JV') || ev.tags.includes('Jr High')) continue;
-                const sportTag = ev.tags.find(t => sportToHudlId[t.toLowerCase()]);
-                if (!sportTag) continue;
-
-                const evDate = new Date(ev.date).toISOString().split('T')[0];
-                const gender = ev.tags.includes('Girls') ? 1 : 0;
-                const sportId = sportToHudlId[sportTag.toLowerCase()];
-                const key = `${evDate}|${sportId}|${gender}`;
-
-                const hudlScore = hudlScores.get(key);
-                if (hudlScore) {
-                    ev.gameResult = hudlScore.result;
-                    ev.gameScore = hudlScore.score;
-                    ev.scoreSource = 'Hudl';   // 2026-12-07: named, so the coverage card can say where a score came from
-                    hudlScoreMatches++;
-                }
+            for (const [ev, it] of hudlPairs) {
+                if (!ev || ev.gameResult) continue; // District 3 / PA-Wrestling already scored it
+                // Hudl scores are varsity-level -- skip JV and Jr High
+                if (!ev.tags || ev.tags.includes('JV') || ev.tags.includes('Jr High')) continue;
+                if (it.score1 === null || it.score1 === undefined || it.score2 === null || it.score2 === undefined) continue;
+                const result = it.outcome === 1 ? 'W' : it.outcome === 2 ? 'L' : it.outcome === 3 ? 'T' : '';
+                if (!result) continue;
+                ev.gameResult = result;
+                ev.gameScore = `${it.score1}-${it.score2}`;
+                ev.scoreSource = 'Hudl';   // 2026-12-07: named, so the coverage card can say where a score came from
+                hudlScoreMatches++;
             }
             console.log(`📺 Hudl scores filled: ${hudlScoreMatches} games (gaps District 3 and PA-Wrestling left)`);
         }

@@ -5075,7 +5075,8 @@ function spTimeCell(e) {
 function spRowHints(e) {
     const h = [];
     if (e.round) h.push('🏆 ' + e.round);   // postseason round from pm-postseason.json (2026-11-04)
-    if (e.placement && e.placementEvent) h.push(e.placementEvent);   // tournament name beside its placement (2026-12-07)
+    if (e.placementEvent) h.push(e.placementEvent);   // tournament name (2026-12-07; since 12-11 also before a placement exists)
+    if (e.tournament && Array.isArray(e.participants) && e.participants.length) h.push(e.participants.length + ' visiting schools');   // 2026-12-11
     if (spIsLiveNow(e)) { h.push('🔴 Live'); if (e.liveStatsLink) h.push('📊 Stats'); }
     else if (e.streamLink && (spIsScored(e) || spGameEnded(e))) h.push('📺 Replay');
     else if (e.streamLink) h.push('📺 Stream');
@@ -5100,7 +5101,7 @@ let spFanScores = null;   // fan-scores.json payload once loaded
 function spFanSport(e) { const t = e.tags || []; return Object.keys(SP_FAN_CAPS).find(s => t.includes(s)) || null; }
 function spCanReport(e) {
     if (!e || spIsScored(e) || !spGameEnded(e)) return false;
-    if (e.placement) return false;   // a tournament placement is the result (2026-12-07)
+    if (e.placement || e.placementEvent || e.tournament) return false;   // a tournament has a placement, never a score (2026-12-07; 12-11)
     const t = e.tags || [];
     const pmVarsity = t.includes('PM') && t.includes('Athletics') && !t.includes('JV') && !t.includes('Jr High');
     const club = t.includes('Club Sports');
@@ -5231,7 +5232,7 @@ function spGameRow(e, mode) {
         // Neutral-site games (neutralSite from the Sidearm payload, 2026-09-28) read "vs X",
         // never "@ X" — the opponent isn't hosting either.
         const neutral = !home && e.neutralSite === true;
-        title = mu.opp ? ((home || neutral) ? 'vs ' : '@ ') + mu.opp : mu.rest;
+        title = mu.opp ? ((home || neutral) ? 'vs ' : '@ ') + mu.opp : e.tournament ? (e.placementEvent || 'Tournament') : mu.rest;   // 2026-12-11: a folded tournament day
         if (lvl) title = lvl + ' · ' + title;
         // Single-pill both-gender PM sports (Bowling, XC, Swimming, Track, Golf)
         // pool boys and girls into ONE team view, so paired rows read as
@@ -5246,7 +5247,7 @@ function spGameRow(e, mode) {
         if (home) subBits.push('🏡 ' + (venueShort || 'Home'));
         else if (neutral) subBits.push('Neutral' + (venue ? ' · ' + venue : ''));
         else if (venue) subBits.push(venue);
-        sub = subBits.concat(hints).join(' · ');
+        sub = subBits.concat(hints.filter(x => x !== title)).join(' · ');
         const ltT = spLiveScoreText(e);   // Step 2 bridge/live inside a team view
         right = spIsScored(e) ? spScoreCell(e)
             : e.placement ? spPlaceCell(e)
@@ -5510,7 +5511,7 @@ function spTeamRecord(games) {
         rec.streak = (last === 'W' || last === 'L') ? last + n : '';
     }
     // Unreported = ended with NO result at all; a 0-0 'T' (scrimmage artifact) was reported, just not counted.
-    rec.unreported = games.filter(e => !e.gameResult && !e.placement && spGameEnded(e)).length;
+    rec.unreported = games.filter(e => !e.gameResult && !e.placement && !e.placementEvent && !e.tournament && spGameEnded(e)).length;   // 2026-12-11: a tournament is not an unreported game
     return rec;
 }
 function spFmtRec(w, l, t) { return w + '-' + l + (t ? '-' + t : ''); }
@@ -6795,6 +6796,8 @@ function buildTimelineItem(e, now, opts = {}) {
     title = cleanSportTitle(title.replace(/^Millersville University\s+/i, '').replace(/ - (Girls|Boys)\s+(vs |@ )/i, ' $2'), e.tags || []);
     // 2026-12-10: Penn Manor game rows name the opponent by its short school name (display only).
     if (isSport && tags.includes('PM')) title = title.replace(/(\s(?:vs\.?|@)\s+)(.+)$/i, (m0, sep, opp) => sep + shortSchoolName(opp));
+    // 2026-12-11: a tournament row reads "<team> · <event name>" once the name is known.
+    if (isSport && e.tournament && e.placementEvent) title = title.replace(/\s+Tournament$/i, '') + ' · ' + e.placementEvent;
 
     // For marauders: when the org pill already shows the org name, strip the
     // org name out of the title to avoid redundant display. The scraper's
@@ -7033,6 +7036,17 @@ window.openEventDetails = function(key) {
     const hideResHall = (t) => tags.includes('Residence Halls') && t !== 'Residence Halls' && /residence hall/i.test(t);
     const displayTags = tags.filter(t => !hiddenTags.has(t) && !hideResHall(t) && GENDER_TAGS.indexOf(t) === -1).map(relabelForTownie).slice(0, 6);
 
+    // 2026-12-11: a folded Penn Manor tournament day -- the event's name (until a placement
+    // box shows it) and the schools the district listed. Match times are not published.
+    let tournBlock = '';
+    if (e.tournament) {
+        const schools = (Array.isArray(e.participants) ? e.participants : []).map(s => shortSchoolName(s));
+        tournBlock = `<div style="margin-top:12px;padding:10px 12px;background:var(--bg);border:1px solid var(--border);border-radius:10px;font-size:0.9rem;line-height:1.5;color:var(--text);">`
+            + ((e.placementEvent && !e.placement) ? `<div style="font-weight:800;">${escHtml(e.placementEvent)}</div>` : '')
+            + (schools.length ? `<div><span style="font-weight:700;">Participating schools:</span> ${escHtml(schools.join(', '))}</div>` : '')
+            + `<div style="font-size:0.8rem;color:var(--text-muted);">Multi-team event. Individual match times are set at the event.</div>`
+            + `</div>`;
+    }
     const description = (e.description || '').trim();
     const descBlock = description
         ? `<div style="margin-top:12px;font-size:0.9rem;line-height:1.5;color:var(--text);">${escHtml(description)}</div>`
@@ -7372,6 +7386,7 @@ window.openEventDetails = function(key) {
         ${locBlock}
         ${ticketInfoBlock}
         ${scoreSummary || liveBlock}
+        ${tournBlock}
         ${linescoreBlock}
         ${perks ? `<div class="modal-perks">${perks}</div>` : ''}
         ${badges ? `<div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:4px;">${badges}</div>` : ''}

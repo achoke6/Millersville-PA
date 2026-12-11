@@ -1616,7 +1616,7 @@ function pmResultCarry(events, prevEvents, failedKeyFor, lastGood, nowMs, maxMs 
     const keyOf = e => String(e.title || '').toLowerCase().replace(/\s+/g, ' ').trim() + '|' + (e.date || '');
     const prevByKey = new Map();
     for (const p of (Array.isArray(prevEvents) ? prevEvents : [])) {
-        if (!isPmAth(p) || (!p.gameResult && !p.placement)) continue;
+        if (!isPmAth(p) || (!p.gameResult && !p.placement && !p.placementEvent)) continue;   // 2026-12-11: + a tournament that has only its name so far
         prevByKey.set(keyOf(p), p);
     }
     if (!prevByKey.size) return out;
@@ -1636,6 +1636,81 @@ function pmResultCarry(events, prevEvents, failedKeyFor, lastGood, nowMs, maxMs 
         out.carried++;
         out.bySource[src] = (out.bySource[src] || 0) + 1;
         out.byKey[key] = (out.byKey[key] || 0) + 1;
+    }
+    return out;
+}
+
+// ---- Penn Manor tournament days (2026-12-11) --------------------------------
+// Pure and harness-testable. The district enters a tournament it HOSTS as one
+// "<team> vs <school>" event per visiting school, per day, with arbitrary times (the
+// Holiday Tournament of 2026-12-11/12: 8 varsity rows a day). A team with
+// PM_TOURN_MIN_OPP or more "vs" rows on one Eastern day at one site is ONE event:
+//   - the row that names no opponent survives when there is one (its time and link are
+//     the tournament's own); otherwise the earliest row with a real time
+//   - title "<team> Tournament" (kept as-is when it already names an event),
+//     tournament: true, participants: [school names as the calendar spells them]
+//   - the same sport + gender at the other level (JV) at that site that day folds too
+// Away rows are never touched. Runs again safely: a folded row has no "vs".
+// dayOf(ms) -> 'YYYY-MM-DD' Eastern. Edits `events` in place.
+const PM_TOURN_MIN_OPP = 3;
+function pmTournamentCollapse(events, dayOf) {
+    const out = { days: 0, folded: 0, notes: [] };
+    const META = new Set(['PM', 'Athletics', 'Home Game Mode']);
+    const untimed = ev => !!(ev.allDay || ev.timeTBA);
+    const groups = new Map();
+    for (const ev of (Array.isArray(events) ? events : [])) {
+        const t = (ev && ev.tags) || [];
+        if (!t.includes('PM') || !t.includes('Athletics') || ev.tournament) continue;
+        const ms = new Date(ev.date).getTime();
+        const level = t.includes('Varsity') ? 'Varsity' : t.includes('JV') ? 'JV' : '';
+        const team = t.filter(x => !META.has(x) && x !== 'Varsity' && x !== 'JV').sort().join('+');
+        const title = String(ev.title || '');
+        if (isNaN(ms) || !level || !team || /\s(?:@|at)\s/i.test(title)) continue;
+        const m = /^(.*?)\s+vs\.?\s+(.+)$/i.exec(title);
+        const siteKey = dayOf(ms) + '|' + team + '|' + String(ev.location || '').toLowerCase().trim();
+        const gk = siteKey + '|' + level;
+        let g = groups.get(gk);
+        if (!g) { g = { siteKey, level, vs: [], generic: [] }; groups.set(gk, g); }
+        if (m) g.vs.push({ ev, ms, team: m[1].trim(), opp: m[2].trim() }); else g.generic.push({ ev, ms });
+    }
+    const oppCount = g => new Set(g.vs.map(r => r.opp.toLowerCase())).size;
+    const primarySites = new Set([...groups.values()].filter(g => oppCount(g) >= PM_TOURN_MIN_OPP).map(g => g.siteKey));
+    const drop = new Set();
+    for (const g of groups.values()) {
+        if (!g.vs.length || !primarySites.has(g.siteKey)) continue;
+        const byTime = (a, b) => a.ms - b.ms;
+        const gen = g.generic.slice().sort(byTime);
+        const vs = g.vs.slice().sort(byTime);
+        const keep = gen.find(r => !untimed(r.ev)) || gen[0] || vs.find(r => !untimed(r.ev)) || vs[0];
+        const row = keep.ev;
+        if (untimed(row)) {
+            const timed = vs.find(r => !untimed(r.ev));
+            if (timed) { row.date = timed.ev.date; delete row.allDay; delete row.timeTBA; }
+        }
+        const startMs = new Date(row.date).getTime();
+        let endMs = 0;
+        for (const r of gen.concat(vs)) {
+            const e = r.ev.endTime ? new Date(r.ev.endTime).getTime() : NaN;
+            if (e > startMs && e - startMs <= 18 * 3600e3 && e > endMs) endMs = e;
+        }
+        if (endMs) row.endTime = new Date(endMs).toISOString();
+        const label = gen.includes(keep) ? String(row.title || '').trim() : keep.team;
+        row.title = /\b(?:tournament|invitational|invite|classic|duals|championships?|brawl|relays)\b/i.test(label) ? label : label + ' Tournament';
+        row.tournament = true;
+        const names = [...new Map(g.vs.map(r => [r.opp.toLowerCase(), r.opp])).values()].sort((a, b) => a.localeCompare(b));
+        if (names.length >= PM_TOURN_MIN_OPP) row.participants = names;
+        if (!(row.tags || []).includes('Home Game Mode')) row.tags = [...(row.tags || []), 'Home Game Mode'];
+        for (const r of gen.concat(vs)) {
+            if (r.ev === row) continue;
+            if (!row.streamLink && r.ev.streamLink) row.streamLink = r.ev.streamLink;
+            drop.add(r.ev);
+        }
+        out.days++;
+        out.notes.push(`${g.siteKey.slice(0, 10)} ${row.title} (${names.length} school${names.length === 1 ? '' : 's'})`);
+    }
+    if (drop.size) {
+        for (let i = events.length - 1; i >= 0; i--) if (drop.has(events[i])) events.splice(i, 1);
+        out.folded = drop.size;
     }
     return out;
 }
@@ -3185,7 +3260,10 @@ async function runScraper() {
                 sourceLink: ev.url || "https://www.pennmanor.net/events/category/athletics/",
                 gameResult: '', gameScore: '',
                 streamLink: '',
-                isLive: false
+                isLive: false,
+                // 2026-12-11: an all-day athletics entry (TEC all_day, or midnight / 12:01 AM Eastern)
+                // printed "12:01 AM". No start time is known, so it reads "Time TBA".
+                ...((ev.allDay === true || /^00:0[01]$/.test(eventDate.toLocaleTimeString('en-GB', { timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit' }))) ? { allDay: true, timeTBA: true } : {})
             });
             pmAthEmit++;
         }
@@ -3200,6 +3278,14 @@ async function runScraper() {
             if (pmAthSuspectDrops.length > 20) console.log(`       ...and ${pmAthSuspectDrops.length - 20} more`);
         }
     } catch (e) { console.error("❌ Penn Manor Athletics error:", e.message); recordMiss('pennManorAthletics', 'Penn Manor Athletics', e); pmCarryApply('athletics', 'Penn Manor Athletics'); }
+
+    // ===== 2a-fold. PENN MANOR TOURNAMENT DAYS (2026-12-11) -- see pmTournamentCollapse() =====
+    // Must stay AFTER section 2a and BEFORE the results passes (PA-Wrestling puts the
+    // tournament's name and placement on the one row this leaves).
+    try {
+        const pmT = pmTournamentCollapse(events, deriveDayET);
+        if (pmT.days) console.log(`🏟 Penn Manor tournaments: ${pmT.days} team-day(s) folded into one row each, ${pmT.folded} per-school row(s) removed — ${pmT.notes.slice(0, 12).join('; ')}${pmT.notes.length > 12 ? '; …' : ''}`);
+    } catch (e) { console.log('  ⚠️ Penn Manor tournaments: fold skipped — ' + e.message); }
 
     // ===== 2a-post. PENN MANOR POSTSEASON — pm-postseason.json (hand-curated, 2026-11-04) =====
     // The district's TEC feed carries NO playoff marker (tonight's D3 semifinal looked like any
@@ -7529,11 +7615,35 @@ async function runScraper() {
                         pawFails.push(team.gender + ': schedule table not found');
                         continue;
                     }
-                    let tPlaced = 0, tDuals = 0;
+                    let tPlaced = 0, tDuals = 0, tNamed = 0;
                     for (const r of parsed.rows) {
                         const label = `${team.gender} ${r.days.join('/') || '?'} ${r.name}`;
                         if (r.kind === 'unknown') { pawNotes.push(`${label}: result cell not understood ("${r.cell.slice(0, 60)}")`); continue; }
-                        if (r.kind === 'pending') continue;
+                        if (r.kind === 'pending') {
+                            // 2026-12-11: an UPCOMING tournament gives the site row its name
+                            // (placementEvent) before any placement exists. Only when the site row
+                            // is a folded tournament, or the page's entry runs several days or is
+                            // named like an event -- and never when the name is just the opponent.
+                            if (r.sub || !r.name) continue;
+                            const nm = pawCompact(r.name);
+                            const eventish = r.days.length > 1 || /\b(?:tournament|classic|duals|invitational|invite|brawl|mayhem|championships?|open|memorial|bash|clash|challenge|showdown|rumble)\b/i.test(r.name);
+                            for (const day of r.days) {
+                                const cands = events.filter(ev => pawIsRow(ev, team.gender) && deriveDayET(new Date(ev.date).getTime()) === day);
+                                const hit = cands.length === 1 ? cands[0] : null;
+                                if (!hit || hit.placementEvent || hit.gameResult) continue;
+                                if (!hit.tournament && (!eventish || pawCompact(hit.title).includes(nm))) continue;
+                                hit.placementEvent = r.name;
+                                tNamed++;
+                                if (hit.tournament) {
+                                    // the JV half of the same home tournament takes the name too
+                                    for (const jv of events) {
+                                        const jt = jv.tags || [];
+                                        if (jv.tournament && !jv.placementEvent && jt.includes('PM') && jt.includes('Wrestling') && jt.includes('JV') && jt.includes(team.gender) && jv.location === hit.location && deriveDayET(new Date(jv.date).getTime()) === day) jv.placementEvent = r.name;
+                                    }
+                                }
+                            }
+                            continue;
+                        }
                         const link = r.href ? new URL(r.href, team.base).href : '';
                         if (r.kind === 'placement') {
                             // Every day of the tournament gets the placement. A day with several
@@ -7564,6 +7674,7 @@ async function runScraper() {
                         }
                     }
                     pawPlaced += tPlaced; pawDuals += tDuals;
+                    if (tNamed) console.log(`  🏷 PA-Wrestling ${team.gender}: ${tNamed} upcoming tournament day(s) named`);
                     console.log(`  ✅ PA-Wrestling ${team.gender} (${parsed.season}): ${parsed.rows.length} event(s) on page, ${tDuals} dual result(s), ${tPlaced} row(s) given a tournament placement`);
                 } catch (e) {
                     const why = e.name === 'TimeoutError' || e.name === 'AbortError' ? 'timeout after 15s' : e.message;

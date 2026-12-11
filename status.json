@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T15:00:40.259Z",
-  "totalEvents": 1790,
-  "withDescription": 699,
+  "generatedAt": "2026-12-11T15:25:10.796Z",
+  "totalEvents": 1789,
+  "withDescription": 698,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
@@ -12,7 +12,7 @@
     "causes": 26,
     "civic": 86,
     "food": 115,
-    "crafts": 13,
+    "crafts": 12,
     "active": 4,
     "reshall": 2
   },
@@ -23,7 +23,7 @@
     "artsmu": 37,
     "eckert": 4,
     "campsAlumni": 9,
-    "muGetInvolved": 416,
+    "muGetInvolved": 415,
     "pennManor": 590,
     "borough": 40,
     "vfw": 9,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T14:58:25.698Z"
+    "lastSyncAt": "2026-12-11T15:23:10.922Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T15:00:37.473Z"
+    "checkedAt": "2026-12-11T15:25:07.227Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -263,13 +261,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 5,
-        "carriedForward": 5,
-        "sources": [
-          "PAW:Boys",
-          "PAW:Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -372,7 +365,7 @@
     "other": 81
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T14:59:38.741Z",
+    "generatedAt": "2026-12-11T15:24:23.610Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
@@ -555,10 +548,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 5,
-    "carriedFrom": [
-      "PAW:Boys",
-      "PAW:Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

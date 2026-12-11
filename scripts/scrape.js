@@ -7634,6 +7634,18 @@ async function runScraper() {
                 }
                 return rows.length ? { season: String(t.season || 'file'), rows, updated: String(pawFileCache.updated) } : null;
             };
+            // 2026-12-11: the district lists some events twice (same title, same start); the
+            // exact-duplicate pass only removes the copy later. Count such twins as ONE row here.
+            const pawCands = (gender, day) => {
+                const seen = new Set();
+                return events.filter(ev => {
+                    if (!pawIsRow(ev, gender) || deriveDayET(new Date(ev.date).getTime()) !== day) return false;
+                    const k = ev.title + '|' + ev.date;
+                    if (seen.has(k)) return false;
+                    seen.add(k);
+                    return true;
+                });
+            };
             let pawPlaced = 0, pawDuals = 0;
             const pawNotes = [];
             for (const team of PAW_TEAMS) {
@@ -7676,7 +7688,7 @@ async function runScraper() {
                             const nm = pawCompact(r.name);
                             const eventish = r.days.length > 1 || /\b(?:tournament|classic|duals|invitational|invite|brawl|mayhem|championships?|open|memorial|bash|clash|challenge|showdown|rumble)\b/i.test(r.name);
                             for (const day of r.days) {
-                                const cands = events.filter(ev => pawIsRow(ev, team.gender) && deriveDayET(new Date(ev.date).getTime()) === day);
+                                const cands = pawCands(team.gender, day);
                                 const hit = cands.length === 1 ? cands[0] : null;
                                 if (!hit || hit.placementEvent || hit.gameResult) continue;
                                 if (!hit.tournament && (!eventish || pawCompact(hit.title).includes(nm))) continue;
@@ -7699,7 +7711,7 @@ async function runScraper() {
                             // takes it on the one row that names no opponent.
                             let hitAny = false;
                             for (const day of r.days) {
-                                const cands = events.filter(ev => pawIsRow(ev, team.gender) && deriveDayET(new Date(ev.date).getTime()) === day);
+                                const cands = pawCands(team.gender, day);
                                 const generic = cands.filter(ev => !pawHasOpp(ev));
                                 const hit = cands.length === 1 ? cands[0] : generic.length === 1 ? generic[0] : null;
                                 if (!hit) continue;
@@ -7711,7 +7723,7 @@ async function runScraper() {
                         } else {
                             let hit = null;
                             for (const day of r.days) {
-                                const cands = events.filter(ev => pawIsRow(ev, team.gender) && deriveDayET(new Date(ev.date).getTime()) === day);
+                                const cands = pawCands(team.gender, day);
                                 const opp = pawCompact(r.name);
                                 hit = (opp && cands.find(ev => pawCompact(ev.title).includes(opp))) || (!r.sub && cands.length === 1 ? cands[0] : null);
                                 if (hit) break;
@@ -7719,6 +7731,15 @@ async function runScraper() {
                             if (!hit) { pawNotes.push(`${label} (${r.result} ${r.score}): no matching site row`); continue; }
                             hit.gameResult = r.result; hit.gameScore = r.score; hit.scoreSource = 'PAW';
                             tDuals++;
+                        }
+                    }
+                    // 2026-12-11: copy what was just set onto each identical twin, so it survives
+                    // whichever copy the exact-duplicate pass keeps.
+                    for (const ev of events) {
+                        if (!pawIsRow(ev, team.gender) || !(ev.placementEvent || ev.placement || ev.scoreSource === 'PAW')) continue;
+                        for (const tw of events) {
+                            if (tw === ev || tw.title !== ev.title || tw.date !== ev.date || !pawIsRow(tw, team.gender)) continue;
+                            for (const f of PM_RESULT_FIELDS) { if (ev[f] && !tw[f]) tw[f] = ev[f]; }
                         }
                     }
                     pawPlaced += tPlaced; pawDuals += tDuals;

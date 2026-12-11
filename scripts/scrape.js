@@ -1625,6 +1625,9 @@ function pmResultCarry(events, prevEvents, failedKeyFor, lastGood, nowMs, maxMs 
         if (!isPmAth(ev) || ev.gameResult || ev.placement) continue;
         const p = prevByKey.get(keyOf(ev));
         if (!p || p === ev) continue;
+        // 2026-12-11: the tournament's name is already set this run and the previous run holds
+        // nothing more (no placement, no score) -- nothing to carry, and not a carried result.
+        if (ev.placementEvent && !p.gameResult && !p.placement) continue;
         const src = p.gameResult ? (p.scoreSource || '') : 'PAW';
         if (!src || (only && !only.includes(src))) continue;
         const key = failedKeyFor(src, ev);

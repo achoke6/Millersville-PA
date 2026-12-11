@@ -1,56 +1,40 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Thursday, December 10, 2026 at 12:43 PM (Kyle Elliott, Meteorologist)",
+    "issued": "Friday, December 11, 2026 at 07:22 AM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
-        "period": "This afternoon",
-        "text": "Seasonable with clouds and a few breaks of sun. High: 48-52"
+        "period": "Today",
+        "text": "Turning breezy with clouds giving way to some sun; a lingering AM shower. High: 46-50"
       },
       {
         "period": "Tonight",
-        "text": "Mostly cloudy with a few brief showers. Low: 34-38"
-      },
-      {
-        "period": "Friday",
-        "text": "Breezy with intervals of clouds and sunshine and a lingering shower. High: 46-50"
-      },
-      {
-        "period": "Friday Night",
         "text": "Mainly clear and breezy. Low: 30-34"
       },
       {
         "period": "Saturday",
         "text": "Mostly sunny and seasonable. High: 46-50"
+      },
+      {
+        "period": "Saturday Night",
+        "text": "Mainly clear. Low: 28-32"
+      },
+      {
+        "period": "Sunday",
+        "text": "Turning breezy and milder with sunshine and a few clouds. High: 52-56"
       }
     ]
   },
   "sevenDay": {
-    "issued": "Thursday, December 10, 2026 at 07:57 AM (Kyle Elliott)",
+    "issued": "Friday, December 11, 2026 at 07:45 AM (Kyle Elliott)",
     "days": [
       {
-        "period": "Thursday",
-        "sky": "Mostly Cloudy",
-        "weather": "Seasonable",
-        "pop": "<10%",
-        "temp": "50",
-        "conf": "5"
-      },
-      {
-        "period": "Thursday night",
-        "sky": "Mostly Cloudy",
-        "weather": "Passing Showers",
-        "pop": "40%",
-        "temp": "36",
-        "conf": "5"
-      },
-      {
         "period": "Friday",
-        "sky": "Clouds & Sun",
+        "sky": "Decreasing Clouds",
         "weather": "Breezy",
-        "pop": "20%",
+        "pop": "30%",
         "temp": "48",
-        "conf": "4"
+        "conf": "5"
       },
       {
         "period": "Friday night",
@@ -58,7 +42,7 @@
         "weather": "Breezy",
         "pop": "<10%",
         "temp": "32",
-        "conf": "4"
+        "conf": "5"
       },
       {
         "period": "Saturday",
@@ -66,7 +50,7 @@
         "weather": "Seasonable",
         "pop": "<10%",
         "temp": "48",
-        "conf": "4"
+        "conf": "5"
       },
       {
         "period": "Saturday night",
@@ -74,38 +58,38 @@
         "weather": "Fair",
         "pop": "<10%",
         "temp": "30",
-        "conf": "4"
+        "conf": "5"
       },
       {
         "period": "Sunday",
-        "sky": "Clouds & Sun",
+        "sky": "Mostly Sunny",
         "weather": "Pleasant",
         "pop": "<10%",
         "temp": "54",
-        "conf": "4"
+        "conf": "5"
       },
       {
         "period": "Sunday night",
-        "sky": "Mostly Cloudy",
-        "weather": "Chance of Rain",
-        "pop": "30%",
-        "temp": "40",
-        "conf": "3"
+        "sky": "Increasing Clouds",
+        "weather": "Rain Developing",
+        "pop": "40%",
+        "temp": "42",
+        "conf": "4"
       },
       {
         "period": "Monday",
         "sky": "Cloudy",
         "weather": "Periods of Rain",
-        "pop": "80%",
-        "temp": "58",
+        "pop": "90%",
+        "temp": "60",
         "conf": "3"
       },
       {
         "period": "Monday night",
         "sky": "Mostly Cloudy",
-        "weather": "Chance of Rain",
-        "pop": "40%",
-        "temp": "42",
+        "weather": "Rain Ending",
+        "pop": "80%",
+        "temp": "48",
         "conf": "3"
       },
       {
@@ -113,7 +97,15 @@
         "sky": "Clouds & Sun",
         "weather": "Mild",
         "pop": "<10%",
-        "temp": "low 50s",
+        "temp": "56",
+        "conf": "3"
+      },
+      {
+        "period": "Tuesday night",
+        "sky": "Mainly Clear",
+        "weather": "Fair",
+        "pop": "<10%",
+        "temp": "30",
         "conf": "3"
       },
       {
@@ -123,10 +115,29 @@
         "pop": "<10%",
         "temp": "mid 40s",
         "conf": "3"
+      },
+      {
+        "period": "Thursday",
+        "sky": "Variably Cloudy",
+        "weather": "Seasonable",
+        "pop": "20%",
+        "temp": "mid 40s",
+        "conf": "3"
       }
     ]
   },
   "observations": [
+    {
+      "time": "07:00",
+      "temp": "39",
+      "dewpoint": "37",
+      "rh": "94",
+      "windDir": "NNW",
+      "windSpeed": "4",
+      "precip": "0.02",
+      "visibility": "3.3",
+      "condition": "Light Rain"
+    },
     {
       "time": "06:00",
       "temp": "39",
@@ -181,17 +192,6 @@
       "precip": "0.00",
       "visibility": "6.5",
       "condition": "Light Rain"
-    },
-    {
-      "time": "01:00",
-      "temp": "41",
-      "dewpoint": "36",
-      "rh": "82",
-      "windDir": "NW",
-      "windSpeed": "4",
-      "precip": "0.00",
-      "visibility": "7.4",
-      "condition": "None"
     }
   ],
   "dailySummary": {
@@ -356,5 +356,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-11T11:51:25.524Z"
+  "updated": "2026-12-11T12:51:21.402Z"
 }

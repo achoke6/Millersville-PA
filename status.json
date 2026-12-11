@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:07:15.303Z",
+  "generatedAt": "2026-12-11T00:53:35.054Z",
   "totalEvents": 1808,
   "withDescription": 699,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T00:04:52.876Z"
+    "lastSyncAt": "2026-12-11T00:51:25.116Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T00:07:12.898Z"
+    "checkedAt": "2026-12-11T00:53:32.314Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -239,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,19 +261,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 68,
-        "carriedForward": 68,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Boys",
-          "D3:Soccer - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -353,7 +338,7 @@
       "date": "2027-12-02T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -380,12 +365,12 @@
     "other": 83
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T00:06:10.541Z",
+    "generatedAt": "2026-12-11T00:52:24.288Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
-    "checked": 25,
-    "agree": 23,
+    "checked": 24,
+    "agree": 22,
     "unlisted": 1,
     "skippedTeams": 0,
     "flagCount": 2,
@@ -564,16 +549,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 68,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Boys",
-      "D3:Soccer - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

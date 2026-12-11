@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:00:44.005Z",
+  "generatedAt": "2026-12-11T21:06:04.210Z",
   "totalEvents": 1798,
   "withDescription": 698,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T20:59:04.243Z"
+    "lastSyncAt": "2026-12-11T21:02:04.051Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T21:00:41.225Z"
+    "checkedAt": "2026-12-11T21:05:51.391Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -266,26 +266,19 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 72,
-        "carriedForward": 72,
+        "value": 7,
+        "carriedForward": 7,
         "sources": [
-          "D3:Field Hockey",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Boys",
-          "D3:Soccer - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
+          "D3:Football"
         ]
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
-      "firstSeenAt": "2026-12-11T20:51:34.955Z",
-      "title": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.",
+      "key": "LIVES LOST w. Iara, Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
+      "firstSeenAt": "2026-12-11T21:06:04.207Z",
+      "title": "LIVES LOST w. Iara, Making A Mockery, Scarlet Meridian, neversleep.",
       "source": "Other",
       "date": "2026-12-14T00:00:00.000Z"
     },
@@ -380,7 +373,7 @@
     "other": 81
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T21:00:10.714Z",
+    "generatedAt": "2026-12-11T21:03:05.669Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
@@ -563,16 +556,9 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 72,
+    "carried": 7,
     "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Boys",
-      "D3:Soccer - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
+      "D3:Football"
     ]
   }
 }

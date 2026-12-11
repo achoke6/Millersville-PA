@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T18:53:16.944Z",
-  "totalEvents": 1796,
+  "generatedAt": "2026-12-11T19:53:02.741Z",
+  "totalEvents": 1798,
   "withDescription": 698,
   "withImage": 137,
   "familyFriendly": 52,
@@ -24,7 +24,7 @@
     "eckert": 4,
     "campsAlumni": 9,
     "muGetInvolved": 415,
-    "pennManor": 590,
+    "pennManor": 592,
     "borough": 40,
     "vfw": 9,
     "phantomPower": 21,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 853,
+    "total": 855,
     "scored": 178,
     "wins": 89,
     "losses": 77,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-11T18:51:19.373Z"
+    "lastSyncAt": "2026-12-11T19:51:18.429Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-11T18:53:14.230Z"
+    "checkedAt": "2026-12-11T19:52:59.660Z"
   },
   "artsmuMerge": {
     "fetched": 37,
@@ -216,7 +216,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 491,
+        "value": 493,
         "min": 150,
         "skipped": false
       },
@@ -267,6 +267,20 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Girls Varsity Softball @ Wilson High School (West Lawn)|2027-03-26T20:15:00.000Z",
+      "firstSeenAt": "2026-12-11T19:53:02.738Z",
+      "title": "Girls Varsity Softball @ Wilson High School (West Lawn)",
+      "source": "PM",
+      "date": "2027-03-26T20:15:00.000Z"
+    },
+    {
+      "key": "Girls JV Softball @ Wilson High School (West Lawn)|2027-03-26T20:15:00.000Z",
+      "firstSeenAt": "2026-12-11T19:53:02.738Z",
+      "title": "Girls JV Softball @ Wilson High School (West Lawn)",
+      "source": "PM",
+      "date": "2027-03-26T20:15:00.000Z"
+    },
     {
       "key": "Millersville University Women's Swimming vs Black and Gold Meet|2026-09-26T17:00:00.000Z",
       "firstSeenAt": "2026-12-11T18:19:50.221Z",
@@ -322,23 +336,9 @@
       "title": "Millersville University Football at Slippery Rock",
       "source": "MU",
       "date": "2027-09-18T17:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Football vs West Chester|2027-09-25T17:00:00.000Z",
-      "firstSeenAt": "2026-12-11T15:57:40.009Z",
-      "title": "Millersville University Football vs West Chester",
-      "source": "MU",
-      "date": "2027-09-25T17:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Football at Kutztown|2027-10-02T17:00:00.000Z",
-      "firstSeenAt": "2026-12-11T15:57:40.009Z",
-      "title": "Millersville University Football at Kutztown",
-      "source": "MU",
-      "date": "2027-10-02T17:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
     "total": 449,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 81
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-11T18:52:31.507Z",
+    "generatedAt": "2026-12-11T19:52:17.313Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,

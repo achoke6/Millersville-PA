@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T06:53:24.516Z",
-  "totalEvents": 1786,
+  "generatedAt": "2026-12-12T07:43:25.367Z",
+  "totalEvents": 1785,
   "withDescription": 695,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
     "greek": 16,
-    "music": 97,
+    "music": 96,
     "arts": 90,
     "learn": 61,
     "causes": 26,
@@ -27,7 +27,7 @@
     "pennManor": 590,
     "borough": 39,
     "vfw": 9,
-    "phantomPower": 21,
+    "phantomPower": 20,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-12T01:00:00.000Z",
+      "earliest": "2026-12-13T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-12T06:51:17.768Z"
+    "lastSyncAt": "2026-12-12T07:41:19.804Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-12T06:53:20.882Z"
+    "checkedAt": "2026-12-12T07:43:22.322Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -268,6 +268,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "BIZKIT Vs CREED w. Redefined & Almost Creed|2027-01-09T01:00:00.000Z",
+      "firstSeenAt": "2026-12-12T07:43:25.363Z",
+      "title": "BIZKIT Vs CREED w. Redefined & Almost Creed",
+      "source": "Other",
+      "date": "2027-01-09T01:00:00.000Z"
+    },
+    {
       "key": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
       "firstSeenAt": "2026-12-12T06:53:24.513Z",
       "title": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.",
@@ -329,13 +336,6 @@
       "title": "Millersville University Women's Swimming at Franklin and Marshall College",
       "source": "MU",
       "date": "2026-11-07T17:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Women's Swimming vs Kutztown University|2026-11-07T17:00:00.000Z",
-      "firstSeenAt": "2026-12-11T18:19:50.221Z",
-      "title": "Millersville University Women's Swimming vs Kutztown University",
-      "source": "MU",
-      "date": "2026-11-07T17:00:00.000Z"
     }
   ],
   "addedLastRun": 1,
@@ -365,7 +365,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-12T06:52:19.411Z",
+    "generatedAt": "2026-12-12T07:42:18.955Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,

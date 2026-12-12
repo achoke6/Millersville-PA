@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:53:24.233Z",
+ "generatedAt": "2026-12-12T00:53:13.929Z",
  "scope": "content-rule skips only — no date-window drops, no duplicates; gated (mu-only/townie-only) rows are emitted, not listed here",
  "itemCap": 40,
  "labels": {
@@ -23,7 +23,7 @@
  },
  "counts": {
   "pm-sub-varsity": 288,
-  "mu-calendar-athletics": 102,
+  "mu-calendar-athletics": 100,
   "camps-skipped": 28,
   "borough-collection": 13,
   "borough-reservation": 17,
@@ -44,6 +44,14 @@
     "title": "Reserve Public Meeting Room",
     "date": "2026-11-09T23:00:00.000Z",
     "location": "Millersville Borough",
+    "link": "https://millersvilleborough.org/resident-info/calendar/",
+    "note": "enrich via borough-overrides.json if this is a real event"
+   },
+   {
+    "source": "Borough",
+    "title": "Reserve Public Meeting Room",
+    "date": "2027-12-11T14:00:00.000Z",
+    "location": "Millersville Area Historical Society",
     "link": "https://millersvilleborough.org/resident-info/calendar/",
     "note": "enrich via borough-overrides.json if this is a real event"
    },
@@ -155,14 +163,6 @@
     "source": "Borough",
     "title": "Reserve Public Meeting Room",
     "date": "2026-10-10T13:00:00.000Z",
-    "location": "Millersville Area Historical Society",
-    "link": "https://millersvilleborough.org/resident-info/calendar/",
-    "note": "enrich via borough-overrides.json if this is a real event"
-   },
-   {
-    "source": "Borough",
-    "title": "Reserve Public Meeting Room",
-    "date": "2026-09-12T13:00:00.000Z",
     "location": "Millersville Area Historical Society",
     "link": "https://millersvilleborough.org/resident-info/calendar/",
     "note": "enrich via borough-overrides.json if this is a real event"

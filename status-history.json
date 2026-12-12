@@ -3623,24 +3623,24 @@
     },
     {
       "date": "2026-12-11",
-      "ts": "2026-12-11T23:53:24.324Z",
-      "totalEvents": 1798,
+      "ts": "2026-12-12T00:53:14.023Z",
+      "totalEvents": 1787,
       "sources": {
-        "muAthletics": 362,
-        "muCalendar": 193,
+        "muAthletics": 356,
+        "muCalendar": 192,
         "artsmu": 37,
         "eckert": 4,
         "campsAlumni": 9,
-        "muGetInvolved": 415,
-        "pennManor": 592,
-        "borough": 40,
+        "muGetInvolved": 414,
+        "pennManor": 590,
+        "borough": 39,
         "vfw": 9,
         "phantomPower": 21,
         "community": 13,
         "manor": 37,
         "raneyCellars": 6,
         "theBackyard": 22,
-        "muHudlBroadcasts": 121
+        "muHudlBroadcasts": 120
       },
       "newestDates": {
         "muAthletics": "2027-11-13",
@@ -3658,13 +3658,13 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 30,
+      "runs": 31,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 30,
+          "count": 31,
           "partial": 0,
-          "lastTs": "2026-12-11T23:53:33.929Z",
+          "lastTs": "2026-12-12T00:53:20.393Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "dseRec": {
@@ -3676,22 +3676,22 @@
         },
         "manor": {
           "label": "Manor Township",
-          "count": 4,
+          "count": 5,
           "partial": 0,
-          "lastTs": "2026-12-11T21:06:10.399Z",
-          "lastError": "page 1: connect ETIMEDOUT 160.153.73.225:443",
+          "lastTs": "2026-12-12T00:53:20.393Z",
+          "lastError": "page 1: Request failed with status code 403",
           "lastCarried": 37
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 4,
-          "lastTs": "2026-12-11T21:06:10.399Z",
-          "lastError": "Football: timeout after 10s",
-          "lastCarried": 7
+          "partial": 5,
+          "lastTs": "2026-12-12T00:53:20.393Z",
+          "lastError": "Football: no schedule rows in the answer (challenge page?)",
+          "lastCarried": 71
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-11T23:53:24.324Z"
+  "lastUpdated": "2026-12-12T00:53:14.023Z"
 }

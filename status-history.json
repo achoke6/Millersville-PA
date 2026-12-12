@@ -3659,8 +3659,8 @@
     },
     {
       "date": "2026-12-12",
-      "ts": "2026-12-12T10:53:48.899Z",
-      "totalEvents": 1785,
+      "ts": "2026-12-12T11:53:29.536Z",
+      "totalEvents": 1777,
       "sources": {
         "muAthletics": 356,
         "muCalendar": 192,
@@ -3671,7 +3671,7 @@
         "pennManor": 590,
         "borough": 39,
         "vfw": 9,
-        "phantomPower": 20,
+        "phantomPower": 12,
         "community": 13,
         "manor": 37,
         "raneyCellars": 6,
@@ -3688,23 +3688,39 @@
         "pennManor": "2027-12-10",
         "borough": "2027-10-31",
         "vfw": "2027-01-08",
-        "phantomPower": "2027-04-30",
+        "phantomPower": "2027-01-09",
         "community": "2027-05-16",
         "manor": "2027-12-07",
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 8,
+      "runs": 9,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 8,
+          "count": 9,
           "partial": 0,
-          "lastTs": "2026-12-12T10:53:56.993Z",
-          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
+          "lastTs": "2026-12-12T11:53:36.812Z",
+          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
+        },
+        "manor": {
+          "label": "Manor Township",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-12T11:53:36.812Z",
+          "lastError": "page 1: Request failed with status code 403",
+          "lastCarried": 37
+        },
+        "district3": {
+          "label": "District 3 results",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-12T11:53:36.812Z",
+          "lastError": "Football: no schedule rows in the answer (challenge page?)",
+          "lastCarried": 71
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-12T10:53:48.899Z"
+  "lastUpdated": "2026-12-12T11:53:29.536Z"
 }

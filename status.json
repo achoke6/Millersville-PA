@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:53:20.241Z",
+  "generatedAt": "2026-12-12T05:53:31.575Z",
   "totalEvents": 1786,
   "withDescription": 695,
   "withImage": 137,
@@ -16,11 +16,11 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 4,
+  "eventsToday": 6,
   "sources": {
     "muAthletics": 356,
     "muCalendar": 192,
-    "artsmu": 37,
+    "artsmu": 36,
     "eckert": 4,
     "campsAlumni": 9,
     "muGetInvolved": 414,
@@ -95,59 +95,59 @@
   "staleness": {
     "muAthletics": {
       "newest": "2027-11-13",
-      "daysSinceMoved": 0
+      "daysSinceMoved": 1
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 17
+      "daysSinceMoved": 18
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 36
+      "daysSinceMoved": 37
     },
     "eckert": {
       "newest": "2027-03-23",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 53
+      "daysSinceMoved": 54
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 38
+      "daysSinceMoved": 39
     },
     "pennManor": {
       "newest": "2027-12-10",
-      "daysSinceMoved": 1
+      "daysSinceMoved": 2
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 41
+      "daysSinceMoved": 42
     },
     "vfw": {
       "newest": "2027-01-08",
-      "daysSinceMoved": 3
+      "daysSinceMoved": 4
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 9
+      "daysSinceMoved": 10
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 31
+      "daysSinceMoved": 32
     },
     "manor": {
       "newest": "2027-12-07",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "raneyCellars": {
       "newest": "2026-12-10",
-      "daysSinceMoved": 1
+      "daysSinceMoved": 2
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 64
+      "daysSinceMoved": 65
     }
   },
   "sports": {
@@ -168,17 +168,17 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-12T04:51:16.052Z"
+    "lastSyncAt": "2026-12-12T05:51:19.446Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-12T04:53:17.832Z"
+    "checkedAt": "2026-12-12T05:53:28.171Z"
   },
   "artsmuMerge": {
-    "fetched": 37,
-    "merged": 36,
+    "fetched": 36,
+    "merged": 35,
     "standalone": 1
   },
   "sourceHealth": {
@@ -195,7 +195,7 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 337,
+        "value": 336,
         "min": 60,
         "skipped": false
       },
@@ -268,9 +268,16 @@
   },
   "recentlyAdded": [
     {
-      "key": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
-      "firstSeenAt": "2026-12-11T21:53:04.713Z",
-      "title": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.",
+      "key": "Lancaster Loves... Rivers & Big Sky Quartet|2026-12-11T07:30:00",
+      "firstSeenAt": "2026-12-12T05:53:31.572Z",
+      "title": "Lancaster Loves... Rivers & Big Sky Quartet",
+      "source": "MU",
+      "date": "2026-12-11T07:30:00"
+    },
+    {
+      "key": "LIVES LOST w. Iara, Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
+      "firstSeenAt": "2026-12-12T05:53:31.572Z",
+      "title": "LIVES LOST w. Iara, Making A Mockery, Scarlet Meridian, neversleep.",
       "source": "Other",
       "date": "2026-12-14T00:00:00.000Z"
     },
@@ -329,16 +336,9 @@
       "title": "Millersville University Women's Swimming vs Kutztown University",
       "source": "MU",
       "date": "2026-11-07T17:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Football at California (PA)|2027-09-11T17:00:00.000Z",
-      "firstSeenAt": "2026-12-11T15:57:40.009Z",
-      "title": "Millersville University Football at California (PA)",
-      "source": "MU",
-      "date": "2027-09-11T17:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
     "total": 447,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-12T04:52:14.482Z",
+    "generatedAt": "2026-12-12T05:52:22.779Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,

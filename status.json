@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T11:53:29.536Z",
-  "totalEvents": 1777,
+  "generatedAt": "2026-12-12T12:03:11.273Z",
+  "totalEvents": 1786,
   "withDescription": 695,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
     "greek": 16,
-    "music": 88,
+    "music": 97,
     "arts": 90,
     "learn": 61,
     "causes": 26,
@@ -27,7 +27,7 @@
     "pennManor": 590,
     "borough": 39,
     "vfw": 9,
-    "phantomPower": 12,
+    "phantomPower": 21,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,8 +72,8 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-13T00:00:00.000Z",
-      "latest": "2027-01-09T01:00:00.000Z"
+      "earliest": "2026-12-12T01:00:00.000Z",
+      "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 4
     },
     "phantomPower": {
-      "newest": "2027-01-09",
-      "daysSinceMoved": 0
+      "newest": "2027-04-30",
+      "daysSinceMoved": 10
     },
     "community": {
       "newest": "2027-05-16",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-12T11:51:27.828Z"
+    "lastSyncAt": "2026-12-12T12:01:04.942Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-12T11:53:06.332Z"
+    "checkedAt": "2026-12-12T12:03:08.649Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -182,16 +182,13 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 363,
+        "value": 362,
         "min": 45,
         "skipped": false
       },
@@ -239,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,95 +261,84 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 71,
-        "carriedForward": 71,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Boys",
-          "D3:Soccer - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "BIZKIT Vs CREED w. Redefined & Almost Creed|2027-01-09T01:00:00.000Z",
-      "firstSeenAt": "2026-12-12T07:43:25.363Z",
-      "title": "BIZKIT Vs CREED w. Redefined & Almost Creed",
+      "key": "The WARPED Band - WARPED TOUR Tribute|2026-12-12T01:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:03:11.271Z",
+      "title": "The WARPED Band - WARPED TOUR Tribute",
+      "source": "Other",
+      "date": "2026-12-12T01:00:00.000Z"
+    },
+    {
+      "key": "Redefined|2027-01-09T01:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:03:11.271Z",
+      "title": "Redefined",
       "source": "Other",
       "date": "2027-01-09T01:00:00.000Z"
     },
     {
-      "key": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
-      "firstSeenAt": "2026-12-12T06:53:24.513Z",
-      "title": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.",
+      "key": "Dot Dot Curve|2027-01-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:03:11.271Z",
+      "title": "Dot Dot Curve",
       "source": "Other",
-      "date": "2026-12-14T00:00:00.000Z"
+      "date": "2027-01-10T01:00:00.000Z"
     },
     {
-      "key": "Lancaster Loves... Rivers & Big Sky Quartet|2026-12-11T07:30:00",
-      "firstSeenAt": "2026-12-12T05:53:31.572Z",
-      "title": "Lancaster Loves... Rivers & Big Sky Quartet",
-      "source": "MU",
-      "date": "2026-12-11T07:30:00"
+      "key": "Year Zero|2027-01-17T01:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:03:11.271Z",
+      "title": "Year Zero",
+      "source": "Other",
+      "date": "2027-01-17T01:00:00.000Z"
     },
     {
-      "key": "Girls Varsity Softball @ Wilson High School (West Lawn)|2027-03-26T20:15:00.000Z",
-      "firstSeenAt": "2026-12-11T19:53:02.738Z",
-      "title": "Girls Varsity Softball @ Wilson High School (West Lawn)",
-      "source": "PM",
-      "date": "2027-03-26T20:15:00.000Z"
+      "key": "White Beast|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:03:11.271Z",
+      "title": "White Beast",
+      "source": "Other",
+      "date": "2027-01-24T01:00:00.000Z"
     },
     {
-      "key": "Girls JV Softball @ Wilson High School (West Lawn)|2027-03-26T20:15:00.000Z",
-      "firstSeenAt": "2026-12-11T19:53:02.738Z",
-      "title": "Girls JV Softball @ Wilson High School (West Lawn)",
-      "source": "PM",
-      "date": "2027-03-26T20:15:00.000Z"
+      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:03:11.271Z",
+      "title": "The Filthy Heathens",
+      "source": "Other",
+      "date": "2027-03-22T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Women's Swimming vs Black and Gold Meet|2026-09-26T17:00:00.000Z",
-      "firstSeenAt": "2026-12-11T18:19:50.221Z",
-      "title": "Millersville University Women's Swimming vs Black and Gold Meet",
-      "source": "MU",
-      "date": "2026-09-26T17:00:00.000Z"
+      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:03:11.271Z",
+      "title": "L.A. Guns",
+      "source": "Other",
+      "date": "2027-04-02T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Women's Swimming at Lock Haven University|2026-10-09T21:00:00.000Z",
-      "firstSeenAt": "2026-12-11T18:19:50.221Z",
-      "title": "Millersville University Women's Swimming at Lock Haven University",
-      "source": "MU",
-      "date": "2026-10-09T21:00:00.000Z"
+      "key": "Gutalax|2027-04-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:03:11.271Z",
+      "title": "Gutalax",
+      "source": "Other",
+      "date": "2027-04-04T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Women's Swimming at Saint Francis University|2026-10-23T20:00:00.000Z",
-      "firstSeenAt": "2026-12-11T18:19:50.221Z",
-      "title": "Millersville University Women's Swimming at Saint Francis University",
-      "source": "MU",
-      "date": "2026-10-23T20:00:00.000Z"
+      "key": "Cursive|2027-04-29T00:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:03:11.271Z",
+      "title": "Cursive",
+      "source": "Other",
+      "date": "2027-04-29T00:00:00.000Z"
     },
     {
-      "key": "Millersville University Women's Swimming vs East Stroudsburg University|2026-10-31T17:00:00.000Z",
-      "firstSeenAt": "2026-12-11T18:19:50.221Z",
-      "title": "Millersville University Women's Swimming vs East Stroudsburg University",
-      "source": "MU",
-      "date": "2026-10-31T17:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Women's Swimming at Franklin and Marshall College|2026-11-07T17:00:00.000Z",
-      "firstSeenAt": "2026-12-11T18:19:50.221Z",
-      "title": "Millersville University Women's Swimming at Franklin and Marshall College",
-      "source": "MU",
-      "date": "2026-11-07T17:00:00.000Z"
+      "key": "Priest|2027-04-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:03:11.271Z",
+      "title": "Priest",
+      "source": "Other",
+      "date": "2027-04-30T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 10,
   "skippedByRule": {
     "total": 447,
     "reasons": {
@@ -380,7 +365,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-12T11:52:20.154Z",
+    "generatedAt": "2026-12-12T12:02:06.267Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -563,16 +548,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 71,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Boys",
-      "D3:Soccer - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

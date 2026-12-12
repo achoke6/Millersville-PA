@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:53:48.330Z",
+  "generatedAt": "2026-12-12T17:54:03.069Z",
   "totalEvents": 1785,
   "withDescription": 695,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-12T16:51:22.722Z"
+    "lastSyncAt": "2026-12-12T17:51:31.066Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-12T16:53:44.958Z"
+    "checkedAt": "2026-12-12T17:53:40.349Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -365,7 +365,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-12T16:52:41.747Z",
+    "generatedAt": "2026-12-12T17:52:37.121Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -396,7 +396,7 @@
     ]
   },
   "pmResults": {
-    "played": 118,
+    "played": 119,
     "withResult": 80,
     "teams": [
       {
@@ -472,6 +472,15 @@
         "lastPlayed": "2026-12-10"
       },
       {
+        "team": "Boys Wrestling",
+        "played": 5,
+        "withResult": 3,
+        "sources": {
+          "PA-Wrestling": 3
+        },
+        "lastPlayed": "2026-12-12"
+      },
+      {
         "team": "Girls Basketball",
         "played": 5,
         "withResult": 4,
@@ -479,15 +488,6 @@
           "District 3": 4
         },
         "lastPlayed": "2026-12-10"
-      },
-      {
-        "team": "Boys Wrestling",
-        "played": 4,
-        "withResult": 3,
-        "sources": {
-          "PA-Wrestling": 3
-        },
-        "lastPlayed": "2026-12-11"
       },
       {
         "team": "Boys Bowling",

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T12:03:11.273Z",
-  "totalEvents": 1786,
+  "generatedAt": "2026-12-12T12:55:14.295Z",
+  "totalEvents": 1785,
   "withDescription": 695,
   "withImage": 137,
   "familyFriendly": 52,
   "interests": {
     "greek": 16,
-    "music": 97,
+    "music": 96,
     "arts": 90,
     "learn": 61,
     "causes": 26,
@@ -27,7 +27,7 @@
     "pennManor": 590,
     "borough": 39,
     "vfw": 9,
-    "phantomPower": 21,
+    "phantomPower": 20,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-12T01:00:00.000Z",
+      "earliest": "2026-12-13T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-12T12:01:04.942Z"
+    "lastSyncAt": "2026-12-12T12:51:22.644Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-12T12:03:08.649Z"
+    "checkedAt": "2026-12-12T12:55:11.543Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -268,16 +268,9 @@
   },
   "recentlyAdded": [
     {
-      "key": "The WARPED Band - WARPED TOUR Tribute|2026-12-12T01:00:00.000Z",
-      "firstSeenAt": "2026-12-12T12:03:11.271Z",
-      "title": "The WARPED Band - WARPED TOUR Tribute",
-      "source": "Other",
-      "date": "2026-12-12T01:00:00.000Z"
-    },
-    {
-      "key": "Redefined|2027-01-09T01:00:00.000Z",
-      "firstSeenAt": "2026-12-12T12:03:11.271Z",
-      "title": "Redefined",
+      "key": "BIZKIT Vs CREED w. Redefined & Almost Creed|2027-01-09T01:00:00.000Z",
+      "firstSeenAt": "2026-12-12T12:55:14.292Z",
+      "title": "BIZKIT Vs CREED w. Redefined & Almost Creed",
       "source": "Other",
       "date": "2027-01-09T01:00:00.000Z"
     },
@@ -336,9 +329,16 @@
       "title": "Priest",
       "source": "Other",
       "date": "2027-04-30T00:00:00.000Z"
+    },
+    {
+      "key": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
+      "firstSeenAt": "2026-12-12T06:53:24.513Z",
+      "title": "LIVES LOST w. Making A Mockery, Scarlet Meridian, neversleep.",
+      "source": "Other",
+      "date": "2026-12-14T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 10,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 447,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-12T12:02:06.267Z",
+    "generatedAt": "2026-12-12T12:52:21.439Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,

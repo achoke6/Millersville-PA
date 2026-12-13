@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T20:06:16.472Z",
-  "totalEvents": 1782,
+  "generatedAt": "2026-12-13T20:53:46.041Z",
+  "totalEvents": 1781,
   "withDescription": 692,
   "withImage": 137,
   "familyFriendly": 52,
@@ -8,7 +8,7 @@
     "arts": 90,
     "learn": 61,
     "greek": 15,
-    "music": 95,
+    "music": 94,
     "causes": 26,
     "civic": 86,
     "food": 114,
@@ -27,7 +27,7 @@
     "pennManor": 590,
     "borough": 39,
     "vfw": 9,
-    "phantomPower": 20,
+    "phantomPower": 19,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-13T01:00:00.000Z",
+      "earliest": "2026-12-14T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-13T20:03:29.395Z"
+    "lastSyncAt": "2026-12-13T20:51:23.201Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-13T20:06:13.822Z"
+    "checkedAt": "2026-12-13T20:53:22.867Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count",
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -236,9 +239,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -261,8 +265,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 71,
+        "carriedForward": 71,
+        "sources": [
+          "D3:Field Hockey",
+          "D3:Tennis - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Soccer - Boys",
+          "D3:Soccer - Girls",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
@@ -273,13 +288,6 @@
       "title": "Millersville University Men's Soccer vs No. 10 Georgian Court University",
       "source": "MU",
       "date": "2026-11-13T20:00:00.000Z"
-    },
-    {
-      "key": "Darkest Hour|2026-12-13T01:00:00.000Z",
-      "firstSeenAt": "2026-12-13T20:06:16.469Z",
-      "title": "Darkest Hour",
-      "source": "Other",
-      "date": "2026-12-13T01:00:00.000Z"
     },
     {
       "key": "Year Zero|2027-01-17T01:00:00.000Z",
@@ -336,9 +344,16 @@
       "title": "Girls JV Basketball vs Manheim Central High School",
       "source": "PM",
       "date": "2026-12-19T22:30:00.000Z"
+    },
+    {
+      "key": "Girls Varsity Basketball vs Manheim Central High School|2026-12-20T00:00:00.000Z",
+      "firstSeenAt": "2026-12-13T17:53:53.462Z",
+      "title": "Girls Varsity Basketball vs Manheim Central High School",
+      "source": "PM",
+      "date": "2026-12-20T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 2,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 447,
     "reasons": {
@@ -365,7 +380,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-13T20:04:51.201Z",
+    "generatedAt": "2026-12-13T20:52:35.555Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -557,7 +572,16 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 71,
+    "carriedFrom": [
+      "D3:Field Hockey",
+      "D3:Tennis - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Soccer - Boys",
+      "D3:Soccer - Girls",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

@@ -3688,8 +3688,8 @@
     },
     {
       "date": "2026-12-13",
-      "ts": "2026-12-13T20:06:16.472Z",
-      "totalEvents": 1782,
+      "ts": "2026-12-13T20:53:46.041Z",
+      "totalEvents": 1781,
       "sources": {
         "muAthletics": 356,
         "muCalendar": 190,
@@ -3700,7 +3700,7 @@
         "pennManor": 590,
         "borough": 39,
         "vfw": 9,
-        "phantomPower": 20,
+        "phantomPower": 19,
         "community": 13,
         "manor": 37,
         "raneyCellars": 6,
@@ -3723,14 +3723,14 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 23,
+      "runs": 24,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 23,
+          "count": 24,
           "partial": 0,
-          "lastTs": "2026-12-13T20:06:24.630Z",
-          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
+          "lastTs": "2026-12-13T20:53:52.779Z",
+          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
         },
         "weather": {
           "label": "Weather",
@@ -3741,16 +3741,17 @@
         },
         "manor": {
           "label": "Manor Township",
-          "count": 3,
+          "count": 4,
           "partial": 4,
-          "lastTs": "2026-12-13T19:55:49.171Z",
-          "lastError": "page 4: Request failed with status code 500"
+          "lastTs": "2026-12-13T20:53:52.779Z",
+          "lastError": "page 1: Request failed with status code 403",
+          "lastCarried": 37
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 3,
-          "lastTs": "2026-12-13T18:53:57.516Z",
+          "partial": 4,
+          "lastTs": "2026-12-13T20:53:52.779Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 71
         },
@@ -3765,5 +3766,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-13T20:06:16.472Z"
+  "lastUpdated": "2026-12-13T20:53:46.041Z"
 }

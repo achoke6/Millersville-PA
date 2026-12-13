@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:54:19.366Z",
+  "generatedAt": "2026-12-13T05:04:51.933Z",
   "totalEvents": 1782,
   "withDescription": 692,
   "withImage": 137,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 6,
+  "eventsToday": 2,
   "sources": {
     "muAthletics": 356,
     "muCalendar": 190,
@@ -95,59 +95,59 @@
   "staleness": {
     "muAthletics": {
       "newest": "2027-11-13",
-      "daysSinceMoved": 1
+      "daysSinceMoved": 2
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 18
+      "daysSinceMoved": 19
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 37
+      "daysSinceMoved": 38
     },
     "eckert": {
       "newest": "2027-03-23",
-      "daysSinceMoved": 5
+      "daysSinceMoved": 6
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 54
+      "daysSinceMoved": 55
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 39
+      "daysSinceMoved": 40
     },
     "pennManor": {
       "newest": "2027-12-10",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 42
+      "daysSinceMoved": 43
     },
     "vfw": {
       "newest": "2027-01-08",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 10
+      "daysSinceMoved": 11
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 32
+      "daysSinceMoved": 33
     },
     "manor": {
       "newest": "2027-12-07",
-      "daysSinceMoved": 5
+      "daysSinceMoved": 6
     },
     "raneyCellars": {
       "newest": "2026-12-10",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 65
+      "daysSinceMoved": 66
     }
   },
   "sports": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-13T04:51:27.769Z"
+    "lastSyncAt": "2026-12-13T05:02:04.548Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-13T04:53:56.726Z"
+    "checkedAt": "2026-12-13T05:04:49.073Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -198,7 +195,7 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 336,
+        "value": 335,
         "min": 60,
         "skipped": false
       },
@@ -239,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,19 +261,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 71,
-        "carriedForward": 71,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Boys",
-          "D3:Soccer - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -353,7 +338,7 @@
       "date": "2026-12-14T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 2,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 447,
     "reasons": {
@@ -380,7 +365,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-13T04:53:04.921Z",
+    "generatedAt": "2026-12-13T05:03:32.244Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -563,16 +548,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 71,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Boys",
-      "D3:Soccer - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

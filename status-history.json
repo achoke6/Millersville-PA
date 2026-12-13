@@ -3659,21 +3659,21 @@
     },
     {
       "date": "2026-12-12",
-      "ts": "2026-12-12T23:53:39.844Z",
-      "totalEvents": 1785,
+      "ts": "2026-12-13T00:04:58.007Z",
+      "totalEvents": 1775,
       "sources": {
         "muAthletics": 356,
-        "muCalendar": 192,
+        "muCalendar": 190,
         "artsmu": 36,
         "eckert": 4,
         "campsAlumni": 9,
-        "muGetInvolved": 414,
+        "muGetInvolved": 413,
         "pennManor": 590,
         "borough": 39,
         "vfw": 9,
         "phantomPower": 20,
         "community": 13,
-        "manor": 37,
+        "manor": 30,
         "raneyCellars": 6,
         "theBackyard": 22,
         "muHudlBroadcasts": 120
@@ -3690,26 +3690,25 @@
         "vfw": "2027-01-08",
         "phantomPower": "2027-04-30",
         "community": "2027-05-16",
-        "manor": "2027-12-07",
+        "manor": "2027-10-04",
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 24,
+      "runs": 25,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 24,
+          "count": 25,
           "partial": 0,
-          "lastTs": "2026-12-12T23:53:44.856Z",
+          "lastTs": "2026-12-13T00:05:07.615Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "manor": {
           "label": "Manor Township",
           "count": 3,
-          "partial": 1,
-          "lastTs": "2026-12-12T18:54:06.719Z",
-          "lastError": "page 1: Request failed with status code 403",
-          "lastCarried": 37
+          "partial": 2,
+          "lastTs": "2026-12-13T00:05:07.615Z",
+          "lastError": "page 2: Request failed with status code 503"
         },
         "district3": {
           "label": "District 3 results",
@@ -3722,5 +3721,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-12T23:53:39.844Z"
+  "lastUpdated": "2026-12-13T00:04:58.007Z"
 }

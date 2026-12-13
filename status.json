@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T00:04:58.007Z",
-  "totalEvents": 1775,
+  "generatedAt": "2026-12-13T00:53:58.396Z",
+  "totalEvents": 1782,
   "withDescription": 692,
   "withImage": 137,
   "familyFriendly": 52,
@@ -10,7 +10,7 @@
     "greek": 15,
     "music": 95,
     "causes": 26,
-    "civic": 81,
+    "civic": 86,
     "food": 114,
     "crafts": 12,
     "active": 4,
@@ -29,7 +29,7 @@
     "vfw": 9,
     "phantomPower": 20,
     "community": 13,
-    "manor": 30,
+    "manor": 37,
     "raneyCellars": 6,
     "theBackyard": 22,
     "muHudlBroadcasts": 120
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-15T00:00:00.000Z",
-      "latest": "2027-10-04T23:00:00.000Z"
+      "latest": "2027-12-07T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 32
     },
     "manor": {
-      "newest": "2027-10-04",
-      "daysSinceMoved": 69
+      "newest": "2027-12-07",
+      "daysSinceMoved": 5
     },
     "raneyCellars": {
       "newest": "2026-12-10",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-13T00:02:00.982Z"
+    "lastSyncAt": "2026-12-13T00:51:22.919Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-13T00:04:55.250Z"
+    "checkedAt": "2026-12-13T00:53:53.777Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -237,7 +237,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 30,
+        "value": 37,
         "min": 10
       },
       {
@@ -268,6 +268,55 @@
   },
   "recentlyAdded": [
     {
+      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
+      "firstSeenAt": "2026-12-13T00:53:58.394Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-10-06T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
+      "firstSeenAt": "2026-12-13T00:53:58.394Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-10-27T12:30:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-13T00:53:58.394Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-13T00:53:58.394Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-13T00:53:58.394Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-13T00:53:58.394Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-13T00:53:58.394Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-12-07T00:00:00.000Z"
+    },
+    {
       "key": "LIVES LOST w. Gemini, Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
       "firstSeenAt": "2026-12-13T00:04:58.005Z",
       "title": "LIVES LOST w. Gemini, Making A Mockery, Scarlet Meridian, neversleep.",
@@ -287,58 +336,9 @@
       "title": "Year Zero",
       "source": "Other",
       "date": "2027-01-17T01:00:00.000Z"
-    },
-    {
-      "key": "White Beast|2027-01-24T01:00:00.000Z",
-      "firstSeenAt": "2026-12-12T14:04:21.927Z",
-      "title": "White Beast",
-      "source": "Other",
-      "date": "2027-01-24T01:00:00.000Z"
-    },
-    {
-      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
-      "firstSeenAt": "2026-12-12T14:04:21.927Z",
-      "title": "The Filthy Heathens",
-      "source": "Other",
-      "date": "2027-03-22T00:00:00.000Z"
-    },
-    {
-      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-12T14:04:21.927Z",
-      "title": "L.A. Guns",
-      "source": "Other",
-      "date": "2027-04-02T00:00:00.000Z"
-    },
-    {
-      "key": "Gutalax|2027-04-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-12T14:04:21.927Z",
-      "title": "Gutalax",
-      "source": "Other",
-      "date": "2027-04-04T00:00:00.000Z"
-    },
-    {
-      "key": "Cursive|2027-04-29T00:00:00.000Z",
-      "firstSeenAt": "2026-12-12T14:04:21.927Z",
-      "title": "Cursive",
-      "source": "Other",
-      "date": "2027-04-29T00:00:00.000Z"
-    },
-    {
-      "key": "Priest|2027-04-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-12T14:04:21.927Z",
-      "title": "Priest",
-      "source": "Other",
-      "date": "2027-04-30T00:00:00.000Z"
-    },
-    {
-      "key": "BIZKIT Vs CREED w. Redefined & Almost Creed|2027-01-09T01:00:00.000Z",
-      "firstSeenAt": "2026-12-12T12:55:14.292Z",
-      "title": "BIZKIT Vs CREED w. Redefined & Almost Creed",
-      "source": "Other",
-      "date": "2027-01-09T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 7,
   "skippedByRule": {
     "total": 447,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-13T00:03:02.656Z",
+    "generatedAt": "2026-12-13T00:52:49.619Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,

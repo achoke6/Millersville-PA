@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T21:53:50.413Z",
-  "totalEvents": 1781,
+  "generatedAt": "2026-12-13T22:54:39.669Z",
+  "totalEvents": 1785,
   "withDescription": 692,
   "withImage": 137,
   "familyFriendly": 52,
@@ -18,7 +18,7 @@
   },
   "eventsToday": 2,
   "sources": {
-    "muAthletics": 356,
+    "muAthletics": 360,
     "muCalendar": 190,
     "artsmu": 36,
     "eckert": 4,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 847,
+    "total": 851,
     "scored": 174,
     "wins": 87,
     "losses": 76,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-13T21:51:27.238Z"
+    "lastSyncAt": "2026-12-13T22:51:28.561Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-13T21:53:47.806Z"
+    "checkedAt": "2026-12-13T22:54:37.080Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,8 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "pmResults.carried"
+      "feeds.carried"
     ],
     "checks": [
       {
@@ -226,7 +225,7 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 356,
+        "value": 360,
         "min": 100,
         "skipped": false
       },
@@ -239,10 +238,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -260,28 +258,62 @@
       },
       {
         "key": "feeds.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 1,
+        "carriedForward": {
+          "theBackyard": 22
+        }
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 71,
-        "carriedForward": 71,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Boys",
-          "D3:Soccer - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Millersville University Baseball at Wingate University|2027-02-13T19:00:00.000Z",
+      "firstSeenAt": "2026-12-13T22:54:39.667Z",
+      "title": "Millersville University Baseball at Wingate University",
+      "source": "MU",
+      "date": "2027-02-13T19:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Baseball at Wingate University|2027-02-13T21:00:00.000Z",
+      "firstSeenAt": "2026-12-13T22:54:39.667Z",
+      "title": "Millersville University Baseball at Wingate University",
+      "source": "MU",
+      "date": "2027-02-13T21:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Baseball at Wingate University|2027-02-14T18:00:00.000Z",
+      "firstSeenAt": "2026-12-13T22:54:39.667Z",
+      "title": "Millersville University Baseball at Wingate University",
+      "source": "MU",
+      "date": "2027-02-14T18:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Baseball at Wingate University|2027-02-14T20:00:00.000Z",
+      "firstSeenAt": "2026-12-13T22:54:39.667Z",
+      "title": "Millersville University Baseball at Wingate University",
+      "source": "MU",
+      "date": "2027-02-14T20:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Baseball at Jefferson|2027-03-03T17:00:00.000Z",
+      "firstSeenAt": "2026-12-13T22:54:39.667Z",
+      "title": "Millersville University Baseball at Jefferson",
+      "source": "MU",
+      "date": "2027-03-03T17:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Baseball at Jefferson|2027-03-03T19:00:00.000Z",
+      "firstSeenAt": "2026-12-13T22:54:39.667Z",
+      "title": "Millersville University Baseball at Jefferson",
+      "source": "MU",
+      "date": "2027-03-03T19:00:00.000Z"
+    },
     {
       "key": "JIMMIE'S CHICKEN SHACK w/ The Kozaks|2026-12-19T01:00:00.000Z",
       "firstSeenAt": "2026-12-13T21:03:30.582Z",
@@ -309,51 +341,9 @@
       "title": "White Beast",
       "source": "Other",
       "date": "2027-01-24T01:00:00.000Z"
-    },
-    {
-      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
-      "firstSeenAt": "2026-12-13T19:06:37.794Z",
-      "title": "The Filthy Heathens",
-      "source": "Other",
-      "date": "2027-03-22T00:00:00.000Z"
-    },
-    {
-      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-13T19:06:37.794Z",
-      "title": "L.A. Guns",
-      "source": "Other",
-      "date": "2027-04-02T00:00:00.000Z"
-    },
-    {
-      "key": "Gutalax|2027-04-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-13T19:06:37.794Z",
-      "title": "Gutalax",
-      "source": "Other",
-      "date": "2027-04-04T00:00:00.000Z"
-    },
-    {
-      "key": "Cursive|2027-04-29T00:00:00.000Z",
-      "firstSeenAt": "2026-12-13T19:06:37.794Z",
-      "title": "Cursive",
-      "source": "Other",
-      "date": "2027-04-29T00:00:00.000Z"
-    },
-    {
-      "key": "Priest|2027-04-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-13T19:06:37.794Z",
-      "title": "Priest",
-      "source": "Other",
-      "date": "2027-04-30T00:00:00.000Z"
-    },
-    {
-      "key": "Girls JV Basketball vs Manheim Central High School|2026-12-19T22:30:00.000Z",
-      "firstSeenAt": "2026-12-13T17:53:53.462Z",
-      "title": "Girls JV Basketball vs Manheim Central High School",
-      "source": "PM",
-      "date": "2026-12-19T22:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 6,
   "skippedByRule": {
     "total": 447,
     "reasons": {
@@ -380,7 +370,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-13T21:52:57.097Z",
+    "generatedAt": "2026-12-13T22:52:55.616Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -572,16 +562,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 71,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Boys",
-      "D3:Soccer - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

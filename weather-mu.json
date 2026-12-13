@@ -1,29 +1,8 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Friday, December 11, 2026 at 12:15 PM (Kyle Elliott, Meteorologist)",
-    "periods": [
-      {
-        "period": "This afternoon",
-        "text": "Breezy and seasonable with intervals of clouds and sunshine. High: 48-52"
-      },
-      {
-        "period": "Tonight",
-        "text": "Mainly clear and breezy. Low: 30-34"
-      },
-      {
-        "period": "Saturday",
-        "text": "Mostly sunny and seasonable. High: 46-50"
-      },
-      {
-        "period": "Saturday Night",
-        "text": "Mainly clear. Low: 28-32"
-      },
-      {
-        "period": "Sunday",
-        "text": "Turning breezy and milder with sunshine and a few clouds. High: 52-56"
-      }
-    ]
+    "issued": "",
+    "periods": []
   },
   "sevenDay": {
     "issued": "Friday, December 11, 2026 at 07:45 AM (Kyle Elliott)",
@@ -126,7 +105,74 @@
       }
     ]
   },
-  "observations": [],
+  "observations": [
+    {
+      "time": "12:00",
+      "temp": "54",
+      "dewpoint": "35",
+      "rh": "48",
+      "windDir": "SW",
+      "windSpeed": "5",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "11:00",
+      "temp": "49",
+      "dewpoint": "36",
+      "rh": "59",
+      "windDir": "SSW",
+      "windSpeed": "6",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "10:00",
+      "temp": "46",
+      "dewpoint": "36",
+      "rh": "68",
+      "windDir": "SSW",
+      "windSpeed": "4",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "09:00",
+      "temp": "39",
+      "dewpoint": "35",
+      "rh": "82",
+      "windDir": "SSW",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "08:00",
+      "temp": "35",
+      "dewpoint": "33",
+      "rh": "92",
+      "windDir": "NNW",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "9.4",
+      "condition": "None"
+    },
+    {
+      "time": "07:00",
+      "temp": "32",
+      "dewpoint": "31",
+      "rh": "94",
+      "windDir": "N",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "8.0",
+      "condition": "None"
+    }
+  ],
   "dailySummary": {
     "monthLabel": "December 2026",
     "days": [
@@ -311,5 +357,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-13T17:01:42.958Z"
+  "updated": "2026-12-13T17:51:28.666Z"
 }

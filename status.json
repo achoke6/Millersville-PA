@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T15:53:57.761Z",
-  "totalEvents": 1782,
+  "generatedAt": "2026-12-13T16:54:17.593Z",
+  "totalEvents": 1781,
   "withDescription": 692,
   "withImage": 137,
   "familyFriendly": 52,
@@ -8,7 +8,7 @@
     "arts": 90,
     "learn": 61,
     "greek": 15,
-    "music": 95,
+    "music": 94,
     "causes": 26,
     "civic": 86,
     "food": 114,
@@ -27,7 +27,7 @@
     "pennManor": 590,
     "borough": 39,
     "vfw": 9,
-    "phantomPower": 20,
+    "phantomPower": 19,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-13T01:00:00.000Z",
+      "earliest": "2026-12-14T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-13T15:51:19.959Z"
+    "lastSyncAt": "2026-12-13T16:51:25.332Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-13T15:53:54.725Z"
+    "checkedAt": "2026-12-13T16:53:54.371Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -268,13 +268,6 @@
   },
   "recentlyAdded": [
     {
-      "key": "Darkest Hour|2026-12-13T01:00:00.000Z",
-      "firstSeenAt": "2026-12-13T13:53:29.068Z",
-      "title": "Darkest Hour",
-      "source": "Other",
-      "date": "2026-12-13T01:00:00.000Z"
-    },
-    {
       "key": "DOT DOT CURVE w. Lil Reigndrop|2027-01-10T01:00:00.000Z",
       "firstSeenAt": "2026-12-13T13:53:29.068Z",
       "title": "DOT DOT CURVE w. Lil Reigndrop",
@@ -336,6 +329,13 @@
       "title": "LIVES LOST w. Gemini, Making A Mockery, Scarlet Meridian, neversleep.",
       "source": "Other",
       "date": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "key": "Year Zero|2027-01-17T01:00:00.000Z",
+      "firstSeenAt": "2026-12-12T14:04:21.927Z",
+      "title": "Year Zero",
+      "source": "Other",
+      "date": "2027-01-17T01:00:00.000Z"
     }
   ],
   "addedLastRun": 0,
@@ -365,7 +365,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-13T15:52:50.039Z",
+    "generatedAt": "2026-12-13T16:52:49.912Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,

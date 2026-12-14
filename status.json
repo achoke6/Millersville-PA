@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T04:53:38.858Z",
-  "totalEvents": 1771,
+  "generatedAt": "2026-12-14T05:03:44.650Z",
+  "totalEvents": 1770,
   "withDescription": 686,
   "withImage": 137,
   "familyFriendly": 52,
@@ -8,7 +8,7 @@
     "learn": 58,
     "greek": 15,
     "arts": 88,
-    "music": 94,
+    "music": 93,
     "causes": 26,
     "civic": 86,
     "food": 114,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 2,
+  "eventsToday": 6,
   "sources": {
     "muAthletics": 359,
     "muCalendar": 186,
@@ -27,7 +27,7 @@
     "pennManor": 584,
     "borough": 38,
     "vfw": 9,
-    "phantomPower": 19,
+    "phantomPower": 18,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-14T00:00:00.000Z",
+      "earliest": "2026-12-18T00:30:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -95,59 +95,59 @@
   "staleness": {
     "muAthletics": {
       "newest": "2027-11-13",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 19
+      "daysSinceMoved": 20
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 38
+      "daysSinceMoved": 39
     },
     "eckert": {
       "newest": "2027-03-23",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 55
+      "daysSinceMoved": 56
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 40
+      "daysSinceMoved": 41
     },
     "pennManor": {
       "newest": "2027-12-10",
-      "daysSinceMoved": 3
+      "daysSinceMoved": 4
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 43
+      "daysSinceMoved": 44
     },
     "vfw": {
       "newest": "2027-01-08",
-      "daysSinceMoved": 5
+      "daysSinceMoved": 6
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 11
+      "daysSinceMoved": 12
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 33
+      "daysSinceMoved": 34
     },
     "manor": {
       "newest": "2027-12-07",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "raneyCellars": {
       "newest": "2026-12-10",
-      "daysSinceMoved": 3
+      "daysSinceMoved": 4
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 66
+      "daysSinceMoved": 67
     }
   },
   "sports": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-14T04:51:27.343Z"
+    "lastSyncAt": "2026-12-14T05:01:33.407Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-14T04:53:35.721Z"
+    "checkedAt": "2026-12-14T05:03:40.833Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -195,7 +195,7 @@
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 335,
+        "value": 334,
         "min": 60,
         "skipped": false
       },
@@ -268,6 +268,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "YEAR ZERO - A GHOST RITUAL (The Ultimate Tribute to Ghost)|2027-01-17T01:00:00.000Z",
+      "firstSeenAt": "2026-12-14T05:03:44.648Z",
+      "title": "YEAR ZERO - A GHOST RITUAL (The Ultimate Tribute to Ghost)",
+      "source": "Other",
+      "date": "2027-01-17T01:00:00.000Z"
+    },
+    {
       "key": "Millersville University Baseball at Wingate University|2027-02-13T19:00:00.000Z",
       "firstSeenAt": "2026-12-13T22:54:39.667Z",
       "title": "Millersville University Baseball at Wingate University",
@@ -324,13 +331,6 @@
       "date": "2026-11-13T20:00:00.000Z"
     },
     {
-      "key": "Year Zero|2027-01-17T01:00:00.000Z",
-      "firstSeenAt": "2026-12-13T19:06:37.794Z",
-      "title": "Year Zero",
-      "source": "Other",
-      "date": "2027-01-17T01:00:00.000Z"
-    },
-    {
       "key": "White Beast|2027-01-24T01:00:00.000Z",
       "firstSeenAt": "2026-12-13T19:06:37.794Z",
       "title": "White Beast",
@@ -338,7 +338,7 @@
       "date": "2027-01-24T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 443,
     "reasons": {
@@ -365,7 +365,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-14T04:52:28.920Z",
+    "generatedAt": "2026-12-14T05:02:33.757Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,

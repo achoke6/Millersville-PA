@@ -1,14 +1,46 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "",
-    "periods": []
+    "issued": "Monday, December 14, 2026 at 08:29 AM (Kyle Elliott, Meteorologist)",
+    "periods": [
+      {
+        "period": "Today",
+        "text": "Windy and mild with periods of rain, some heavy at times in the afternoon. High: 58-62"
+      },
+      {
+        "period": "Tonight",
+        "text": "Cloudy, breezy and warm with rain ending early in the evening. Low: 56-60"
+      },
+      {
+        "period": "Tuesday",
+        "text": "Mostly cloudy and warm with periods of rain. High: 62-66"
+      },
+      {
+        "period": "Tuesday Night",
+        "text": "Mainly cloudy and turning breezy with rain tapering off around midnight. Low: 38-42"
+      },
+      {
+        "period": "Wednesday",
+        "text": "Windy and much colder with intervals of clouds and sunshine. High: 42-46"
+      }
+    ]
   },
   "sevenDay": {
     "issued": "",
     "days": []
   },
   "observations": [
+    {
+      "time": "08:00",
+      "temp": "51",
+      "dewpoint": "47",
+      "rh": "85",
+      "windDir": "E",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "Light Rain"
+    },
     {
       "time": "07:00",
       "temp": "49",
@@ -63,17 +95,6 @@
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "Light Showers Rain"
-    },
-    {
-      "time": "02:00",
-      "temp": "48",
-      "dewpoint": "37",
-      "rh": "65",
-      "windDir": "NE",
-      "windSpeed": "3",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "Light Rain"
     }
   ],
   "dailySummary": {
@@ -271,5 +292,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-14T12:51:23.607Z"
+  "updated": "2026-12-14T13:51:30.366Z"
 }

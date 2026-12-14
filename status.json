@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:53:29.445Z",
-  "totalEvents": 1764,
+  "generatedAt": "2026-12-14T08:02:56.422Z",
+  "totalEvents": 1770,
   "withDescription": 686,
   "withImage": 137,
   "familyFriendly": 52,
@@ -8,7 +8,7 @@
     "learn": 58,
     "greek": 15,
     "arts": 88,
-    "music": 87,
+    "music": 93,
     "causes": 26,
     "civic": 86,
     "food": 114,
@@ -27,7 +27,7 @@
     "pennManor": 584,
     "borough": 38,
     "vfw": 9,
-    "phantomPower": 12,
+    "phantomPower": 18,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-18T00:30:00.000Z",
-      "latest": "2027-01-17T01:00:00.000Z"
+      "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 6
     },
     "phantomPower": {
-      "newest": "2027-01-17",
-      "daysSinceMoved": 0
+      "newest": "2027-04-30",
+      "daysSinceMoved": 12
     },
     "community": {
       "newest": "2027-05-16",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-14T07:51:22.343Z"
+    "lastSyncAt": "2026-12-14T08:00:47.973Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-14T07:53:06.145Z"
+    "checkedAt": "2026-12-14T08:02:51.080Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -239,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 37,
-        "min": 10,
-        "carriedForward": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,23 +261,54 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 68,
-        "carriedForward": 68,
-        "sources": [
-          "D3:Soccer - Boys",
-          "D3:Volleyball - Girls",
-          "D3:Tennis - Girls",
-          "D3:Field Hockey",
-          "D3:Soccer - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "White Beast|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-14T08:02:56.419Z",
+      "title": "White Beast",
+      "source": "Other",
+      "date": "2027-01-24T01:00:00.000Z"
+    },
+    {
+      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-14T08:02:56.419Z",
+      "title": "The Filthy Heathens",
+      "source": "Other",
+      "date": "2027-03-22T00:00:00.000Z"
+    },
+    {
+      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-14T08:02:56.419Z",
+      "title": "L.A. Guns",
+      "source": "Other",
+      "date": "2027-04-02T00:00:00.000Z"
+    },
+    {
+      "key": "Gutalax|2027-04-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-14T08:02:56.419Z",
+      "title": "Gutalax",
+      "source": "Other",
+      "date": "2027-04-04T00:00:00.000Z"
+    },
+    {
+      "key": "Cursive|2027-04-29T00:00:00.000Z",
+      "firstSeenAt": "2026-12-14T08:02:56.419Z",
+      "title": "Cursive",
+      "source": "Other",
+      "date": "2027-04-29T00:00:00.000Z"
+    },
+    {
+      "key": "Priest|2027-04-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-14T08:02:56.419Z",
+      "title": "Priest",
+      "source": "Other",
+      "date": "2027-04-30T00:00:00.000Z"
+    },
     {
       "key": "YEAR ZERO - A GHOST RITUAL (The Ultimate Tribute to Ghost)|2027-01-17T01:00:00.000Z",
       "firstSeenAt": "2026-12-14T05:03:44.648Z",
@@ -309,51 +336,9 @@
       "title": "Millersville University Baseball at Wingate University",
       "source": "MU",
       "date": "2027-02-14T18:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Baseball at Wingate University|2027-02-14T20:00:00.000Z",
-      "firstSeenAt": "2026-12-13T22:54:39.667Z",
-      "title": "Millersville University Baseball at Wingate University",
-      "source": "MU",
-      "date": "2027-02-14T20:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Baseball at Jefferson|2027-03-03T17:00:00.000Z",
-      "firstSeenAt": "2026-12-13T22:54:39.667Z",
-      "title": "Millersville University Baseball at Jefferson",
-      "source": "MU",
-      "date": "2027-03-03T17:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Baseball at Jefferson|2027-03-03T19:00:00.000Z",
-      "firstSeenAt": "2026-12-13T22:54:39.667Z",
-      "title": "Millersville University Baseball at Jefferson",
-      "source": "MU",
-      "date": "2027-03-03T19:00:00.000Z"
-    },
-    {
-      "key": "JIMMIE'S CHICKEN SHACK w/ The Kozaks|2026-12-19T01:00:00.000Z",
-      "firstSeenAt": "2026-12-13T21:03:30.582Z",
-      "title": "JIMMIE'S CHICKEN SHACK w/ The Kozaks",
-      "source": "Other",
-      "date": "2026-12-19T01:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Men's Soccer vs No. 10 Georgian Court University|2026-11-13T20:00:00.000Z",
-      "firstSeenAt": "2026-12-13T20:06:16.469Z",
-      "title": "Millersville University Men's Soccer vs No. 10 Georgian Court University",
-      "source": "MU",
-      "date": "2026-11-13T20:00:00.000Z"
-    },
-    {
-      "key": "Girls JV Basketball vs Manheim Central High School|2026-12-19T22:30:00.000Z",
-      "firstSeenAt": "2026-12-13T17:53:53.462Z",
-      "title": "Girls JV Basketball vs Manheim Central High School",
-      "source": "PM",
-      "date": "2026-12-19T22:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 6,
   "skippedByRule": {
     "total": 443,
     "reasons": {
@@ -380,7 +365,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-14T07:52:14.911Z",
+    "generatedAt": "2026-12-14T08:01:45.850Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,
@@ -572,16 +557,7 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 68,
-    "carriedFrom": [
-      "D3:Soccer - Boys",
-      "D3:Volleyball - Girls",
-      "D3:Tennis - Girls",
-      "D3:Field Hockey",
-      "D3:Soccer - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

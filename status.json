@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:53:33.027Z",
-  "totalEvents": 1762,
+  "generatedAt": "2026-12-14T17:53:42.728Z",
+  "totalEvents": 1761,
   "withDescription": 685,
   "withImage": 137,
   "familyFriendly": 51,
@@ -18,7 +18,7 @@
   },
   "eventsToday": 6,
   "sources": {
-    "muAthletics": 359,
+    "muAthletics": 358,
     "muCalendar": 186,
     "artsmu": 36,
     "eckert": 4,
@@ -32,7 +32,7 @@
     "manor": 30,
     "raneyCellars": 6,
     "theBackyard": 22,
-    "muHudlBroadcasts": 120
+    "muHudlBroadcasts": 119
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -151,10 +151,10 @@
     }
   },
   "sports": {
-    "total": 844,
-    "scored": 171,
+    "total": 843,
+    "scored": 170,
     "wins": 86,
-    "losses": 74,
+    "losses": 73,
     "ties": 11
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-14T16:51:18.516Z"
+    "lastSyncAt": "2026-12-14T17:51:26.856Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-14T16:53:29.873Z"
+    "checkedAt": "2026-12-14T17:53:20.094Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,6 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
+      "manor.count",
       "pmResults.carried"
     ],
     "checks": [
@@ -225,7 +226,7 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 359,
+        "value": 358,
         "min": 100,
         "skipped": false
       },
@@ -238,16 +239,17 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 30,
-        "min": 10
+        "min": 10,
+        "carriedForward": 30
       },
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 120,
+        "matched": 119,
         "inWindow": 131,
-        "value": 0.92,
+        "value": 0.91,
         "min": 0.5
       },
       {
@@ -264,15 +266,30 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 2,
-        "carriedForward": 2,
+        "value": 70,
+        "carriedForward": 70,
         "sources": [
+          "D3:Soccer - Boys",
+          "D3:Volleyball - Girls",
+          "D3:Tennis - Girls",
+          "D3:Field Hockey",
+          "D3:Soccer - Girls",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls",
           "PAW:Boys"
         ]
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Millersville University Wrestling vs Pitt-Johnstown|2027-01-30T19:00:00.000Z",
+      "firstSeenAt": "2026-12-14T17:53:42.725Z",
+      "title": "Millersville University Wrestling vs Pitt-Johnstown",
+      "source": "MU",
+      "date": "2027-01-30T19:00:00.000Z"
+    },
     {
       "key": "MU Women's Basketball Lil' Marauder Holiday Clinic|2026-12-29T20:00:00.000Z",
       "firstSeenAt": "2026-12-14T14:23:08.199Z",
@@ -335,16 +352,9 @@
       "title": "Cursive",
       "source": "Other",
       "date": "2027-04-29T00:00:00.000Z"
-    },
-    {
-      "key": "Priest|2027-04-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-14T08:02:56.419Z",
-      "title": "Priest",
-      "source": "Other",
-      "date": "2027-04-30T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 443,
     "reasons": {
@@ -371,7 +381,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-14T16:52:24.104Z",
+    "generatedAt": "2026-12-14T17:52:38.580Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,
@@ -563,8 +573,16 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 2,
+    "carried": 70,
     "carriedFrom": [
+      "D3:Soccer - Boys",
+      "D3:Volleyball - Girls",
+      "D3:Tennis - Girls",
+      "D3:Field Hockey",
+      "D3:Soccer - Girls",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls",
       "PAW:Boys"
     ]
   }

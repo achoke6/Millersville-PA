@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T19:53:41.448Z",
-  "totalEvents": 1768,
+  "generatedAt": "2026-12-14T20:53:12.006Z",
+  "totalEvents": 1762,
   "withDescription": 685,
   "withImage": 137,
   "familyFriendly": 51,
@@ -8,7 +8,7 @@
     "learn": 58,
     "greek": 15,
     "arts": 88,
-    "music": 93,
+    "music": 87,
     "causes": 27,
     "civic": 86,
     "food": 114,
@@ -27,7 +27,7 @@
     "pennManor": 584,
     "borough": 38,
     "vfw": 9,
-    "phantomPower": 18,
+    "phantomPower": 12,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-18T00:30:00.000Z",
-      "latest": "2027-04-30T00:00:00.000Z"
+      "latest": "2027-01-17T01:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 0
     },
     "phantomPower": {
-      "newest": "2027-04-30",
-      "daysSinceMoved": 12
+      "newest": "2027-01-17",
+      "daysSinceMoved": 0
     },
     "community": {
       "newest": "2027-05-16",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-14T19:51:29.998Z"
+    "lastSyncAt": "2026-12-14T20:51:26.601Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-14T19:53:37.777Z"
+    "checkedAt": "2026-12-14T20:53:08.625Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,6 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
+      "manor.count",
       "pmResults.carried"
     ],
     "checks": [
@@ -238,9 +239,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -253,8 +255,8 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 41,
-        "withBroadcasts": 44
+        "matched": 42,
+        "withBroadcasts": 45
       },
       {
         "key": "feeds.carried",
@@ -264,9 +266,17 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 2,
-        "carriedForward": 2,
+        "value": 70,
+        "carriedForward": 70,
         "sources": [
+          "D3:Soccer - Boys",
+          "D3:Volleyball - Girls",
+          "D3:Tennis - Girls",
+          "D3:Field Hockey",
+          "D3:Soccer - Girls",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls",
           "PAW:Boys"
         ]
       }
@@ -371,7 +381,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-14T19:52:45.297Z",
+    "generatedAt": "2026-12-14T20:52:30.281Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,
@@ -563,8 +573,16 @@
         "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 2,
+    "carried": 70,
     "carriedFrom": [
+      "D3:Soccer - Boys",
+      "D3:Volleyball - Girls",
+      "D3:Tennis - Girls",
+      "D3:Field Hockey",
+      "D3:Soccer - Girls",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls",
       "PAW:Boys"
     ]
   }

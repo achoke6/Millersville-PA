@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T08:02:56.422Z",
-  "totalEvents": 1770,
+  "generatedAt": "2026-12-14T08:57:25.824Z",
+  "totalEvents": 1771,
   "withDescription": 686,
   "withImage": 137,
   "familyFriendly": 52,
@@ -8,7 +8,7 @@
     "learn": 58,
     "greek": 15,
     "arts": 88,
-    "music": 93,
+    "music": 94,
     "causes": 26,
     "civic": 86,
     "food": 114,
@@ -27,7 +27,7 @@
     "pennManor": 584,
     "borough": 38,
     "vfw": 9,
-    "phantomPower": 18,
+    "phantomPower": 19,
     "community": 13,
     "manor": 37,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-01-08T23:00:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-18T00:30:00.000Z",
+      "earliest": "2026-12-14T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-14T08:00:47.973Z"
+    "lastSyncAt": "2026-12-14T08:51:15.119Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-14T08:02:51.080Z"
+    "checkedAt": "2026-12-14T08:57:23.425Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -236,9 +238,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "carriedForward": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -267,6 +270,20 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "LIVES LOST w. Gemini, Making A Mockery, Scarlet Meridian, neversleep.|2026-12-14T00:00:00.000Z",
+      "firstSeenAt": "2026-12-14T08:57:25.823Z",
+      "title": "LIVES LOST w. Gemini, Making A Mockery, Scarlet Meridian, neversleep.",
+      "source": "Other",
+      "date": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "key": "Year Zero|2027-01-17T01:00:00.000Z",
+      "firstSeenAt": "2026-12-14T08:57:25.823Z",
+      "title": "Year Zero",
+      "source": "Other",
+      "date": "2027-01-17T01:00:00.000Z"
+    },
     {
       "key": "White Beast|2027-01-24T01:00:00.000Z",
       "firstSeenAt": "2026-12-14T08:02:56.419Z",
@@ -310,13 +327,6 @@
       "date": "2027-04-30T00:00:00.000Z"
     },
     {
-      "key": "YEAR ZERO - A GHOST RITUAL (The Ultimate Tribute to Ghost)|2027-01-17T01:00:00.000Z",
-      "firstSeenAt": "2026-12-14T05:03:44.648Z",
-      "title": "YEAR ZERO - A GHOST RITUAL (The Ultimate Tribute to Ghost)",
-      "source": "Other",
-      "date": "2027-01-17T01:00:00.000Z"
-    },
-    {
       "key": "Millersville University Baseball at Wingate University|2027-02-13T19:00:00.000Z",
       "firstSeenAt": "2026-12-13T22:54:39.667Z",
       "title": "Millersville University Baseball at Wingate University",
@@ -329,16 +339,9 @@
       "title": "Millersville University Baseball at Wingate University",
       "source": "MU",
       "date": "2027-02-13T21:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Baseball at Wingate University|2027-02-14T18:00:00.000Z",
-      "firstSeenAt": "2026-12-13T22:54:39.667Z",
-      "title": "Millersville University Baseball at Wingate University",
-      "source": "MU",
-      "date": "2027-02-14T18:00:00.000Z"
     }
   ],
-  "addedLastRun": 6,
+  "addedLastRun": 2,
   "skippedByRule": {
     "total": 443,
     "reasons": {
@@ -365,7 +368,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-14T08:01:45.850Z",
+    "generatedAt": "2026-12-14T08:52:11.136Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,

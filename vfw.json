@@ -10,26 +10,15 @@
         "Saturday": "Burger Night"
     },
     "weeklySpecials": {
-        "dateRange": "Tuesday, December 8 through Saturday, December 12",
-        "validThrough": "2026-12-13",
+        "dateRange": "Tuesday, December 15 through Saturday, December 19",
+        "validThrough": "2026-12-20",
         "items": [
-            "Gyro – $14.95",
-            "Greek Salad – $14.95 Gyro / $12.95 Chicken",
-            "Fried Cod – $13.95 (Fri only)"
+            "Chopped Italian Sub – $12.95",
+            "Pot Roast – $14.95",
+            "Crab Legs – $9.25 per ½ lb or $17.50 per lb (Fri only)"
         ]
     },
     "events": [
-        {
-            "title": "Music Bingo",
-            "date": "2026-11-27T18:00:00-05:00",
-            "endTime": "2026-11-27T20:00:00-05:00",
-            "description": "Music Bingo with DJ Scotty Sharpe in the VFW Banquet Hall. Open to all VFW members and their guests."
-        },
-        {
-            "title": "Meat Tray Bingo",
-            "date": "2026-11-29T13:00:00-05:00",
-            "description": "Meat Tray Bingo in the canteen — doors open at 12:00 PM, bingo begins at 1:00 PM. Prizes include meat trays and more. Members and guests only."
-        },
         {
             "title": "Auxiliary Meeting",
             "date": "2026-12-02T19:00:00-05:00",
@@ -69,6 +58,18 @@
             "endTime": "2027-01-08T20:00:00-05:00",
             "description": "Family & Friends Christmas Party with Santa for members — Santa arrives at 7:00 PM. Children's gift sign-up and an adult gift exchange ($25) via Bri in the canteen; gifts due back by December 31.",
             "kidFriendly": true
+        },
+        {
+            "title": "The Frank Sinatra Show starring Rich DeSimone",
+            "date": "2027-02-12T17:00:00-05:00",
+            "description": "Valentine's Day Special — Italian-style dinner and show in the Banquet Hall. Dinner at 5:00 PM, show at 6:30 PM. Open to the public; cash bar available. Tickets on sale now in the canteen.",
+            "price": "Dinner & Show $30 members / $40 nonmembers; Show only $10 members / $20 nonmembers"
+        },
+        {
+            "title": "Gun Bingo Fundraiser",
+            "date": "2027-02-21T13:30:00-05:00",
+            "description": "Gun Bingo Fundraiser — doors open 11:30 AM, lunch at 12 noon, bingo begins 1:30 PM. 20 regular bingo games, blackout games and 50/50; lunch, soda and water included, cash bar available. Proceeds benefit Millersville-Manor VFW Post 7294, veterans and community programs. Tickets on sale now in the canteen.",
+            "price": "$75 donation"
         }
     ]
 }

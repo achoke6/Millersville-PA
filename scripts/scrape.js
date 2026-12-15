@@ -1673,6 +1673,31 @@ function buildGatedRegister(rows, nowMs = Date.now()) {
 // 'general' | 'athletics'; the split mirrors the sourceHealth isAth predicate.
 // Returns { rows, lastGood, reason } -- rows is [] whenever reason is set.
 const PM_CARRY_MAX_MS = 24 * 60 * 60 * 1000;
+
+// ---- Manor Township fetch plan (2026-12-15) ---------------------------------------
+// Pure and harness-testable. manortownship.net's host refused the build about one run
+// in four from 12-09 (403 / 503 / connect ETIMEDOUT - a firewall, not WordPress), while
+// the build asked up to 37 times a day for a calendar that changes a few times a month.
+// So: FETCH every 6 h; in between, REST on the rows of the last good fetch (not a miss).
+// After a failed try, WAIT 2 h before the next one instead of knocking again every run;
+// the last good rows stand in for up to 7 days (Adam's rarely-changing-page cap).
+//   lastGoodIso = events-snapshot.json sourceLastGood.manor (last fetch that worked)
+//   lastTryIso  = events-snapshot.json sourceLastTry.manor  (last fetch attempted)
+// Returns { mode: 'rest' | 'wait' | 'fetch', ageMs }.
+const MANOR_FETCH_EVERY_MS = 6 * 60 * 60 * 1000;
+const MANOR_RETRY_AFTER_FAIL_MS = 2 * 60 * 60 * 1000;
+const MANOR_CARRY_MAX_MS = 7 * 24 * 60 * 60 * 1000;
+function manorFetchPlan(lastGoodIso, lastTryIso, prevRowCount, nowMs) {
+    const goodMs = lastGoodIso ? new Date(lastGoodIso).getTime() : NaN;
+    const tryMs = lastTryIso ? new Date(lastTryIso).getTime() : NaN;
+    const goodAge = nowMs - goodMs;
+    if (goodAge >= 0 && goodAge < MANOR_FETCH_EVERY_MS && prevRowCount >= 10) return { mode: 'rest', ageMs: goodAge };
+    const failedSince = !isNaN(tryMs) && (isNaN(goodMs) || tryMs > goodMs);
+    const tryAge = nowMs - tryMs;
+    if (failedSince && tryAge >= 0 && tryAge < MANOR_RETRY_AFTER_FAIL_MS) return { mode: 'wait', ageMs: tryAge };
+    return { mode: 'fetch', ageMs: isNaN(goodAge) ? null : goodAge };
+}
+
 function pmCarryForward(prevEvents, lastGoodIso, kind, nowMs, maxMs = PM_CARRY_MAX_MS) {
     const isAth = e => (e.tags || []).includes('Athletics') || (e.tags || []).includes('Athletic Competitions');
     if (!lastGoodIso) return { rows: [], lastGood: null, reason: 'no last-good timestamp for this feed' };
@@ -3107,15 +3132,15 @@ async function runScraper() {
     // bootstraps from status.json generatedAt on the first run after the patch when
     // the snapshot key does not exist yet. Carried runs keep their count invariants
     // RED (see the sourceHealth block) -- the feed failed even if the display didn't.
-    const pmCarry = { general: 0, athletics: 0, manor: 0, eckert: 0, ok: { general: false, athletics: false, manor: false, eckert: false } };   // manor added 2026-10-07; eckert 2026-11-09
+    const pmCarry = { manorRested: 0, manorTried: false, manorViaRelay: 0, general: 0, athletics: 0, manor: 0, eckert: 0, ok: { general: false, athletics: false, manor: false, eckert: false } };   // manor added 2026-10-07; eckert 2026-11-09
     const pmPrevLoad = (() => {
         let cache = null;
         return () => {
             if (cache) return cache;
-            let prevEvents = [], lastGood = {};
+            let prevEvents = [], lastGood = {}, lastTry = {};
             try { prevEvents = JSON.parse(fs.readFileSync(path.join(__dirname, '../events.json'), 'utf8')); } catch (_) { prevEvents = []; }
             if (!Array.isArray(prevEvents)) prevEvents = [];
-            try { const snap = JSON.parse(fs.readFileSync(path.join(__dirname, '../events-snapshot.json'), 'utf8')); lastGood = { ...((snap && snap.sourceLastGood) || {}) }; } catch (_) { lastGood = {}; }
+            try { const snap = JSON.parse(fs.readFileSync(path.join(__dirname, '../events-snapshot.json'), 'utf8')); lastGood = { ...((snap && snap.sourceLastGood) || {}) }; lastTry = { ...((snap && snap.sourceLastTry) || {}) }; } catch (_) { lastGood = {}; lastTry = {}; }
             if (!lastGood.general || !lastGood.athletics) {
                 // Bootstrap: before the snapshot carries sourceLastGood, trust the previous
                 // run's status.json if it counted any PM rows (combined feeds -- one-time).
@@ -3141,7 +3166,7 @@ async function runScraper() {
                     if (st && st.generatedAt && st.sources && st.sources.eckert > 0) lastGood.eckert = st.generatedAt;
                 } catch (_) { /* no status.json -- no bootstrap */ }
             }
-            cache = { prevEvents, lastGood };
+            cache = { prevEvents, lastGood, lastTry };
             return cache;
         };
     })();
@@ -5964,7 +5989,24 @@ async function runScraper() {
     // feed lacks it. Tags stay ['Manor'] in both modes: the Manor Twp. pill,
     // the townie-side gate and manor-all in eventMatch.js / events.ics.php all
     // keep working with zero matcher edits (Hard Rule 7 by tag parity).
+    // Fetch plan (2026-12-15): rest / wait / fetch - see manorFetchPlan.
+    const manorPrev = pmPrevLoad();
+    const manorPrevRows = manorPrev.prevEvents.filter(e => (e.tags || []).includes('Manor'));
+    const manorPlan = manorFetchPlan(manorPrev.lastGood.manor, manorPrev.lastTry.manor, manorPrevRows.length, Date.now());
+    const manorAgo = ms => { const m = Math.round(ms / 60000); return m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`; };
+    if (manorPlan.mode === 'rest') {
+        // Not a failure: the rows of the last good fetch stand until the next 6-hour fetch.
+        // `interests` is dropped so the interests pass re-classifies them (as pmCarryApply does).
+        for (const row of manorPrevRows) { delete row.interests; events.push(row); }
+        pmCarry.manorRested = manorPrevRows.length;
+        console.log(`⏸ Manor Township: not fetched this run - ${manorPrevRows.length} row(s) reused from the fetch ${manorAgo(manorPlan.ageMs)} ago (read every 6 h)`);
+    } else if (manorPlan.mode === 'wait') {
+        // The last try failed under 2 h ago: do not knock again yet. Still a carried source (red).
+        console.log(`⏳ Manor Township: last fetch failed ${manorAgo(manorPlan.ageMs)} ago - next try after 2 h`);
+        pmCarryApply('manor', 'Manor Township', MANOR_CARRY_MAX_MS);
+    } else
     try {
+        pmCarry.manorTried = true;
         console.log("📡 Fetching Manor Township iCal...");
         let allManorEvents = {};
         let manorFirstErr = '';   // Manor carry-forward (2026-10-07): a page failure is remembered, not swallowed
@@ -5972,7 +6014,29 @@ async function runScraper() {
         const manorMaxPages = 10;
         for (let page = 1; page <= manorMaxPages; page++) {
             try {
-                const pageData = await ical.async.fromURL(manorUrl + page, { headers: baseHeaders });
+                let pageData;
+                try {
+                    pageData = await ical.async.fromURL(manorUrl + page, { headers: baseHeaders });
+                } catch (directErr) {
+                    // Relay fallback (2026-12-15): the township's host refuses GitHub's build servers
+                    // on and off. score-relay.php (DreamHost) fetches the same page under a fixed key.
+                    // A STALE relay copy is refused - it would stamp old data as a fresh fetch.
+                    if (page > 3) throw directErr;
+                    const rr = await fetch('https://millersville.app/score-relay.php?k=manor-ical-' + page, { headers: baseHeaders, signal: AbortSignal.timeout(30000) })
+                        .catch(e => ({ ok: false, status: 0, headers: { get: () => null }, relayErr: e.name === 'TimeoutError' || e.name === 'AbortError' ? 'timeout after 30s' : e.message }));
+                    const relaySrc = rr.headers.get('x-relay-source') || '';
+                    const relayTxt = rr.ok ? await rr.text() : '';
+                    if (!rr.ok || relaySrc === 'stale' || !/BEGIN:VCALENDAR/.test(relayTxt)) {
+                        const up = rr.headers.get('x-relay-upstream');
+                        const why = rr.relayErr ? rr.relayErr
+                            : !rr.ok ? 'HTTP ' + rr.status + (up ? ' (manortownship.net answered ' + up + ')' : rr.status === 400 || rr.status === 404 ? ' (score-relay.php on the site has no Manor key yet)' : '')
+                            : relaySrc === 'stale' ? 'had only a stale copy' : 'returned no calendar';
+                        throw new Error(`${directErr.message}; relay ${why}`);
+                    }
+                    pageData = ical.sync.parseICS(relayTxt);
+                    pmCarry.manorViaRelay++;
+                    console.log(`  ↪ Manor page ${page}: direct fetch failed (${directErr.message}) - read through the DreamHost relay (${relaySrc || 'ok'})`);
+                }
                 const pageEvents = Object.values(pageData).filter(e => e.type === 'VEVENT');
                 console.log(`  → Manor page ${page}: ${pageEvents.length} VEVENTs`);
                 if (pageEvents.length === 0) break;
@@ -6014,9 +6078,9 @@ async function runScraper() {
             });
             manorCount++;
         }
-        console.log(`✅ Manor Township: ${manorCount} events`);
+        console.log(`✅ Manor Township: ${manorCount} events${pmCarry.manorViaRelay ? ` (${pmCarry.manorViaRelay} page(s) through the DreamHost relay)` : ''}`);
         pmCarry.ok.manor = true;
-    } catch (e) { console.error("❌ Manor Township error:", e.message); recordMiss('manor', 'Manor Township', e); pmCarryApply('manor', 'Manor Township'); }
+    } catch (e) { console.error("❌ Manor Township error:", e.message); recordMiss('manor', 'Manor Township', e); pmCarryApply('manor', 'Manor Township', MANOR_CARRY_MAX_MS); }
 
     // ----- 6d-1. MANOR TOWNSHIP curated overrides (2026-10-20) -----
     // Runs AFTER the try/catch so it sees harvested rows AND carry-forward rows.
@@ -9570,6 +9634,9 @@ async function runScraper() {
                 manor: pmCarry.ok.manor ? nowIsoForLastGood : (prevLastGood.manor || null),   // 2026-10-07
                 eckert: pmCarry.ok.eckert ? nowIsoForLastGood : (prevLastGood.eckert || null)   // 2026-11-09
             },
+            // sourceLastTry (2026-12-15): when the Manor calendar was last ASKED for, good or bad.
+            // Later than sourceLastGood.manor = the last try failed (manorFetchPlan waits 2 h).
+            sourceLastTry: { manor: pmCarry.manorTried ? nowIsoForLastGood : ((previous && previous.sourceLastTry && previous.sourceLastTry.manor) || null) },
             // sideLastGood / feedRows (2026-12-08, phase 3): side-file and link stamps, and the
             // fetched rows of keepRows sources (a failed source keeps its previous stored rows).
             sideLastGood: { ...sideState.last },
@@ -9928,7 +9995,7 @@ async function runScraper() {
                 // never right; the 17:45Z 403 shipped 0 rows behind a green 9/9. Floor is low
                 // (typically ~40 rows). Carried-forward rows keep this RED -- the FEED failed.
                 const manorCount = bySourceCount('Manor');
-                add('manor.count', manorCount >= 10 && !pmCarry.manor, { value: manorCount, min: 10, ...(pmCarry.manor ? { carriedForward: pmCarry.manor } : {}) });
+                add('manor.count', manorCount >= 10 && !pmCarry.manor, { value: manorCount, min: 10, ...(pmCarry.manor ? { carriedForward: pmCarry.manor } : {}), ...(pmCarry.manorRested ? { reusedBetweenFetches: pmCarry.manorRested } : {}), ...(pmCarry.manorViaRelay ? { pagesViaRelay: pmCarry.manorViaRelay } : {}) });
                 const ratio = muHudlInWindow ? muHudlMatchCount / muHudlInWindow : null;
                 add('muHudl.pairRatio', muHudlInWindow < 10 || ratio >= 0.5, { matched: muHudlMatchCount, inWindow: muHudlInWindow, value: ratio === null ? null : Number(ratio.toFixed(2)), min: 0.5 });
                 add('pmHudl.matched', pmHudlWithBroadcasts === 0 || pmHudlMatched > 0, { matched: pmHudlMatched, withBroadcasts: pmHudlWithBroadcasts });

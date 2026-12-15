@@ -8,7 +8,13 @@
  * THIS file for the page and DreamHost fetches it. MaxPreps was tried the same
  * way and refuses DreamHost too, so it is not relayed.
  *
+ * 2026-12-15: three more fixed keys, manor-ical-1..3 - the pages of Manor Township's
+ * calendar export. manortownship.net's host refuses GitHub's build servers on and off
+ * (403 / 503 / timeouts), so scrape.js asks here when its direct fetch fails. Each key
+ * has its own content check (RELAY_MUST_CONTAIN_BY_KEY).
+ *
  * Request:  score-relay.php?k=paw-boys   |   score-relay.php?k=paw-girls
+ *           score-relay.php?k=manor-ical-1  (-2, -3)
  *   The key picks one of the FIXED addresses below. No URL, host or path is
  *   ever taken from the request, so this is not an open proxy (same rule as
  *   livestats.php and wxcam.php).
@@ -31,6 +37,15 @@
 const RELAY_TARGETS = [
     'paw-boys'  => 'https://www.pa-wrestling.com/hs/teams/pennmanor/schedule.htm',
     'paw-girls' => 'https://www.pa-wrestling.com/hs-girls/teams/pennmanor/schedule.htm',
+    'manor-ical-1' => 'https://manortownship.net/calendar/list/?ical=1&tribe_event_display=list&tribe_paged=1',
+    'manor-ical-2' => 'https://manortownship.net/calendar/list/?ical=1&tribe_event_display=list&tribe_paged=2',
+    'manor-ical-3' => 'https://manortownship.net/calendar/list/?ical=1&tribe_event_display=list&tribe_paged=3',
+];
+// What a real copy of each page contains; keys not listed use RELAY_MUST_CONTAIN.
+const RELAY_MUST_CONTAIN_BY_KEY = [
+    'manor-ical-1' => 'BEGIN:VCALENDAR',
+    'manor-ical-2' => 'BEGIN:VCALENDAR',
+    'manor-ical-3' => 'BEGIN:VCALENDAR',
 ];
 const RELAY_MUST_CONTAIN    = 'listingTable';   // the schedule table; a challenge page lacks it
 const CACHE_TTL_SECONDS     = 1200;
@@ -58,6 +73,7 @@ function serve($html, $source, $ageSeconds) {
 
 $key = isset($_GET['k']) ? strtolower(trim((string) $_GET['k'])) : '';
 if (!isset(RELAY_TARGETS[$key])) fail(400, 'unknown key');
+$must = RELAY_MUST_CONTAIN_BY_KEY[$key] ?? RELAY_MUST_CONTAIN;
 
 $cachePath = sys_get_temp_dir() . '/millersville_score_relay_' . $key . '.html';
 $cacheAge  = file_exists($cachePath) ? time() - filemtime($cachePath) : null;
@@ -65,7 +81,7 @@ $cacheAge  = file_exists($cachePath) ? time() - filemtime($cachePath) : null;
 // Fresh copy -> serve it without touching the upstream.
 if ($cacheAge !== null && $cacheAge < CACHE_TTL_SECONDS) {
     $cached = @file_get_contents($cachePath);
-    if ($cached !== false && strpos($cached, RELAY_MUST_CONTAIN) !== false) serve($cached, 'cache', $cacheAge);
+    if ($cached !== false && strpos($cached, $must) !== false) serve($cached, 'cache', $cacheAge);
 }
 
 // Fetch the page.
@@ -90,7 +106,7 @@ if (function_exists('curl_init')) {
     $err = 'curl is not available';
 }
 
-$good = $body !== false && $code === 200 && strpos($body, RELAY_MUST_CONTAIN) !== false;
+$good = $body !== false && $code === 200 && strpos($body, $must) !== false;
 if ($good) {
     // Write through a temp file so a half-written page is never served.
     $tmp = $cachePath . '.' . getmypid() . '.tmp';
@@ -101,11 +117,11 @@ if ($good) {
 // Upstream failed -> last good copy, if it is recent enough.
 if ($cacheAge !== null && $cacheAge < STALE_MAX_SECONDS) {
     $cached = @file_get_contents($cachePath);
-    if ($cached !== false && strpos($cached, RELAY_MUST_CONTAIN) !== false) {
+    if ($cached !== false && strpos($cached, $must) !== false) {
         header('X-Relay-Upstream: ' . $code);
         serve($cached, 'stale', $cacheAge);
     }
 }
 
-$reason = $err !== '' ? $err : ($code !== 200 ? 'upstream HTTP ' . $code : 'schedule table not in the page (challenge page?)');
+$reason = $err !== '' ? $err : ($code !== 200 ? 'upstream HTTP ' . $code : 'expected content not in the page (challenge page?)');
 fail(502, $reason, $code);

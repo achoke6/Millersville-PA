@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:53:27.540Z",
+  "generatedAt": "2026-12-15T23:53:25.704Z",
   "totalEvents": 1752,
   "withDescription": 676,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-15T22:51:28.908Z"
+    "lastSyncAt": "2026-12-15T23:51:21.834Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-15T22:53:24.739Z"
+    "checkedAt": "2026-12-15T23:53:23.013Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -240,8 +240,7 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10,
-        "reusedBetweenFetches": 36
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -372,25 +371,16 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-15T22:52:44.117Z",
+    "generatedAt": "2026-12-15T23:52:27.256Z",
     "toleranceMin": 15,
     "hudlEntries": 102,
     "teamsLeveled": 5,
-    "checked": 30,
+    "checked": 29,
     "agree": 26,
     "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 4,
+    "flagCount": 3,
     "flags": [
-      {
-        "kind": "time",
-        "team": "Girls Varsity Basketball",
-        "title": "Girls Varsity Basketball vs Lebanon High School",
-        "key": "Girls Varsity Basketball vs Lebanon High School|2026-12-16T00:30:00.000Z",
-        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-vs-lebanon-high-school-4/",
-        "site": "Tue, Dec 15, 7:30 PM · Lebanon High School",
-        "hudl": "Tue, Dec 15, 5:55 PM · Lebanon High School"
-      },
       {
         "kind": "time",
         "team": "Girls Varsity Basketball",
@@ -421,7 +411,7 @@
     ]
   },
   "pmResults": {
-    "played": 113,
+    "played": 115,
     "withResult": 77,
     "teams": [
       {
@@ -516,17 +506,17 @@
       },
       {
         "team": "Boys Bowling",
-        "played": 3,
+        "played": 4,
         "withResult": 0,
         "sources": {},
-        "lastPlayed": "2026-12-10"
+        "lastPlayed": "2026-12-15"
       },
       {
         "team": "Girls Bowling",
-        "played": 3,
+        "played": 4,
         "withResult": 0,
         "sources": {},
-        "lastPlayed": "2026-12-10"
+        "lastPlayed": "2026-12-15"
       },
       {
         "team": "Girls Wrestling",

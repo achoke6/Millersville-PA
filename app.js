@@ -5362,17 +5362,6 @@ function spHighlightStrip(pool, level) {
         + (level === 'pm' ? `<a href="${SP_HL_ALL}" target="_blank" rel="noopener" class="sp-team-link">All on Hudl ↗</a>` : '') + `</div>`
         + `<div style="display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding-bottom:6px;">${cards}</div></div>`;
 }
-// Sidearm schedule pages by team label — the team view's "Schedule on MU
-// Athletics ↗" link for teams with no games in the feed yet. Genderless MU
-// roster entries whose Sidearm pages are split by gender (XC, Track) are omitted.
-const SP_MU_SLUG = {
-    'Baseball': 'baseball', 'Softball': 'softball', 'Football': 'football', 'Wrestling': 'wrestling',
-    'Volleyball': 'womens-volleyball', 'Field Hockey': 'field-hockey', 'Swimming': 'womens-swimming-and-diving', 'Lacrosse': 'womens-lacrosse',
-    "Men's Basketball": 'mens-basketball', "Women's Basketball": 'womens-basketball',
-    "Men's Soccer": 'mens-soccer', "Women's Soccer": 'womens-soccer',
-    "Men's Tennis": 'mens-tennis', "Women's Tennis": 'womens-tennis',
-    "Men's Golf": 'mens-golf', "Women's Golf": 'womens-golf'
-};
 function spStripTeamsFor(level) {
     const today = todayMidnight(), todayStr = toDateStr(today);
     const seasonStart = toDateStr(addDays(today, -SP_IN_SEASON_DAYS)), seasonEnd = toDateStr(addDays(today, SP_IN_SEASON_DAYS));
@@ -5636,8 +5625,6 @@ function renderTeamView() {
     const rec = spTeamRecord(varsity);
     const nowMs = Date.now();
     const nextUp = games.find(e => new Date(e.date).getTime() >= nowMs && !spIsScored(e));
-    const muSchedule = level === 'mu' ? (pool.map(e => e.sourceLink).find(u => /millersvilleathletics\.com\/sports\//i.test(u || ''))
-        || (SP_MU_SLUG[label] ? 'https://millersvilleathletics.com/sports/' + SP_MU_SLUG[label] + '/schedule' : '')) : '';
 
     let head = `<div class="sp-team-head">`
         + `<div class="sp-team-title"><span class="sp-team-icon">${icon}</span><span class="sp-team-name"><span>${escHtml(teamName)}</span>`
@@ -5662,11 +5649,11 @@ function renderTeamView() {
     }
     const foot = [];
     if (subs.length) foot.push(`<button type="button" class="sp-jv-toggle" onclick="spToggleTeamJV()" aria-expanded="${spTeamShowJV ? 'true' : 'false'}">JV (${subs.length}) ${spTeamShowJV ? '▾' : '▸'}</button>`);
-    if (muSchedule) foot.push(`<a href="${escHtml(muSchedule)}" target="_blank" rel="noopener" class="sp-team-link">Schedule on MU Athletics ↗</a>`);
-    // Team Instagram (2026-12-15): after the MU schedule link when there is one, else pushed right.
+    // The "Schedule on MU Athletics" link was removed 2026-12-15 (game rows link there; the schedule is on this page).
+    // Team Instagram (2026-12-15): pushed to the right of the foot row.
     spLoadTeamLinks();
     const igHandles = spTeamInstagram(level, label);
-    if (igHandles.length) foot.push(`<span style="display:inline-flex;gap:12px;flex-wrap:wrap;${muSchedule ? '' : 'margin-left:auto;'}">`
+    if (igHandles.length) foot.push(`<span style="display:inline-flex;gap:12px;flex-wrap:wrap;margin-left:auto;">`
         + igHandles.map(h => `<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener" class="sp-team-link" style="margin-left:0;" title="${escHtml(teamName)} on Instagram">📷 @${escHtml(h)} ↗</a>`).join('')
         + `</span>`);
     if (foot.length) head += `<div class="sp-team-foot">${foot.join('')}</div>`;

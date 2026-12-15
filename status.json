@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:53:14.443Z",
+  "generatedAt": "2026-12-15T03:55:33.103Z",
   "totalEvents": 1750,
   "withDescription": 677,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-15T02:51:16.456Z"
+    "lastSyncAt": "2026-12-15T03:51:23.418Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-15T02:53:11.131Z"
+    "checkedAt": "2026-12-15T03:55:18.623Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,6 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
+      "manor.count",
       "pmResults.carried"
     ],
     "checks": [
@@ -238,9 +239,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "carriedForward": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -264,9 +266,10 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 2,
-        "carriedForward": 2,
+        "value": 9,
+        "carriedForward": 9,
         "sources": [
+          "D3:Football",
           "PAW:Boys"
         ]
       }
@@ -344,7 +347,7 @@
       "date": "2027-11-03T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 6,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 436,
     "reasons": {
@@ -371,7 +374,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-15T02:52:16.467Z",
+    "generatedAt": "2026-12-15T03:52:24.865Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,
@@ -420,7 +423,7 @@
     ]
   },
   "pmResults": {
-    "played": 111,
+    "played": 113,
     "withResult": 77,
     "teams": [
       {
@@ -537,6 +540,13 @@
         "lastPlayed": "2026-12-09"
       },
       {
+        "team": "Boys Swimming",
+        "played": 2,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-12-14"
+      },
+      {
         "team": "Cheerleading",
         "played": 2,
         "withResult": 0,
@@ -551,29 +561,23 @@
         "lastPlayed": "2026-10-06"
       },
       {
+        "team": "Girls Swimming",
+        "played": 2,
+        "withResult": 0,
+        "sources": {},
+        "lastPlayed": "2026-12-14"
+      },
+      {
         "team": "Boys Golf",
         "played": 1,
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-09-16"
-      },
-      {
-        "team": "Boys Swimming",
-        "played": 1,
-        "withResult": 0,
-        "sources": {},
-        "lastPlayed": "2026-12-07"
-      },
-      {
-        "team": "Girls Swimming",
-        "played": 1,
-        "withResult": 0,
-        "sources": {},
-        "lastPlayed": "2026-12-07"
       }
     ],
-    "carried": 2,
+    "carried": 9,
     "carriedFrom": [
+      "D3:Football",
       "PAW:Boys"
     ]
   }

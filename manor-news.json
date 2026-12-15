@@ -1,0 +1,12 @@
+{
+  "_readme": "Manor Township news, read from the township's Facebook page by the weekday Facebook-scan Cowork task (PART 6). scripts/scrape.js merges .items into news.json as source 'Manor Township'. Each item: date (YYYY-MM-DD, or full ISO with offset), title, summary, link (the post's own https://www.facebook.com/ManorTownship/posts/... address). Newest first; the task removes items older than 45 days.",
+  "updated": "2026-12-15",
+  "items": [
+    {
+      "date": "2026-12-08T15:38:00-05:00",
+      "title": "Traffic Commission meeting on December 30 canceled",
+      "summary": "The Traffic Commission meeting scheduled for Wednesday, December 30, 2026 has been canceled.",
+      "link": "https://www.facebook.com/ManorTownship/posts/pfbid0UhpgjAm9bY64i1w5tVH1JaATbpd5AL5v6MikkwrL8qcyzpCZKgZ29v8VyJEm9SX1l"
+    }
+  ]
+}

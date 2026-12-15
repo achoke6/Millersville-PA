@@ -842,7 +842,8 @@ const feedSections = {
             // the "not typical for marauders — enable if interested" nag; favoriting
             // a sub here unlocks the source via SOURCE_UNLOCK_IDS below.
             newsCommunity: { label: 'Community News Sources', icon: '🌳', headingStyle: true, audience: 'townie', subs: [
-                {id:'news-pm',label:'Penn Manor',icon:'📰'},{id:'news-borough',label:'Borough',icon:'🌳'}
+                {id:'news-pm',label:'Penn Manor',icon:'📰'},{id:'news-borough',label:'Borough',icon:'🌳'},
+                {id:'news-manor',label:'Manor Twp.',icon:'🪶'}
             ]}
         }
     }
@@ -910,7 +911,8 @@ const SOURCE_UNLOCK_IDS = {
     // News page — Penn Manor and Borough news are community-side; hidden from
     // marauders by default. Each "unlocks" only via its matching news-* fav.
     'PM_NEWS':      ['news-pm'],
-    'BOROUGH_NEWS': ['news-borough']
+    'BOROUGH_NEWS': ['news-borough'],
+    'MANOR_NEWS':   ['news-manor']    // Manor Twp. news (2026-12-15)
 };
 
 // Uncommon-picker group key → the source keys its three-state selector
@@ -918,13 +920,15 @@ const SOURCE_UNLOCK_IDS = {
 // cross-cutting pref, not a source) keep the plain master checkbox.
 // Per-item since 2026-08-03: the group selector is a bulk set-all over each
 // chip's own 👁 Show bit (see UNCOMMON_SUB_SOURCES below).
+// The News page's "＋ Local news" pill flips these Show bits together (Manor added 2026-12-15).
+const LOCAL_NEWS_KEYS = ['PM_NEWS', 'BOROUGH_NEWS', 'MANOR_NEWS'];
 const UNCOMMON_GROUP_SOURCES = {
     pmev:    ['PM'],
     borough: ['Borough'],
     manor:   ['Manor'],
     other:   ['VFW','Phantom','Community','Raney','Jacks'],
     pm:      ['SP_PM'],
-    newsCommunity: ['PM_NEWS','BOROUGH_NEWS']
+    newsCommunity: ['PM_NEWS','BOROUGH_NEWS','MANOR_NEWS']
 };
 // 2026-11-12: the Events page row (EV_CHIPS, Where group) is the one place a Marauder
 // turns these sources on — its chips write the same shownSources keys. The ⚙️ modal
@@ -943,7 +947,7 @@ const EV_ROW_OWNED_SHOW = new Set(['pmev', 'borough', 'manor', 'other']);
 const UNCOMMON_SUB_SOURCES = {
     'other-vfw': 'VFW', 'other-phantom': 'Phantom', 'other-community': 'Community',
     'raney-cellars-all': 'Raney', 'jacks-tavern-all': 'Jacks',
-    'news-pm': 'PM_NEWS', 'news-borough': 'BOROUGH_NEWS',
+    'news-pm': 'PM_NEWS', 'news-borough': 'BOROUGH_NEWS', 'news-manor': 'MANOR_NEWS',
     'borough-all': 'Borough', 'manor-all': 'Manor'
 };
 function shownKeyForItem(id) { return UNCOMMON_SUB_SOURCES[id] || id; }
@@ -986,7 +990,7 @@ function isSourceHiddenByAffiliation(source) {
     // to both audiences by default, so its Events-page chip is a plain filter.
     return source === 'PM' || source === 'Borough' || source === 'Manor' || source === 'VFW' || source === 'SP_PM'
         || source === 'Community' || source === 'Raney' || source === 'Jacks'
-        || source === 'PM_NEWS' || source === 'BOROUGH_NEWS';
+        || source === 'PM_NEWS' || source === 'BOROUGH_NEWS' || source === 'MANOR_NEWS';
 }
 // Does the user have a favorite that "unlocks" this hidden source?
 function hasFavInSource(source) {
@@ -1147,6 +1151,7 @@ function isNewsFromHiddenSource(n) {
     if (!n || !n.source) return false;
     if (n.source === 'Penn Manor News' && isSourceHidden('PM_NEWS')) return true;
     if (n.source === 'Millersville Borough' && isSourceHidden('BOROUGH_NEWS')) return true;
+    if (n.source === 'Manor Township' && isSourceHidden('MANOR_NEWS')) return true;
     return false;
 }
 
@@ -1628,7 +1633,8 @@ function newsMatchesFeed(n) {
     if (!feedPrefs || feedPrefs.length === 0) return true;
     const sourceMap = {
         'Millersville News':'news-mu','The Snapper':'news-snapper','MU Athletics':'news-athletics',
-        'MU Review':'news-review','Penn Manor News':'news-pm','Millersville Borough':'news-borough'
+        'MU Review':'news-review','Penn Manor News':'news-pm','Millersville Borough':'news-borough',
+        'Manor Township':'news-manor'
     };
     return feedPrefs.includes(sourceMap[n.source] || '');
 }
@@ -6661,7 +6667,7 @@ function renderHomeUI(){
     if(latestNews.length === 0){
         newsContainer.innerHTML = '<p class="home-empty">No news available</p>';
     } else {
-        const sourceDisplay = {'Millersville News':'MU','The Snapper':'Snapper','MU Athletics':'MU Athletics','MU Review':'MU Review','Penn Manor News':'PM','Millersville Borough':'Borough'};
+        const sourceDisplay = {'Millersville News':'MU','The Snapper':'Snapper','MU Athletics':'MU Athletics','MU Review':'MU Review','Penn Manor News':'PM','Millersville Borough':'Borough','Manor Township':'Manor Twp.'};
         newsContainer.innerHTML = latestNews.map(n => {
             const src = sourceDisplay[n.source] || n.source;
             return `<a href="${escHtml(n.link)}" target="_blank" class="home-news-item"><span class="home-news-src">${escHtml(src)}</span><span class="home-news-title">${escHtml(decodeEntities(n.title))}</span></a>`;
@@ -7962,19 +7968,22 @@ function buildNewsCard(n) {
 // newsSource back to 'All' if the currently-selected source just got hidden
 // (e.g. user switched affiliation while on the Penn Manor pill).
 window.toggleLocalNews = function() {
-    const on = shownSources.has('PM_NEWS') || shownSources.has('BOROUGH_NEWS');
-    if (on) { shownSources.delete('PM_NEWS'); shownSources.delete('BOROUGH_NEWS'); }
-    else { shownSources.add('PM_NEWS'); shownSources.add('BOROUGH_NEWS'); }
+    const on = LOCAL_NEWS_KEYS.some(k => shownSources.has(k));
+    if (on) { LOCAL_NEWS_KEYS.forEach(k => shownSources.delete(k)); }
+    else { LOCAL_NEWS_KEYS.forEach(k => shownSources.add(k)); }
     saveShownSources();
     renderNewsUI();
 };
 function updateNewsSourcePills() {
     const pmBtn = document.querySelector('#news-source-group .src-btn[data-feed="news-pm"]');
     const boBtn = document.querySelector('#news-source-group .src-btn[data-feed="news-borough"]');
+    const mnBtn = document.querySelector('#news-source-group .src-btn[data-feed="news-manor"]');
     const pmHidden = isSourceHidden('PM_NEWS');
     const boHidden = isSourceHidden('BOROUGH_NEWS');
+    const mnHidden = isSourceHidden('MANOR_NEWS');
     if (pmBtn) pmBtn.style.display = pmHidden ? 'none' : '';
     if (boBtn) boBtn.style.display = boHidden ? 'none' : '';
+    if (mnBtn) mnBtn.style.display = mnHidden ? 'none' : '';
     // "＋ Local news" (2026-11-13, Follow vs See): Marauders SEE Penn Manor + Borough news from
     // here — the PM_NEWS / BOROUGH_NEWS Show bits, replacing the community-news 👁 in ⚙️.
     const grp = document.getElementById('news-source-group');
@@ -7989,7 +7998,7 @@ function updateNewsSourcePills() {
     }
     if (loc) {
         const show = viewerIsMarauder();
-        const on = shownSources.has('PM_NEWS') || shownSources.has('BOROUGH_NEWS');
+        const on = LOCAL_NEWS_KEYS.some(k => shownSources.has(k));
         loc.style.display = show ? '' : 'none';
         loc.style.borderStyle = on ? 'solid' : 'dashed';
         loc.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -7997,7 +8006,8 @@ function updateNewsSourcePills() {
     }
     // If the active pill just got hidden, fall back to "All".
     if ((pmHidden && newsSource === 'Penn Manor News') ||
-        (boHidden && newsSource === 'Millersville Borough')) {
+        (boHidden && newsSource === 'Millersville Borough') ||
+        (mnHidden && newsSource === 'Manor Township')) {
         newsSource = 'All';
         document.querySelectorAll('#news-source-group .src-btn').forEach(b => b.classList.remove('active'));
         const allBtn = document.querySelector('#news-source-group .src-btn');

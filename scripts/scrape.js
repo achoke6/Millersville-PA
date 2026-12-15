@@ -10574,6 +10574,46 @@ async function runScraper() {
             console.log(`  ✅ PM News: ${Math.min(10, (xml.match(/<item>/g)||[]).length)} articles`);
         } catch (e) { console.error("❌ PM News RSS error:", e.message); recordMiss('newsPM', 'News: Penn Manor', e); }
 
+        // Manor Township news (2026-12-15). The township has no blog or feed — it posts news to
+        // Facebook, which a build cannot read. The weekday Facebook-scan Cowork task (PART 6)
+        // reads the page in a browser and keeps manor-news.json; this block only merges that
+        // file. No fetch, so nothing to carry forward: the file IS the last good data.
+        try {
+            const mnPath = path.join(__dirname, '../manor-news.json');
+            if (fs.existsSync(mnPath)) {
+                const mn = JSON.parse(fs.readFileSync(mnPath, 'utf8'));
+                const rows = Array.isArray(mn && mn.items) ? mn.items : [];
+                const cutoff = Date.now() - 45 * 86400000;
+                let kept = 0, skipped = 0;
+                for (const it of rows) {
+                    const title = String((it && it.title) || '').replace(/\s+/g, ' ').trim();
+                    const link = String((it && it.link) || '').trim();
+                    const rawDate = String((it && it.date) || '').trim();
+                    // A plain YYYY-MM-DD is read as noon Eastern so the day never slips.
+                    const when = new Date(/^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? rawDate + 'T12:00:00-05:00' : rawDate);
+                    if (!title || isNaN(when.getTime()) || !/^https:\/\/www\.facebook\.com\/ManorTownship\//.test(link)) {
+                        skipped++;
+                        console.log(`  ⏭️ Manor Twp. News: skipped a row (needs title + date + a facebook.com/ManorTownship link): "${title.slice(0, 60)}"`);
+                        continue;
+                    }
+                    if (when.getTime() < cutoff) { skipped++; continue; }   // older than 45 days
+                    if (kept >= 10) { skipped++; continue; }
+                    news.push({
+                        category: "Manor", source: "Manor Township",
+                        subCategory: '', tags: [],
+                        title, link,
+                        date: when.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }),
+                        sortDate: when.toISOString(),
+                        summary: newsSummary(it.summary || '')
+                    });
+                    kept++;
+                }
+                console.log(`  ✅ Manor Twp. News: ${kept} item(s) from manor-news.json (file updated ${(mn && mn.updated) || 'unknown'}${skipped ? `, ${skipped} skipped` : ''})`);
+            } else {
+                console.log('  ⏭️ Manor Twp. News: manor-news.json not found — skipped');
+            }
+        } catch (e) { console.error("❌ Manor Twp. News error:", e.message); recordMiss('newsManor', 'News: Manor Twp.', e); }
+
         // MU Athletics News (Sidearm RSS)
         try {
             const xml = await (await fetch('https://millersvilleathletics.com/rss', { headers: baseHeaders })).text();

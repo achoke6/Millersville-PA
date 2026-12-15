@@ -6022,8 +6022,8 @@ async function runScraper() {
                     // on and off. score-relay.php (DreamHost) fetches the same page under a fixed key.
                     // A STALE relay copy is refused - it would stamp old data as a fresh fetch.
                     if (page > 3) throw directErr;
-                    const rr = await fetch('https://millersville.app/score-relay.php?k=manor-ical-' + page, { headers: baseHeaders, signal: AbortSignal.timeout(30000) })
-                        .catch(e => ({ ok: false, status: 0, headers: { get: () => null }, relayErr: e.name === 'TimeoutError' || e.name === 'AbortError' ? 'timeout after 30s' : e.message }));
+                    const rr = await fetch('https://millersville.app/score-relay.php?k=manor-ical-' + page, { headers: baseHeaders, signal: AbortSignal.timeout(60000) })   // 60 s: the export takes ~20 s a page and the relay allows itself 45
+                        .catch(e => ({ ok: false, status: 0, headers: { get: () => null }, relayErr: e.name === 'TimeoutError' || e.name === 'AbortError' ? 'timeout after 60s' : e.message }));
                     const relaySrc = rr.headers.get('x-relay-source') || '';
                     const relayTxt = rr.ok ? await rr.text() : '';
                     if (!rr.ok || relaySrc === 'stale' || !/BEGIN:VCALENDAR/.test(relayTxt)) {
@@ -6060,6 +6060,14 @@ async function runScraper() {
         // health still 9/9. An empty harvest is a FAILURE -- throw so the catch
         // below carries the previous run's Manor rows forward (24h cap), exactly
         // like the Penn Manor general loader's zero-record throw.
+        // Partial harvest (2026-12-15, -2): page 1 in, a later page failed. That used to pass as a
+        // short list (30 of 36 rows) for an hour; on the 6-hour plan it would stand for six. When a
+        // full set can still be carried, refuse the short one - the catch carries and the plan retries
+        // in 2 h. With nothing to carry, the partial rows are better than none and go through.
+        if (manorFirstErr && Object.keys(allManorEvents).length > 0
+            && pmCarryForward(manorPrev.prevEvents, manorPrev.lastGood.manor, 'manor', Date.now(), MANOR_CARRY_MAX_MS).rows.length > 0) {
+            throw new Error(manorFirstErr + ' - partial harvest refused, last full set kept');
+        }
         if (Object.keys(allManorEvents).length === 0) throw new Error(manorFirstErr || 'Manor Township returned no events');
 
         let manorCount = 0;

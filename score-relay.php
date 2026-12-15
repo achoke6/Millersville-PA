@@ -41,6 +41,13 @@ const RELAY_TARGETS = [
     'manor-ical-2' => 'https://manortownship.net/calendar/list/?ical=1&tribe_event_display=list&tribe_paged=2',
     'manor-ical-3' => 'https://manortownship.net/calendar/list/?ical=1&tribe_event_display=list&tribe_paged=3',
 ];
+// Seconds allowed per fetch; keys not listed use FETCH_TIMEOUT_SECONDS. The township's
+// calendar export takes about 20 s a page (measured 2026-12-15), so 15 s was too short.
+const RELAY_TIMEOUT_BY_KEY = [
+    'manor-ical-1' => 45,
+    'manor-ical-2' => 45,
+    'manor-ical-3' => 45,
+];
 // What a real copy of each page contains; keys not listed use RELAY_MUST_CONTAIN.
 const RELAY_MUST_CONTAIN_BY_KEY = [
     'manor-ical-1' => 'BEGIN:VCALENDAR',
@@ -74,6 +81,8 @@ function serve($html, $source, $ageSeconds) {
 $key = isset($_GET['k']) ? strtolower(trim((string) $_GET['k'])) : '';
 if (!isset(RELAY_TARGETS[$key])) fail(400, 'unknown key');
 $must = RELAY_MUST_CONTAIN_BY_KEY[$key] ?? RELAY_MUST_CONTAIN;
+$fetchTimeout = RELAY_TIMEOUT_BY_KEY[$key] ?? FETCH_TIMEOUT_SECONDS;
+@set_time_limit($fetchTimeout + 15);
 
 $cachePath = sys_get_temp_dir() . '/millersville_score_relay_' . $key . '.html';
 $cacheAge  = file_exists($cachePath) ? time() - filemtime($cachePath) : null;
@@ -93,7 +102,7 @@ if (function_exists('curl_init')) {
         CURLOPT_FOLLOWLOCATION => true,
         CURLOPT_MAXREDIRS      => 3,
         CURLOPT_CONNECTTIMEOUT => 8,
-        CURLOPT_TIMEOUT        => FETCH_TIMEOUT_SECONDS,
+        CURLOPT_TIMEOUT        => $fetchTimeout,
         CURLOPT_ENCODING       => '',
         CURLOPT_USERAGENT      => RELAY_UA,
         CURLOPT_HTTPHEADER     => ['Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language: en-US,en;q=0.9'],

@@ -3768,8 +3768,8 @@
     },
     {
       "date": "2026-12-15",
-      "ts": "2026-12-15T15:18:28.809Z",
-      "totalEvents": 1750,
+      "ts": "2026-12-15T15:53:47.198Z",
+      "totalEvents": 1744,
       "sources": {
         "muAthletics": 357,
         "muCalendar": 184,
@@ -3780,7 +3780,7 @@
         "pennManor": 577,
         "borough": 38,
         "vfw": 9,
-        "phantomPower": 18,
+        "phantomPower": 12,
         "community": 13,
         "manor": 36,
         "raneyCellars": 6,
@@ -3797,40 +3797,48 @@
         "pennManor": "2027-12-10",
         "borough": "2027-10-31",
         "vfw": "2027-02-21",
-        "phantomPower": "2027-04-30",
+        "phantomPower": "2027-01-17",
         "community": "2027-05-16",
         "manor": "2027-12-07",
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 13,
+      "runs": 14,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 13,
+          "count": 14,
           "partial": 0,
-          "lastTs": "2026-12-15T15:18:37.847Z",
-          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)",
+          "lastTs": "2026-12-15T15:54:00.584Z",
+          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed",
           "lastCarried": 2
         },
         "manor": {
           "label": "Manor Township",
-          "count": 4,
+          "count": 5,
           "partial": 1,
-          "lastTs": "2026-12-15T15:18:37.847Z",
-          "lastError": "page 1: Request failed with status code 503",
+          "lastTs": "2026-12-15T15:54:00.584Z",
+          "lastError": "page 1: Request failed with status code 403",
           "lastCarried": 36
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 3,
-          "lastTs": "2026-12-15T14:53:47.256Z",
+          "partial": 4,
+          "lastTs": "2026-12-15T15:54:00.584Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 66
+        },
+        "newsBorough": {
+          "label": "News: Borough",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-15T15:54:00.584Z",
+          "lastError": "fetch failed",
+          "lastCarried": 10
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-15T15:18:28.809Z"
+  "lastUpdated": "2026-12-15T15:53:47.198Z"
 }

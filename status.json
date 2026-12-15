@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T15:18:28.809Z",
-  "totalEvents": 1750,
+  "generatedAt": "2026-12-15T15:53:47.198Z",
+  "totalEvents": 1744,
   "withDescription": 677,
   "withImage": 137,
   "familyFriendly": 51,
@@ -8,7 +8,7 @@
     "learn": 57,
     "arts": 88,
     "greek": 14,
-    "music": 93,
+    "music": 87,
     "causes": 27,
     "civic": 85,
     "food": 114,
@@ -27,7 +27,7 @@
     "pennManor": 577,
     "borough": 38,
     "vfw": 9,
-    "phantomPower": 18,
+    "phantomPower": 12,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-18T00:30:00.000Z",
-      "latest": "2027-04-30T00:00:00.000Z"
+      "latest": "2027-01-17T01:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 1
     },
     "phantomPower": {
-      "newest": "2027-04-30",
-      "daysSinceMoved": 13
+      "newest": "2027-01-17",
+      "daysSinceMoved": 0
     },
     "community": {
       "newest": "2027-05-16",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-15T15:15:50.720Z"
+    "lastSyncAt": "2026-12-15T15:51:26.311Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-15T15:18:26.087Z"
+    "checkedAt": "2026-12-15T15:53:24.545Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -266,57 +266,23 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 2,
-        "carriedForward": 2,
+        "value": 68,
+        "carriedForward": 68,
         "sources": [
+          "D3:Tennis - Girls",
+          "D3:Field Hockey",
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Football",
+          "D3:Volleyball - Girls",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls",
           "PAW:Boys"
         ]
       }
     ]
   },
   "recentlyAdded": [
-    {
-      "key": "White Beast|2027-01-24T01:00:00.000Z",
-      "firstSeenAt": "2026-12-15T02:53:14.441Z",
-      "title": "White Beast",
-      "source": "Other",
-      "date": "2027-01-24T01:00:00.000Z"
-    },
-    {
-      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T02:53:14.441Z",
-      "title": "The Filthy Heathens",
-      "source": "Other",
-      "date": "2027-03-22T00:00:00.000Z"
-    },
-    {
-      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T02:53:14.441Z",
-      "title": "L.A. Guns",
-      "source": "Other",
-      "date": "2027-04-02T00:00:00.000Z"
-    },
-    {
-      "key": "Gutalax|2027-04-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T02:53:14.441Z",
-      "title": "Gutalax",
-      "source": "Other",
-      "date": "2027-04-04T00:00:00.000Z"
-    },
-    {
-      "key": "Cursive|2027-04-29T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T02:53:14.441Z",
-      "title": "Cursive",
-      "source": "Other",
-      "date": "2027-04-29T00:00:00.000Z"
-    },
-    {
-      "key": "Priest|2027-04-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T02:53:14.441Z",
-      "title": "Priest",
-      "source": "Other",
-      "date": "2027-04-30T00:00:00.000Z"
-    },
     {
       "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
       "firstSeenAt": "2026-12-14T18:05:53.284Z",
@@ -344,6 +310,48 @@
       "title": "Zoning Hearing Board",
       "source": "Manor",
       "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-14T18:05:53.284Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-14T18:05:53.284Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-14T18:05:53.284Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Wrestling vs Pitt-Johnstown|2027-01-30T19:00:00.000Z",
+      "firstSeenAt": "2026-12-14T17:53:42.725Z",
+      "title": "Millersville University Wrestling vs Pitt-Johnstown",
+      "source": "MU",
+      "date": "2027-01-30T19:00:00.000Z"
+    },
+    {
+      "key": "MU Women's Basketball Lil' Marauder Holiday Clinic|2026-12-29T20:00:00.000Z",
+      "firstSeenAt": "2026-12-14T14:23:08.199Z",
+      "title": "MU Women's Basketball Lil' Marauder Holiday Clinic",
+      "source": "MU",
+      "date": "2026-12-29T20:00:00.000Z"
+    },
+    {
+      "key": "The Frank Sinatra Show starring Rich DeSimone|2027-02-12T22:00:00.000Z",
+      "firstSeenAt": "2026-12-14T14:23:08.199Z",
+      "title": "The Frank Sinatra Show starring Rich DeSimone",
+      "source": "Other",
+      "date": "2027-02-12T22:00:00.000Z"
     }
   ],
   "addedLastRun": 0,
@@ -373,7 +381,7 @@
     "other": 80
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-15T15:17:27.726Z",
+    "generatedAt": "2026-12-15T15:52:42.228Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,
@@ -574,8 +582,16 @@
         "lastPlayed": "2026-09-16"
       }
     ],
-    "carried": 2,
+    "carried": 68,
     "carriedFrom": [
+      "D3:Tennis - Girls",
+      "D3:Field Hockey",
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Football",
+      "D3:Volleyball - Girls",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls",
       "PAW:Boys"
     ]
   }

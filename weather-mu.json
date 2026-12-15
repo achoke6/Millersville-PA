@@ -1,27 +1,27 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Monday, December 14, 2026 at 01:00 PM (Kyle Elliott, Meteorologist)",
+    "issued": "Tuesday, December 15, 2026 at 07:37 AM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
-        "period": "This afternoon",
-        "text": "Windy and mild with periods of rain, some heavy at times. High: 58-62"
+        "period": "Today",
+        "text": "Mostly cloudy and warm with showers and periods of light rain after midday. High: 62-66"
       },
       {
         "period": "Tonight",
-        "text": "Cloudy, breezy and warm with rain ending early in the evening. Low: 56-60"
-      },
-      {
-        "period": "Tuesday",
-        "text": "Mostly cloudy and warm with periods of rain. High: 62-66"
-      },
-      {
-        "period": "Tuesday Night",
-        "text": "Mainly cloudy and turning breezy with rain tapering off around midnight. Low: 38-42"
+        "text": "Mainly cloudy and turning breezy with light rain ending around midnight. Low: 38-42"
       },
       {
         "period": "Wednesday",
-        "text": "Windy and much colder with intervals of clouds and sunshine. High: 42-46"
+        "text": "Windy and colder with clouds giving way to partial clearing in the afternoon High: 42-46"
+      },
+      {
+        "period": "Wednesday Night",
+        "text": "Mainly clear with winds subsiding in the evening. Low: 24-28"
+      },
+      {
+        "period": "Thursday",
+        "text": "Mostly sunny and seasonable. High: 42-46"
       }
     ]
   },
@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "07:00",
+      "temp": "61",
+      "dewpoint": "59",
+      "rh": "94",
+      "windDir": "SW",
+      "windSpeed": "3",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "06:00",
       "temp": "61",
       "dewpoint": "59",
@@ -178,17 +189,6 @@
       "rh": "94",
       "windDir": "SW",
       "windSpeed": "4",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "01:00",
-      "temp": "60",
-      "dewpoint": "59",
-      "rh": "96",
-      "windDir": "SW",
-      "windSpeed": "5",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
@@ -400,5 +400,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-15T11:51:26.566Z"
+  "updated": "2026-12-15T12:51:21.904Z"
 }

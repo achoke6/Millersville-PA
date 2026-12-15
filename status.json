@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:54:22.961Z",
+  "generatedAt": "2026-12-15T17:55:41.036Z",
   "totalEvents": 1749,
   "withDescription": 676,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-15T16:51:55.593Z"
+    "lastSyncAt": "2026-12-15T17:51:19.040Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-15T16:54:19.752Z"
+    "checkedAt": "2026-12-15T17:55:26.950Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,6 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
+      "manor.count",
       "pmResults.carried"
     ],
     "checks": [
@@ -238,9 +239,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "carriedForward": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -264,9 +266,10 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 2,
-        "carriedForward": 2,
+        "value": 9,
+        "carriedForward": 9,
         "sources": [
+          "D3:Football",
           "PAW:Boys"
         ]
       }
@@ -344,7 +347,7 @@
       "date": "2027-04-04T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 6,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 436,
     "reasons": {
@@ -371,7 +374,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-15T16:53:17.033Z",
+    "generatedAt": "2026-12-15T17:52:27.029Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,
@@ -572,8 +575,9 @@
         "lastPlayed": "2026-09-16"
       }
     ],
-    "carried": 2,
+    "carried": 9,
     "carriedFrom": [
+      "D3:Football",
       "PAW:Boys"
     ]
   }

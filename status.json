@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T16:47:56.540Z",
-  "totalEvents": 1743,
+  "generatedAt": "2026-12-15T16:54:22.961Z",
+  "totalEvents": 1749,
   "withDescription": 676,
   "withImage": 137,
   "familyFriendly": 51,
@@ -10,7 +10,7 @@
     "greek": 14,
     "music": 93,
     "causes": 27,
-    "civic": 81,
+    "civic": 85,
     "food": 113,
     "crafts": 12,
     "active": 4,
@@ -29,7 +29,7 @@
     "vfw": 9,
     "phantomPower": 18,
     "community": 13,
-    "manor": 30,
+    "manor": 36,
     "raneyCellars": 6,
     "theBackyard": 22,
     "muHudlBroadcasts": 118
@@ -81,7 +81,7 @@
     },
     "manor": {
       "earliest": "2026-12-30T13:30:00.000Z",
-      "latest": "2027-10-06T23:00:00.000Z"
+      "latest": "2027-12-07T00:00:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
@@ -138,8 +138,8 @@
       "daysSinceMoved": 35
     },
     "manor": {
-      "newest": "2027-10-06",
-      "daysSinceMoved": 70
+      "newest": "2027-12-07",
+      "daysSinceMoved": 8
     },
     "raneyCellars": {
       "newest": "2026-12-10",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-15T16:45:15.436Z"
+    "lastSyncAt": "2026-12-15T16:51:55.593Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-15T16:47:53.456Z"
+    "checkedAt": "2026-12-15T16:54:19.752Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -239,7 +239,7 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 30,
+        "value": 36,
         "min": 10
       },
       {
@@ -274,6 +274,48 @@
   },
   "recentlyAdded": [
     {
+      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
+      "firstSeenAt": "2026-12-15T16:54:22.959Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-10-27T12:30:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
+      "firstSeenAt": "2026-12-15T16:54:22.959Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-11-01T23:00:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
+      "firstSeenAt": "2026-12-15T16:54:22.959Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-11-03T23:00:00.000Z"
+    },
+    {
+      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
+      "firstSeenAt": "2026-12-15T16:54:22.959Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-11-24T13:30:00.000Z"
+    },
+    {
+      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-15T16:54:22.959Z",
+      "title": "Zoning Hearing Board",
+      "source": "Manor",
+      "date": "2027-12-02T00:00:00.000Z"
+    },
+    {
+      "key": "Supervisors Meeting|2027-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-15T16:54:22.959Z",
+      "title": "Supervisors Meeting",
+      "source": "Manor",
+      "date": "2027-12-07T00:00:00.000Z"
+    },
+    {
       "key": "White Beast|2027-01-24T01:00:00.000Z",
       "firstSeenAt": "2026-12-15T16:16:10.070Z",
       "title": "White Beast",
@@ -300,51 +342,9 @@
       "title": "Gutalax",
       "source": "Other",
       "date": "2027-04-04T00:00:00.000Z"
-    },
-    {
-      "key": "Cursive|2027-04-29T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T16:16:10.070Z",
-      "title": "Cursive",
-      "source": "Other",
-      "date": "2027-04-29T00:00:00.000Z"
-    },
-    {
-      "key": "Priest|2027-04-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T16:16:10.070Z",
-      "title": "Priest",
-      "source": "Other",
-      "date": "2027-04-30T00:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-10-06T23:00:00.000Z",
-      "firstSeenAt": "2026-12-14T18:05:53.284Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-10-06T23:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Wrestling vs Pitt-Johnstown|2027-01-30T19:00:00.000Z",
-      "firstSeenAt": "2026-12-14T17:53:42.725Z",
-      "title": "Millersville University Wrestling vs Pitt-Johnstown",
-      "source": "MU",
-      "date": "2027-01-30T19:00:00.000Z"
-    },
-    {
-      "key": "MU Women's Basketball Lil' Marauder Holiday Clinic|2026-12-29T20:00:00.000Z",
-      "firstSeenAt": "2026-12-14T14:23:08.199Z",
-      "title": "MU Women's Basketball Lil' Marauder Holiday Clinic",
-      "source": "MU",
-      "date": "2026-12-29T20:00:00.000Z"
-    },
-    {
-      "key": "The Frank Sinatra Show starring Rich DeSimone|2027-02-12T22:00:00.000Z",
-      "firstSeenAt": "2026-12-14T14:23:08.199Z",
-      "title": "The Frank Sinatra Show starring Rich DeSimone",
-      "source": "Other",
-      "date": "2027-02-12T22:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 6,
   "skippedByRule": {
     "total": 436,
     "reasons": {
@@ -371,7 +371,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-15T16:46:24.444Z",
+    "generatedAt": "2026-12-15T16:53:17.033Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,

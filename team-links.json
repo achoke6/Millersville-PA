@@ -1,0 +1,31 @@
+{
+  "_readme": "Team Instagram accounts shown as links on the Sports team pages. Hand-edited. Under instagram.pm (Penn Manor) and instagram.mu (Millersville University), each key is the team name exactly as its team page shows it WITHOUT the school word (\"Boys Soccer\", \"Women's Basketball\", \"Track & Field\"), and the value is a list of Instagram handles without the @. One account may sit under several teams. A handle may use letters, digits, dots and underscores only. Added 2026-12-15 from Adam's list.",
+  "instagram": {
+    "pm": {
+      "Field Hockey": ["pennmanorfh"],
+      "Football": ["pennmanorfootball.mpgc", "pennmanorcomets"],
+      "Boys Soccer": ["pmboyssoccer"],
+      "Girls Soccer": ["pennmanorgsoc"],
+      "Girls Volleyball": ["pennmanorgirlsvolleyball"],
+      "Girls Wrestling": ["pennmanorgirlswrestling"],
+      "Baseball": ["pennmanorbaseball"],
+      "Boys Lacrosse": ["pmlax"],
+      "Girls Lacrosse": ["pennmanorgirlslax"],
+      "Swimming": ["pennmanorswimming"],
+      "Boys Tennis": ["pennmanortennis"],
+      "Girls Tennis": ["pennmanortennis"]
+    },
+    "mu": {
+      "Baseball": ["villebaseball"],
+      "Football": ["millersvillefootball"],
+      "Men's Basketball": ["millersvillembb"],
+      "Men's Soccer": ["villesoccer"],
+      "Softball": ["mvillesoftball"],
+      "Swimming": ["ville_swim"],
+      "Track & Field": ["healthyhappymuxctf"],
+      "Cross Country": ["healthyhappymuxctf"],
+      "Volleyball": ["villevolleyball"],
+      "Wrestling": ["villewrestling"]
+    }
+  }
+}

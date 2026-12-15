@@ -5585,6 +5585,23 @@ window.spTeamStar = function(prefId, btn) {
     toggleCardFavorite(prefId, btn);
     renderTeamStrip();
 };
+// ---- Team Instagram links (2026-12-15) -----------------------------------------
+// team-links.json (hand-edited): { instagram: { pm: { "<team label>": ["handle", ...] }, mu: {...} } }.
+// Loaded once, the first time a team page opens; the page re-renders when it arrives. Only a
+// plain handle (letters, digits, dot, underscore) ever becomes a link. No file = no links.
+let spTeamLinks = null, spTeamLinksAsked = false;
+function spLoadTeamLinks() {
+    if (spTeamLinksAsked) return;
+    spTeamLinksAsked = true;
+    fetch('team-links.json', { cache: 'no-store' })
+        .then(r => (r.ok ? r.json() : null))
+        .then(j => { spTeamLinks = (j && j.instagram) || {}; }, () => { spTeamLinks = {}; })
+        .then(() => { if (spSportTag && document.querySelector('#sp-events-container .sp-team-head')) renderSports(); });
+}
+function spTeamInstagram(level, label) {
+    const list = spTeamLinks && spTeamLinks[level] && spTeamLinks[level][label];
+    return (Array.isArray(list) ? list : []).filter(h => typeof h === 'string' && /^[A-Za-z0-9._]{1,30}$/.test(h));
+}
 function renderTeamView() {
     const container = document.getElementById('sp-events-container');
     if (!container) return;
@@ -5646,6 +5663,12 @@ function renderTeamView() {
     const foot = [];
     if (subs.length) foot.push(`<button type="button" class="sp-jv-toggle" onclick="spToggleTeamJV()" aria-expanded="${spTeamShowJV ? 'true' : 'false'}">JV (${subs.length}) ${spTeamShowJV ? '▾' : '▸'}</button>`);
     if (muSchedule) foot.push(`<a href="${escHtml(muSchedule)}" target="_blank" rel="noopener" class="sp-team-link">Schedule on MU Athletics ↗</a>`);
+    // Team Instagram (2026-12-15): after the MU schedule link when there is one, else pushed right.
+    spLoadTeamLinks();
+    const igHandles = spTeamInstagram(level, label);
+    if (igHandles.length) foot.push(`<span style="display:inline-flex;gap:12px;flex-wrap:wrap;${muSchedule ? '' : 'margin-left:auto;'}">`
+        + igHandles.map(h => `<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener" class="sp-team-link" style="margin-left:0;" title="${escHtml(teamName)} on Instagram">📷 @${escHtml(h)} ↗</a>`).join('')
+        + `</span>`);
     if (foot.length) head += `<div class="sp-team-foot">${foot.join('')}</div>`;
     head += `</div>`;
 

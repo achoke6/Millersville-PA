@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:55:41.036Z",
+  "generatedAt": "2026-12-15T18:53:14.188Z",
   "totalEvents": 1749,
   "withDescription": 676,
   "withImage": 137,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-15T17:51:19.040Z"
+    "lastSyncAt": "2026-12-15T18:51:29.727Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-15T17:55:26.950Z"
+    "checkedAt": "2026-12-15T18:53:09.675Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -266,16 +266,30 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 9,
-        "carriedForward": 9,
+        "value": 68,
+        "carriedForward": 68,
         "sources": [
+          "D3:Tennis - Girls",
+          "D3:Field Hockey",
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
           "D3:Football",
+          "D3:Volleyball - Girls",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls",
           "PAW:Boys"
         ]
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Pequea Spring Music and Art Showcase|2027-04-08T22:00:00.000Z",
+      "firstSeenAt": "2026-12-15T18:53:14.186Z",
+      "title": "Pequea Spring Music and Art Showcase",
+      "source": "PM",
+      "date": "2027-04-08T22:00:00.000Z"
+    },
     {
       "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
       "firstSeenAt": "2026-12-15T16:54:22.959Z",
@@ -338,16 +352,9 @@
       "title": "L.A. Guns",
       "source": "Other",
       "date": "2027-04-02T00:00:00.000Z"
-    },
-    {
-      "key": "Gutalax|2027-04-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T16:16:10.070Z",
-      "title": "Gutalax",
-      "source": "Other",
-      "date": "2027-04-04T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 436,
     "reasons": {
@@ -374,7 +381,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-15T17:52:27.029Z",
+    "generatedAt": "2026-12-15T18:52:32.806Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,
@@ -575,9 +582,16 @@
         "lastPlayed": "2026-09-16"
       }
     ],
-    "carried": 9,
+    "carried": 68,
     "carriedFrom": [
+      "D3:Tennis - Girls",
+      "D3:Field Hockey",
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
       "D3:Football",
+      "D3:Volleyball - Girls",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls",
       "PAW:Boys"
     ]
   }

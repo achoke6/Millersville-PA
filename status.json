@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T20:44:35.377Z",
-  "totalEvents": 1749,
+  "generatedAt": "2026-12-15T20:53:18.061Z",
+  "totalEvents": 1752,
   "withDescription": 676,
   "withImage": 138,
   "familyFriendly": 51,
@@ -24,7 +24,7 @@
     "eckert": 4,
     "campsAlumni": 8,
     "muGetInvolved": 404,
-    "pennManor": 577,
+    "pennManor": 580,
     "borough": 38,
     "vfw": 9,
     "phantomPower": 18,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-15T20:42:33.852Z"
+    "lastSyncAt": "2026-12-15T20:51:17.380Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-15T20:44:32.491Z"
+    "checkedAt": "2026-12-15T20:53:15.176Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -232,7 +232,7 @@
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 99,
+        "value": 102,
         "min": 10,
         "skipped": false
       },
@@ -274,6 +274,27 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Eshleman Elementary House Meeting|2027-02-03T05:00:00.000Z",
+      "firstSeenAt": "2026-12-15T20:53:18.038Z",
+      "title": "Eshleman Elementary House Meeting",
+      "source": "PM",
+      "date": "2027-02-03T05:00:00.000Z"
+    },
+    {
+      "key": "Eshleman Elementary House Meeting|2027-03-19T04:00:00.000Z",
+      "firstSeenAt": "2026-12-15T20:53:18.038Z",
+      "title": "Eshleman Elementary House Meeting",
+      "source": "PM",
+      "date": "2027-03-19T04:00:00.000Z"
+    },
+    {
+      "key": "Eshleman Elementary House Meeting|2027-04-13T04:00:00.000Z",
+      "firstSeenAt": "2026-12-15T20:53:18.038Z",
+      "title": "Eshleman Elementary House Meeting",
+      "source": "PM",
+      "date": "2027-04-13T04:00:00.000Z"
+    },
     {
       "key": "White Beast|2027-01-24T01:00:00.000Z",
       "firstSeenAt": "2026-12-15T20:14:54.979Z",
@@ -322,30 +343,9 @@
       "title": "Pequea Spring Music and Art Showcase",
       "source": "PM",
       "date": "2027-04-08T22:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-15T16:54:22.959Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-15T16:54:22.959Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-15T16:54:22.959Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 3,
   "skippedByRule": {
     "total": 436,
     "reasons": {
@@ -372,7 +372,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-15T20:43:50.275Z",
+    "generatedAt": "2026-12-15T20:52:35.009Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,

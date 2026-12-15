@@ -1,11 +1,11 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Tuesday, December 15, 2026 at 07:37 AM (Kyle Elliott, Meteorologist)",
+    "issued": "Tuesday, December 15, 2026 at 11:28 AM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
-        "period": "Today",
-        "text": "Mostly cloudy and warm with showers and periods of light rain after midday. High: 62-66"
+        "period": "This afternoon",
+        "text": "Mostly cloudy and warm with passing showers. High: 62-66"
       },
       {
         "period": "Tonight",
@@ -128,6 +128,39 @@
   },
   "observations": [
     {
+      "time": "13:00",
+      "temp": "63",
+      "dewpoint": "56",
+      "rh": "78",
+      "windDir": "NNW",
+      "windSpeed": "4",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "12:00",
+      "temp": "62",
+      "dewpoint": "58",
+      "rh": "86",
+      "windDir": "W",
+      "windSpeed": "3",
+      "precip": "0.02",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "11:00",
+      "temp": "61",
+      "dewpoint": "59",
+      "rh": "94",
+      "windDir": "NW",
+      "windSpeed": "3",
+      "precip": "0.02",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "10:00",
       "temp": "61",
       "dewpoint": "60",
@@ -158,39 +191,6 @@
       "windSpeed": "4",
       "precip": "0.00",
       "visibility": "10.9",
-      "condition": "None"
-    },
-    {
-      "time": "07:00",
-      "temp": "61",
-      "dewpoint": "59",
-      "rh": "94",
-      "windDir": "SW",
-      "windSpeed": "3",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "06:00",
-      "temp": "61",
-      "dewpoint": "59",
-      "rh": "94",
-      "windDir": "SSW",
-      "windSpeed": "4",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "05:00",
-      "temp": "60",
-      "dewpoint": "59",
-      "rh": "96",
-      "windDir": "SSW",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "12 +",
       "condition": "None"
     }
   ],
@@ -360,9 +360,9 @@
     "yearMinDate": "January 21"
   },
   "discussion": {
-    "headline": "pleasant weekend to precede rainy, windy monday",
-    "dateLine": "11:30 a.m. Friday, December 11, 2026, Update",
-    "excerpt": "As expected, the middle of the week turned out mostly sunny and relatively pleasant with highs around 50°F both Tuesday and Wednesday. Skies turned mostly cloudy on Thursday, and a few showers dotted the Lower Susquehanna Valley during the afternoon and evening hours. The showers became more numerous Thursday night and then gradually tapered off this morning. …",
+    "headline": "windy and much colder on wednesday; tranquil pattern to follow",
+    "dateLine": "11:30 a.m. Tuesday, December 15, 2026",
+    "excerpt": "As expected, the third week of December kicked off on a breezy, mild and rainy note across the Lower Susquehanna Valley. A storm system tracked from the Ohio Valley into southeastern Canada over the past 24 hours and brought periods of moderate-to-heavy rain to northern MD and southeastern PA Monday afternoon. The wet weather tapered off Monday evening, but a widespread 0.75-1.50\" of rain fell across the entire region on Monday. …",
     "url": "https://www.millersville.edu/weathercenter/forecasts/weather-discussion.php"
   },
   "images": {
@@ -400,5 +400,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-15T15:51:28.423Z"
+  "updated": "2026-12-15T18:51:31.591Z"
 }

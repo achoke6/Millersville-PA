@@ -5497,6 +5497,7 @@ async function runScraper() {
 
         // ---- SOURCE 3: JamBase venue page (TERTIARY, may be blocked) ----
         const jbSeen = new Map(); // url -> { title, date } — used when JamBase works
+        let jbFailed = '';        // 2026-12-16: why JamBase gave nothing this run ('' = it answered)
         try {
             const jbRes = await fetch('https://www.jambase.com/venue/phantom-power', {
                 headers: baseHeaders,
@@ -5521,8 +5522,33 @@ async function runScraper() {
                 // Apr 2026 — log at debug level, not warning, since it's no
                 // longer the primary source.
                 console.log(`   JamBase: HTTP ${jbRes.status} (source tertiary, not fatal)`);
+                jbFailed = 'HTTP ' + jbRes.status;
             }
-        } catch (e) { /* silent — JamBase is best-effort */ }
+        } catch (e) { jbFailed = String((e && e.message) || e || 'no answer').slice(0, 80); }
+        // ---- JamBase carry-forward (2026-12-16) ----
+        // The 20:13Z 12-16 build: JamBase answered 403 and the six shows only JamBase lists
+        // left the site (19 -> 13 events) -- the whole-feed guard below never fires for that,
+        // because Eventbrite still answered. When JamBase fails, the JamBase-only rows of the
+        // previous build stand in, each for up to 7 days after JamBase last listed it
+        // (`jbSeenAt` on the row). They go through the same Eventbrite de-dupe and date window
+        // as fresh ones. One partial miss under its own key, so the status page shows it and
+        // the feed guard's own verdict is untouched.
+        const JB_CARRY_MAX_MS = 7 * 86400 * 1000;
+        let jbCarried = 0;
+        if (jbFailed) {
+            try {
+                for (const r of pmPrevLoad().prevEvents) {
+                    if (!r || r.location !== 'Phantom Power' || !/^https:\/\/www\.jambase\.com\/show\//.test(String(r.sourceLink || ''))) continue;
+                    const seenAt = r.jbSeenAt || new Date().toISOString();   // rows from before this change: the 7 days start now
+                    const d = new Date(r.date);
+                    if (isNaN(d.getTime()) || Date.now() - Date.parse(seenAt) > JB_CARRY_MAX_MS || jbSeen.has(r.sourceLink)) continue;
+                    jbSeen.set(r.sourceLink, { title: r.title, date: d, seenAt });
+                    jbCarried++;
+                }
+            } catch (_) { /* nothing to carry */ }
+            console.log(`   ${jbCarried ? '♻️' : '⚠️'} JamBase: ${jbFailed} — ${jbCarried} JamBase-only show(s) kept from the last build (7-day cap)`);
+            recordMiss('phantomJamBase', 'Phantom Power (JamBase listing)', jbFailed + (jbCarried ? ` [kept ${jbCarried} show(s)]` : ''), { partial: true });
+        }
 
         // ---- EMIT EVENTS: fetch each Eventbrite URL, extract details ----
         console.log(`   Processing ${allEventbriteUrls.size} unique Eventbrite URL(s)...`);
@@ -5570,7 +5596,8 @@ async function runScraper() {
                 tags: ["Other", "Live Music"],
                 price: "Ticket Required",
                 ticketLink: jbUrl,
-                sourceLink: jbUrl
+                sourceLink: jbUrl,
+                jbSeenAt: jb.seenAt || new Date().toISOString()   // 2026-12-16: when JamBase last listed it (carry cap)
             });
             ppCount++;
             jbOnlyCount++;

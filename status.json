@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:53:43.645Z",
+  "generatedAt": "2026-12-16T02:17:51.227Z",
   "totalEvents": 1737,
   "withDescription": 668,
   "withImage": 138,
@@ -152,8 +152,8 @@
   },
   "sports": {
     "total": 829,
-    "scored": 165,
-    "wins": 85,
+    "scored": 166,
+    "wins": 86,
     "losses": 70,
     "ties": 10
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-16T01:51:28.150Z"
+    "lastSyncAt": "2026-12-16T02:15:43.716Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-16T01:53:21.035Z"
+    "checkedAt": "2026-12-16T02:17:48.486Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -265,17 +265,9 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 66,
-        "carriedForward": 66,
+        "value": 2,
+        "carriedForward": 2,
         "sources": [
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Field Hockey",
-          "D3:Football",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls",
           "PAW:Boys"
         ]
       }
@@ -380,7 +372,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-16T01:52:40.207Z",
+    "generatedAt": "2026-12-16T02:17:07.644Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -565,16 +557,8 @@
         "lastPlayed": "2026-12-14"
       }
     ],
-    "carried": 66,
+    "carried": 2,
     "carriedFrom": [
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Field Hockey",
-      "D3:Football",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls",
       "PAW:Boys"
     ]
   }

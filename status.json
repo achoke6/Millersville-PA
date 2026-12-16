@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T10:53:14.594Z",
-  "totalEvents": 1731,
+  "generatedAt": "2026-12-16T11:53:03.314Z",
+  "totalEvents": 1737,
   "withDescription": 668,
   "withImage": 138,
   "familyFriendly": 51,
   "interests": {
-    "music": 87,
+    "music": 93,
     "causes": 27,
     "arts": 86,
     "greek": 13,
@@ -27,7 +27,7 @@
     "pennManor": 576,
     "borough": 38,
     "vfw": 9,
-    "phantomPower": 12,
+    "phantomPower": 18,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-18T00:30:00.000Z",
-      "latest": "2027-01-17T01:00:00.000Z"
+      "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 2
     },
     "phantomPower": {
-      "newest": "2027-01-17",
-      "daysSinceMoved": 0
+      "newest": "2027-04-30",
+      "daysSinceMoved": 14
     },
     "community": {
       "newest": "2027-05-16",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-16T10:51:26.959Z"
+    "lastSyncAt": "2026-12-16T11:51:26.255Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-16T10:53:09.461Z"
+    "checkedAt": "2026-12-16T11:52:59.900Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -265,23 +265,57 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 66,
-        "carriedForward": 66,
+        "value": 2,
+        "carriedForward": 2,
         "sources": [
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Field Hockey",
-          "D3:Football",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls",
           "PAW:Boys"
         ]
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "White Beast|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-16T11:53:03.311Z",
+      "title": "White Beast",
+      "source": "Other",
+      "date": "2027-01-24T01:00:00.000Z"
+    },
+    {
+      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T11:53:03.311Z",
+      "title": "The Filthy Heathens",
+      "source": "Other",
+      "date": "2027-03-22T00:00:00.000Z"
+    },
+    {
+      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T11:53:03.311Z",
+      "title": "L.A. Guns",
+      "source": "Other",
+      "date": "2027-04-02T00:00:00.000Z"
+    },
+    {
+      "key": "Gutalax|2027-04-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T11:53:03.311Z",
+      "title": "Gutalax",
+      "source": "Other",
+      "date": "2027-04-04T00:00:00.000Z"
+    },
+    {
+      "key": "Cursive|2027-04-29T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T11:53:03.311Z",
+      "title": "Cursive",
+      "source": "Other",
+      "date": "2027-04-29T00:00:00.000Z"
+    },
+    {
+      "key": "Priest|2027-04-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T11:53:03.311Z",
+      "title": "Priest",
+      "source": "Other",
+      "date": "2027-04-30T00:00:00.000Z"
+    },
     {
       "key": "Trivia Night|2027-01-06T01:00:00.000Z",
       "firstSeenAt": "2026-12-16T01:03:20.563Z",
@@ -309,51 +343,9 @@
       "title": "Eshleman Elementary House Meeting",
       "source": "PM",
       "date": "2027-04-13T04:00:00.000Z"
-    },
-    {
-      "key": "Pequea Spring Music and Art Showcase|2027-04-08T22:00:00.000Z",
-      "firstSeenAt": "2026-12-15T18:53:14.186Z",
-      "title": "Pequea Spring Music and Art Showcase",
-      "source": "PM",
-      "date": "2027-04-08T22:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-10-27T12:30:00.000Z",
-      "firstSeenAt": "2026-12-15T16:54:22.959Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-10-27T12:30:00.000Z"
-    },
-    {
-      "key": "Supervisors Meeting|2027-11-01T23:00:00.000Z",
-      "firstSeenAt": "2026-12-15T16:54:22.959Z",
-      "title": "Supervisors Meeting",
-      "source": "Manor",
-      "date": "2027-11-01T23:00:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-11-03T23:00:00.000Z",
-      "firstSeenAt": "2026-12-15T16:54:22.959Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-11-03T23:00:00.000Z"
-    },
-    {
-      "key": "Traffic Commission Meeting|2027-11-24T13:30:00.000Z",
-      "firstSeenAt": "2026-12-15T16:54:22.959Z",
-      "title": "Traffic Commission Meeting",
-      "source": "Manor",
-      "date": "2027-11-24T13:30:00.000Z"
-    },
-    {
-      "key": "Zoning Hearing Board|2027-12-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T16:54:22.959Z",
-      "title": "Zoning Hearing Board",
-      "source": "Manor",
-      "date": "2027-12-02T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 6,
   "skippedByRule": {
     "total": 430,
     "reasons": {
@@ -380,7 +372,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-16T10:52:33.754Z",
+    "generatedAt": "2026-12-16T11:52:24.802Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -567,16 +559,8 @@
         "lastPlayed": "2026-12-14"
       }
     ],
-    "carried": 66,
+    "carried": 2,
     "carriedFrom": [
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Field Hockey",
-      "D3:Football",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls",
       "PAW:Boys"
     ]
   }

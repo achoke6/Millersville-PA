@@ -3805,7 +3805,7 @@
     },
     {
       "date": "2026-12-16",
-      "ts": "2026-12-16T15:25:39.936Z",
+      "ts": "2026-12-16T19:54:13.513Z",
       "totalEvents": 1746,
       "sources": {
         "muAthletics": 355,
@@ -3840,13 +3840,13 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 12,
+      "runs": 19,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 12,
+          "count": 19,
           "partial": 0,
-          "lastTs": "2026-12-16T15:25:47.164Z",
+          "lastTs": "2026-12-16T19:54:22.064Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "dseRec": {
@@ -3859,13 +3859,21 @@
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2026-12-16T10:53:20.842Z",
+          "partial": 4,
+          "lastTs": "2026-12-16T19:54:22.064Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
-          "lastCarried": 64
+          "lastCarried": 66
+        },
+        "manor": {
+          "label": "Manor Township",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-16T19:54:22.064Z",
+          "lastError": "page 2: Request failed with status code 403; relay HTTP 502 (manortownship.net answered 503) - partial harvest refused, last full set kept",
+          "lastCarried": 36
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-16T15:25:39.936Z"
+  "lastUpdated": "2026-12-16T19:54:13.513Z"
 }

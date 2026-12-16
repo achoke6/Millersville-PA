@@ -126,7 +126,74 @@
       }
     ]
   },
-  "observations": [],
+  "observations": [
+    {
+      "time": "23:00",
+      "temp": "46",
+      "dewpoint": "42",
+      "rh": "85",
+      "windDir": "NW",
+      "windSpeed": "6",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "22:00",
+      "temp": "47",
+      "dewpoint": "44",
+      "rh": "88",
+      "windDir": "NNW",
+      "windSpeed": "5",
+      "precip": "0.01",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "21:00",
+      "temp": "47",
+      "dewpoint": "44",
+      "rh": "89",
+      "windDir": "NW",
+      "windSpeed": "3",
+      "precip": "0.01",
+      "visibility": "12 +",
+      "condition": "Light Showers Rain"
+    },
+    {
+      "time": "20:00",
+      "temp": "48",
+      "dewpoint": "45",
+      "rh": "90",
+      "windDir": "NNE",
+      "windSpeed": "8",
+      "precip": "0.02",
+      "visibility": "12 +",
+      "condition": "Light Rain"
+    },
+    {
+      "time": "19:00",
+      "temp": "51",
+      "dewpoint": "48",
+      "rh": "88",
+      "windDir": "NNW",
+      "windSpeed": "8",
+      "precip": "0.12",
+      "visibility": "12 +",
+      "condition": "Light Rain"
+    },
+    {
+      "time": "18:00",
+      "temp": "52",
+      "dewpoint": "52",
+      "rh": "98",
+      "windDir": "NW",
+      "windSpeed": "4",
+      "precip": "0.00",
+      "visibility": "10.1",
+      "condition": "Light Rain"
+    }
+  ],
   "dailySummary": {
     "monthLabel": "December 2026",
     "days": [
@@ -333,5 +400,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-16T04:01:47.053Z"
+  "updated": "2026-12-16T04:51:26.164Z"
 }

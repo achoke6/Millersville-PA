@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T20:00:14.515Z",
-  "totalEvents": 1746,
+  "generatedAt": "2026-12-16T20:13:55.241Z",
+  "totalEvents": 1740,
   "withDescription": 668,
   "withImage": 138,
   "familyFriendly": 51,
   "interests": {
-    "music": 93,
+    "music": 87,
     "causes": 27,
     "arts": 86,
     "greek": 13,
@@ -27,7 +27,7 @@
     "pennManor": 576,
     "borough": 47,
     "vfw": 9,
-    "phantomPower": 18,
+    "phantomPower": 12,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-18T00:30:00.000Z",
-      "latest": "2027-04-30T00:00:00.000Z"
+      "latest": "2027-01-17T01:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 2
     },
     "phantomPower": {
-      "newest": "2027-04-30",
-      "daysSinceMoved": 14
+      "newest": "2027-01-17",
+      "daysSinceMoved": 0
     },
     "community": {
       "newest": "2027-05-16",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-16T19:58:18.342Z"
+    "lastSyncAt": "2026-12-16T20:12:08.978Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-16T20:00:10.898Z"
+    "checkedAt": "2026-12-16T20:13:52.649Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,7 +184,8 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count"
+      "manor.count",
+      "pmResults.carried"
     ],
     "checks": [
       {
@@ -264,8 +265,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 66,
+        "carriedForward": 66,
+        "sources": [
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Field Hockey",
+          "D3:Football",
+          "D3:Tennis - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
@@ -276,48 +288,6 @@
       "title": "CGC: Meet the Greeks",
       "source": "MU",
       "date": "2026-09-18T18:00:00"
-    },
-    {
-      "key": "White Beast|2027-01-24T01:00:00.000Z",
-      "firstSeenAt": "2026-12-16T17:53:00.932Z",
-      "title": "White Beast",
-      "source": "Other",
-      "date": "2027-01-24T01:00:00.000Z"
-    },
-    {
-      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T17:53:00.932Z",
-      "title": "The Filthy Heathens",
-      "source": "Other",
-      "date": "2027-03-22T00:00:00.000Z"
-    },
-    {
-      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T17:53:00.932Z",
-      "title": "L.A. Guns",
-      "source": "Other",
-      "date": "2027-04-02T00:00:00.000Z"
-    },
-    {
-      "key": "Gutalax|2027-04-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T17:53:00.932Z",
-      "title": "Gutalax",
-      "source": "Other",
-      "date": "2027-04-04T00:00:00.000Z"
-    },
-    {
-      "key": "Cursive|2027-04-29T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T17:53:00.932Z",
-      "title": "Cursive",
-      "source": "Other",
-      "date": "2027-04-29T00:00:00.000Z"
-    },
-    {
-      "key": "Priest|2027-04-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T17:53:00.932Z",
-      "title": "Priest",
-      "source": "Other",
-      "date": "2027-04-30T00:00:00.000Z"
     },
     {
       "key": "Eshleman Elementary House Meeting|2027-02-05T05:00:00.000Z",
@@ -339,6 +309,48 @@
       "title": "Zoning Hearing Board - Cancelled",
       "source": "Borough",
       "date": "2026-12-17T23:30:00.000Z"
+    },
+    {
+      "key": "Boys JV Holiday Hoops Tournament|2026-12-28T05:01:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Boys JV Holiday Hoops Tournament",
+      "source": "PM",
+      "date": "2026-12-28T05:01:00.000Z"
+    },
+    {
+      "key": "Boys Varsity Holiday Hoops Tournament|2026-12-28T05:01:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Boys Varsity Holiday Hoops Tournament",
+      "source": "PM",
+      "date": "2026-12-28T05:01:00.000Z"
+    },
+    {
+      "key": "Office Closed|2027-01-01T12:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Office Closed",
+      "source": "Borough",
+      "date": "2027-01-01T12:00:00.000Z"
+    },
+    {
+      "key": "Park Commission|2027-01-04T23:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Park Commission",
+      "source": "Borough",
+      "date": "2027-01-04T23:00:00.000Z"
+    },
+    {
+      "key": "Planning Commission|2027-01-06T23:30:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Planning Commission",
+      "source": "Borough",
+      "date": "2027-01-06T23:30:00.000Z"
+    },
+    {
+      "key": "Historic Commission|2027-01-12T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Historic Commission",
+      "source": "Borough",
+      "date": "2027-01-12T00:00:00.000Z"
     }
   ],
   "addedLastRun": 0,
@@ -368,7 +380,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-16T19:59:28.020Z",
+    "generatedAt": "2026-12-16T20:13:16.148Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -553,7 +565,16 @@
         "lastPlayed": "2026-12-14"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 66,
+    "carriedFrom": [
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Field Hockey",
+      "D3:Football",
+      "D3:Tennis - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

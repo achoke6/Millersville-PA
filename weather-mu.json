@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "00:00",
+      "temp": "45",
+      "dewpoint": "41",
+      "rh": "85",
+      "windDir": "NW",
+      "windSpeed": "8",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "23:00",
       "temp": "46",
       "dewpoint": "42",
@@ -180,17 +191,6 @@
       "windSpeed": "8",
       "precip": "0.12",
       "visibility": "12 +",
-      "condition": "Light Rain"
-    },
-    {
-      "time": "18:00",
-      "temp": "52",
-      "dewpoint": "52",
-      "rh": "98",
-      "windDir": "NW",
-      "windSpeed": "4",
-      "precip": "0.00",
-      "visibility": "10.1",
       "condition": "Light Rain"
     }
   ],
@@ -350,10 +350,21 @@
         "windSpeed": "18",
         "windTime": "12:33",
         "rain": "0.94"
+      },
+      {
+        "date": "12/15",
+        "max": "64",
+        "maxTime": "12:12",
+        "min": "45",
+        "minTime": "23:48",
+        "windDir": "353",
+        "windSpeed": "19",
+        "windTime": "20:24",
+        "rain": "0.23"
       }
     ],
-    "totalRain": "1.80",
-    "ytdRain": "36.40",
+    "totalRain": "2.03",
+    "ytdRain": "36.63",
     "yearMax": "102",
     "yearMaxDate": "July 03",
     "yearMin": "1",
@@ -369,36 +380,7 @@
     "radar": "https://sirocco.accuweather.com/nx_mosaic_640x480c/RE/inmaREPA_.gif",
     "surfaceAnalysis": "https://www.wpc.ncep.noaa.gov/sfc/radsfcus_exp_new.gif"
   },
-  "videos": [
-    {
-      "title": "Short Term Forecast 12/14/2026",
-      "videoId": "dXD6ztq8TmE",
-      "url": "https://www.youtube.com/watch?v=dXD6ztq8TmE",
-      "published": "2026-12-14T16:08:37+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/dXD6ztq8TmE/hqdefault.jpg"
-    },
-    {
-      "title": "Medium Range Forecast 12/14/2026",
-      "videoId": "9mXC5C1BuHY",
-      "url": "https://www.youtube.com/watch?v=9mXC5C1BuHY",
-      "published": "2026-12-14T15:11:25+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/9mXC5C1BuHY/hqdefault.jpg"
-    },
-    {
-      "title": "Medium Range Forecast 12/10/2026",
-      "videoId": "Tbf95kUzAmc",
-      "url": "https://www.youtube.com/watch?v=Tbf95kUzAmc",
-      "published": "2026-12-10T17:16:59+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/Tbf95kUzAmc/hqdefault.jpg"
-    },
-    {
-      "title": "Short Term Forecast 12/07/2026",
-      "videoId": "ulK5dS7sneA",
-      "url": "https://www.youtube.com/watch?v=ulK5dS7sneA",
-      "published": "2026-12-07T14:33:44+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/ulK5dS7sneA/hqdefault.jpg"
-    }
-  ],
+  "videos": [],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-16T04:51:26.164Z"
+  "updated": "2026-12-16T05:51:23.575Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:53:36.131Z",
+  "generatedAt": "2026-12-16T01:03:20.566Z",
   "totalEvents": 1737,
   "withDescription": 668,
   "withImage": 138,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 9,
+  "eventsToday": 8,
   "sources": {
     "muAthletics": 355,
     "muCalendar": 181,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-16T00:51:27.928Z"
+    "lastSyncAt": "2026-12-16T01:01:17.748Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-16T00:53:13.530Z"
+    "checkedAt": "2026-12-16T01:03:17.760Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -265,23 +265,22 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 66,
-        "carriedForward": 66,
+        "value": 2,
+        "carriedForward": 2,
         "sources": [
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Field Hockey",
-          "D3:Football",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls",
           "PAW:Boys"
         ]
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Trivia Night|2027-01-06T01:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:03:20.563Z",
+      "title": "Trivia Night",
+      "source": "Jack's Tavern",
+      "date": "2027-01-06T01:00:00.000Z"
+    },
     {
       "key": "Eshleman Elementary House Meeting|2027-02-03T05:00:00.000Z",
       "firstSeenAt": "2026-12-15T20:53:18.038Z",
@@ -344,16 +343,9 @@
       "title": "Priest",
       "source": "Other",
       "date": "2027-04-30T00:00:00.000Z"
-    },
-    {
-      "key": "Pequea Spring Music and Art Showcase|2027-04-08T22:00:00.000Z",
-      "firstSeenAt": "2026-12-15T18:53:14.186Z",
-      "title": "Pequea Spring Music and Art Showcase",
-      "source": "PM",
-      "date": "2027-04-08T22:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 430,
     "reasons": {
@@ -380,7 +372,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-16T00:52:33.375Z",
+    "generatedAt": "2026-12-16T01:02:32.575Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -565,16 +557,8 @@
         "lastPlayed": "2026-12-14"
       }
     ],
-    "carried": 66,
+    "carried": 2,
     "carriedFrom": [
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Field Hockey",
-      "D3:Football",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls",
       "PAW:Boys"
     ]
   }

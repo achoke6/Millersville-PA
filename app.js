@@ -4917,7 +4917,8 @@ function spSetTeamChrome(on) {
 // "Ephrata Area High School" -> "Ephrata", "Wilson High School (West Lawn)" ->
 // "Wilson". Only trims when a school word is present, so MU's college opponents
 // pass through unchanged. Never used for keys or matching.
-const SCHOOL_SHORT_ALIASES = { 'lampeter strasburg': 'Lampeter-Strasburg', 'kennard dale': 'Kennard-Dale' };
+// 2026-12-16 (Adam): the Lancaster-Lebanon League's own short names, site-wide: McCaskey, Elco.
+const SCHOOL_SHORT_ALIASES = { 'lampeter strasburg': 'Lampeter-Strasburg', 'kennard dale': 'Kennard-Dale', 'j p mccaskey': 'McCaskey', 'j. p. mccaskey': 'McCaskey', 'jp mccaskey': 'McCaskey', 'eastern lebanon county': 'Elco' };
 function shortSchoolName(name) {
     const orig = String(name || '').trim();
     let s = orig
@@ -5340,28 +5341,109 @@ const SP_HL_MAX = 8;
 const SP_HL_ALL = 'https://fan.hudl.com/usa/pa/millersville/organization/6727/penn-manor-high-school/video';
 function spIsHudlUrl(u) { return /^https:\/\/([a-z0-9-]+\.)*hudl\.com\//i.test(String(u || '')); }
 function spFmtClipLen(s) { s = Math.round(+s || 0); return s > 0 ? Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') : ''; }
-function spHighlightStrip(pool, level) {
-    const clips = (pool || []).filter(e => spIsHudlUrl(e.highlightLink)).sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, SP_HL_MAX);
-    if (!clips.length) return '';
-    const cards = clips.map(e => {
-        const mu = spParseMatchup(e), lvl = spLevelWord(e);
-        const who = (lvl ? lvl + ' · ' : '') + (mu.opp ? (spIsHome(e) ? 'vs ' : '@ ') + mu.opp : mu.rest);
-        const when = new Date(e.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
-        const res = e.gameResult && e.gameScore ? ' · ' + e.gameResult + ' ' + e.gameScore : '';
-        const len = spFmtClipLen(e.highlightDur);
-        const thumb = spIsHudlUrl(e.highlightThumb)
-            ? `<img src="${escHtml(e.highlightThumb)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">` : '';
-        return `<a href="${escHtml(e.highlightLink)}" target="_blank" rel="noopener" aria-label="${escHtml('Highlights: ' + who + ', ' + when + ' (opens Hudl)')}" style="flex:0 0 168px;scroll-snap-align:start;text-decoration:none;color:var(--text);">`
-            + `<span style="display:block;position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--navy);border:1px solid var(--border);">${thumb}`
-            + `<span aria-hidden="true" style="position:absolute;left:8px;bottom:6px;font-size:0.75rem;font-weight:800;color:#fff;background:rgba(0,0,0,0.72);border-radius:6px;padding:2px 7px;">▶${len ? ' ' + escHtml(len) : ''}</span></span>`
-            + `<span style="display:block;margin-top:6px;font-size:0.82rem;font-weight:700;line-height:1.25;">${escHtml(who)}</span>`
-            + `<span style="display:block;font-size:0.75rem;color:var(--text-muted);">${escHtml(when + res)}</span></a>`;
-    }).join('');
-    return `<div style="margin-bottom:12px;">`
-        + `<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 2px 8px;"><span style="font-size:0.75rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);">HIGHLIGHTS</span>`
-        + (level === 'pm' ? `<a href="${SP_HL_ALL}" target="_blank" rel="noopener" class="sp-team-link">All on Hudl ↗</a>` : '') + `</div>`
-        + `<div style="display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding-bottom:6px;">${cards}</div></div>`;
+// ---- Team page, 2026-12-16 layout ------------------------------------------
+// Adam 12-16: "I want people to easily see recent results, highlights, and next games."
+// Order: title -> record chips -> NEXT GAME card (tap = the game's popup) -> latest result
+// with its Hudl clip -> recent results (clip link per game) -> section standings (Penn Manor
+// only, pm-standings.json from the Lancaster-Lebanon League sheets; league short names, no
+// credit line) -> the rest of the schedule -> JV / Instagram. The separate highlights strip
+// is gone: clips sit on their games. Inline styles only: style.css / index.html untouched.
+let spStandings = null, spStandingsAsked = false;
+function spLoadStandings() {
+    if (spStandingsAsked) return;
+    spStandingsAsked = true;
+    fetch('pm-standings.json', { cache: 'no-store' })
+        .then(r => (r.ok ? r.json() : null))
+        .then(j => { spStandings = (j && Array.isArray(j.groups)) ? j.groups : []; }, () => { spStandings = []; })
+        .then(() => { if (spSportTag && document.querySelector('#sp-events-container .sp-team-head')) renderSports(); });
 }
+function spTeamStandings(level, label) {
+    if (level !== 'pm' || !Array.isArray(spStandings)) return [];
+    return spStandings.filter(g => g && g.label === label && !g.empty && Array.isArray(g.rows) && Array.isArray(g.cols) && g.rows.some(r => r && r.pm));
+}
+function spStandingsCard(g) {
+    const cols = g.cols.map(c => (c === 'Points' ? 'Pts' : c === 'Tie' ? 'T' : String(c)));
+    const grid = `display:grid;grid-template-columns:26px minmax(0,1fr) ${cols.map(() => '34px').join(' ')};align-items:center;gap:2px;`;
+    const head = `<div style="${grid}padding:0 8px;font-size:0.72rem;font-weight:800;color:var(--text-muted);"><span></span><span>Team</span>${cols.map(c => `<span style="text-align:right;">${escHtml(c)}</span>`).join('')}</div>`;
+    const rows = g.rows.map(r => `<div style="${grid}padding:7px 8px;border-radius:8px;font-size:0.88rem;${r.pm ? 'background:var(--navy-soft);font-weight:800;' : ''}">`
+        + `<span style="color:var(--text-muted);font-weight:400;">${r.rank == null ? '' : escHtml(String(r.rank))}</span><span>${escHtml(String(r.team))}</span>`
+        + cols.map((_, i) => `<span style="text-align:right;">${escHtml(String((r.vals || [])[i] ?? ''))}</span>`).join('') + `</div>`).join('');
+    const asOf = new Date(g.asOf);
+    const when = isNaN(asOf.getTime()) ? '' : ' · updated ' + asOf.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    const name = ((g.group ? g.group + ' · ' : '') + (g.section || 'Section') + ' standings').toUpperCase();
+    return `<div class="sp-standings" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:12px;">`
+        + `<div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:8px;">${escHtml(name)}</div>`
+        + head + rows + `<div style="font-size:0.76rem;color:var(--text-muted);margin-top:8px;">League games only${escHtml(when)}</div></div>`;
+}
+// One game's short label for the cards: "vs Lebanon", "@ Hempfield", a tournament's name.
+function spTeamGameLabel(e) {
+    const mu = spParseMatchup(e), home = spIsHome(e), neutral = !home && e.neutralSite === true, lvl = spLevelWord(e), info = spTeamInfo(e);
+    let t = mu.opp ? ((home || neutral) ? 'vs ' : '@ ') + mu.opp : e.tournament ? (e.placementEvent || 'Tournament') : (e.placementEvent || mu.rest);
+    if (spSchoolOf(e) === 'PM' && info && PM_KEEP_GENDER_SINGLE_PILL.indexOf(info.sportTag) !== -1 && !/^(Boys|Girls)\s/.test(spSportTag || '')) {
+        const gw = (e.tags || []).find(x => x === 'Boys' || x === 'Girls');
+        if (gw) t = gw + ' · ' + t;
+    }
+    return (lvl ? lvl + ' · ' : '') + t;
+}
+function spTeamWhen(e) {
+    const d = new Date(e.date);
+    return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+}
+function spResPill(e) {
+    const r = spIsScored(e) ? e.gameResult : '';
+    const bg = r === 'W' ? '#047857' : r === 'L' ? '#b91c1c' : '#475569';
+    return `<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;background:${bg};color:#fff;font-weight:800;font-size:0.8rem;flex:none;">${escHtml(r || '–')}</span>`;
+}
+function spResText(e) { return spIsScored(e) ? e.gameScore : e.placement ? e.placement : ''; }   // '' = a meet or an unreported game: the label stands alone
+function spNextGameCard(upcoming) {
+    const e = upcoming[0], key = evKeyJs(getEventKey(e)), d = new Date(e.date);
+    const started = d.getTime() <= Date.now();
+    const lt = spLiveScoreText(e);
+    const venue = (e.location && e.location !== 'TBD') ? e.location.replace(/^Millersville,\s*PA,?\s*/i, '') : '';
+    const line = [spTeamWhen(e), spTimeCell(e), venue].filter(Boolean).join(' · ');
+    const live = lt ? `<span style="display:block;font-size:0.9rem;font-weight:800;margin-top:2px;">${lt.live ? '🔴 ' : ''}${escHtml(lt.score)}${lt.status ? ' · ' + escHtml(lt.status) : ''}</span>` : '';
+    const more = upcoming.slice(1, 3).map(x => `<a href="#" data-event-key="${evKeyJs(getEventKey(x))}" onclick="event.preventDefault();window.openEventDetails(${evKeyJs(getEventKey(x))})" style="display:block;color:#fff;text-decoration:none;font-size:0.82rem;padding:5px 0;"><b>${escHtml(spTeamWhen(x))}</b> · ${escHtml(spTimeCell(x))} · ${escHtml(spTeamGameLabel(x))}</a>`).join('');
+    return `<div class="sp-next-card" id="sp-next-divider" style="background:var(--navy);color:#fff;border-radius:12px;padding:16px;margin-bottom:12px;">`
+        + `<a href="#" data-event-key="${key}" onclick="event.preventDefault();window.openEventDetails(${key})" style="display:block;color:#fff;text-decoration:none;">`
+        + `<span class="sp-next-label" style="display:block;color:#fcd34d;">${started ? 'IN PROGRESS' : 'NEXT GAME · ' + escHtml(spNextGameLabel(d))}</span>`
+        + `<span style="display:block;font-size:1.45rem;font-weight:800;line-height:1.2;margin:6px 0 4px;">${escHtml(spTeamGameLabel(e))}</span>`
+        + `<span style="display:block;font-size:0.88rem;">${escHtml(line)}</span>${live}</a>`
+        + (more ? `<div style="border-top:1px solid rgba(255,255,255,0.25);margin-top:12px;padding-top:7px;">${more}</div>` : '')
+        + `</div>`;
+}
+function spClipThumb(e, w) {
+    const len = spFmtClipLen(e.highlightDur);
+    const img = spIsHudlUrl(e.highlightThumb) ? `<img src="${escHtml(e.highlightThumb)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">` : '';
+    return `<a href="${escHtml(e.highlightLink)}" target="_blank" rel="noopener" aria-label="${escHtml('Highlights: ' + spTeamGameLabel(e) + ', ' + spTeamWhen(e) + ' (opens Hudl)')}" style="flex:0 0 ${w}px;display:block;position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--navy);border:1px solid var(--border);">${img}`
+        + `<span aria-hidden="true" style="position:absolute;left:8px;bottom:6px;font-size:0.75rem;font-weight:800;color:#fff;background:rgba(0,0,0,0.72);border-radius:6px;padding:2px 7px;">▶${len ? ' ' + escHtml(len) : ''}</span></a>`;
+}
+function spLatestResultCard(e) {
+    const key = evKeyJs(getEventKey(e)), clip = spIsHudlUrl(e.highlightLink);
+    const where = spIsHome(e) ? 'Home' : e.neutralSite === true ? 'Neutral' : 'Away';
+    const report = (!spIsScored(e) && !e.placement && spCanReport(e)) ? `<div style="margin-top:10px;">${spFinalCell(e)}</div>` : '';
+    return `<div class="sp-latest" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:12px;">`
+        + `<div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:10px;">LATEST RESULT</div>`
+        + `<div style="display:flex;gap:12px;align-items:center;">${clip ? spClipThumb(e, 132) : ''}`
+        + `<a href="#" data-event-key="${key}" onclick="event.preventDefault();window.openEventDetails(${key})" style="flex:1;min-width:0;text-decoration:none;color:var(--text);">`
+        + (spResText(e) ? `<span style="display:flex;align-items:center;gap:8px;">${spResPill(e)}<span style="font-size:1.3rem;font-weight:800;">${escHtml(spResText(e))}</span></span>`
+            + `<span style="display:block;font-size:0.9rem;font-weight:700;margin-top:4px;">${escHtml(spTeamGameLabel(e))}</span>`
+            : `<span style="display:block;font-size:1.1rem;font-weight:800;">${escHtml(spTeamGameLabel(e))}</span>`)
+        + `<span style="display:block;font-size:0.76rem;color:var(--text-muted);">${escHtml(spTeamWhen(e) + ' · ' + where)}</span></a></div>`
+        + (clip ? `<a href="${escHtml(e.highlightLink)}" target="_blank" rel="noopener" class="sp-team-link" style="display:inline-block;margin:10px 0 0;">▶ Watch highlights on Hudl ↗</a>` : '') + report
+        + `</div>`;
+}
+function spResultRow(e) {
+    const key = evKeyJs(getEventKey(e)), clip = spIsHudlUrl(e.highlightLink);
+    const right = clip ? `<a href="${escHtml(e.highlightLink)}" target="_blank" rel="noopener" class="sp-team-link" style="margin-left:0;white-space:nowrap;" aria-label="${escHtml('Highlights: ' + spTeamGameLabel(e) + ' (opens Hudl)')}">▶ Highlights</a>`
+        : (!spIsScored(e) && !e.placement && spCanReport(e)) ? spFinalCell(e) : '';
+    return `<div class="sp-result-row" style="display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 0;">${spResText(e) ? spResPill(e) : ''}`
+        + `<a href="#" data-event-key="${key}" onclick="event.preventDefault();window.openEventDetails(${key})" style="flex:1;min-width:0;text-decoration:none;color:var(--text);">`
+        + `<span style="display:block;font-size:0.9rem;">${spResText(e) ? '<b>' + escHtml(spResText(e)) + '</b> ' + escHtml(spTeamGameLabel(e)) : '<b>' + escHtml(spTeamGameLabel(e)) + '</b>'}</span>`
+        + `<span style="display:block;font-size:0.76rem;color:var(--text-muted);">${escHtml(spTeamWhen(e) + ' · ' + (spIsHome(e) ? 'Home' : e.neutralSite === true ? 'Neutral' : 'Away'))}</span></a>${right}</div>`;
+}
+let spTeamAllSched = false;   // team view: the whole remaining schedule shown (session-only)
+window.spToggleTeamSched = function() { spTeamAllSched = !spTeamAllSched; renderSports(); };
+const SP_TEAM_RECENT = 4, SP_TEAM_SCHED = 4;
 function spStripTeamsFor(level) {
     const today = todayMidnight(), todayStr = toDateStr(today);
     const seasonStart = toDateStr(addDays(today, -SP_IN_SEASON_DAYS)), seasonEnd = toDateStr(addDays(today, SP_IN_SEASON_DAYS));
@@ -5626,74 +5708,89 @@ function renderTeamView() {
     const nowMs = Date.now();
     const nextUp = games.find(e => new Date(e.date).getTime() >= nowMs && !spIsScored(e));
 
+    spLoadTeamLinks();
+    spLoadStandings();
+    const spTeamKeyNow = level + '|' + label;
+    if (window.__spTeamSchedFor !== spTeamKeyNow) { window.__spTeamSchedFor = spTeamKeyNow; spTeamAllSched = false; }
+    const tables = spTeamStandings(level, label);
+
+    // ---- title + record chips ----
+    const chip = (html, extra) => `<span style="background:var(--surface);border:1px solid var(--border);border-radius:50px;padding:5px 10px;font-size:0.82rem;white-space:nowrap;${extra || ''}">${html}</span>`;
+    const chips = [];
+    if (hasRecord && rec.played > 0) chips.push(chip(`<b>${spFmtRec(rec.w, rec.l, rec.t)}</b> overall`));
+    tables.forEach(g => {
+        const me = g.rows.find(r => r.pm), ti = g.cols.findIndex(c => c === 'T' || c === 'Tie');
+        if (me) chips.push(chip(`<b>${escHtml(spFmtRec(+me.vals[0] || 0, +me.vals[1] || 0, ti > 1 ? +me.vals[ti] || 0 : 0))}</b> ${escHtml((g.group ? g.group + ' ' : '') + (g.section || 'league'))}`));
+    });
+    if (hasRecord && rec.played > 0) {
+        chips.push(chip(`Home <b>${spFmtRec(rec.hw, rec.hl)}</b>`));
+        chips.push(chip(`Away <b>${spFmtRec(rec.aw, rec.al)}</b>`));
+        if (rec.neutralGames > 0) chips.push(chip(`Neutral <b>${spFmtRec(rec.nw, rec.nl)}</b>`));
+        if (rec.streak) chips.push(chip(`<b>${escHtml(rec.streak)}</b>`, rec.streak.charAt(0) === 'W' ? 'color:#047857;' : 'color:#b91c1c;'));
+    }
     let head = `<div class="sp-team-head">`
         + `<div class="sp-team-title"><span class="sp-team-icon">${icon}</span><span class="sp-team-name"><span>${escHtml(teamName)}</span>`
         + `<span class="sp-team-sub">${level === 'pm' ? 'Varsity' : isClub ? 'MU club sport' : 'MU varsity'} · ${escHtml(String(new Date().getFullYear()))} season</span></span>`
         + (prefId ? `<button type="button" class="sp-team-star${isFav ? ' active' : ''}" onclick="spTeamStar('${prefId}', this)" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}" aria-label="${isFav ? 'Remove from favorites' : 'Add to favorites'}">${isFav ? '★' : '☆'}</button>` : '')
         + `</div>`;
-    if (hasRecord && rec.played > 0) {
-        const streakCls = rec.streak.charAt(0) === 'W' ? 'sp-streak-w' : rec.streak.charAt(0) === 'L' ? 'sp-streak-l' : '';
-        // Neutral tile only when the team has played at a neutral site (2026-09-28, 2b);
-        // five tiles via an inline grid override so index.html's 4-column rule is untouched.
-        const hasNeutral = rec.neutralGames > 0;
-        head += `<div class="sp-record"${hasNeutral ? ' style="grid-template-columns:repeat(5,1fr)"' : ''}>`
-            + `<div class="sp-rec-cell"><span class="sp-rec-k">Overall</span><span class="sp-rec-v">${spFmtRec(rec.w, rec.l, rec.t)}</span></div>`
-            + `<div class="sp-rec-cell"><span class="sp-rec-k">Home</span><span class="sp-rec-v">${spFmtRec(rec.hw, rec.hl)}</span></div>`
-            + `<div class="sp-rec-cell"><span class="sp-rec-k">Away</span><span class="sp-rec-v">${spFmtRec(rec.aw, rec.al)}</span></div>`
-            + (hasNeutral ? `<div class="sp-rec-cell"><span class="sp-rec-k">Neutral</span><span class="sp-rec-v">${spFmtRec(rec.nw, rec.nl)}</span></div>` : '')
-            + `<div class="sp-rec-cell"><span class="sp-rec-k">Streak</span><span class="sp-rec-v ${streakCls}">${rec.streak || '—'}</span></div>`
-            + `</div>`;
-        if (rec.unreported > 0) head += `<div class="sp-team-note">${rec.unreported} game${rec.unreported === 1 ? '' : 's'} unreported — record reflects posted scores only</div>`;
-    } else if (hasRecord && nextUp) {
-        head += `<div class="sp-team-note">Season opener ${escHtml(new Date(nextUp.date).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }))}</div>`;
-    }
+    if (chips.length) head += `<div class="sp-record-chips" style="display:flex;gap:6px;flex-wrap:wrap;">${chips.join('')}</div>`;
+    if (hasRecord && rec.played > 0 && rec.unreported > 0) head += `<div class="sp-team-note">${rec.unreported} game${rec.unreported === 1 ? '' : 's'} unreported — record reflects posted scores only</div>`;
+    else if (hasRecord && rec.played === 0 && nextUp) head += `<div class="sp-team-note">Season opener ${escHtml(new Date(nextUp.date).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }))}</div>`;
+    head += `</div>`;
+
     const foot = [];
     if (subs.length) foot.push(`<button type="button" class="sp-jv-toggle" onclick="spToggleTeamJV()" aria-expanded="${spTeamShowJV ? 'true' : 'false'}">JV (${subs.length}) ${spTeamShowJV ? '▾' : '▸'}</button>`);
-    // The "Schedule on MU Athletics" link was removed 2026-12-15 (game rows link there; the schedule is on this page).
-    // Team Instagram (2026-12-15): pushed to the right of the foot row.
-    spLoadTeamLinks();
     const igHandles = spTeamInstagram(level, label);
     if (igHandles.length) foot.push(`<span style="display:inline-flex;gap:12px;flex-wrap:wrap;margin-left:auto;">`
         + igHandles.map(h => `<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener" class="sp-team-link" style="margin-left:0;" title="${escHtml(teamName)} on Instagram">📷 @${escHtml(h)} ↗</a>`).join('')
         + `</span>`);
-    if (foot.length) head += `<div class="sp-team-foot">${foot.join('')}</div>`;
-    head += `</div>`;
+    const footHtml = foot.length ? `<div class="sp-team-foot" style="margin:4px 2px 10px;">${foot.join('')}</div>` : '';
+    const standingsHtml = tables.map(spStandingsCard).join('');
+    const cardLabel = t => `<div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);margin:0 2px 8px;">${t}</div>`;
 
     let body = '';
     if (games.length === 0) {
-        body = `<div class="empty-state"><p>No ${escHtml(label.toLowerCase())} games on the schedule yet.</p><p style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">Schedules arrive as ${level === 'pm' ? 'Penn Manor' : isClub ? 'the club posts them on GetInvolved' : 'MU Athletics'} publishes them.</p></div>`;
+        body = `<div class="empty-state"><p>No ${escHtml(label.toLowerCase())} games on the schedule yet.</p><p style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">Schedules arrive as ${level === 'pm' ? 'Penn Manor' : 'MU Athletics'} publishes them.</p></div>` + standingsHtml + footHtml;
     } else {
         const past = games.filter(e => new Date(e.date).getTime() < nowMs && (spIsScored(e) || spGameEnded(e)));
         const split = spSplitSeasonGap(past, games.filter(e => past.indexOf(e) === -1));   // 2026-11-04
         const upcoming = split.current, nextSeason = split.next;
-        // Recent results (2026-11-11, replaces Patch C's latest-only): the last 3 results while a
-        // game is still upcoming (keeps the NEXT GAME divider on the first phone screen), the last
-        // 5 once the season is complete (nothing left to push down), PLUS every postseason row so
-        // a playoff run is never collapsed. Older results stay behind the toggle.
-        const keepN = upcoming.length ? 3 : 5;
-        const recentPast = past.filter((e, i) => i >= past.length - keepN || e.postseason);
-        const hiddenN = past.length - recentPast.length;
-        const shownPast = spTeamAllResults ? past : recentPast;
-        body = '<div class="sp-team-list">';
-        if (hiddenN && !spTeamAllResults) body += `<button type="button" class="sp-results-toggle" onclick="spToggleTeamResults()" aria-expanded="false">▸ Show ${hiddenN} earlier result${hiddenN === 1 ? '' : 's'}</button>`;
-        else if (hiddenN && spTeamAllResults) body += `<button type="button" class="sp-results-toggle" onclick="spToggleTeamResults()" aria-expanded="true">▾ Hide earlier results</button>`;
-        body += shownPast.map(e => spGameRow(e, 'team')).join('');
-        if (upcoming.length) {
-            body += `<div class="sp-next-divider" id="sp-next-divider"><span></span><span class="sp-next-label">NEXT GAME · ${escHtml(spNextGameLabel(new Date(upcoming[0].date)))}</span><span></span></div>`;
-            body += upcoming.map(e => spGameRow(e, 'team')).join('');
-        } else {
-            body += `<div class="sp-next-divider"><span></span><span class="sp-next-label">SEASON COMPLETE</span><span></span></div>`;
+        // 1. next game
+        if (upcoming.length) body += spNextGameCard(upcoming);
+        else body += `<div class="sp-next-divider"><span></span><span class="sp-next-label">SEASON COMPLETE</span><span></span></div>`;
+        // 2. latest result, 3. the ones before it (newest first)
+        if (past.length) {
+            const latest = past[past.length - 1], older = past.slice(0, -1).reverse();
+            body += spLatestResultCard(latest);
+            if (older.length) {
+                const shown = spTeamAllResults ? older : older.filter((e, i) => i < SP_TEAM_RECENT || e.postseason);
+                const hiddenN = older.length - shown.length;
+                body += `<div class="sp-recent" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:12px;">`
+                    + cardLabel(spTeamAllResults ? 'ALL RESULTS' : 'RECENT RESULTS') + shown.map(spResultRow).join('')
+                    + `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px;">`
+                    + ((hiddenN || spTeamAllResults) && older.length > SP_TEAM_RECENT ? `<button type="button" class="sp-jv-toggle" onclick="spToggleTeamResults()" aria-expanded="${spTeamAllResults ? 'true' : 'false'}">${spTeamAllResults ? '▾ Show fewer results' : '▸ Show all ' + (older.length + 1) + ' results'}</button>` : '<span></span>')
+                    + (level === 'pm' && pool.some(e => spIsHudlUrl(e.highlightLink)) ? `<a href="${SP_HL_ALL}" target="_blank" rel="noopener" class="sp-team-link" style="margin-left:auto;">All highlights on Hudl ↗</a>` : '')
+                    + `</div></div>`;
+            }
+        }
+        // 4. standings
+        body += standingsHtml;
+        // 5. the rest of the schedule
+        const rest = upcoming.slice(1);
+        if (rest.length) {
+            const shownRest = spTeamAllSched ? rest : rest.slice(0, SP_TEAM_SCHED);
+            body += cardLabel(`SCHEDULE · ${upcoming.length} GAME${upcoming.length === 1 ? '' : 'S'} LEFT`) + '<div class="sp-team-list" style="margin-bottom:8px;">' + shownRest.map(e => spGameRow(e, 'team')).join('') + '</div>';
+            if (rest.length > SP_TEAM_SCHED) body += `<button type="button" class="sp-results-toggle" onclick="spToggleTeamSched()" aria-expanded="${spTeamAllSched ? 'true' : 'false'}">${spTeamAllSched ? '▾ Show fewer games' : '▸ Show full schedule (' + rest.length + ' games)'}</button>`;
         }
         if (nextSeason.length) {   // next season's posted schedule, collapsed (2026-11-04)
             const yr = new Date(nextSeason[0].date).getFullYear();
             body += `<button type="button" class="sp-results-toggle" onclick="spToggleTeamNext()" aria-expanded="${spTeamShowNext ? 'true' : 'false'}">${spTeamShowNext ? '▾ Hide' : '▸ Show'} ${yr} schedule (${nextSeason.length} game${nextSeason.length === 1 ? '' : 's'})</button>`;
-            if (spTeamShowNext) body += nextSeason.map(e => spGameRow(e, 'team')).join('');
+            if (spTeamShowNext) body += '<div class="sp-team-list">' + nextSeason.map(e => spGameRow(e, 'team')).join('') + '</div>';
         }
-        body += '</div>';
+        body += footHtml;
         if (level === 'pm' && hasRecord) body += `<div class="load-more-note">Scores from District 3, PA-Wrestling &amp; Hudl${pool.some(spIsScrimmageZero) ? ' · scrimmages not counted' : ''}</div>`;
-        // (Patch B's divider auto-scroll retired in Patch C — the collapsed results keep the divider in the first screen.)
     }
-    container.innerHTML = head + spHighlightStrip(pool, level) + body;   // 2026-12-11: Hudl clips
+    container.innerHTML = head + body;   // 2026-12-16: clips sit on their games; the strip is gone
 }
 
 // Canonical team label from a URL/pill string: "boys soccer" → "Boys Soccer",

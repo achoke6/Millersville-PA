@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T13:53:22.710Z",
-  "totalEvents": 1737,
+  "generatedAt": "2026-12-16T14:53:32.143Z",
+  "totalEvents": 1746,
   "withDescription": 668,
   "withImage": 138,
   "familyFriendly": 51,
@@ -10,7 +10,7 @@
     "arts": 86,
     "greek": 13,
     "learn": 56,
-    "civic": 85,
+    "civic": 90,
     "food": 113,
     "crafts": 12,
     "active": 4,
@@ -25,7 +25,7 @@
     "campsAlumni": 8,
     "muGetInvolved": 399,
     "pennManor": 576,
-    "borough": 38,
+    "borough": 47,
     "vfw": 9,
     "phantomPower": 18,
     "community": 13,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-16T13:51:19.223Z"
+    "lastSyncAt": "2026-12-16T14:51:20.873Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-16T13:53:18.567Z"
+    "checkedAt": "2026-12-16T14:53:29.090Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -240,7 +240,8 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "reusedBetweenFetches": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -274,77 +275,77 @@
   },
   "recentlyAdded": [
     {
-      "key": "White Beast|2027-01-24T01:00:00.000Z",
-      "firstSeenAt": "2026-12-16T11:53:03.311Z",
-      "title": "White Beast",
-      "source": "Other",
-      "date": "2027-01-24T01:00:00.000Z"
+      "key": "Zoning Hearing Board - Cancelled|2026-12-17T23:30:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Zoning Hearing Board - Cancelled",
+      "source": "Borough",
+      "date": "2026-12-17T23:30:00.000Z"
     },
     {
-      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T11:53:03.311Z",
-      "title": "The Filthy Heathens",
-      "source": "Other",
-      "date": "2027-03-22T00:00:00.000Z"
-    },
-    {
-      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T11:53:03.311Z",
-      "title": "L.A. Guns",
-      "source": "Other",
-      "date": "2027-04-02T00:00:00.000Z"
-    },
-    {
-      "key": "Gutalax|2027-04-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T11:53:03.311Z",
-      "title": "Gutalax",
-      "source": "Other",
-      "date": "2027-04-04T00:00:00.000Z"
-    },
-    {
-      "key": "Cursive|2027-04-29T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T11:53:03.311Z",
-      "title": "Cursive",
-      "source": "Other",
-      "date": "2027-04-29T00:00:00.000Z"
-    },
-    {
-      "key": "Priest|2027-04-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T11:53:03.311Z",
-      "title": "Priest",
-      "source": "Other",
-      "date": "2027-04-30T00:00:00.000Z"
-    },
-    {
-      "key": "Trivia Night|2027-01-06T01:00:00.000Z",
-      "firstSeenAt": "2026-12-16T01:03:20.563Z",
-      "title": "Trivia Night",
-      "source": "Jack's Tavern",
-      "date": "2027-01-06T01:00:00.000Z"
-    },
-    {
-      "key": "Eshleman Elementary House Meeting|2027-02-03T05:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:53:18.038Z",
-      "title": "Eshleman Elementary House Meeting",
+      "key": "Boys JV Holiday Hoops Tournament|2026-12-28T05:01:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Boys JV Holiday Hoops Tournament",
       "source": "PM",
-      "date": "2027-02-03T05:00:00.000Z"
+      "date": "2026-12-28T05:01:00.000Z"
     },
     {
-      "key": "Eshleman Elementary House Meeting|2027-03-19T04:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:53:18.038Z",
-      "title": "Eshleman Elementary House Meeting",
+      "key": "Boys Varsity Holiday Hoops Tournament|2026-12-28T05:01:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Boys Varsity Holiday Hoops Tournament",
       "source": "PM",
-      "date": "2027-03-19T04:00:00.000Z"
+      "date": "2026-12-28T05:01:00.000Z"
     },
     {
-      "key": "Eshleman Elementary House Meeting|2027-04-13T04:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:53:18.038Z",
-      "title": "Eshleman Elementary House Meeting",
-      "source": "PM",
-      "date": "2027-04-13T04:00:00.000Z"
+      "key": "Office Closed|2027-01-01T12:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Office Closed",
+      "source": "Borough",
+      "date": "2027-01-01T12:00:00.000Z"
+    },
+    {
+      "key": "Park Commission|2027-01-04T23:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Park Commission",
+      "source": "Borough",
+      "date": "2027-01-04T23:00:00.000Z"
+    },
+    {
+      "key": "Planning Commission|2027-01-06T23:30:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Planning Commission",
+      "source": "Borough",
+      "date": "2027-01-06T23:30:00.000Z"
+    },
+    {
+      "key": "Historic Commission|2027-01-12T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Historic Commission",
+      "source": "Borough",
+      "date": "2027-01-12T00:00:00.000Z"
+    },
+    {
+      "key": "Borough Council Meeting|2027-01-12T23:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Borough Council Meeting",
+      "source": "Borough",
+      "date": "2027-01-12T23:00:00.000Z"
+    },
+    {
+      "key": "Office Closed|2027-01-18T12:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Office Closed",
+      "source": "Borough",
+      "date": "2027-01-18T12:00:00.000Z"
+    },
+    {
+      "key": "Civil Service Commission|2027-01-25T23:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Civil Service Commission",
+      "source": "Borough",
+      "date": "2027-01-25T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 12,
   "skippedByRule": {
     "total": 430,
     "reasons": {
@@ -371,7 +372,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-16T13:52:29.189Z",
+    "generatedAt": "2026-12-16T14:52:48.542Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,

@@ -305,6 +305,7 @@ jobs:
             done
           fi
           command -v lftp >/dev/null || { echo "❌ lftp unavailable (vendored .deb and apt both failed)"; exit 1; }
+          DEPLOYED=0
           for attempt in 1 2 3; do
             echo "Deploy attempt $attempt..."
             lftp -c "
@@ -332,11 +333,18 @@ jobs:
                 ./ ${{ secrets.DREAMHOST_DIR }};
               put -O ${{ secrets.DREAMHOST_DIR }} .htaccess;
               quit;
-            " && echo "Deploy succeeded!" && break || {
+            " && echo "Deploy succeeded!" && DEPLOYED=1 && break || {
               echo "Attempt $attempt failed, waiting 30s..."
               sleep 30
             }
           done
+          # 2026-12-16: three failed uploads used to fall through to the smoke test (the 01:51Z
+          # 12-16 run: "mirror: Fatal error: max-retries exceeded" x3, then on to the next step).
+          # On a run where the site still answered, an hour-old status.json would have passed it.
+          if [ "$DEPLOYED" -ne 1 ]; then
+            echo "❌ Deploy FAILED after 3 attempts - the site was NOT updated this run"
+            exit 1
+          fi
 
       # Post-deploy smoke test. Catches the "deploy succeeded but site is
       # actually broken" failure mode that source-health monitoring can't
@@ -384,6 +392,63 @@ jobs:
           # 1. index.html
           echo "▸ Checking index.html..."
           STATUS=$(fetch /tmp/index.html "$BASE/")
+
+          # ---- SFTP fallback (2026-12-16) ------------------------------------------------
+          # 000 on all three tries = this runner got NO response over HTTPS. Seen on runs
+          # GitHub placed on AWS (us-west-2, us-east-1): DreamHost drops their web requests
+          # for the whole test while SFTP from the same runner works. That says nothing about
+          # the deploy, so check the deployed files themselves: read them back over SFTP.
+          # status.json must be THIS run's (same generatedAt as the file just built) - a
+          # merely recent one would also pass after a failed upload. This does NOT prove the
+          # site is being served to the public; the next unblocked run and the weekly monitor do.
+          if [ "$STATUS" = "000" ]; then
+            echo "  ⚠️ No response over HTTPS from this runner after 3 tries - checking the deployed files over SFTP"
+            rm -rf /tmp/sftp-check && mkdir -p /tmp/sftp-check
+            if ! lftp -c "
+              set sftp:auto-confirm yes;
+              set net:max-retries 2;
+              set net:timeout 30;
+              open -u ${{ secrets.DREAMHOST_USERNAME }},${{ secrets.DREAMHOST_PASSWORD }} sftp://${{ secrets.DREAMHOST_SERVER }};
+              cd ${{ secrets.DREAMHOST_DIR }};
+              get -O /tmp/sftp-check index.html status.json events.json;
+              quit;
+            "; then
+              echo "  ❌ SFTP read-back failed too"
+              echo ""
+              echo "❌ Post-deploy smoke test FAILED — no HTTPS and no SFTP from this runner"
+              exit 1
+            fi
+            SF=0
+            if grep -q 'Millersville.APP' /tmp/sftp-check/index.html; then
+              echo "  ✓ (SFTP) index.html OK"
+            else
+              echo "  ❌ (SFTP) 'Millersville.APP' not found in index.html"; SF=1
+            fi
+            COUNT=$(jq -r 'length // 0' /tmp/sftp-check/events.json 2>/tmp/jq.err || echo 0)
+            if [ -s /tmp/jq.err ]; then echo "  ❌ (SFTP) events.json is not valid JSON: $(head -c 300 /tmp/jq.err)"; fi
+            if [ "$COUNT" -lt 100 ]; then
+              echo "  ❌ (SFTP) events.json has only $COUNT entries (expected >100)"; SF=1
+            else
+              echo "  ✓ (SFTP) events.json has $COUNT entries"
+            fi
+            GEN=$(jq -r '.generatedAt // empty' /tmp/sftp-check/status.json 2>/dev/null || true)
+            BUILT=$(jq -r '.generatedAt // empty' status.json 2>/dev/null || true)
+            if [ -n "$GEN" ] && [ "$GEN" = "$BUILT" ]; then
+              echo "  ✓ (SFTP) status.json on the server is this run's ($GEN)"
+            else
+              echo "  ❌ (SFTP) status.json on the server is '${GEN:-missing}', this run built '${BUILT:-missing}' - the upload did not land"; SF=1
+            fi
+            if [ "$SF" -ne 0 ]; then
+              echo ""
+              echo "❌ Post-deploy smoke test FAILED — see checks above"
+              exit 1
+            fi
+            echo "::warning title=Smoke test ran over SFTP::millersville.app gave no response over HTTPS from this runner; the deployed files were verified over SFTP instead."
+            echo ""
+            echo "✓ Deploy verified over SFTP (site not reachable over HTTPS from this runner)"
+            exit 0
+          fi
+
           if [ "$STATUS" != "200" ]; then
             echo "  ❌ HTTP $STATUS"
             FAILED=1

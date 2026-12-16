@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-15T20:53:18.061Z",
-  "totalEvents": 1752,
-  "withDescription": 676,
+  "generatedAt": "2026-12-16T14:53:32.143Z",
+  "totalEvents": 1746,
+  "withDescription": 668,
   "withImage": 138,
   "familyFriendly": 51,
   "interests": {
-    "learn": 57,
-    "arts": 88,
-    "greek": 14,
     "music": 93,
     "causes": 27,
-    "civic": 85,
+    "arts": 86,
+    "greek": 13,
+    "learn": 56,
+    "civic": 90,
     "food": 113,
     "crafts": 12,
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 9,
+  "eventsToday": 7,
   "sources": {
-    "muAthletics": 357,
-    "muCalendar": 184,
+    "muAthletics": 355,
+    "muCalendar": 181,
     "artsmu": 36,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 404,
-    "pennManor": 580,
-    "borough": 38,
+    "muGetInvolved": 399,
+    "pennManor": 576,
+    "borough": 47,
     "vfw": 9,
     "phantomPower": 18,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
-    "theBackyard": 22,
-    "muHudlBroadcasts": 118
+    "theBackyard": 21,
+    "muHudlBroadcasts": 117
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-16T18:00:00.000Z",
+      "earliest": "2026-09-17T20:00:00.000Z",
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
@@ -56,11 +56,11 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-16T12:00:00.000Z",
+      "earliest": "2026-09-17T16:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-16T17:00:00.000Z",
+      "earliest": "2026-09-17T21:30:00.000Z",
       "latest": "2027-12-10T00:00:00.000Z"
     },
     "borough": {
@@ -88,74 +88,74 @@
       "latest": "2026-12-10T23:00:00.000Z"
     },
     "theBackyard": {
-      "earliest": "2026-09-16T14:00:00.000Z",
+      "earliest": "2026-09-23T15:00:00.000Z",
       "latest": "2027-04-28T15:00:00.000Z"
     }
   },
   "staleness": {
     "muAthletics": {
       "newest": "2027-11-13",
-      "daysSinceMoved": 4
+      "daysSinceMoved": 5
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 21
+      "daysSinceMoved": 22
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 40
+      "daysSinceMoved": 41
     },
     "eckert": {
       "newest": "2027-03-23",
-      "daysSinceMoved": 8
+      "daysSinceMoved": 9
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 57
+      "daysSinceMoved": 58
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 42
+      "daysSinceMoved": 43
     },
     "pennManor": {
       "newest": "2027-12-10",
-      "daysSinceMoved": 5
+      "daysSinceMoved": 6
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 45
+      "daysSinceMoved": 46
     },
     "vfw": {
       "newest": "2027-02-21",
-      "daysSinceMoved": 1
+      "daysSinceMoved": 2
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 13
+      "daysSinceMoved": 14
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 35
+      "daysSinceMoved": 36
     },
     "manor": {
       "newest": "2027-12-07",
-      "daysSinceMoved": 8
+      "daysSinceMoved": 9
     },
     "raneyCellars": {
       "newest": "2026-12-10",
-      "daysSinceMoved": 5
+      "daysSinceMoved": 6
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 68
+      "daysSinceMoved": 69
     }
   },
   "sports": {
-    "total": 835,
+    "total": 829,
     "scored": 167,
-    "wins": 85,
-    "losses": 71,
-    "ties": 11
+    "wins": 87,
+    "losses": 70,
+    "ties": 10
   },
   "registrations": {
     "open": 2,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-15T20:51:17.380Z"
+    "lastSyncAt": "2026-12-16T14:51:20.873Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-15T20:53:15.176Z"
+    "checkedAt": "2026-12-16T14:53:29.090Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -190,42 +190,42 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 359,
+        "value": 358,
         "min": 45,
         "skipped": false
       },
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 333,
+        "value": 332,
         "min": 60,
         "skipped": false
       },
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 331,
+        "value": 330,
         "min": 30,
         "skipped": false
       },
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 320,
+        "value": 319,
         "min": 21,
         "skipped": false
       },
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 478,
+        "value": 474,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 357,
+        "value": 355,
         "min": 100,
         "skipped": false
       },
@@ -246,15 +246,15 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 118,
-        "inWindow": 130,
+        "matched": 117,
+        "inWindow": 129,
         "value": 0.91,
         "min": 0.5
       },
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 41,
+        "matched": 42,
         "withBroadcasts": 45
       },
       {
@@ -275,85 +275,85 @@
   },
   "recentlyAdded": [
     {
-      "key": "Eshleman Elementary House Meeting|2027-02-03T05:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:53:18.038Z",
-      "title": "Eshleman Elementary House Meeting",
+      "key": "Zoning Hearing Board - Cancelled|2026-12-17T23:30:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Zoning Hearing Board - Cancelled",
+      "source": "Borough",
+      "date": "2026-12-17T23:30:00.000Z"
+    },
+    {
+      "key": "Boys JV Holiday Hoops Tournament|2026-12-28T05:01:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Boys JV Holiday Hoops Tournament",
       "source": "PM",
-      "date": "2027-02-03T05:00:00.000Z"
+      "date": "2026-12-28T05:01:00.000Z"
     },
     {
-      "key": "Eshleman Elementary House Meeting|2027-03-19T04:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:53:18.038Z",
-      "title": "Eshleman Elementary House Meeting",
+      "key": "Boys Varsity Holiday Hoops Tournament|2026-12-28T05:01:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Boys Varsity Holiday Hoops Tournament",
       "source": "PM",
-      "date": "2027-03-19T04:00:00.000Z"
+      "date": "2026-12-28T05:01:00.000Z"
     },
     {
-      "key": "Eshleman Elementary House Meeting|2027-04-13T04:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:53:18.038Z",
-      "title": "Eshleman Elementary House Meeting",
-      "source": "PM",
-      "date": "2027-04-13T04:00:00.000Z"
+      "key": "Office Closed|2027-01-01T12:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Office Closed",
+      "source": "Borough",
+      "date": "2027-01-01T12:00:00.000Z"
     },
     {
-      "key": "White Beast|2027-01-24T01:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:14:54.979Z",
-      "title": "White Beast",
-      "source": "Other",
-      "date": "2027-01-24T01:00:00.000Z"
+      "key": "Park Commission|2027-01-04T23:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Park Commission",
+      "source": "Borough",
+      "date": "2027-01-04T23:00:00.000Z"
     },
     {
-      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:14:54.979Z",
-      "title": "The Filthy Heathens",
-      "source": "Other",
-      "date": "2027-03-22T00:00:00.000Z"
+      "key": "Planning Commission|2027-01-06T23:30:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Planning Commission",
+      "source": "Borough",
+      "date": "2027-01-06T23:30:00.000Z"
     },
     {
-      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:14:54.979Z",
-      "title": "L.A. Guns",
-      "source": "Other",
-      "date": "2027-04-02T00:00:00.000Z"
+      "key": "Historic Commission|2027-01-12T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Historic Commission",
+      "source": "Borough",
+      "date": "2027-01-12T00:00:00.000Z"
     },
     {
-      "key": "Gutalax|2027-04-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:14:54.979Z",
-      "title": "Gutalax",
-      "source": "Other",
-      "date": "2027-04-04T00:00:00.000Z"
+      "key": "Borough Council Meeting|2027-01-12T23:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Borough Council Meeting",
+      "source": "Borough",
+      "date": "2027-01-12T23:00:00.000Z"
     },
     {
-      "key": "Cursive|2027-04-29T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:14:54.979Z",
-      "title": "Cursive",
-      "source": "Other",
-      "date": "2027-04-29T00:00:00.000Z"
+      "key": "Office Closed|2027-01-18T12:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Office Closed",
+      "source": "Borough",
+      "date": "2027-01-18T12:00:00.000Z"
     },
     {
-      "key": "Priest|2027-04-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-15T20:14:54.979Z",
-      "title": "Priest",
-      "source": "Other",
-      "date": "2027-04-30T00:00:00.000Z"
-    },
-    {
-      "key": "Pequea Spring Music and Art Showcase|2027-04-08T22:00:00.000Z",
-      "firstSeenAt": "2026-12-15T18:53:14.186Z",
-      "title": "Pequea Spring Music and Art Showcase",
-      "source": "PM",
-      "date": "2027-04-08T22:00:00.000Z"
+      "key": "Civil Service Commission|2027-01-25T23:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:53:32.140Z",
+      "title": "Civil Service Commission",
+      "source": "Borough",
+      "date": "2027-01-25T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 3,
+  "addedLastRun": 12,
   "skippedByRule": {
-    "total": 436,
+    "total": 430,
     "reasons": {
-      "pm-sub-varsity": 278,
-      "mu-calendar-athletics": 99,
+      "pm-sub-varsity": 274,
+      "mu-calendar-athletics": 98,
       "camps-skipped": 28,
       "borough-collection": 13,
-      "borough-reservation": 17,
+      "borough-reservation": 16,
       "pm-stale-twin": 1
     }
   },
@@ -372,25 +372,16 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-15T20:52:35.009Z",
+    "generatedAt": "2026-12-16T14:52:48.542Z",
     "toleranceMin": 15,
-    "hudlEntries": 100,
+    "hudlEntries": 101,
     "teamsLeveled": 5,
-    "checked": 30,
-    "agree": 26,
+    "checked": 27,
+    "agree": 24,
     "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 4,
+    "flagCount": 3,
     "flags": [
-      {
-        "kind": "time",
-        "team": "Girls Varsity Basketball",
-        "title": "Girls Varsity Basketball vs Lebanon High School",
-        "key": "Girls Varsity Basketball vs Lebanon High School|2026-12-16T00:30:00.000Z",
-        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-vs-lebanon-high-school-4/",
-        "site": "Tue, Dec 15, 7:30 PM · Lebanon High School",
-        "hudl": "Tue, Dec 15, 5:55 PM · Lebanon High School"
-      },
       {
         "kind": "time",
         "team": "Girls Varsity Basketball",
@@ -421,15 +412,15 @@
     ]
   },
   "pmResults": {
-    "played": 113,
+    "played": 114,
     "withResult": 77,
     "teams": [
       {
         "team": "Girls Field Hockey",
-        "played": 21,
-        "withResult": 15,
+        "played": 20,
+        "withResult": 14,
         "sources": {
-          "District 3": 12,
+          "District 3": 11,
           "Playoff file": 3
         },
         "lastPlayed": "2026-11-17"
@@ -473,21 +464,30 @@
       },
       {
         "team": "Girls Tennis",
-        "played": 8,
-        "withResult": 7,
+        "played": 7,
+        "withResult": 6,
         "sources": {
-          "District 3": 7
+          "District 3": 6
         },
         "lastPlayed": "2026-10-15"
       },
       {
         "team": "Boys Basketball",
-        "played": 5,
-        "withResult": 4,
+        "played": 6,
+        "withResult": 5,
         "sources": {
-          "District 3": 4
+          "District 3": 5
         },
-        "lastPlayed": "2026-12-10"
+        "lastPlayed": "2026-12-15"
+      },
+      {
+        "team": "Girls Basketball",
+        "played": 6,
+        "withResult": 5,
+        "sources": {
+          "District 3": 5
+        },
+        "lastPlayed": "2026-12-15"
       },
       {
         "team": "Boys Cross Country",
@@ -506,27 +506,18 @@
         "lastPlayed": "2026-12-12"
       },
       {
-        "team": "Girls Basketball",
-        "played": 5,
-        "withResult": 4,
-        "sources": {
-          "District 3": 4
-        },
-        "lastPlayed": "2026-12-10"
-      },
-      {
         "team": "Boys Bowling",
-        "played": 3,
+        "played": 4,
         "withResult": 0,
         "sources": {},
-        "lastPlayed": "2026-12-10"
+        "lastPlayed": "2026-12-15"
       },
       {
         "team": "Girls Bowling",
-        "played": 3,
+        "played": 4,
         "withResult": 0,
         "sources": {},
-        "lastPlayed": "2026-12-10"
+        "lastPlayed": "2026-12-15"
       },
       {
         "team": "Girls Wrestling",
@@ -564,13 +555,6 @@
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-12-14"
-      },
-      {
-        "team": "Boys Golf",
-        "played": 1,
-        "withResult": 0,
-        "sources": {},
-        "lastPlayed": "2026-09-16"
       }
     ],
     "carried": 2,

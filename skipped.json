@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:53:17.937Z",
+ "generatedAt": "2026-12-16T14:53:32.044Z",
  "scope": "content-rule skips only — no date-window drops, no duplicates; gated (mu-only/townie-only) rows are emitted, not listed here",
  "itemCap": 40,
  "labels": {
@@ -22,11 +22,11 @@
   "pm-stale-twin": "Penn Manor: game listed twice, the copy with no location dropped"
  },
  "counts": {
-  "pm-sub-varsity": 278,
-  "mu-calendar-athletics": 99,
+  "pm-sub-varsity": 274,
+  "mu-calendar-athletics": 98,
   "camps-skipped": 28,
   "borough-collection": 13,
-  "borough-reservation": 17,
+  "borough-reservation": 16,
   "pm-stale-twin": 1
  },
  "items": {
@@ -35,14 +35,6 @@
     "source": "Borough",
     "title": "Reserve Public Meeting Room",
     "date": "2026-11-09T23:00:00.000Z",
-    "location": "Millersville Borough",
-    "link": "https://millersvilleborough.org/resident-info/calendar/",
-    "note": "enrich via borough-overrides.json if this is a real event"
-   },
-   {
-    "source": "Borough",
-    "title": "Reserve, Public Meeting Room",
-    "date": "2026-09-16T22:00:00.000Z",
     "location": "Millersville Borough",
     "link": "https://millersvilleborough.org/resident-info/calendar/",
     "note": "enrich via borough-overrides.json if this is a real event"

@@ -1,0 +1,1185 @@
+{
+ "_comment": "Scraper-generated (scripts/scrape.js) from the Lancaster-Lebanon League standings sheets. Do not hand-edit.",
+ "fetchedAt": "2026-12-16T20:00:23.353Z",
+ "triedAt": "2026-12-16T20:00:23.353Z",
+ "groups": [
+  {
+   "label": "Cross Country",
+   "group": "Boys",
+   "season": "fall",
+   "slug": "cross-country-boys",
+   "page": "https://ll-league.com/fall-sports/cross-country-boys/",
+   "sheet": "2PACX-1vTsbuJ-MyxetMwmmNTI1VRAOehQD2ibN5jrL8Sz_ew-GvALGWRYPsJx2SUf6q6sfQpUJxMwA6xSusvE",
+   "year": 2026,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Manheim Township",
+     "vals": [
+      7,
+      0
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Cedar Crest",
+     "vals": [
+      6,
+      1
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Hempfield",
+     "vals": [
+      5,
+      2
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "McCaskey",
+     "vals": [
+      4,
+      3
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Conestoga Valley",
+     "vals": [
+      3,
+      4
+     ]
+    },
+    {
+     "rank": 6,
+     "team": "Ephrata",
+     "vals": [
+      2,
+      5
+     ]
+    },
+    {
+     "rank": 7,
+     "team": "Penn Manor",
+     "vals": [
+      1,
+      6
+     ],
+     "pm": true
+    },
+    {
+     "rank": 8,
+     "team": "Lebanon",
+     "vals": [
+      0,
+      7
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Cross Country",
+   "group": "Girls",
+   "season": "fall",
+   "slug": "cross-country-girls",
+   "page": "https://ll-league.com/fall-sports/cross-country-girls/",
+   "sheet": "2PACX-1vTup24tJfvB5aftX8pCsU_S99uYuUJHkrOUbC4sOiza4v4-qNyq8D66K_JsyLdN5UTtggyByZFkqd7o",
+   "year": 2026,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "McCaskey",
+     "vals": [
+      7,
+      0
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Manheim Township",
+     "vals": [
+      6,
+      1
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Hempfield",
+     "vals": [
+      5,
+      2
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "Penn Manor",
+     "vals": [
+      4,
+      3
+     ],
+     "pm": true
+    },
+    {
+     "rank": 5,
+     "team": "Conestoga Valley",
+     "vals": [
+      3,
+      4
+     ]
+    },
+    {
+     "rank": 6,
+     "team": "Cedar Crest",
+     "vals": [
+      2,
+      5
+     ]
+    },
+    {
+     "rank": 7,
+     "team": "Ephrata",
+     "vals": [
+      1,
+      6
+     ]
+    },
+    {
+     "rank": 8,
+     "team": "Lebanon",
+     "vals": [
+      0,
+      7
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Field Hockey",
+   "group": "",
+   "season": "fall",
+   "slug": "field-hockey",
+   "page": "https://ll-league.com/fall-sports/field-hockey/",
+   "sheet": "2PACX-1vRbOmABdGieXyqe8CFmtEoy1yU_fUJd_42MfVhQAv9DWUK-5xf-PVkp8yq9epSd5sjtdY0sPR8IWHVL",
+   "year": 2026,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L",
+    "T",
+    "Points"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Warwick",
+     "vals": [
+      10,
+      2,
+      0,
+      30
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Penn Manor",
+     "vals": [
+      9,
+      2,
+      1,
+      28
+     ],
+     "pm": true
+    },
+    {
+     "rank": 3,
+     "team": "Hempfield",
+     "vals": [
+      9,
+      3,
+      0,
+      27
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "Manheim Township",
+     "vals": [
+      7,
+      4,
+      1,
+      22
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Conestoga Valley",
+     "vals": [
+      4,
+      8,
+      0,
+      12
+     ]
+    },
+    {
+     "rank": 6,
+     "team": "Cedar Crest",
+     "vals": [
+      2,
+      10,
+      0,
+      6
+     ]
+    },
+    {
+     "rank": 7,
+     "team": "Ephrata",
+     "vals": [
+      0,
+      12,
+      0,
+      0
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Football",
+   "group": "",
+   "season": "fall",
+   "slug": "football",
+   "page": "https://ll-league.com/fall-sports/football/",
+   "sheet": "2PACX-1vTxjuXyjT3YIKzD0x2qZtJ3CczeYydOrt4Hh0Z03TqRyH_bcUNmJwr2H-eWCQdzOYLUZNkmS-GZZz_U",
+   "year": 2026,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Wilson",
+     "vals": [
+      7,
+      0
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Manheim Township",
+     "vals": [
+      6,
+      1
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Hempfield",
+     "vals": [
+      5,
+      2
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "Cedar Crest",
+     "vals": [
+      4,
+      3
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Penn Manor",
+     "vals": [
+      4,
+      3
+     ],
+     "pm": true
+    },
+    {
+     "rank": 6,
+     "team": "McCaskey",
+     "vals": [
+      1,
+      6
+     ]
+    },
+    {
+     "rank": 7,
+     "team": "Reading",
+     "vals": [
+      0,
+      7
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Golf",
+   "group": "",
+   "season": "fall",
+   "slug": "golf",
+   "page": "https://ll-league.com/fall-sports/golf/",
+   "sheet": "2PACX-1vRW0erhop8h6orH4OoBxEzTS-iNaKFMUh17iIqFFf9oUXgoEBbAr8xAaFbJd-EwNKaJm_TkjpB5LKhY",
+   "year": 2026,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Cedar Crest",
+     "vals": [
+      29,
+      1
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Manheim Township",
+     "vals": [
+      24,
+      6
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Hempfield",
+     "vals": [
+      19,
+      11
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "Ephrata",
+     "vals": [
+      9,
+      21
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Penn Manor",
+     "vals": [
+      9,
+      21
+     ],
+     "pm": true
+    },
+    {
+     "rank": 6,
+     "team": "Elizabethtown",
+     "vals": [
+      0,
+      30
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Boys Soccer",
+   "group": "",
+   "season": "fall",
+   "slug": "soccer-boys",
+   "page": "https://ll-league.com/fall-sports/soccer-boys/",
+   "sheet": "2PACX-1vQZ_DS8cVIw9-_Hh4KhrpJHdIyKM2gzlH5XNbNsuisdfXyyn9aVZDSls9zTkJPgDzewNZpGEM1RRnYL",
+   "year": 2026,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L",
+    "T",
+    "Points"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Warwick",
+     "vals": [
+      7,
+      3,
+      0,
+      21
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Manheim Township",
+     "vals": [
+      6,
+      3,
+      1,
+      19
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Cedar Crest",
+     "vals": [
+      5,
+      4,
+      1,
+      16
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "Hempfield",
+     "vals": [
+      5,
+      4,
+      1,
+      16
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Penn Manor",
+     "vals": [
+      3,
+      5,
+      2,
+      11
+     ],
+     "pm": true
+    },
+    {
+     "rank": 6,
+     "team": "McCaskey",
+     "vals": [
+      1,
+      8,
+      1,
+      4
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Girls Soccer",
+   "group": "",
+   "season": "fall",
+   "slug": "soccer-girls",
+   "page": "https://ll-league.com/fall-sports/soccer-girls/",
+   "sheet": "2PACX-1vRY-cjdADmbzRUWzGv9KcIVWSWdt1cHmcqERVM1yE4Uw7Rl6xoGpxFVTVJKH0Hv7OoZMEe1oEmH9l1S",
+   "year": 2026,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L",
+    "T",
+    "Points"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Manheim Township",
+     "vals": [
+      5,
+      1,
+      1,
+      16
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Hempfield",
+     "vals": [
+      4,
+      3,
+      0,
+      12
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Ephrata",
+     "vals": [
+      3,
+      4,
+      0,
+      9
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "Cedar Crest",
+     "vals": [
+      2,
+      4,
+      2,
+      8
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Penn Manor",
+     "vals": [
+      2,
+      4,
+      1,
+      7
+     ],
+     "pm": true
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Girls Tennis",
+   "group": "",
+   "season": "fall",
+   "slug": "tennis-girls",
+   "page": "https://ll-league.com/fall-sports/tennis-girls/",
+   "sheet": "2PACX-1vRlh0iA5jm6nI28AjDf-CAllG4YMC47afTObgUy7dKMpUzE2-8Hzl7O2cZT6C5oJ7UihDzM88dyv7p-",
+   "year": 2026,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Hempfield",
+     "vals": [
+      7,
+      0
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Manheim Township",
+     "vals": [
+      6,
+      1
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Penn Manor",
+     "vals": [
+      5,
+      2
+     ],
+     "pm": true
+    },
+    {
+     "rank": 4,
+     "team": "Conestoga Valley",
+     "vals": [
+      4,
+      3
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Cedar Crest",
+     "vals": [
+      3,
+      4
+     ]
+    },
+    {
+     "rank": 6,
+     "team": "Ephrata",
+     "vals": [
+      2,
+      5
+     ]
+    },
+    {
+     "rank": 7,
+     "team": "McCaskey",
+     "vals": [
+      1,
+      6
+     ]
+    },
+    {
+     "rank": 8,
+     "team": "Lebanon",
+     "vals": [
+      0,
+      7
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Girls Volleyball",
+   "group": "",
+   "season": "fall",
+   "slug": "volleyball-girls",
+   "page": "https://ll-league.com/fall-sports/volleyball-girls/",
+   "sheet": "2PACX-1vRo_2kCkoa60om7FXjBoi4C4Fy2HU_M9P1cgJSsozF3RcYCAl4OXB8faGcTCZGfhnX8BwcdN5Eg89tQ",
+   "year": 2026,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Hempfield",
+     "vals": [
+      11,
+      1
+     ]
+    },
+    {
+     "rank": 1,
+     "team": "Manheim Township",
+     "vals": [
+      11,
+      1
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Conestoga Valley",
+     "vals": [
+      7,
+      5
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "Penn Manor",
+     "vals": [
+      7,
+      5
+     ],
+     "pm": true
+    },
+    {
+     "rank": 5,
+     "team": "Cedar Crest",
+     "vals": [
+      3,
+      9
+     ]
+    },
+    {
+     "rank": 6,
+     "team": "Ephrata",
+     "vals": [
+      3,
+      9
+     ]
+    },
+    {
+     "rank": 7,
+     "team": "Elizabethtown",
+     "vals": [
+      0,
+      12
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Boys Basketball",
+   "group": "",
+   "season": "winter",
+   "slug": "basketball-boys",
+   "page": "https://ll-league.com/winter-sports/basketball-boys/",
+   "sheet": "2PACX-1vSAZJ1lMKNh_XN6OSrUHqJECOWJbktLyHTNLl9-E9mYVWg-sCHdIZDGR_jLwTCUvp_uXcLafqfbYkYY",
+   "year": 2027,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Cedar Crest",
+     "vals": [
+      1,
+      0
+     ]
+    },
+    {
+     "rank": 1,
+     "team": "Manheim Township",
+     "vals": [
+      1,
+      0
+     ]
+    },
+    {
+     "rank": 1,
+     "team": "Penn Manor",
+     "vals": [
+      1,
+      0
+     ],
+     "pm": true
+    },
+    {
+     "rank": 4,
+     "team": "McCaskey",
+     "vals": [
+      1,
+      1
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Hempfield",
+     "vals": [
+      0,
+      1
+     ]
+    },
+    {
+     "rank": 6,
+     "team": "Lebanon",
+     "vals": [
+      0,
+      2
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Girls Basketball",
+   "group": "",
+   "season": "winter",
+   "slug": "basketball-girls",
+   "page": "https://ll-league.com/winter-sports/basketball-girls/",
+   "sheet": "2PACX-1vTxcQcFWQBeTzV7CaesWkTKuGOWjSdzviYqNv2VTJ2LJ4YgESADgr858PK6RmG6etLsdcag2V_YaVMv",
+   "year": 2027,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Cedar Crest",
+     "vals": [
+      1,
+      0
+     ]
+    },
+    {
+     "rank": 1,
+     "team": "Manheim Township",
+     "vals": [
+      1,
+      0
+     ]
+    },
+    {
+     "rank": 1,
+     "team": "Penn Manor",
+     "vals": [
+      1,
+      0
+     ],
+     "pm": true
+    },
+    {
+     "rank": 4,
+     "team": "McCaskey",
+     "vals": [
+      1,
+      1
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Hempfield",
+     "vals": [
+      0,
+      1
+     ]
+    },
+    {
+     "rank": 6,
+     "team": "Lebanon",
+     "vals": [
+      0,
+      2
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Bowling",
+   "group": "",
+   "season": "winter",
+   "slug": "bowling",
+   "page": "https://ll-league.com/winter-sports/bowling/",
+   "sheet": "2PACX-1vTqM_EGwXaNeAEM59LTF9UR5lDnXMaavE2B-xvM9rMNzDCfJ5Cnbv9qAwMBoUfBd1lBhS1Yo70TSGuv",
+   "year": 2027,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Cedar Crest",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Hempfield",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Manheim Township",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "McCaskey",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Penn Manor",
+     "vals": [
+      0,
+      0
+     ],
+     "pm": true
+    }
+   ],
+   "empty": true,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Swimming",
+   "group": "Boys",
+   "season": "winter",
+   "slug": "boys-swimming",
+   "page": "https://ll-league.com/winter-sports/boys-swimming/",
+   "sheet": "2PACX-1vSg13mZQhBVu0yQALFOUJQ1yHEOZc7FjAEYctRl3wSuhJ-QXC1fpBq3kznQOWV7g6G-Wk3LF2ItzpN3",
+   "year": 2027,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Hempfield",
+     "vals": [
+      2,
+      0
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Manheim Township",
+     "vals": [
+      1,
+      0
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Penn Manor",
+     "vals": [
+      1,
+      0
+     ],
+     "pm": true
+    },
+    {
+     "rank": 4,
+     "team": "Warwick",
+     "vals": [
+      1,
+      0
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Cedar Crest",
+     "vals": [
+      0,
+      1
+     ]
+    },
+    {
+     "rank": 6,
+     "team": "Ephrata",
+     "vals": [
+      0,
+      2
+     ]
+    },
+    {
+     "rank": 7,
+     "team": "McCaskey",
+     "vals": [
+      0,
+      2
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Swimming",
+   "group": "Girls",
+   "season": "winter",
+   "slug": "girls-swimming",
+   "page": "https://ll-league.com/winter-sports/girls-swimming/",
+   "sheet": "2PACX-1vQL_uF1pnwC8j7DUkUXve6SS50vRFfGFhPwdb-l4rdshLH1CyDiMKLNv-UPrUV2TFkQToAavphfLQIP",
+   "year": 2027,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Hempfield",
+     "vals": [
+      2,
+      0
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Manheim Township",
+     "vals": [
+      1,
+      0
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Penn Manor",
+     "vals": [
+      1,
+      0
+     ],
+     "pm": true
+    },
+    {
+     "rank": 4,
+     "team": "Warwick",
+     "vals": [
+      1,
+      0
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Cedar Crest",
+     "vals": [
+      0,
+      1
+     ]
+    },
+    {
+     "rank": 6,
+     "team": "Ephrata",
+     "vals": [
+      0,
+      2
+     ]
+    },
+    {
+     "rank": 7,
+     "team": "McCaskey",
+     "vals": [
+      0,
+      2
+     ]
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Boys Wrestling",
+   "group": "",
+   "season": "winter",
+   "slug": "wrestling",
+   "page": "https://ll-league.com/winter-sports/wrestling/",
+   "sheet": "2PACX-1vRWnPYTtUXZN5sZphfhWjyzQGV1dcrdkfC1qrr9ro3t-0U_pkymLAn4RUmbId_ksPnJEjJrE6EK8VQS",
+   "year": 2027,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Conestoga Valley",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Hempfield",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Manheim Township",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "McCaskey",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Penn Manor",
+     "vals": [
+      0,
+      0
+     ],
+     "pm": true
+    },
+    {
+     "rank": 6,
+     "team": "Solanco",
+     "vals": [
+      0,
+      0
+     ]
+    }
+   ],
+   "empty": true,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  },
+  {
+   "label": "Girls Wrestling",
+   "group": "",
+   "season": "winter",
+   "slug": "wrestling-girls",
+   "page": "https://ll-league.com/winter-sports/wrestling-girls/",
+   "sheet": "2PACX-1vT8bUC_et4M6C067ENPEB862wcUqvcOSS_RK0ztet3LNcdr6RScM7XUWJcU6dm6pzpeyKnc82DNql2b",
+   "year": 2027,
+   "section": "Section 1",
+   "cols": [
+    "W",
+    "L"
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Cedar Crest",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 2,
+     "team": "Hempfield",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Manheim Township",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "McCaskey",
+     "vals": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 5,
+     "team": "Penn Manor",
+     "vals": [
+      0,
+      0
+     ],
+     "pm": true
+    }
+   ],
+   "empty": true,
+   "asOf": "2026-12-16T20:00:23.353Z"
+  }
+ ]
+}

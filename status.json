@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:53:13.197Z",
+  "generatedAt": "2026-12-16T03:53:43.562Z",
   "totalEvents": 1737,
   "withDescription": 668,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-16T02:51:22.729Z"
+    "lastSyncAt": "2026-12-16T03:51:30.301Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-16T02:53:09.762Z"
+    "checkedAt": "2026-12-16T03:53:20.953Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -265,9 +265,17 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 2,
-        "carriedForward": 2,
+        "value": 66,
+        "carriedForward": 66,
         "sources": [
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Field Hockey",
+          "D3:Football",
+          "D3:Tennis - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls",
           "PAW:Boys"
         ]
       }
@@ -372,7 +380,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-16T02:52:31.846Z",
+    "generatedAt": "2026-12-16T03:52:41.591Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -412,8 +420,8 @@
     ]
   },
   "pmResults": {
-    "played": 112,
-    "withResult": 75,
+    "played": 114,
+    "withResult": 76,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -473,12 +481,22 @@
       },
       {
         "team": "Boys Basketball",
-        "played": 5,
+        "played": 6,
         "withResult": 4,
         "sources": {
           "District 3": 4
         },
-        "lastPlayed": "2026-12-10"
+        "lastPlayed": "2026-12-15"
+      },
+      {
+        "team": "Girls Basketball",
+        "played": 6,
+        "withResult": 5,
+        "sources": {
+          "District 3": 4,
+          "Hudl": 1
+        },
+        "lastPlayed": "2026-12-15"
       },
       {
         "team": "Boys Cross Country",
@@ -495,15 +513,6 @@
           "PA-Wrestling": 5
         },
         "lastPlayed": "2026-12-12"
-      },
-      {
-        "team": "Girls Basketball",
-        "played": 5,
-        "withResult": 4,
-        "sources": {
-          "District 3": 4
-        },
-        "lastPlayed": "2026-12-10"
       },
       {
         "team": "Boys Bowling",
@@ -557,8 +566,16 @@
         "lastPlayed": "2026-12-14"
       }
     ],
-    "carried": 2,
+    "carried": 66,
     "carriedFrom": [
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Field Hockey",
+      "D3:Football",
+      "D3:Tennis - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls",
       "PAW:Boys"
     ]
   }

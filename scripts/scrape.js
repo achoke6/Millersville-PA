@@ -10757,6 +10757,150 @@ async function runScraper() {
         console.log(`✅ News: ${news.length} total items (${news.filter(n=>n.image).length} with images)`);
     } catch (e) { console.error("❌ News/specials error:", e.message); recordMiss('news', 'News (whole block)', e); }
 
+    // ---- Lancaster-Lebanon League standings -> pm-standings.json (2026-12-16) ----------------
+    // Adam 12-16: section standings on each Penn Manor team page (his section only, the league's
+    // own short team names, no credit line). The league (ll-league.com, WordPress) embeds ONE
+    // published Google Sheet per sport; every sheet has the same grid tab (gid 1751389180):
+    // a title cell "<Sport>\n<year>", a row of "Section N" cells, a header row with one
+    // "Team,W,L[,T,Points]" group per section, then "rank,,team,w,l" rows side by side.
+    // Each fetch: league page -> the sheet's id (ids change with the season) -> that tab as CSV.
+    // ~every 6 h (LL_FETCH_EVERY_MS); a run in between leaves the file alone. A sport that fails
+    // keeps its last good copy for 7 days. Sheets for another season (title year) are dropped.
+    // Nothing here touches events.json, eventMatch.js or events.ics.php.
+    try {
+        const LL_FETCH_EVERY_MS = 6 * 3600 * 1000, LL_RETRY_AFTER_FAIL_MS = 2 * 3600 * 1000, LL_CARRY_MAX_MS = 7 * 86400 * 1000;
+        const LL_GID = '1751389180';
+        // [team-page label, group name or '', season, league page slug]
+        const LL_PAGES = [
+            ['Cross Country', 'Boys', 'fall', 'cross-country-boys'], ['Cross Country', 'Girls', 'fall', 'cross-country-girls'],
+            ['Field Hockey', '', 'fall', 'field-hockey'], ['Football', '', 'fall', 'football'], ['Golf', '', 'fall', 'golf'],
+            ['Boys Soccer', '', 'fall', 'soccer-boys'], ['Girls Soccer', '', 'fall', 'soccer-girls'],
+            ['Girls Tennis', '', 'fall', 'tennis-girls'], ['Girls Volleyball', '', 'fall', 'volleyball-girls'],
+            ['Boys Basketball', '', 'winter', 'basketball-boys'], ['Girls Basketball', '', 'winter', 'basketball-girls'],
+            ['Bowling', '', 'winter', 'bowling'],
+            ['Swimming', 'Boys', 'winter', 'boys-swimming'], ['Swimming', 'Girls', 'winter', 'girls-swimming'],
+            ['Boys Wrestling', '', 'winter', 'wrestling'], ['Girls Wrestling', '', 'winter', 'wrestling-girls'],
+            ['Baseball', '', 'spring', 'baseball'], ['Boys Lacrosse', '', 'spring', 'lacrosse-boys'], ['Girls Lacrosse', '', 'spring', 'lacrosse-girls'],
+            ['Softball', '', 'spring', 'softball'], ['Boys Tennis', '', 'spring', 'tennis-boys'],
+            ['Track & Field', 'Boys', 'spring', 'track-field-boys'], ['Track & Field', 'Girls', 'spring', 'track-field-girls'],
+            ['Boys Volleyball', '', 'spring', 'volleyball-boys']
+        ];
+        const llPath = path.join(__dirname, '../pm-standings.json');
+        let llPrev = null;
+        try { llPrev = JSON.parse(fs.readFileSync(llPath, 'utf8').replace(/^﻿/, '')); } catch (_) { llPrev = null; }
+        const llNow = Date.now();
+        const llGoodAge = llPrev && llPrev.fetchedAt ? llNow - Date.parse(llPrev.fetchedAt) : Infinity;
+        const llTryAge = llPrev && llPrev.triedAt ? llNow - Date.parse(llPrev.triedAt) : Infinity;
+        const llLastFailed = !!(llPrev && llPrev.triedAt && (!llPrev.fetchedAt || Date.parse(llPrev.triedAt) > Date.parse(llPrev.fetchedAt)));
+        const llHasRows = !!(llPrev && llPrev.groups && llPrev.groups.length);
+        if (llHasRows && llGoodAge >= 0 && llGoodAge < LL_FETCH_EVERY_MS) {
+            console.log(`⏸ LL League standings: not fetched this run - ${llPrev.groups.length} table(s) kept from the fetch ${Math.floor(llGoodAge / 3600000)} h ${Math.floor(llGoodAge % 3600000 / 60000)} min ago (read every 6 h)`);
+        } else if (llLastFailed && llTryAge >= 0 && llTryAge < LL_RETRY_AFTER_FAIL_MS) {
+            console.log(`⏳ LL League standings: last fetch failed ${Math.floor(llTryAge / 60000)} min ago - next try after 2 h`);
+        } else {
+            console.log('📡 Fetching Lancaster-Lebanon League standings...');
+            const llGet = async (url) => {
+                const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'Accept': 'text/html,text/csv,*/*' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+                if (!r.ok) throw new Error('HTTP ' + r.status);
+                return await r.text();
+            };
+            // CSV with quoted cells (the title cell holds a line break).
+            const llCsv = (text) => {
+                const rows = []; let row = [], cell = '', q = false;
+                for (let i = 0; i < text.length; i++) {
+                    const ch = text[i];
+                    if (q) { if (ch === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += ch; }
+                    else if (ch === '"') q = true;
+                    else if (ch === ',') { row.push(cell); cell = ''; }
+                    else if (ch === '\n') { row.push(cell); rows.push(row); row = []; cell = ''; }
+                    else if (ch !== '\r') cell += ch;
+                }
+                if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+                return rows.map(r => r.map(c => String(c).replace(/\s+/g, ' ').trim()));
+            };
+            // Penn Manor's section out of the grid. Throws with a reason when the shape is not the known one.
+            const llParse = (text) => {
+                const g = llCsv(text);
+                const titleCell = (g.slice(0, 4).reduce((a, r) => a.concat(r), []).find(c => /\b20\d\d\b/.test(c)) || '');
+                const year = +((titleCell.match(/\b(20\d\d)\b/) || [])[1] || 0);
+                const hi = g.findIndex(r => r.filter(c => c === 'Team').length >= 1);
+                if (hi < 1) throw new Error('no "Team" header row');
+                const head = g[hi];
+                const teamCols = head.map((c, i) => c === 'Team' ? i : -1).filter(i => i >= 0);
+                let hit = null;
+                for (const tc of teamCols) {
+                    const cols = [];
+                    for (let c = tc + 1; c < head.length && head[c]; c++) cols.push(head[c]);
+                    const rows = [];
+                    for (let r = hi + 1; r < g.length; r++) {
+                        const team = g[r][tc];
+                        if (!team) break;
+                        const vals = cols.map((_, k) => g[r][tc + 1 + k] || '');
+                        if (!vals.slice(0, 2).every(v => /^\d+$/.test(v))) throw new Error(`"${team}" has no W/L numbers`);
+                        const rk = String(g[r][tc - 2] || g[r][tc - 1] || '').trim();
+                        rows.push({ rank: /^\d+$/.test(rk) ? +rk : null, team, vals: vals.map(v => /^\d+$/.test(v) ? +v : v) });
+                    }
+                    if (rows.some(x => /^penn manor$/i.test(x.team))) {
+                        let section = '';
+                        for (let r = hi - 1; r >= 0 && !section; r--) for (let c = tc; c >= 0 && c >= tc - 3; c--) if (/^(section|division)\b/i.test(g[r][c] || '')) { section = g[r][c]; break; }
+                        hit = { section, cols, rows };
+                        break;
+                    }
+                }
+                if (!hit) throw new Error('no Penn Manor row');
+                if (hit.cols.indexOf('W') !== 0 || hit.cols.indexOf('L') !== 1) throw new Error('columns are ' + hit.cols.join('/') + ', expected W/L first');
+                if (hit.rows.length < 3 || hit.rows.length > 14) throw new Error(hit.rows.length + ' teams in the section');
+                hit.rows.forEach((x, i) => { x.i = i; if (/^penn manor$/i.test(x.team)) x.pm = true; });
+                hit.rows.sort((a, b) => ((a.rank == null ? 99 : a.rank) - (b.rank == null ? 99 : b.rank)) || (a.i - b.i));
+                hit.rows.forEach(x => { delete x.i; });
+                hit.empty = hit.rows.every(x => x.vals.every(v => !(+v > 0)));
+                hit.year = year; hit.title = titleCell;
+                return hit;
+            };
+            const llEndY = new Date(llNow).getUTCMonth() >= 6 ? new Date(llNow).getUTCFullYear() + 1 : new Date(llNow).getUTCFullYear();   // school year ends in...
+            const llWantYear = (season) => season === 'fall' ? llEndY - 1 : llEndY;
+            const prevBySlug = {};
+            ((llPrev && llPrev.groups) || []).forEach(x => { if (x && x.slug) prevBySlug[x.slug] = x; });
+            const groups = [], failed = [], otherSeason = [];
+            let okN = 0;
+            for (const [label, group, season, slug] of LL_PAGES) {
+                const page = `https://ll-league.com/${season}-sports/${slug}/`;
+                const old = prevBySlug[slug];
+                try {
+                    let sheet = '';
+                    try {
+                        const html = await llGet(page);
+                        const m = html.match(new RegExp('docs\\.google\\.com/spreadsheets/d/e/([A-Za-z0-9_-]{20,})/pubhtml[^"\']*gid=' + LL_GID));
+                        if (m) sheet = m[1];
+                        else if (!old || !old.sheet) throw new Error('no standings sheet on the league page');
+                    } catch (pe) { if (!old || !old.sheet) throw pe; }
+                    if (!sheet) sheet = old.sheet;   // league page unreachable or changed: last known sheet
+                    const t = llParse(await llGet(`https://docs.google.com/spreadsheets/d/e/${sheet}/pub?gid=${LL_GID}&single=true&output=csv`));
+                    if (t.year !== llWantYear(season)) { otherSeason.push(`${label}${group ? ' ' + group : ''} (${t.year || 'no year'})`); continue; }
+                    groups.push({ label, group, season, slug, page, sheet, year: t.year, section: t.section, cols: t.cols, rows: t.rows, empty: t.empty, asOf: new Date(llNow).toISOString() });
+                    okN++;
+                } catch (e) {
+                    failed.push(`${label}${group ? ' ' + group : ''}: ${String(e.message || e).slice(0, 70)}`);
+                    if (old && old.asOf && llNow - Date.parse(old.asOf) < LL_CARRY_MAX_MS) groups.push(Object.assign({}, old, { carried: true }));
+                }
+                await new Promise(r => setTimeout(r, 250));
+            }
+            const out = {
+                _comment: 'Scraper-generated (scripts/scrape.js) from the Lancaster-Lebanon League standings sheets. Do not hand-edit.',
+                fetchedAt: okN ? new Date(llNow).toISOString() : ((llPrev && llPrev.fetchedAt) || null),
+                triedAt: new Date(llNow).toISOString(),
+                groups
+            };
+            fs.writeFileSync(llPath, JSON.stringify(out, null, 1));
+            const live = groups.filter(x => !x.empty).length;
+            console.log(`${okN ? '✅' : '❌'} LL League standings: ${okN} table(s) read, ${live} with results, ${groups.filter(x => x.carried).length} kept from an earlier fetch, ${otherSeason.length} for another season skipped${otherSeason.length ? ' — ' + otherSeason.join(', ') : ''}`);
+            if (failed.length) {
+                console.log(`  ⚠️ LL League standings: ${failed.length} failed — ${failed.join(' | ')}`);
+                recordMiss('llStandings', 'LL League standings', failed.slice(0, 3).join(' | ') + (failed.length > 3 ? ` (+${failed.length - 3} more)` : ''), { partial: okN > 0 });
+            }
+        }
+    } catch (e) { console.error('❌ LL League standings error:', e.message); recordMiss('llStandings', 'LL League standings', e); }
+
     // (Community Board generator REMOVED 2026-07-28 — the Board page was
     // replaced by the Food page (full excision, replacement precedent). The
     // sheet fetch, per-category TTL policy, and board.json write are gone;

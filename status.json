@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:53:53.162Z",
+  "generatedAt": "2026-12-16T23:53:30.895Z",
   "totalEvents": 1747,
   "withDescription": 668,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-16T22:51:26.745Z"
+    "lastSyncAt": "2026-12-16T23:51:23.778Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-16T22:53:49.769Z"
+    "checkedAt": "2026-12-16T23:53:08.021Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -238,7 +238,8 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "reusedBetweenFetches": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -365,7 +366,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-16T22:52:50.313Z",
+    "generatedAt": "2026-12-16T23:52:27.847Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,

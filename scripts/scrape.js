@@ -8083,6 +8083,16 @@ async function runScraper() {
                                 hitAny = true;
                                 hit.placement = r.placement; hit.placementEvent = r.name; if (link) hit.placementLink = link;
                                 tPlaced++;
+                                // 2026-12-16: the JV half of the same home tournament keeps its NAME once
+                                // the tournament has a placement (name only - a JV placement is not known).
+                                // Before this the name was set only while the tournament was upcoming, so
+                                // afterwards every run borrowed it back and counted it as a carried result.
+                                if (hit.tournament) {
+                                    for (const jv of events) {
+                                        const jt = jv.tags || [];
+                                        if (jv.tournament && !jv.placementEvent && jt.includes('PM') && jt.includes('Wrestling') && jt.includes('JV') && jt.includes(team.gender) && jv.location === hit.location && deriveDayET(new Date(jv.date).getTime()) === day) jv.placementEvent = r.name;
+                                    }
+                                }
                             }
                             if (!hitAny) pawNotes.push(`${label} (${r.placement}): no single site row on those day(s)`);
                         } else {

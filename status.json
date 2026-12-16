@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T15:54:02.984Z",
-  "totalEvents": 1746,
+  "generatedAt": "2026-12-16T16:53:23.021Z",
+  "totalEvents": 1740,
   "withDescription": 668,
   "withImage": 138,
   "familyFriendly": 51,
   "interests": {
-    "music": 93,
+    "music": 87,
     "causes": 27,
     "arts": 86,
     "greek": 13,
@@ -27,7 +27,7 @@
     "pennManor": 576,
     "borough": 47,
     "vfw": 9,
-    "phantomPower": 18,
+    "phantomPower": 12,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-18T00:30:00.000Z",
-      "latest": "2027-04-30T00:00:00.000Z"
+      "latest": "2027-01-17T01:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -130,8 +130,8 @@
       "daysSinceMoved": 2
     },
     "phantomPower": {
-      "newest": "2027-04-30",
-      "daysSinceMoved": 14
+      "newest": "2027-01-17",
+      "daysSinceMoved": 0
     },
     "community": {
       "newest": "2027-05-16",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-16T15:51:32.890Z"
+    "lastSyncAt": "2026-12-16T16:51:23.587Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-16T15:53:40.372Z"
+    "checkedAt": "2026-12-16T16:52:59.862Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -282,6 +282,20 @@
   },
   "recentlyAdded": [
     {
+      "key": "Eshleman Elementary House Meeting|2027-02-05T05:00:00.000Z",
+      "firstSeenAt": "2026-12-16T16:53:23.018Z",
+      "title": "Eshleman Elementary House Meeting",
+      "source": "PM",
+      "date": "2027-02-05T05:00:00.000Z"
+    },
+    {
+      "key": "Eshleman Elementary House Meeting|2027-04-21T04:00:00.000Z",
+      "firstSeenAt": "2026-12-16T16:53:23.018Z",
+      "title": "Eshleman Elementary House Meeting",
+      "source": "PM",
+      "date": "2027-04-21T04:00:00.000Z"
+    },
+    {
       "key": "Zoning Hearing Board - Cancelled|2026-12-17T23:30:00.000Z",
       "firstSeenAt": "2026-12-16T14:53:32.140Z",
       "title": "Zoning Hearing Board - Cancelled",
@@ -336,23 +350,9 @@
       "title": "Borough Council Meeting",
       "source": "Borough",
       "date": "2027-01-12T23:00:00.000Z"
-    },
-    {
-      "key": "Office Closed|2027-01-18T12:00:00.000Z",
-      "firstSeenAt": "2026-12-16T14:53:32.140Z",
-      "title": "Office Closed",
-      "source": "Borough",
-      "date": "2027-01-18T12:00:00.000Z"
-    },
-    {
-      "key": "Civil Service Commission|2027-01-25T23:00:00.000Z",
-      "firstSeenAt": "2026-12-16T14:53:32.140Z",
-      "title": "Civil Service Commission",
-      "source": "Borough",
-      "date": "2027-01-25T23:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
     "total": 430,
     "reasons": {
@@ -379,7 +379,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-16T15:53:01.743Z",
+    "generatedAt": "2026-12-16T16:52:21.531Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,

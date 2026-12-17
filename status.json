@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:43:11.489Z",
+  "generatedAt": "2026-12-17T15:54:39.914Z",
   "totalEvents": 1751,
   "withDescription": 659,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-17T15:41:19.665Z"
+    "lastSyncAt": "2026-12-17T15:52:52.878Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-17T15:42:48.315Z"
+    "checkedAt": "2026-12-17T15:54:36.373Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,8 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "pmResults.carried"
+      "manor.count"
     ],
     "checks": [
       {
@@ -265,19 +264,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 64,
-        "carriedForward": 64,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Football",
-          "D3:Soccer - Boys",
-          "D3:Soccer - Girls",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -353,7 +341,7 @@
       "date": "2027-04-19T20:15:00.000Z"
     }
   ],
-  "addedLastRun": 3,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 429,
     "reasons": {
@@ -380,7 +368,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-17T15:42:12.170Z",
+    "generatedAt": "2026-12-17T15:53:58.243Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,
@@ -565,16 +553,7 @@
         "lastPlayed": "2026-12-14"
       }
     ],
-    "carried": 64,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Football",
-      "D3:Soccer - Boys",
-      "D3:Soccer - Girls",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

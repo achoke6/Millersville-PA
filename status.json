@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T14:53:04.138Z",
-  "totalEvents": 1749,
-  "withDescription": 660,
+  "generatedAt": "2026-12-17T15:14:11.175Z",
+  "totalEvents": 1748,
+  "withDescription": 659,
   "withImage": 138,
   "familyFriendly": 51,
   "interests": {
@@ -11,7 +11,7 @@
     "causes": 26,
     "arts": 85,
     "civic": 90,
-    "food": 113,
+    "food": 112,
     "crafts": 12,
     "active": 4,
     "reshall": 2
@@ -26,7 +26,7 @@
     "muGetInvolved": 392,
     "pennManor": 588,
     "borough": 47,
-    "vfw": 9,
+    "vfw": 8,
     "phantomPower": 19,
     "community": 13,
     "manor": 36,
@@ -68,7 +68,7 @@
       "latest": "2027-10-31T22:00:00.000Z"
     },
     "vfw": {
-      "earliest": "2026-12-03T00:00:00.000Z",
+      "earliest": "2026-12-12T20:00:00.000Z",
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-17T14:51:20.872Z"
+    "lastSyncAt": "2026-12-17T15:10:50.988Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-17T14:53:00.984Z"
+    "checkedAt": "2026-12-17T15:14:08.196Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -241,7 +241,8 @@
         "ok": false,
         "value": 36,
         "min": 10,
-        "carriedForward": 36
+        "carriedForward": 36,
+        "pagesViaRelay": 1
       },
       {
         "key": "muHudl.pairRatio",
@@ -368,7 +369,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-17T14:52:22.162Z",
+    "generatedAt": "2026-12-17T15:11:47.544Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,

@@ -3854,8 +3854,8 @@
     },
     {
       "date": "2026-12-17",
-      "ts": "2026-12-17T14:53:04.138Z",
-      "totalEvents": 1749,
+      "ts": "2026-12-17T15:14:11.175Z",
+      "totalEvents": 1748,
       "sources": {
         "muAthletics": 354,
         "muCalendar": 179,
@@ -3865,7 +3865,7 @@
         "muGetInvolved": 392,
         "pennManor": 588,
         "borough": 47,
-        "vfw": 9,
+        "vfw": 8,
         "phantomPower": 19,
         "community": 13,
         "manor": 36,
@@ -3889,13 +3889,13 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 12,
+      "runs": 13,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 12,
+          "count": 13,
           "partial": 0,
-          "lastTs": "2026-12-17T14:53:14.195Z",
+          "lastTs": "2026-12-17T15:14:12.803Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "district3": {
@@ -3908,10 +3908,10 @@
         },
         "manor": {
           "label": "Manor Township",
-          "count": 1,
+          "count": 2,
           "partial": 0,
-          "lastTs": "2026-12-17T12:53:56.085Z",
-          "lastError": "page 4: Request failed with status code 403 - partial harvest refused, last full set kept",
+          "lastTs": "2026-12-17T15:14:12.803Z",
+          "lastError": "page 2: Request failed with status code 503; relay had only a stale copy - partial harvest refused, last full set kept",
           "lastCarried": 36
         },
         "phantomJamBase": {
@@ -3924,5 +3924,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T14:53:04.138Z"
+  "lastUpdated": "2026-12-17T15:14:11.175Z"
 }

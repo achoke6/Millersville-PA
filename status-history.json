@@ -3805,16 +3805,16 @@
     },
     {
       "date": "2026-12-16",
-      "ts": "2026-12-16T23:53:30.895Z",
-      "totalEvents": 1747,
+      "ts": "2026-12-17T00:10:57.854Z",
+      "totalEvents": 1735,
       "sources": {
-        "muAthletics": 355,
-        "muCalendar": 181,
+        "muAthletics": 354,
+        "muCalendar": 179,
         "artsmu": 36,
         "eckert": 4,
         "campsAlumni": 8,
-        "muGetInvolved": 399,
-        "pennManor": 576,
+        "muGetInvolved": 392,
+        "pennManor": 574,
         "borough": 47,
         "vfw": 9,
         "phantomPower": 19,
@@ -3831,7 +3831,7 @@
         "eckert": "2027-03-23",
         "campsAlumni": "2027-08-20",
         "muGetInvolved": "2027-10-27",
-        "pennManor": "2027-12-10",
+        "pennManor": "2027-12-16",
         "borough": "2027-10-31",
         "vfw": "2027-02-21",
         "phantomPower": "2027-04-30",
@@ -3840,13 +3840,13 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 27,
+      "runs": 28,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 27,
+          "count": 28,
           "partial": 0,
-          "lastTs": "2026-12-16T23:53:38.152Z",
+          "lastTs": "2026-12-17T00:11:09.981Z",
           "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
         },
         "dseRec": {
@@ -3882,5 +3882,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T23:53:30.895Z"
+  "lastUpdated": "2026-12-17T00:10:57.854Z"
 }

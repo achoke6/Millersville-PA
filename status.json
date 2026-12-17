@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T23:53:30.895Z",
-  "totalEvents": 1747,
-  "withDescription": 668,
+  "generatedAt": "2026-12-17T00:10:57.854Z",
+  "totalEvents": 1735,
+  "withDescription": 660,
   "withImage": 138,
   "familyFriendly": 51,
   "interests": {
-    "music": 94,
-    "causes": 27,
-    "arts": 86,
-    "greek": 13,
+    "greek": 12,
+    "music": 93,
     "learn": 56,
+    "causes": 26,
+    "arts": 85,
     "civic": 90,
     "food": 113,
     "crafts": 12,
@@ -18,13 +18,13 @@
   },
   "eventsToday": 7,
   "sources": {
-    "muAthletics": 355,
-    "muCalendar": 181,
+    "muAthletics": 354,
+    "muCalendar": 179,
     "artsmu": 36,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 399,
-    "pennManor": 576,
+    "muGetInvolved": 392,
+    "pennManor": 574,
     "borough": 47,
     "vfw": 9,
     "phantomPower": 19,
@@ -36,11 +36,11 @@
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-17T20:00:00.000Z",
+      "earliest": "2026-09-18T23:00:00.000Z",
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-14T08:00:00.000Z",
+      "earliest": "2026-09-18T14:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,12 +56,12 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-17T16:00:00.000Z",
+      "earliest": "2026-09-18T18:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-17T21:30:00.000Z",
-      "latest": "2027-12-10T00:00:00.000Z"
+      "earliest": "2026-09-18T20:00:00.000Z",
+      "latest": "2027-12-16T23:00:00.000Z"
     },
     "borough": {
       "earliest": "2026-09-21T22:00:00.000Z",
@@ -118,8 +118,8 @@
       "daysSinceMoved": 43
     },
     "pennManor": {
-      "newest": "2027-12-10",
-      "daysSinceMoved": 6
+      "newest": "2027-12-16",
+      "daysSinceMoved": 0
     },
     "borough": {
       "newest": "2027-10-31",
@@ -151,10 +151,10 @@
     }
   },
   "sports": {
-    "total": 829,
-    "scored": 167,
-    "wins": 87,
-    "losses": 70,
+    "total": 826,
+    "scored": 164,
+    "wins": 86,
+    "losses": 68,
     "ties": 10
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-16T23:51:23.778Z"
+    "lastSyncAt": "2026-12-17T00:08:51.148Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-16T23:53:08.021Z"
+    "checkedAt": "2026-12-17T00:10:35.169Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -188,7 +188,7 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 358,
+        "value": 365,
         "min": 45,
         "skipped": false
       },
@@ -216,14 +216,14 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 474,
+        "value": 472,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 355,
+        "value": 354,
         "min": 100,
         "skipped": false
       },
@@ -252,8 +252,8 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 42,
-        "withBroadcasts": 45
+        "matched": 41,
+        "withBroadcasts": 44
       },
       {
         "key": "feeds.carried",
@@ -268,6 +268,20 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Girls Varsity Wrestling @ J P McCaskey High School|2027-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T00:10:57.851Z",
+      "title": "Girls Varsity Wrestling @ J P McCaskey High School",
+      "source": "PM",
+      "date": "2027-12-16T00:00:00.000Z"
+    },
+    {
+      "key": "Boys JV Basketball @ Hempfield High School|2027-12-16T23:00:00.000Z",
+      "firstSeenAt": "2026-12-17T00:10:57.851Z",
+      "title": "Boys JV Basketball @ Hempfield High School",
+      "source": "PM",
+      "date": "2027-12-16T23:00:00.000Z"
+    },
     {
       "key": "Luke Combs UK|2027-04-22T00:00:00.000Z",
       "firstSeenAt": "2026-12-16T21:10:41.692Z",
@@ -323,27 +337,13 @@
       "title": "CGC: Meet the Greeks",
       "source": "MU",
       "date": "2026-09-18T18:00:00"
-    },
-    {
-      "key": "Eshleman Elementary House Meeting|2027-02-05T05:00:00.000Z",
-      "firstSeenAt": "2026-12-16T16:53:23.018Z",
-      "title": "Eshleman Elementary House Meeting",
-      "source": "PM",
-      "date": "2027-02-05T05:00:00.000Z"
-    },
-    {
-      "key": "Eshleman Elementary House Meeting|2027-04-21T04:00:00.000Z",
-      "firstSeenAt": "2026-12-16T16:53:23.018Z",
-      "title": "Eshleman Elementary House Meeting",
-      "source": "PM",
-      "date": "2027-04-21T04:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
-    "total": 430,
+    "total": 429,
     "reasons": {
-      "pm-sub-varsity": 274,
+      "pm-sub-varsity": 273,
       "mu-calendar-athletics": 98,
       "camps-skipped": 28,
       "borough-collection": 13,
@@ -366,9 +366,9 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-16T23:52:27.847Z",
+    "generatedAt": "2026-12-17T00:09:56.212Z",
     "toleranceMin": 15,
-    "hudlEntries": 101,
+    "hudlEntries": 100,
     "teamsLeveled": 5,
     "checked": 27,
     "agree": 24,
@@ -406,8 +406,8 @@
     ]
   },
   "pmResults": {
-    "played": 114,
-    "withResult": 77,
+    "played": 112,
+    "withResult": 75,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -421,19 +421,10 @@
       },
       {
         "team": "Girls Soccer",
-        "played": 14,
-        "withResult": 12,
+        "played": 13,
+        "withResult": 11,
         "sources": {
-          "District 3": 12
-        },
-        "lastPlayed": "2026-10-27"
-      },
-      {
-        "team": "Boys Soccer",
-        "played": 12,
-        "withResult": 10,
-        "sources": {
-          "District 3": 10
+          "District 3": 11
         },
         "lastPlayed": "2026-10-27"
       },
@@ -445,6 +436,15 @@
           "District 3": 10
         },
         "lastPlayed": "2026-10-15"
+      },
+      {
+        "team": "Boys Soccer",
+        "played": 11,
+        "withResult": 9,
+        "sources": {
+          "District 3": 9
+        },
+        "lastPlayed": "2026-10-27"
       },
       {
         "team": "Boys Football",

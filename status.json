@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T13:52:57.361Z",
-  "totalEvents": 1735,
+  "generatedAt": "2026-12-17T14:23:41.275Z",
+  "totalEvents": 1749,
   "withDescription": 660,
   "withImage": 138,
   "familyFriendly": 51,
@@ -24,7 +24,7 @@
     "eckert": 4,
     "campsAlumni": 8,
     "muGetInvolved": 392,
-    "pennManor": 574,
+    "pennManor": 588,
     "borough": 47,
     "vfw": 9,
     "phantomPower": 19,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 826,
+    "total": 840,
     "scored": 165,
     "wins": 86,
     "losses": 69,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-17T13:51:19.012Z"
+    "lastSyncAt": "2026-12-17T14:21:46.119Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-17T13:52:54.091Z"
+    "checkedAt": "2026-12-17T14:23:38.318Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,7 +184,8 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count"
+      "manor.count",
+      "pmResults.carried"
     ],
     "checks": [
       {
@@ -218,7 +219,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 472,
+        "value": 486,
         "min": 150,
         "skipped": false
       },
@@ -264,84 +265,95 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 64,
+        "carriedForward": 64,
+        "sources": [
+          "D3:Field Hockey",
+          "D3:Football",
+          "D3:Soccer - Boys",
+          "D3:Soccer - Girls",
+          "D3:Tennis - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "Karaoke Night|2027-01-07T03:00:00.000Z",
-      "firstSeenAt": "2026-12-17T03:53:37.845Z",
-      "title": "Karaoke Night",
-      "source": "Jack's Tavern",
-      "date": "2027-01-07T03:00:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Wrestling @ J P McCaskey High School|2027-12-16T00:00:00.000Z",
-      "firstSeenAt": "2026-12-17T00:10:57.851Z",
-      "title": "Girls Varsity Wrestling @ J P McCaskey High School",
+      "key": "Girls Varsity Lacrosse – Girls vs Hempfield High School|2027-03-25T20:15:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls Varsity Lacrosse – Girls vs Hempfield High School",
       "source": "PM",
-      "date": "2027-12-16T00:00:00.000Z"
+      "date": "2027-03-25T20:15:00.000Z"
     },
     {
-      "key": "Boys JV Basketball @ Hempfield High School|2027-12-16T23:00:00.000Z",
-      "firstSeenAt": "2026-12-17T00:10:57.851Z",
-      "title": "Boys JV Basketball @ Hempfield High School",
+      "key": "Girls JV Lacrosse – Girls vs Hempfield High School|2027-03-25T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Hempfield High School",
       "source": "PM",
-      "date": "2027-12-16T23:00:00.000Z"
+      "date": "2027-03-25T21:30:00.000Z"
     },
     {
-      "key": "Luke Combs UK|2027-04-22T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T21:10:41.692Z",
-      "title": "Luke Combs UK",
-      "source": "Other",
-      "date": "2027-04-22T00:00:00.000Z"
+      "key": "Girls Varsity Lacrosse – Girls vs Manheim Township High School|2027-04-07T20:15:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls Varsity Lacrosse – Girls vs Manheim Township High School",
+      "source": "PM",
+      "date": "2027-04-07T20:15:00.000Z"
     },
     {
-      "key": "White Beast|2027-01-24T01:00:00.000Z",
-      "firstSeenAt": "2026-12-16T20:40:35.639Z",
-      "title": "White Beast",
-      "source": "Other",
-      "date": "2027-01-24T01:00:00.000Z"
+      "key": "Girls JV Lacrosse – Girls vs Manheim Township High School|2027-04-07T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Manheim Township High School",
+      "source": "PM",
+      "date": "2027-04-07T21:30:00.000Z"
     },
     {
-      "key": "The Filthy Heathens|2027-03-22T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T20:40:35.639Z",
-      "title": "The Filthy Heathens",
-      "source": "Other",
-      "date": "2027-03-22T00:00:00.000Z"
+      "key": "Girls Varsity Lacrosse – Girls vs Cedar Crest High School|2027-04-17T20:15:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls Varsity Lacrosse – Girls vs Cedar Crest High School",
+      "source": "PM",
+      "date": "2027-04-17T20:15:00.000Z"
     },
     {
-      "key": "L.A. Guns|2027-04-02T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T20:40:35.639Z",
-      "title": "L.A. Guns",
-      "source": "Other",
-      "date": "2027-04-02T00:00:00.000Z"
+      "key": "Girls JV Lacrosse – Girls vs Cedar Crest High School|2027-04-17T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Cedar Crest High School",
+      "source": "PM",
+      "date": "2027-04-17T21:30:00.000Z"
     },
     {
-      "key": "Gutalax|2027-04-04T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T20:40:35.639Z",
-      "title": "Gutalax",
-      "source": "Other",
-      "date": "2027-04-04T00:00:00.000Z"
+      "key": "Girls Varsity Lacrosse – Girls vs Governor Mifflin High School|2027-04-19T20:15:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls Varsity Lacrosse – Girls vs Governor Mifflin High School",
+      "source": "PM",
+      "date": "2027-04-19T20:15:00.000Z"
     },
     {
-      "key": "Cursive|2027-04-29T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T20:40:35.639Z",
-      "title": "Cursive",
-      "source": "Other",
-      "date": "2027-04-29T00:00:00.000Z"
+      "key": "Girls JV Lacrosse – Girls vs Governor Mifflin High School|2027-04-19T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Governor Mifflin High School",
+      "source": "PM",
+      "date": "2027-04-19T21:30:00.000Z"
     },
     {
-      "key": "Priest|2027-04-30T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T20:40:35.639Z",
-      "title": "Priest",
-      "source": "Other",
-      "date": "2027-04-30T00:00:00.000Z"
+      "key": "Girls Varsity Lacrosse – Girls vs Ephrata Area High School|2027-04-21T20:15:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls Varsity Lacrosse – Girls vs Ephrata Area High School",
+      "source": "PM",
+      "date": "2027-04-21T20:15:00.000Z"
+    },
+    {
+      "key": "Girls JV Lacrosse – Girls vs Ephrata Area High School|2027-04-21T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Ephrata Area High School",
+      "source": "PM",
+      "date": "2027-04-21T21:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 14,
   "skippedByRule": {
     "total": 429,
     "reasons": {
@@ -368,7 +380,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-17T13:52:14.560Z",
+    "generatedAt": "2026-12-17T14:23:00.914Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,
@@ -553,7 +565,16 @@
         "lastPlayed": "2026-12-14"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 64,
+    "carriedFrom": [
+      "D3:Field Hockey",
+      "D3:Football",
+      "D3:Soccer - Boys",
+      "D3:Soccer - Girls",
+      "D3:Tennis - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

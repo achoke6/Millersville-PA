@@ -5398,16 +5398,27 @@ function spResText(e) { return spIsScored(e) ? e.gameScore : e.placement ? e.pla
 function spNextGameCard(upcoming) {
     const e = upcoming[0], key = evKeyJs(getEventKey(e)), d = new Date(e.date);
     const started = d.getTime() <= Date.now();
+    const liveNow = spIsLiveNow(e);   // stream-gated, the same rule as the rows and the popup
     const lt = spLiveScoreText(e);
     const venue = (e.location && e.location !== 'TBD') ? e.location.replace(/^Millersville,\s*PA,?\s*/i, '') : '';
     const line = [spTeamWhen(e), spTimeCell(e), venue].filter(Boolean).join(' · ');
     const live = lt ? `<span style="display:block;font-size:0.9rem;font-weight:800;margin-top:2px;">${lt.live ? '🔴 ' : ''}${escHtml(lt.score)}${lt.status ? ' · ' + escHtml(lt.status) : ''}</span>` : '';
-    const more = upcoming.slice(1, 3).map(x => `<a href="#" data-event-key="${evKeyJs(getEventKey(x))}" onclick="event.preventDefault();window.openEventDetails(${evKeyJs(getEventKey(x))})" style="display:block;color:#fff;text-decoration:none;font-size:0.82rem;padding:5px 0;"><b>${escHtml(spTeamWhen(x))}</b> · ${escHtml(spTimeCell(x))} · ${escHtml(spTeamGameLabel(x))}</a>`).join('');
+    // 2026-12-17 (Adam): the stream must be visible without opening the popup, and one tap
+    // from here. Its own pill under the game line, straight to the stream; red "Watch live"
+    // while the game is on. The rest of the box still opens the popup.
+    const pill = 'display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:50px;font-size:0.86rem;font-weight:800;text-decoration:none;';
+    const acts = [];
+    if (/^https?:\/\//i.test(e.streamLink || '')) acts.push(liveNow
+        ? `<a href="${escHtml(e.streamLink)}" target="_blank" rel="noopener" class="sp-next-stream" style="${pill}background:#b91c1c;color:#fff;border:1px solid #b91c1c;">🔴 Watch live ↗</a>`
+        : `<a href="${escHtml(e.streamLink)}" target="_blank" rel="noopener" class="sp-next-stream" style="${pill}background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.7);">📺 Live stream ↗</a>`);
+    if (liveNow && /^https?:\/\//i.test(e.liveStatsLink || '')) acts.push(`<a href="${escHtml(e.liveStatsLink)}" target="_blank" rel="noopener" style="${pill}background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.7);">📊 Live stats ↗</a>`);
+    const more = upcoming.slice(1, 3).map(x => `<a href="#" data-event-key="${evKeyJs(getEventKey(x))}" onclick="event.preventDefault();window.openEventDetails(${evKeyJs(getEventKey(x))})" style="display:block;color:#fff;text-decoration:none;font-size:0.82rem;padding:5px 0;"><b>${escHtml(spTeamWhen(x))}</b> · ${escHtml(spTimeCell(x))} · ${escHtml(spTeamGameLabel(x))}${x.streamLink ? ' · 📺\u00a0Stream' : ''}</a>`).join('');
     return `<div class="sp-next-card" id="sp-next-divider" style="background:var(--navy);color:#fff;border-radius:12px;padding:16px;margin-bottom:12px;">`
         + `<a href="#" data-event-key="${key}" onclick="event.preventDefault();window.openEventDetails(${key})" style="display:block;color:#fff;text-decoration:none;">`
-        + `<span class="sp-next-label" style="display:block;color:#fcd34d;">${started ? 'IN PROGRESS' : 'NEXT GAME · ' + escHtml(spNextGameLabel(d))}</span>`
+        + `<span class="sp-next-label" style="display:block;color:#fcd34d;">${liveNow ? '🔴 LIVE NOW' : started ? 'IN PROGRESS' : 'NEXT GAME · ' + escHtml(spNextGameLabel(d))}</span>`
         + `<span style="display:block;font-size:1.45rem;font-weight:800;line-height:1.2;margin:6px 0 4px;">${escHtml(spTeamGameLabel(e))}</span>`
         + `<span style="display:block;font-size:0.88rem;">${escHtml(line)}</span>${live}</a>`
+        + (acts.length ? `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">${acts.join('')}</div>` : '')
         + (more ? `<div style="border-top:1px solid rgba(255,255,255,0.25);margin-top:12px;padding-top:7px;">${more}</div>` : '')
         + `</div>`;
 }
@@ -5715,7 +5726,8 @@ function renderTeamView() {
     const tables = spTeamStandings(level, label);
 
     // ---- title + record chips ----
-    const chip = (html, extra) => `<span style="background:var(--surface);border:1px solid var(--border);border-radius:50px;padding:5px 10px;font-size:0.82rem;white-space:nowrap;${extra || ''}">${html}</span>`;
+    // 2026-12-17 (Adam: the record block took too much room, "weird on mobile"): one line of text, not a row of pills.
+    const chip = (html, extra) => `<span style="white-space:nowrap;${extra || ''}">${extra ? html : html.replace(/<b>/g, '<b style="color:var(--text);">')}</span>`;
     const chips = [];
     if (hasRecord && rec.played > 0) chips.push(chip(`<b>${spFmtRec(rec.w, rec.l, rec.t)}</b> overall`));
     tables.forEach(g => {
@@ -5733,9 +5745,9 @@ function renderTeamView() {
         + `<span class="sp-team-sub">${level === 'pm' ? 'Varsity' : isClub ? 'MU club sport' : 'MU varsity'} · ${escHtml(String(new Date().getFullYear()))} season</span></span>`
         + (prefId ? `<button type="button" class="sp-team-star${isFav ? ' active' : ''}" onclick="spTeamStar('${prefId}', this)" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}" aria-label="${isFav ? 'Remove from favorites' : 'Add to favorites'}">${isFav ? '★' : '☆'}</button>` : '')
         + `</div>`;
-    if (chips.length) head += `<div class="sp-record-chips" style="display:flex;gap:6px;flex-wrap:wrap;">${chips.join('')}</div>`;
-    if (hasRecord && rec.played > 0 && rec.unreported > 0) head += `<div class="sp-team-note">${rec.unreported} game${rec.unreported === 1 ? '' : 's'} unreported — record reflects posted scores only</div>`;
-    else if (hasRecord && rec.played === 0 && nextUp) head += `<div class="sp-team-note">Season opener ${escHtml(new Date(nextUp.date).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }))}</div>`;
+    if (chips.length) head += `<div class="sp-record-chips" style="font-size:0.84rem;line-height:1.55;color:var(--text-muted);">${chips.join(' <span aria-hidden="true">·</span> ')}</div>`;
+    // 2026-12-17 (Adam): the "N games unreported" line is gone -- the record block was too tall.
+    if (hasRecord && rec.played === 0 && nextUp) head += `<div class="sp-team-note">Season opener ${escHtml(new Date(nextUp.date).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }))}</div>`;
     head += `</div>`;
 
     const foot = [];

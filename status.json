@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:52:43.153Z",
+  "generatedAt": "2026-12-17T12:53:46.979Z",
   "totalEvents": 1735,
   "withDescription": 660,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-17T11:51:17.517Z"
+    "lastSyncAt": "2026-12-17T12:51:26.833Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-17T11:52:40.453Z"
+    "checkedAt": "2026-12-17T12:53:44.826Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count",
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -236,10 +239,11 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 36,
         "min": 10,
-        "reusedBetweenFetches": 36
+        "carriedForward": 36,
+        "pagesViaRelay": 3
       },
       {
         "key": "muHudl.pairRatio",
@@ -262,8 +266,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 64,
+        "carriedForward": 64,
+        "sources": [
+          "D3:Field Hockey",
+          "D3:Football",
+          "D3:Soccer - Boys",
+          "D3:Soccer - Girls",
+          "D3:Tennis - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
@@ -366,7 +381,7 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-17T11:52:04.815Z",
+    "generatedAt": "2026-12-17T12:52:28.043Z",
     "toleranceMin": 15,
     "hudlEntries": 100,
     "teamsLeveled": 5,
@@ -551,7 +566,16 @@
         "lastPlayed": "2026-12-14"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 64,
+    "carriedFrom": [
+      "D3:Field Hockey",
+      "D3:Football",
+      "D3:Soccer - Boys",
+      "D3:Soccer - Girls",
+      "D3:Tennis - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

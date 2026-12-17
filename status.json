@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-16T20:13:55.241Z",
-  "totalEvents": 1740,
-  "withDescription": 668,
+  "generatedAt": "2026-12-17T14:53:04.138Z",
+  "totalEvents": 1749,
+  "withDescription": 660,
   "withImage": 138,
   "familyFriendly": 51,
   "interests": {
-    "music": 87,
-    "causes": 27,
-    "arts": 86,
-    "greek": 13,
+    "greek": 12,
+    "music": 93,
     "learn": 56,
+    "causes": 26,
+    "arts": 85,
     "civic": 90,
     "food": 113,
     "crafts": 12,
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 7,
+  "eventsToday": 11,
   "sources": {
-    "muAthletics": 355,
-    "muCalendar": 181,
+    "muAthletics": 354,
+    "muCalendar": 179,
     "artsmu": 36,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 399,
-    "pennManor": 576,
+    "muGetInvolved": 392,
+    "pennManor": 588,
     "borough": 47,
     "vfw": 9,
-    "phantomPower": 12,
+    "phantomPower": 19,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -36,11 +36,11 @@
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-17T20:00:00.000Z",
+      "earliest": "2026-09-18T23:00:00.000Z",
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-14T08:00:00.000Z",
+      "earliest": "2026-09-18T14:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,12 +56,12 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-17T16:00:00.000Z",
+      "earliest": "2026-09-18T18:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-17T21:30:00.000Z",
-      "latest": "2027-12-10T00:00:00.000Z"
+      "earliest": "2026-09-18T20:00:00.000Z",
+      "latest": "2027-12-16T23:00:00.000Z"
     },
     "borough": {
       "earliest": "2026-09-21T22:00:00.000Z",
@@ -73,7 +73,7 @@
     },
     "phantomPower": {
       "earliest": "2026-12-18T00:30:00.000Z",
-      "latest": "2027-01-17T01:00:00.000Z"
+      "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
       "earliest": "2026-10-02T13:15:00.000Z",
@@ -95,66 +95,66 @@
   "staleness": {
     "muAthletics": {
       "newest": "2027-11-13",
-      "daysSinceMoved": 5
+      "daysSinceMoved": 6
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 22
+      "daysSinceMoved": 23
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 41
+      "daysSinceMoved": 42
     },
     "eckert": {
       "newest": "2027-03-23",
-      "daysSinceMoved": 9
+      "daysSinceMoved": 10
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 58
+      "daysSinceMoved": 59
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 43
+      "daysSinceMoved": 44
     },
     "pennManor": {
-      "newest": "2027-12-10",
-      "daysSinceMoved": 6
+      "newest": "2027-12-16",
+      "daysSinceMoved": 1
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 46
+      "daysSinceMoved": 47
     },
     "vfw": {
       "newest": "2027-02-21",
-      "daysSinceMoved": 2
+      "daysSinceMoved": 3
     },
     "phantomPower": {
-      "newest": "2027-01-17",
-      "daysSinceMoved": 0
+      "newest": "2027-04-30",
+      "daysSinceMoved": 15
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 36
+      "daysSinceMoved": 37
     },
     "manor": {
       "newest": "2027-12-07",
-      "daysSinceMoved": 9
+      "daysSinceMoved": 10
     },
     "raneyCellars": {
       "newest": "2026-12-10",
-      "daysSinceMoved": 6
+      "daysSinceMoved": 7
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 69
+      "daysSinceMoved": 70
     }
   },
   "sports": {
-    "total": 829,
-    "scored": 167,
-    "wins": 87,
-    "losses": 70,
+    "total": 840,
+    "scored": 165,
+    "wins": 86,
+    "losses": 69,
     "ties": 10
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-16T20:12:08.978Z"
+    "lastSyncAt": "2026-12-17T14:51:20.872Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-16T20:13:52.649Z"
+    "checkedAt": "2026-12-17T14:53:00.984Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,49 +184,48 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "pmResults.carried"
+      "manor.count"
     ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 358,
+        "value": 364,
         "min": 45,
         "skipped": false
       },
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 332,
+        "value": 331,
         "min": 60,
         "skipped": false
       },
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 330,
+        "value": 329,
         "min": 30,
         "skipped": false
       },
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 319,
+        "value": 318,
         "min": 21,
         "skipped": false
       },
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 474,
+        "value": 486,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 355,
+        "value": 354,
         "min": 100,
         "skipped": false
       },
@@ -255,8 +254,8 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 42,
-        "withBroadcasts": 45
+        "matched": 41,
+        "withBroadcasts": 44
       },
       {
         "key": "feeds.carried",
@@ -265,99 +264,88 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 66,
-        "carriedForward": 66,
-        "sources": [
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Field Hockey",
-          "D3:Football",
-          "D3:Tennis - Girls",
-          "D3:Volleyball - Girls",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "CGC: Meet the Greeks|2026-09-18T18:00:00",
-      "firstSeenAt": "2026-12-16T18:53:36.955Z",
-      "title": "CGC: Meet the Greeks",
-      "source": "MU",
-      "date": "2026-09-18T18:00:00"
-    },
-    {
-      "key": "Eshleman Elementary House Meeting|2027-02-05T05:00:00.000Z",
-      "firstSeenAt": "2026-12-16T16:53:23.018Z",
-      "title": "Eshleman Elementary House Meeting",
+      "key": "Girls Varsity Lacrosse – Girls vs Hempfield High School|2027-03-25T20:15:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls Varsity Lacrosse – Girls vs Hempfield High School",
       "source": "PM",
-      "date": "2027-02-05T05:00:00.000Z"
+      "date": "2027-03-25T20:15:00.000Z"
     },
     {
-      "key": "Eshleman Elementary House Meeting|2027-04-21T04:00:00.000Z",
-      "firstSeenAt": "2026-12-16T16:53:23.018Z",
-      "title": "Eshleman Elementary House Meeting",
+      "key": "Girls JV Lacrosse – Girls vs Hempfield High School|2027-03-25T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Hempfield High School",
       "source": "PM",
-      "date": "2027-04-21T04:00:00.000Z"
+      "date": "2027-03-25T21:30:00.000Z"
     },
     {
-      "key": "Zoning Hearing Board - Cancelled|2026-12-17T23:30:00.000Z",
-      "firstSeenAt": "2026-12-16T14:53:32.140Z",
-      "title": "Zoning Hearing Board - Cancelled",
-      "source": "Borough",
-      "date": "2026-12-17T23:30:00.000Z"
-    },
-    {
-      "key": "Boys JV Holiday Hoops Tournament|2026-12-28T05:01:00.000Z",
-      "firstSeenAt": "2026-12-16T14:53:32.140Z",
-      "title": "Boys JV Holiday Hoops Tournament",
+      "key": "Girls Varsity Lacrosse – Girls vs Manheim Township High School|2027-04-07T20:15:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls Varsity Lacrosse – Girls vs Manheim Township High School",
       "source": "PM",
-      "date": "2026-12-28T05:01:00.000Z"
+      "date": "2027-04-07T20:15:00.000Z"
     },
     {
-      "key": "Boys Varsity Holiday Hoops Tournament|2026-12-28T05:01:00.000Z",
-      "firstSeenAt": "2026-12-16T14:53:32.140Z",
-      "title": "Boys Varsity Holiday Hoops Tournament",
+      "key": "Girls JV Lacrosse – Girls vs Manheim Township High School|2027-04-07T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Manheim Township High School",
       "source": "PM",
-      "date": "2026-12-28T05:01:00.000Z"
+      "date": "2027-04-07T21:30:00.000Z"
     },
     {
-      "key": "Office Closed|2027-01-01T12:00:00.000Z",
-      "firstSeenAt": "2026-12-16T14:53:32.140Z",
-      "title": "Office Closed",
-      "source": "Borough",
-      "date": "2027-01-01T12:00:00.000Z"
+      "key": "Girls Varsity Lacrosse – Girls vs Cedar Crest High School|2027-04-17T20:15:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls Varsity Lacrosse – Girls vs Cedar Crest High School",
+      "source": "PM",
+      "date": "2027-04-17T20:15:00.000Z"
     },
     {
-      "key": "Park Commission|2027-01-04T23:00:00.000Z",
-      "firstSeenAt": "2026-12-16T14:53:32.140Z",
-      "title": "Park Commission",
-      "source": "Borough",
-      "date": "2027-01-04T23:00:00.000Z"
+      "key": "Girls JV Lacrosse – Girls vs Cedar Crest High School|2027-04-17T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Cedar Crest High School",
+      "source": "PM",
+      "date": "2027-04-17T21:30:00.000Z"
     },
     {
-      "key": "Planning Commission|2027-01-06T23:30:00.000Z",
-      "firstSeenAt": "2026-12-16T14:53:32.140Z",
-      "title": "Planning Commission",
-      "source": "Borough",
-      "date": "2027-01-06T23:30:00.000Z"
+      "key": "Girls Varsity Lacrosse – Girls vs Governor Mifflin High School|2027-04-19T20:15:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls Varsity Lacrosse – Girls vs Governor Mifflin High School",
+      "source": "PM",
+      "date": "2027-04-19T20:15:00.000Z"
     },
     {
-      "key": "Historic Commission|2027-01-12T00:00:00.000Z",
-      "firstSeenAt": "2026-12-16T14:53:32.140Z",
-      "title": "Historic Commission",
-      "source": "Borough",
-      "date": "2027-01-12T00:00:00.000Z"
+      "key": "Girls JV Lacrosse – Girls vs Governor Mifflin High School|2027-04-19T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Governor Mifflin High School",
+      "source": "PM",
+      "date": "2027-04-19T21:30:00.000Z"
+    },
+    {
+      "key": "Girls Varsity Lacrosse – Girls vs Ephrata Area High School|2027-04-21T20:15:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls Varsity Lacrosse – Girls vs Ephrata Area High School",
+      "source": "PM",
+      "date": "2027-04-21T20:15:00.000Z"
+    },
+    {
+      "key": "Girls JV Lacrosse – Girls vs Ephrata Area High School|2027-04-21T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Ephrata Area High School",
+      "source": "PM",
+      "date": "2027-04-21T21:30:00.000Z"
     }
   ],
   "addedLastRun": 0,
   "skippedByRule": {
-    "total": 430,
+    "total": 429,
     "reasons": {
-      "pm-sub-varsity": 274,
+      "pm-sub-varsity": 273,
       "mu-calendar-athletics": 98,
       "camps-skipped": 28,
       "borough-collection": 13,
@@ -380,9 +368,9 @@
     "other": 79
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-16T20:13:16.148Z",
+    "generatedAt": "2026-12-17T14:52:22.162Z",
     "toleranceMin": 15,
-    "hudlEntries": 101,
+    "hudlEntries": 100,
     "teamsLeveled": 5,
     "checked": 27,
     "agree": 24,
@@ -421,7 +409,7 @@
   },
   "pmResults": {
     "played": 114,
-    "withResult": 77,
+    "withResult": 75,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -435,19 +423,10 @@
       },
       {
         "team": "Girls Soccer",
-        "played": 14,
-        "withResult": 12,
+        "played": 13,
+        "withResult": 11,
         "sources": {
-          "District 3": 12
-        },
-        "lastPlayed": "2026-10-27"
-      },
-      {
-        "team": "Boys Soccer",
-        "played": 12,
-        "withResult": 10,
-        "sources": {
-          "District 3": 10
+          "District 3": 11
         },
         "lastPlayed": "2026-10-27"
       },
@@ -459,6 +438,15 @@
           "District 3": 10
         },
         "lastPlayed": "2026-10-15"
+      },
+      {
+        "team": "Boys Soccer",
+        "played": 11,
+        "withResult": 9,
+        "sources": {
+          "District 3": 9
+        },
+        "lastPlayed": "2026-10-27"
       },
       {
         "team": "Boys Football",
@@ -489,6 +477,15 @@
         "lastPlayed": "2026-12-15"
       },
       {
+        "team": "Boys Wrestling",
+        "played": 6,
+        "withResult": 5,
+        "sources": {
+          "PA-Wrestling": 5
+        },
+        "lastPlayed": "2026-12-16"
+      },
+      {
         "team": "Girls Basketball",
         "played": 6,
         "withResult": 5,
@@ -503,15 +500,6 @@
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-10-15"
-      },
-      {
-        "team": "Boys Wrestling",
-        "played": 5,
-        "withResult": 5,
-        "sources": {
-          "PA-Wrestling": 5
-        },
-        "lastPlayed": "2026-12-12"
       },
       {
         "team": "Boys Bowling",
@@ -529,12 +517,12 @@
       },
       {
         "team": "Girls Wrestling",
-        "played": 3,
+        "played": 4,
         "withResult": 2,
         "sources": {
           "PA-Wrestling": 2
         },
-        "lastPlayed": "2026-12-09"
+        "lastPlayed": "2026-12-16"
       },
       {
         "team": "Boys Swimming",
@@ -565,16 +553,7 @@
         "lastPlayed": "2026-12-14"
       }
     ],
-    "carried": 66,
-    "carriedFrom": [
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Field Hockey",
-      "D3:Football",
-      "D3:Tennis - Girls",
-      "D3:Volleyball - Girls",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

@@ -3805,7 +3805,7 @@
     },
     {
       "date": "2026-12-16",
-      "ts": "2026-12-17T00:57:10.362Z",
+      "ts": "2026-12-17T01:53:18.799Z",
       "totalEvents": 1735,
       "sources": {
         "muAthletics": 354,
@@ -3840,13 +3840,13 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 30,
+      "runs": 31,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 30,
+          "count": 31,
           "partial": 0,
-          "lastTs": "2026-12-17T00:57:14.261Z",
+          "lastTs": "2026-12-17T01:53:27.905Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "dseRec": {
@@ -3859,10 +3859,10 @@
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 6,
-          "lastTs": "2026-12-16T20:53:40.929Z",
+          "partial": 7,
+          "lastTs": "2026-12-17T01:53:27.905Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
-          "lastCarried": 66
+          "lastCarried": 64
         },
         "manor": {
           "label": "Manor Township",
@@ -3889,5 +3889,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T00:57:10.362Z"
+  "lastUpdated": "2026-12-17T01:53:18.799Z"
 }

@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the Lancaster-Lebanon League standings sheets. Do not hand-edit.",
- "fetchedAt": "2026-12-17T09:52:58.279Z",
- "triedAt": "2026-12-17T09:52:58.279Z",
+ "fetchedAt": "2026-12-17T15:54:47.473Z",
+ "triedAt": "2026-12-17T15:54:47.473Z",
  "groups": [
   {
    "label": "Cross Country",
@@ -84,7 +84,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Cross Country",
@@ -167,7 +167,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Field Hockey",
@@ -258,7 +258,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Football",
@@ -333,7 +333,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Golf",
@@ -400,7 +400,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Boys Soccer",
@@ -481,7 +481,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Girls Soccer",
@@ -552,7 +552,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Girls Tennis",
@@ -635,7 +635,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Girls Volleyball",
@@ -710,7 +710,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Boys Basketball",
@@ -777,7 +777,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Girls Basketball",
@@ -844,7 +844,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Bowling",
@@ -903,7 +903,7 @@
     }
    ],
    "empty": true,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Swimming",
@@ -978,7 +978,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Swimming",
@@ -1053,7 +1053,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Boys Wrestling",
@@ -1071,56 +1071,56 @@
    "rows": [
     {
      "rank": 1,
-     "team": "Conestoga Valley",
+     "team": "Hempfield",
      "vals": [
-      0,
+      2,
       0
      ]
     },
     {
      "rank": 2,
-     "team": "Hempfield",
+     "team": "Solanco",
      "vals": [
-      0,
+      2,
       0
      ]
     },
     {
      "rank": 3,
-     "team": "Manheim Township",
+     "team": "McCaskey",
      "vals": [
-      0,
-      0
+      1,
+      1
      ]
     },
     {
      "rank": 4,
-     "team": "McCaskey",
-     "vals": [
-      0,
-      0
-     ]
-    },
-    {
-     "rank": 5,
      "team": "Penn Manor",
      "vals": [
-      0,
-      0
+      1,
+      1
      ],
      "pm": true
     },
     {
-     "rank": 6,
-     "team": "Solanco",
+     "rank": 5,
+     "team": "Conestoga Valley",
      "vals": [
       0,
-      0
+      2
+     ]
+    },
+    {
+     "rank": 6,
+     "team": "Manheim Township",
+     "vals": [
+      0,
+      2
      ]
     }
    ],
-   "empty": true,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "empty": false,
+   "asOf": "2026-12-17T15:54:47.473Z"
   },
   {
    "label": "Girls Wrestling",
@@ -1138,34 +1138,34 @@
    "rows": [
     {
      "rank": 1,
-     "team": "Cedar Crest",
+     "team": "Manheim Township",
      "vals": [
-      0,
+      1,
       0
      ]
     },
     {
      "rank": 2,
-     "team": "Hempfield",
+     "team": "McCaskey",
      "vals": [
-      0,
+      2,
       0
      ]
     },
     {
      "rank": 3,
-     "team": "Manheim Township",
+     "team": "Hempfield",
      "vals": [
-      0,
-      0
+      1,
+      1
      ]
     },
     {
      "rank": 4,
-     "team": "McCaskey",
+     "team": "Cedar Crest",
      "vals": [
       0,
-      0
+      1
      ]
     },
     {
@@ -1173,13 +1173,13 @@
      "team": "Penn Manor",
      "vals": [
       0,
-      0
+      2
      ],
      "pm": true
     }
    ],
-   "empty": true,
-   "asOf": "2026-12-17T09:52:58.279Z"
+   "empty": false,
+   "asOf": "2026-12-17T15:54:47.473Z"
   }
  ]
 }

@@ -3854,8 +3854,8 @@
     },
     {
       "date": "2026-12-17",
-      "ts": "2026-12-17T15:14:11.175Z",
-      "totalEvents": 1748,
+      "ts": "2026-12-17T17:54:44.447Z",
+      "totalEvents": 1750,
       "sources": {
         "muAthletics": 354,
         "muCalendar": 179,
@@ -3863,7 +3863,7 @@
         "eckert": 4,
         "campsAlumni": 8,
         "muGetInvolved": 392,
-        "pennManor": 588,
+        "pennManor": 591,
         "borough": 47,
         "vfw": 8,
         "phantomPower": 19,
@@ -3889,40 +3889,40 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 13,
+      "runs": 17,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 13,
+          "count": 17,
           "partial": 0,
-          "lastTs": "2026-12-17T15:14:12.803Z",
+          "lastTs": "2026-12-17T17:54:54.202Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 4,
-          "lastTs": "2026-12-17T14:23:43.923Z",
+          "partial": 6,
+          "lastTs": "2026-12-17T17:54:54.202Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 64
         },
         "manor": {
           "label": "Manor Township",
-          "count": 2,
+          "count": 3,
           "partial": 0,
-          "lastTs": "2026-12-17T15:14:12.803Z",
-          "lastError": "page 2: Request failed with status code 503; relay had only a stale copy - partial harvest refused, last full set kept",
+          "lastTs": "2026-12-17T17:54:54.202Z",
+          "lastError": "page 4: Request failed with status code 403 - partial harvest refused, last full set kept",
           "lastCarried": 36
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2026-12-17T14:23:43.923Z",
+          "partial": 3,
+          "lastTs": "2026-12-17T17:54:54.202Z",
           "lastError": "HTTP 403 [kept 7 show(s)]"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-17T15:14:11.175Z"
+  "lastUpdated": "2026-12-17T17:54:44.447Z"
 }

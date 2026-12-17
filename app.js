@@ -5735,9 +5735,7 @@ function renderTeamView() {
         if (me) chips.push(chip(`<b>${escHtml(spFmtRec(+me.vals[0] || 0, +me.vals[1] || 0, ti > 1 ? +me.vals[ti] || 0 : 0))}</b> ${escHtml((g.group ? g.group + ' ' : '') + (g.section || 'league'))}`));
     });
     if (hasRecord && rec.played > 0) {
-        chips.push(chip(`Home <b>${spFmtRec(rec.hw, rec.hl)}</b>`));
-        chips.push(chip(`Away <b>${spFmtRec(rec.aw, rec.al)}</b>`));
-        if (rec.neutralGames > 0) chips.push(chip(`Neutral <b>${spFmtRec(rec.nw, rec.nl)}</b>`));
+        // 2026-12-17 (Adam: "drop home and away"): no Home / Away / Neutral splits on the record line -- overall, section, streak only.
         if (rec.streak) chips.push(chip(`<b>${escHtml(rec.streak)}</b>`, rec.streak.charAt(0) === 'W' ? 'color:#047857;' : 'color:#b91c1c;'));
     }
     let head = `<div class="sp-team-head">`

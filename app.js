@@ -5748,15 +5748,15 @@ function renderTeamView() {
     if (chips.length) head += `<div class="sp-record-chips" style="font-size:0.84rem;line-height:1.55;color:var(--text-muted);">${chips.join(' <span aria-hidden="true">·</span> ')}</div>`;
     // 2026-12-17 (Adam): the "N games unreported" line is gone -- the record block was too tall.
     if (hasRecord && rec.played === 0 && nextUp) head += `<div class="sp-team-note">Season opener ${escHtml(new Date(nextUp.date).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }))}</div>`;
-    head += `</div>`;
-
+    // 2026-12-17 (Adam): JV toggle + Instagram sit in the header card, under the record line -- not at the page's foot.
     const foot = [];
     if (subs.length) foot.push(`<button type="button" class="sp-jv-toggle" onclick="spToggleTeamJV()" aria-expanded="${spTeamShowJV ? 'true' : 'false'}">JV (${subs.length}) ${spTeamShowJV ? '▾' : '▸'}</button>`);
     const igHandles = spTeamInstagram(level, label);
     if (igHandles.length) foot.push(`<span style="display:inline-flex;gap:12px;flex-wrap:wrap;margin-left:auto;">`
         + igHandles.map(h => `<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener" class="sp-team-link" style="margin-left:0;" title="${escHtml(teamName)} on Instagram">📷 @${escHtml(h)} ↗</a>`).join('')
         + `</span>`);
-    const footHtml = foot.length ? `<div class="sp-team-foot" style="margin:4px 2px 10px;">${foot.join('')}</div>` : '';
+    head += (foot.length ? `<div class="sp-team-foot" style="margin:4px 0 0;padding:0;border:0;min-height:0;">${foot.join('')}</div>` : '') + `</div>`;
+    const footHtml = '';   // the row moved into the header (above)
     const standingsHtml = tables.map(spStandingsCard).join('');
     const cardLabel = t => `<div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);margin:0 2px 8px;">${t}</div>`;
 

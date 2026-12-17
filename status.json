@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:38:44.514Z",
+  "generatedAt": "2026-12-17T23:53:48.913Z",
   "totalEvents": 1750,
   "withDescription": 658,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-17T23:36:28.045Z"
+    "lastSyncAt": "2026-12-17T23:51:19.216Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-17T23:38:31.979Z"
+    "checkedAt": "2026-12-17T23:53:26.646Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,7 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "pmResults.carried"
+      "feeds.carried"
     ],
     "checks": [
       {
@@ -259,17 +259,16 @@
       },
       {
         "key": "feeds.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 1,
+        "carriedForward": {
+          "muAthletics": 354
+        }
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 7,
-        "carriedForward": 7,
-        "sources": [
-          "D3:Football"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -372,7 +371,7 @@
     "other": 78
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-17T23:37:30.406Z",
+    "generatedAt": "2026-12-17T23:52:27.277Z",
     "toleranceMin": 15,
     "hudlEntries": 101,
     "teamsLeveled": 5,
@@ -564,9 +563,7 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 7,
-    "carriedFrom": [
-      "D3:Football"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

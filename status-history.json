@@ -1,42 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-19",
-      "ts": "2026-09-20T00:42:13.733Z",
-      "totalEvents": 1797,
-      "sources": {
-        "muAthletics": 319,
-        "muCalendar": 163,
-        "artsmu": 22,
-        "campsAlumni": 39,
-        "muGetInvolved": 442,
-        "pennManor": 524,
-        "borough": 65,
-        "vfw": 7,
-        "phantomPower": 12,
-        "community": 21,
-        "manor": 40,
-        "raneyCellars": 3,
-        "theBackyard": 13,
-        "muHudlBroadcasts": 61
-      },
-      "newestDates": {
-        "muAthletics": "2027-05-27",
-        "muCalendar": "2027-06-04",
-        "artsmu": "2027-05-02",
-        "campsAlumni": "2027-04-03",
-        "muGetInvolved": "2027-04-29",
-        "pennManor": "2027-09-16",
-        "borough": "2026-12-25",
-        "vfw": "2026-10-22",
-        "phantomPower": "2026-10-24",
-        "community": "2027-04-16",
-        "manor": "2027-09-06",
-        "raneyCellars": "2026-09-24",
-        "theBackyard": "2026-10-12"
-      }
-    },
-    {
       "date": "2026-09-20",
       "ts": "2026-09-21T01:00:31.897Z",
       "totalEvents": 1788,
@@ -3929,7 +3893,55 @@
           "lastError": "baseball: timeout after 10s"
         }
       }
+    },
+    {
+      "date": "2026-12-18",
+      "ts": "2026-12-18T05:16:58.543Z",
+      "totalEvents": 1741,
+      "sources": {
+        "muAthletics": 353,
+        "muCalendar": 176,
+        "artsmu": 36,
+        "eckert": 4,
+        "campsAlumni": 8,
+        "muGetInvolved": 390,
+        "pennManor": 589,
+        "borough": 47,
+        "vfw": 8,
+        "phantomPower": 19,
+        "community": 13,
+        "manor": 36,
+        "raneyCellars": 6,
+        "theBackyard": 21,
+        "muHudlBroadcasts": 116
+      },
+      "newestDates": {
+        "muAthletics": "2027-11-13",
+        "muCalendar": "2027-11-11",
+        "artsmu": "2027-06-04",
+        "eckert": "2027-03-23",
+        "campsAlumni": "2027-08-20",
+        "muGetInvolved": "2027-10-27",
+        "pennManor": "2027-12-17",
+        "borough": "2027-10-31",
+        "vfw": "2027-02-21",
+        "phantomPower": "2027-04-30",
+        "community": "2027-05-16",
+        "manor": "2027-12-07",
+        "raneyCellars": "2026-12-10",
+        "theBackyard": "2027-04-28"
+      },
+      "runs": 1,
+      "misses": {
+        "paWrestling": {
+          "label": "PA-Wrestling (Penn Manor wrestling)",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-18T05:17:39.899Z",
+          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
+        }
+      }
     }
   ],
-  "lastUpdated": "2026-12-18T04:53:11.972Z"
+  "lastUpdated": "2026-12-18T05:16:58.543Z"
 }

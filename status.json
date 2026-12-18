@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T02:53:32.118Z",
-  "totalEvents": 1742,
-  "withDescription": 653,
+  "generatedAt": "2026-12-18T03:53:36.793Z",
+  "totalEvents": 1741,
+  "withDescription": 652,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
@@ -11,12 +11,12 @@
     "causes": 26,
     "arts": 85,
     "civic": 90,
-    "food": 111,
+    "food": 110,
     "crafts": 12,
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 10,
+  "eventsToday": 9,
   "sources": {
     "muAthletics": 353,
     "muCalendar": 176,
@@ -152,8 +152,8 @@
   },
   "sports": {
     "total": 840,
-    "scored": 162,
-    "wins": 84,
+    "scored": 163,
+    "wins": 85,
     "losses": 68,
     "ties": 10
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-18T02:51:16.289Z"
+    "lastSyncAt": "2026-12-18T03:51:24.058Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-18T02:53:27.106Z"
+    "checkedAt": "2026-12-18T03:53:33.388Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,7 +184,9 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "feeds.carried"
+      "manor.count",
+      "feeds.carried",
+      "pmResults.carried"
     ],
     "checks": [
       {
@@ -238,10 +240,11 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 36,
         "min": 10,
-        "reusedBetweenFetches": 36
+        "carriedForward": 36,
+        "pagesViaRelay": 3
       },
       {
         "key": "muHudl.pairRatio",
@@ -267,8 +270,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 62,
+        "carriedForward": 62,
+        "sources": [
+          "D3:Soccer - Boys",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Tennis - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
@@ -368,10 +382,10 @@
       "club-keyword": 2,
       "title-meeting-tabling": 2
     },
-    "other": 78
+    "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-18T02:52:23.333Z",
+    "generatedAt": "2026-12-18T03:52:30.366Z",
     "toleranceMin": 15,
     "hudlEntries": 99,
     "teamsLeveled": 5,
@@ -411,8 +425,8 @@
     ]
   },
   "pmResults": {
-    "played": 115,
-    "withResult": 73,
+    "played": 117,
+    "withResult": 74,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -452,6 +466,15 @@
         "lastPlayed": "2026-10-27"
       },
       {
+        "team": "Boys Basketball",
+        "played": 7,
+        "withResult": 5,
+        "sources": {
+          "District 3": 5
+        },
+        "lastPlayed": "2026-12-17"
+      },
+      {
         "team": "Boys Football",
         "played": 7,
         "withResult": 7,
@@ -460,6 +483,16 @@
           "Hudl": 1
         },
         "lastPlayed": "2026-11-06"
+      },
+      {
+        "team": "Girls Basketball",
+        "played": 7,
+        "withResult": 6,
+        "sources": {
+          "District 3": 5,
+          "Hudl": 1
+        },
+        "lastPlayed": "2026-12-17"
       },
       {
         "team": "Girls Tennis",
@@ -471,15 +504,6 @@
         "lastPlayed": "2026-10-15"
       },
       {
-        "team": "Boys Basketball",
-        "played": 6,
-        "withResult": 5,
-        "sources": {
-          "District 3": 5
-        },
-        "lastPlayed": "2026-12-15"
-      },
-      {
         "team": "Boys Wrestling",
         "played": 6,
         "withResult": 5,
@@ -487,15 +511,6 @@
           "PA-Wrestling": 5
         },
         "lastPlayed": "2026-12-16"
-      },
-      {
-        "team": "Girls Basketball",
-        "played": 6,
-        "withResult": 5,
-        "sources": {
-          "District 3": 5
-        },
-        "lastPlayed": "2026-12-15"
       },
       {
         "team": "Boys Bowling",
@@ -563,7 +578,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 62,
+    "carriedFrom": [
+      "D3:Soccer - Boys",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Tennis - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

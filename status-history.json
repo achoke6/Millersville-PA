@@ -3854,8 +3854,8 @@
     },
     {
       "date": "2026-12-17",
-      "ts": "2026-12-18T02:53:32.118Z",
-      "totalEvents": 1742,
+      "ts": "2026-12-18T03:53:36.793Z",
+      "totalEvents": 1741,
       "sources": {
         "muAthletics": 353,
         "muCalendar": 176,
@@ -3889,47 +3889,47 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 29,
+      "runs": 30,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 29,
+          "count": 30,
           "partial": 0,
-          "lastTs": "2026-12-18T02:53:39.264Z",
+          "lastTs": "2026-12-18T03:53:43.603Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 10,
-          "lastTs": "2026-12-18T00:53:33.247Z",
+          "partial": 11,
+          "lastTs": "2026-12-18T03:53:43.603Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 62
         },
         "manor": {
           "label": "Manor Township",
-          "count": 3,
+          "count": 4,
           "partial": 0,
-          "lastTs": "2026-12-17T17:54:54.202Z",
+          "lastTs": "2026-12-18T03:53:43.603Z",
           "lastError": "page 4: Request failed with status code 403 - partial harvest refused, last full set kept",
           "lastCarried": 36
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 5,
-          "lastTs": "2026-12-18T00:53:33.247Z",
+          "partial": 6,
+          "lastTs": "2026-12-18T03:53:43.603Z",
           "lastError": "HTTP 403 [kept 7 show(s)]"
         },
         "muSchedulePages": {
           "label": "MU schedule pages (recaps / Watch links)",
           "count": 0,
-          "partial": 4,
-          "lastTs": "2026-12-18T02:53:39.264Z",
-          "lastError": "mens-tennis: timeout after 10s"
+          "partial": 5,
+          "lastTs": "2026-12-18T03:53:43.603Z",
+          "lastError": "baseball: timeout after 10s"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-18T02:53:32.118Z"
+  "lastUpdated": "2026-12-18T03:53:36.793Z"
 }

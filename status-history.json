@@ -3896,7 +3896,7 @@
     },
     {
       "date": "2026-12-18",
-      "ts": "2026-12-18T19:52:47.213Z",
+      "ts": "2026-12-18T20:52:49.941Z",
       "totalEvents": 1742,
       "sources": {
         "muAthletics": 353,
@@ -3931,13 +3931,13 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 18,
+      "runs": 19,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 18,
+          "count": 19,
           "partial": 0,
-          "lastTs": "2026-12-18T19:52:54.090Z",
+          "lastTs": "2026-12-18T20:52:52.559Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "muSchedulePages": {
@@ -3950,13 +3950,21 @@
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 3,
-          "lastTs": "2026-12-18T17:53:23.615Z",
+          "partial": 4,
+          "lastTs": "2026-12-18T20:52:52.559Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 64
+        },
+        "manor": {
+          "label": "Manor Township",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-18T20:52:52.559Z",
+          "lastError": "page 4: Request failed with status code 403 - partial harvest refused, last full set kept",
+          "lastCarried": 36
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-18T19:52:47.213Z"
+  "lastUpdated": "2026-12-18T20:52:49.941Z"
 }

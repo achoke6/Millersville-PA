@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T23:53:48.913Z",
-  "totalEvents": 1750,
-  "withDescription": 658,
+  "generatedAt": "2026-12-18T00:53:26.505Z",
+  "totalEvents": 1743,
+  "withDescription": 653,
   "withImage": 138,
-  "familyFriendly": 51,
+  "familyFriendly": 49,
   "interests": {
     "greek": 12,
     "music": 93,
@@ -19,12 +19,12 @@
   "eventsToday": 10,
   "sources": {
     "muAthletics": 354,
-    "muCalendar": 179,
+    "muCalendar": 176,
     "artsmu": 36,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 392,
-    "pennManor": 591,
+    "muGetInvolved": 390,
+    "pennManor": 589,
     "borough": 47,
     "vfw": 8,
     "phantomPower": 19,
@@ -32,7 +32,7 @@
     "manor": 36,
     "raneyCellars": 6,
     "theBackyard": 21,
-    "muHudlBroadcasts": 117
+    "muHudlBroadcasts": 116
   },
   "sourceDateRanges": {
     "muAthletics": {
@@ -40,7 +40,7 @@
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-18T14:00:00.000Z",
+      "earliest": "2026-09-19T19:30:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,12 +56,12 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-18T18:00:00.000Z",
+      "earliest": "2026-09-19T08:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-18T20:00:00.000Z",
-      "latest": "2027-12-16T23:00:00.000Z"
+      "earliest": "2026-09-19T04:01:00.000Z",
+      "latest": "2027-12-17T00:30:00.000Z"
     },
     "borough": {
       "earliest": "2026-09-21T22:00:00.000Z",
@@ -118,8 +118,8 @@
       "daysSinceMoved": 44
     },
     "pennManor": {
-      "newest": "2027-12-16",
-      "daysSinceMoved": 1
+      "newest": "2027-12-17",
+      "daysSinceMoved": 0
     },
     "borough": {
       "newest": "2027-10-31",
@@ -151,9 +151,9 @@
     }
   },
   "sports": {
-    "total": 843,
-    "scored": 165,
-    "wins": 86,
+    "total": 841,
+    "scored": 163,
+    "wins": 84,
     "losses": 69,
     "ties": 10
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-17T23:51:19.216Z"
+    "lastSyncAt": "2026-12-18T00:51:27.313Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-17T23:53:26.646Z"
+    "checkedAt": "2026-12-18T00:53:23.677Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -184,7 +184,8 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "feeds.carried"
+      "feeds.carried",
+      "pmResults.carried"
     ],
     "checks": [
       {
@@ -218,7 +219,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 489,
+        "value": 487,
         "min": 150,
         "skipped": false
       },
@@ -246,8 +247,8 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 117,
-        "inWindow": 129,
+        "matched": 116,
+        "inWindow": 128,
         "value": 0.91,
         "min": 0.5
       },
@@ -267,12 +268,30 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 62,
+        "carriedForward": 62,
+        "sources": [
+          "D3:Soccer - Boys",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Tennis - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Boys Varsity Basketball @ Hempfield High School|2027-12-17T00:30:00.000Z",
+      "firstSeenAt": "2026-12-18T00:53:26.503Z",
+      "title": "Boys Varsity Basketball @ Hempfield High School",
+      "source": "PM",
+      "date": "2027-12-17T00:30:00.000Z"
+    },
     {
       "key": "Girls Varsity Lacrosse – Girls @ Berks Catholic School|2027-03-22T20:00:00.000Z",
       "firstSeenAt": "2026-12-17T15:43:11.487Z",
@@ -335,21 +354,14 @@
       "title": "Girls JV Lacrosse – Girls vs Cedar Crest High School",
       "source": "PM",
       "date": "2027-04-17T21:30:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Lacrosse – Girls vs Governor Mifflin High School|2027-04-19T20:15:00.000Z",
-      "firstSeenAt": "2026-12-17T14:23:41.272Z",
-      "title": "Girls Varsity Lacrosse – Girls vs Governor Mifflin High School",
-      "source": "PM",
-      "date": "2027-04-19T20:15:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
-    "total": 429,
+    "total": 428,
     "reasons": {
       "pm-sub-varsity": 273,
-      "mu-calendar-athletics": 98,
+      "mu-calendar-athletics": 97,
       "camps-skipped": 28,
       "borough-collection": 13,
       "borough-reservation": 16,
@@ -371,12 +383,12 @@
     "other": 78
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-17T23:52:27.277Z",
+    "generatedAt": "2026-12-18T00:52:26.470Z",
     "toleranceMin": 15,
-    "hudlEntries": 101,
+    "hudlEntries": 99,
     "teamsLeveled": 5,
-    "checked": 26,
-    "agree": 23,
+    "checked": 24,
+    "agree": 21,
     "unlisted": 1,
     "skippedTeams": 0,
     "flagCount": 3,
@@ -411,15 +423,15 @@
     ]
   },
   "pmResults": {
-    "played": 117,
-    "withResult": 75,
+    "played": 115,
+    "withResult": 73,
     "teams": [
       {
         "team": "Girls Field Hockey",
-        "played": 20,
-        "withResult": 14,
+        "played": 19,
+        "withResult": 13,
         "sources": {
-          "District 3": 11,
+          "District 3": 10,
           "Playoff file": 3
         },
         "lastPlayed": "2026-11-17"
@@ -453,10 +465,10 @@
       },
       {
         "team": "Boys Football",
-        "played": 8,
-        "withResult": 8,
+        "played": 7,
+        "withResult": 7,
         "sources": {
-          "District 3": 7,
+          "District 3": 6,
           "Hudl": 1
         },
         "lastPlayed": "2026-11-06"
@@ -563,7 +575,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 62,
+    "carriedFrom": [
+      "D3:Soccer - Boys",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Tennis - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

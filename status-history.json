@@ -3854,16 +3854,16 @@
     },
     {
       "date": "2026-12-17",
-      "ts": "2026-12-17T23:53:48.913Z",
-      "totalEvents": 1750,
+      "ts": "2026-12-18T00:53:26.505Z",
+      "totalEvents": 1743,
       "sources": {
         "muAthletics": 354,
-        "muCalendar": 179,
+        "muCalendar": 176,
         "artsmu": 36,
         "eckert": 4,
         "campsAlumni": 8,
-        "muGetInvolved": 392,
-        "pennManor": 591,
+        "muGetInvolved": 390,
+        "pennManor": 589,
         "borough": 47,
         "vfw": 8,
         "phantomPower": 19,
@@ -3871,7 +3871,7 @@
         "manor": 36,
         "raneyCellars": 6,
         "theBackyard": 21,
-        "muHudlBroadcasts": 117
+        "muHudlBroadcasts": 116
       },
       "newestDates": {
         "muAthletics": "2027-11-13",
@@ -3880,7 +3880,7 @@
         "eckert": "2027-03-23",
         "campsAlumni": "2027-08-20",
         "muGetInvolved": "2027-10-27",
-        "pennManor": "2027-12-16",
+        "pennManor": "2027-12-17",
         "borough": "2027-10-31",
         "vfw": "2027-02-21",
         "phantomPower": "2027-04-30",
@@ -3889,22 +3889,22 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 26,
+      "runs": 27,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 26,
+          "count": 27,
           "partial": 0,
-          "lastTs": "2026-12-17T23:53:58.396Z",
-          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
+          "lastTs": "2026-12-18T00:53:33.247Z",
+          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 9,
-          "lastTs": "2026-12-17T23:38:51.891Z",
-          "lastError": "Football: timeout after 10s",
-          "lastCarried": 7
+          "partial": 10,
+          "lastTs": "2026-12-18T00:53:33.247Z",
+          "lastError": "Football: no schedule rows in the answer (challenge page?)",
+          "lastCarried": 62
         },
         "manor": {
           "label": "Manor Township",
@@ -3917,19 +3917,19 @@
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 4,
-          "lastTs": "2026-12-17T22:54:28.308Z",
+          "partial": 5,
+          "lastTs": "2026-12-18T00:53:33.247Z",
           "lastError": "HTTP 403 [kept 7 show(s)]"
         },
         "muSchedulePages": {
           "label": "MU schedule pages (recaps / Watch links)",
           "count": 0,
-          "partial": 2,
-          "lastTs": "2026-12-17T23:53:58.396Z",
-          "lastError": "womens-basketball: timeout after 10s"
+          "partial": 3,
+          "lastTs": "2026-12-18T00:53:33.247Z",
+          "lastError": "mens-tennis: timeout after 10s"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-17T23:53:48.913Z"
+  "lastUpdated": "2026-12-18T00:53:26.505Z"
 }

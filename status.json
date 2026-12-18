@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T15:53:29.932Z",
-  "totalEvents": 1741,
+  "generatedAt": "2026-12-18T16:52:58.276Z",
+  "totalEvents": 1742,
   "withDescription": 652,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
     "greek": 12,
-    "music": 92,
+    "music": 93,
     "learn": 56,
     "causes": 26,
     "arts": 86,
@@ -27,7 +27,7 @@
     "pennManor": 589,
     "borough": 47,
     "vfw": 8,
-    "phantomPower": 19,
+    "phantomPower": 20,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-19T01:00:00.000Z",
+      "earliest": "2026-12-18T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-18T15:51:27.311Z"
+    "lastSyncAt": "2026-12-18T16:51:19.695Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-18T15:53:07.305Z"
+    "checkedAt": "2026-12-18T16:52:54.376Z"
   },
   "artsmuMerge": {
     "fetched": 36,
@@ -269,6 +269,20 @@
   },
   "recentlyAdded": [
     {
+      "key": "The Casualties|2026-12-18T01:00:00.000Z",
+      "firstSeenAt": "2026-12-18T16:52:58.274Z",
+      "title": "The Casualties",
+      "source": "Other",
+      "date": "2026-12-18T01:00:00.000Z"
+    },
+    {
+      "key": "Academic Resilience Speaker Series|2027-03-24T15:00:00",
+      "firstSeenAt": "2026-12-18T16:52:58.274Z",
+      "title": "Academic Resilience Speaker Series",
+      "source": "MU",
+      "date": "2027-03-24T15:00:00"
+    },
+    {
       "key": "COMEDIAN JUDAH FRIEDLANDER|2027-01-18T01:00:00.000Z",
       "firstSeenAt": "2026-12-18T08:52:52.342Z",
       "title": "COMEDIAN JUDAH FRIEDLANDER",
@@ -323,23 +337,9 @@
       "title": "Girls Varsity Lacrosse – Girls vs Manheim Township High School",
       "source": "PM",
       "date": "2027-04-07T20:15:00.000Z"
-    },
-    {
-      "key": "Girls JV Lacrosse – Girls vs Manheim Township High School|2027-04-07T21:30:00.000Z",
-      "firstSeenAt": "2026-12-17T14:23:41.272Z",
-      "title": "Girls JV Lacrosse – Girls vs Manheim Township High School",
-      "source": "PM",
-      "date": "2027-04-07T21:30:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Lacrosse – Girls vs Cedar Crest High School|2027-04-17T20:15:00.000Z",
-      "firstSeenAt": "2026-12-17T14:23:41.272Z",
-      "title": "Girls Varsity Lacrosse – Girls vs Cedar Crest High School",
-      "source": "PM",
-      "date": "2027-04-17T20:15:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
     "total": 428,
     "reasons": {
@@ -366,7 +366,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-18T15:52:27.243Z",
+    "generatedAt": "2026-12-18T16:52:20.491Z",
     "toleranceMin": 15,
     "hudlEntries": 99,
     "teamsLeveled": 5,

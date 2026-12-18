@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "11:00",
+      "temp": "40",
+      "dewpoint": "29",
+      "rh": "65",
+      "windDir": "S",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "10.6",
+      "condition": "None"
+    },
+    {
       "time": "10:00",
       "temp": "38",
       "dewpoint": "26",
@@ -180,17 +191,6 @@
       "windSpeed": "1",
       "precip": "0.00",
       "visibility": "5.2",
-      "condition": "None"
-    },
-    {
-      "time": "05:00",
-      "temp": "27",
-      "dewpoint": "26",
-      "rh": "96",
-      "windDir": "WNW",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "5.6",
       "condition": "None"
     }
   ],
@@ -393,9 +393,9 @@
     "yearMinDate": "January 21"
   },
   "discussion": {
-    "headline": "windy and much colder on wednesday; tranquil pattern to follow",
-    "dateLine": "11:30 a.m. Tuesday, December 15, 2026",
-    "excerpt": "As expected, the third week of December kicked off on a breezy, mild and rainy note across the Lower Susquehanna Valley. A storm system tracked from the Ohio Valley into southeastern Canada over the past 24 hours and brought periods of moderate-to-heavy rain to northern MD and southeastern PA Monday afternoon. The wet weather tapered off Monday evening, but a widespread 0.75-1.50\" of rain fell across the entire region on Monday. …",
+    "headline": "tranquil, dry and seasonable through the weekend",
+    "dateLine": "11:30 a.m. Friday, December 18, 2026, Update",
+    "excerpt": "In the wake of Tuesday's cold frontal passage, northwesterly winds of 15-30 mph with gusts up to 40 mph ushered a much colder air mass into the Commonwealth on Wednesday. An area of high pressure then settled into the Carolinas and southern mid-Atlantic States on Thursday and promoted lighter winds, mostly sunny skies and seasonable conditions across the Lower Susquehanna Valley. The week is now wrapping up on a dry and temperate note ahead of a weak cold front. …",
     "url": "https://www.millersville.edu/weathercenter/forecasts/weather-discussion.php"
   },
   "images": {
@@ -433,5 +433,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-18T15:51:29.332Z"
+  "updated": "2026-12-18T16:51:21.605Z"
 }

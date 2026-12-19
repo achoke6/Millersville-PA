@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:52:48.505Z",
+  "generatedAt": "2026-12-19T15:53:40.740Z",
   "totalEvents": 1727,
   "withDescription": 650,
   "withImage": 139,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-19T14:51:17.424Z"
+    "lastSyncAt": "2026-12-19T15:51:23.431Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-19T14:52:44.229Z"
+    "checkedAt": "2026-12-19T15:53:16.625Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -238,8 +238,7 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10,
-        "reusedBetweenFetches": 36
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -366,7 +365,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-19T14:52:10.558Z",
+    "generatedAt": "2026-12-19T15:52:25.761Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -406,7 +405,7 @@
     ]
   },
   "pmResults": {
-    "played": 112,
+    "played": 113,
     "withResult": 73,
     "teams": [
       {
@@ -508,20 +507,20 @@
         "lastPlayed": "2026-12-17"
       },
       {
+        "team": "Girls Wrestling",
+        "played": 5,
+        "withResult": 2,
+        "sources": {
+          "PA-Wrestling": 2
+        },
+        "lastPlayed": "2026-12-19"
+      },
+      {
         "team": "Boys Cross Country",
         "played": 4,
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-10-15"
-      },
-      {
-        "team": "Girls Wrestling",
-        "played": 4,
-        "withResult": 2,
-        "sources": {
-          "PA-Wrestling": 2
-        },
-        "lastPlayed": "2026-12-16"
       },
       {
         "team": "Boys Swimming",

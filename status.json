@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:52:44.288Z",
+  "generatedAt": "2026-12-19T22:53:10.908Z",
   "totalEvents": 1727,
   "withDescription": 650,
   "withImage": 139,
@@ -152,8 +152,8 @@
   },
   "sports": {
     "total": 827,
-    "scored": 160,
-    "wins": 86,
+    "scored": 161,
+    "wins": 87,
     "losses": 65,
     "ties": 9
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-19T21:51:15.456Z"
+    "lastSyncAt": "2026-12-19T22:51:19.640Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-19T21:52:41.969Z"
+    "checkedAt": "2026-12-19T22:53:08.116Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -238,8 +238,7 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10,
-        "reusedBetweenFetches": 36
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -252,8 +251,8 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 41,
-        "withBroadcasts": 45
+        "matched": 42,
+        "withBroadcasts": 46
       },
       {
         "key": "feeds.carried",
@@ -366,25 +365,16 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-19T21:52:08.160Z",
+    "generatedAt": "2026-12-19T22:52:14.014Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
     "checked": 22,
-    "agree": 19,
+    "agree": 20,
     "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 3,
+    "flagCount": 2,
     "flags": [
-      {
-        "kind": "time",
-        "team": "Girls Varsity Basketball",
-        "title": "Girls Varsity Basketball vs Manheim Central High School",
-        "key": "Girls Varsity Basketball vs Manheim Central High School|2026-12-20T00:00:00.000Z",
-        "link": "https://www.pennmanor.net/event/girls-varsity-basketball-vs-manheim-central-high-school-2/",
-        "site": "Sat, Dec 19, 7:00 PM · Manheim Central High School",
-        "hudl": "Sat, Dec 19, 7:30 PM · Manheim Central High School"
-      },
       {
         "kind": "time",
         "team": "Girls Varsity Basketball",

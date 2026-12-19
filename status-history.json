@@ -3896,24 +3896,24 @@
     },
     {
       "date": "2026-12-18",
-      "ts": "2026-12-18T23:53:47.749Z",
-      "totalEvents": 1742,
+      "ts": "2026-12-19T00:53:10.501Z",
+      "totalEvents": 1726,
       "sources": {
-        "muAthletics": 353,
-        "muCalendar": 176,
+        "muAthletics": 350,
+        "muCalendar": 175,
         "artsmu": 36,
         "eckert": 4,
         "campsAlumni": 8,
-        "muGetInvolved": 390,
-        "pennManor": 589,
+        "muGetInvolved": 389,
+        "pennManor": 579,
         "borough": 47,
         "vfw": 8,
-        "phantomPower": 20,
+        "phantomPower": 19,
         "community": 13,
         "manor": 36,
         "raneyCellars": 6,
         "theBackyard": 21,
-        "muHudlBroadcasts": 116
+        "muHudlBroadcasts": 114
       },
       "newestDates": {
         "muAthletics": "2027-11-13",
@@ -3931,14 +3931,14 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 23,
+      "runs": 24,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 23,
+          "count": 24,
           "partial": 0,
-          "lastTs": "2026-12-18T23:54:36.665Z",
-          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
+          "lastTs": "2026-12-19T00:53:14.319Z",
+          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
         },
         "muSchedulePages": {
           "label": "MU schedule pages (recaps / Watch links)",
@@ -3950,10 +3950,10 @@
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 6,
-          "lastTs": "2026-12-18T22:52:44.518Z",
+          "partial": 7,
+          "lastTs": "2026-12-19T00:53:14.319Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
-          "lastCarried": 64
+          "lastCarried": 61
         },
         "manor": {
           "label": "Manor Township",
@@ -3962,9 +3962,16 @@
           "lastTs": "2026-12-18T20:52:52.559Z",
           "lastError": "page 4: Request failed with status code 403 - partial harvest refused, last full set kept",
           "lastCarried": 36
+        },
+        "phantomJamBase": {
+          "label": "Phantom Power (JamBase listing)",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-19T00:53:14.319Z",
+          "lastError": "HTTP 403 [kept 8 show(s)]"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-18T23:53:47.749Z"
+  "lastUpdated": "2026-12-19T00:53:10.501Z"
 }

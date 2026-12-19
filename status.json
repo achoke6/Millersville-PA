@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T06:24:05.285Z",
-  "totalEvents": 1726,
+  "generatedAt": "2026-12-19T06:52:46.595Z",
+  "totalEvents": 1727,
   "withDescription": 650,
-  "withImage": 138,
+  "withImage": 139,
   "familyFriendly": 49,
   "interests": {
     "learn": 56,
@@ -10,7 +10,7 @@
     "arts": 86,
     "civic": 90,
     "greek": 11,
-    "music": 91,
+    "music": 92,
     "food": 110,
     "crafts": 12,
     "active": 4,
@@ -27,7 +27,7 @@
     "pennManor": 579,
     "borough": 47,
     "vfw": 8,
-    "phantomPower": 19,
+    "phantomPower": 20,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-19T06:13:18.598Z"
+    "lastSyncAt": "2026-12-19T06:51:17.864Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-19T06:23:52.128Z"
+    "checkedAt": "2026-12-19T06:52:43.309Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -184,8 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "pmResults.carried"
+      "manor.count"
     ],
     "checks": [
       {
@@ -242,8 +241,7 @@
         "ok": false,
         "value": 36,
         "min": 10,
-        "carriedForward": 36,
-        "pagesViaRelay": 3
+        "carriedForward": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -266,16 +264,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 6,
-        "carriedForward": 6,
-        "sources": [
-          "D3:Football"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "ANTHROPHOBIA - \"Rewired\" Vinyl Release Show w. Virgos, Adrenaphine, more|2027-01-23T00:30:00.000Z",
+      "firstSeenAt": "2026-12-19T06:52:46.593Z",
+      "title": "ANTHROPHOBIA - \"Rewired\" Vinyl Release Show w. Virgos, Adrenaphine, more",
+      "source": "Other",
+      "date": "2027-01-23T00:30:00.000Z"
+    },
     {
       "key": "Academic Resilience Speaker Series|2027-03-24T15:00:00",
       "firstSeenAt": "2026-12-18T16:52:58.274Z",
@@ -338,16 +339,9 @@
       "title": "Girls Varsity Lacrosse – Girls vs Manheim Township High School",
       "source": "PM",
       "date": "2027-04-07T20:15:00.000Z"
-    },
-    {
-      "key": "Girls JV Lacrosse – Girls vs Manheim Township High School|2027-04-07T21:30:00.000Z",
-      "firstSeenAt": "2026-12-17T14:23:41.272Z",
-      "title": "Girls JV Lacrosse – Girls vs Manheim Township High School",
-      "source": "PM",
-      "date": "2027-04-07T21:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 426,
     "reasons": {
@@ -374,7 +368,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-19T06:14:15.636Z",
+    "generatedAt": "2026-12-19T06:52:11.833Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -567,9 +561,7 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 6,
-    "carriedFrom": [
-      "D3:Football"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T06:52:46.595Z",
-  "totalEvents": 1727,
+  "generatedAt": "2026-12-19T07:52:39.835Z",
+  "totalEvents": 1726,
   "withDescription": 650,
-  "withImage": 139,
+  "withImage": 138,
   "familyFriendly": 49,
   "interests": {
     "learn": 56,
@@ -10,7 +10,7 @@
     "arts": 86,
     "civic": 90,
     "greek": 11,
-    "music": 92,
+    "music": 91,
     "food": 110,
     "crafts": 12,
     "active": 4,
@@ -27,7 +27,7 @@
     "pennManor": 579,
     "borough": 47,
     "vfw": 8,
-    "phantomPower": 20,
+    "phantomPower": 19,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-19T06:51:17.864Z"
+    "lastSyncAt": "2026-12-19T07:51:18.794Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-19T06:52:43.309Z"
+    "checkedAt": "2026-12-19T07:52:36.566Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -184,7 +184,8 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count"
+      "manor.count",
+      "pmResults.carried"
     ],
     "checks": [
       {
@@ -264,19 +265,23 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 61,
+        "carriedForward": 61,
+        "sources": [
+          "D3:Soccer - Boys",
+          "D3:Tennis - Girls",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
   "recentlyAdded": [
-    {
-      "key": "ANTHROPHOBIA - \"Rewired\" Vinyl Release Show w. Virgos, Adrenaphine, more|2027-01-23T00:30:00.000Z",
-      "firstSeenAt": "2026-12-19T06:52:46.593Z",
-      "title": "ANTHROPHOBIA - \"Rewired\" Vinyl Release Show w. Virgos, Adrenaphine, more",
-      "source": "Other",
-      "date": "2027-01-23T00:30:00.000Z"
-    },
     {
       "key": "Academic Resilience Speaker Series|2027-03-24T15:00:00",
       "firstSeenAt": "2026-12-18T16:52:58.274Z",
@@ -339,9 +344,16 @@
       "title": "Girls Varsity Lacrosse – Girls vs Manheim Township High School",
       "source": "PM",
       "date": "2027-04-07T20:15:00.000Z"
+    },
+    {
+      "key": "Girls JV Lacrosse – Girls vs Manheim Township High School|2027-04-07T21:30:00.000Z",
+      "firstSeenAt": "2026-12-17T14:23:41.272Z",
+      "title": "Girls JV Lacrosse – Girls vs Manheim Township High School",
+      "source": "PM",
+      "date": "2027-04-07T21:30:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 426,
     "reasons": {
@@ -368,7 +380,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-19T06:52:11.833Z",
+    "generatedAt": "2026-12-19T07:52:06.967Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -561,7 +573,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 61,
+    "carriedFrom": [
+      "D3:Soccer - Boys",
+      "D3:Tennis - Girls",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:52:55.309Z",
+  "generatedAt": "2026-12-19T17:00:40.872Z",
   "totalEvents": 1727,
   "withDescription": 650,
   "withImage": 139,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-19T16:51:19.114Z"
+    "lastSyncAt": "2026-12-19T16:59:03.716Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-19T16:52:45.061Z"
+    "checkedAt": "2026-12-19T17:00:38.068Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -262,8 +264,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 61,
+        "carriedForward": 61,
+        "sources": [
+          "D3:Soccer - Boys",
+          "D3:Tennis - Girls",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
@@ -366,7 +379,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-19T16:52:13.467Z",
+    "generatedAt": "2026-12-19T17:00:01.682Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -406,7 +419,7 @@
     ]
   },
   "pmResults": {
-    "played": 113,
+    "played": 114,
     "withResult": 73,
     "teams": [
       {
@@ -467,6 +480,15 @@
         "lastPlayed": "2026-11-06"
       },
       {
+        "team": "Boys Wrestling",
+        "played": 7,
+        "withResult": 5,
+        "sources": {
+          "PA-Wrestling": 5
+        },
+        "lastPlayed": "2026-12-19"
+      },
+      {
         "team": "Girls Basketball",
         "played": 7,
         "withResult": 6,
@@ -483,15 +505,6 @@
           "District 3": 6
         },
         "lastPlayed": "2026-10-15"
-      },
-      {
-        "team": "Boys Wrestling",
-        "played": 6,
-        "withResult": 5,
-        "sources": {
-          "PA-Wrestling": 5
-        },
-        "lastPlayed": "2026-12-16"
       },
       {
         "team": "Boys Bowling",
@@ -559,7 +572,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 61,
+    "carriedFrom": [
+      "D3:Soccer - Boys",
+      "D3:Tennis - Girls",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T09:52:42.909Z",
-  "totalEvents": 1726,
+  "generatedAt": "2026-12-19T10:52:45.701Z",
+  "totalEvents": 1727,
   "withDescription": 650,
-  "withImage": 138,
+  "withImage": 139,
   "familyFriendly": 49,
   "interests": {
     "learn": 56,
@@ -10,7 +10,7 @@
     "arts": 86,
     "civic": 90,
     "greek": 11,
-    "music": 91,
+    "music": 92,
     "food": 110,
     "crafts": 12,
     "active": 4,
@@ -27,7 +27,7 @@
     "pennManor": 579,
     "borough": 47,
     "vfw": 8,
-    "phantomPower": 19,
+    "phantomPower": 20,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 46,
-    "lastSyncAt": "2026-12-19T09:51:18.322Z"
+    "lastSyncAt": "2026-12-19T10:51:17.650Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-19T09:52:40.540Z"
+    "checkedAt": "2026-12-19T10:52:41.319Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -209,7 +209,7 @@
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 317,
+        "value": 316,
         "min": 21,
         "skipped": false
       },
@@ -268,6 +268,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "ANTHROPHOBIA - \"Rewired\" Vinyl Release Show w. Virgos, Adrenaphine, more|2027-01-23T00:30:00.000Z",
+      "firstSeenAt": "2026-12-19T10:52:45.698Z",
+      "title": "ANTHROPHOBIA - \"Rewired\" Vinyl Release Show w. Virgos, Adrenaphine, more",
+      "source": "Other",
+      "date": "2027-01-23T00:30:00.000Z"
+    },
     {
       "key": "Academic Resilience Speaker Series|2027-03-24T15:00:00",
       "firstSeenAt": "2026-12-18T16:52:58.274Z",
@@ -330,16 +337,9 @@
       "title": "Girls Varsity Lacrosse – Girls vs Manheim Township High School",
       "source": "PM",
       "date": "2027-04-07T20:15:00.000Z"
-    },
-    {
-      "key": "Girls JV Lacrosse – Girls vs Manheim Township High School|2027-04-07T21:30:00.000Z",
-      "firstSeenAt": "2026-12-17T14:23:41.272Z",
-      "title": "Girls JV Lacrosse – Girls vs Manheim Township High School",
-      "source": "PM",
-      "date": "2027-04-07T21:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 426,
     "reasons": {
@@ -366,7 +366,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-19T09:52:10.451Z",
+    "generatedAt": "2026-12-19T10:52:10.606Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,

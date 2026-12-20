@@ -1,29 +1,8 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Friday, December 18, 2026 at 12:13 PM (Kyle Elliott, Meteorologist)",
-    "periods": [
-      {
-        "period": "This afternoon",
-        "text": "Seasonable and turning breezy with increasing clouds. High: 46-50"
-      },
-      {
-        "period": "Tonight",
-        "text": "Partly cloudy. Low: 26-30"
-      },
-      {
-        "period": "Saturday",
-        "text": "Chilly with a mix of clouds and sunshine. High: 38-42"
-      },
-      {
-        "period": "Saturday Night",
-        "text": "Mainly clear and cold. Low: 20-24"
-      },
-      {
-        "period": "Sunday",
-        "text": "Partly sunny and seasonable with an afternoon breeze. High: 44-48"
-      }
-    ]
+    "issued": "",
+    "periods": []
   },
   "sevenDay": {
     "issued": "Friday, December 18, 2026 at 08:01 AM (Kyle Elliott)",
@@ -128,6 +107,17 @@
   },
   "observations": [
     {
+      "time": "12:00",
+      "temp": "45",
+      "dewpoint": "25",
+      "rh": "45",
+      "windDir": "SW",
+      "windSpeed": "5",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "11:00",
       "temp": "41",
       "dewpoint": "24",
@@ -180,17 +170,6 @@
       "windSpeed": "2",
       "precip": "0.00",
       "visibility": "11.8",
-      "condition": "None"
-    },
-    {
-      "time": "06:00",
-      "temp": "26",
-      "dewpoint": "22",
-      "rh": "85",
-      "windDir": "WSW",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "11.2",
       "condition": "None"
     }
   ],
@@ -455,5 +434,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-20T16:51:19.998Z"
+  "updated": "2026-12-20T17:51:25.263Z"
 }

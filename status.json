@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:53:44.438Z",
+  "generatedAt": "2026-12-20T18:52:54.560Z",
   "totalEvents": 1726,
   "withDescription": 648,
   "withImage": 138,
@@ -152,9 +152,9 @@
   },
   "sports": {
     "total": 830,
-    "scored": 162,
-    "wins": 87,
-    "losses": 66,
+    "scored": 164,
+    "wins": 88,
+    "losses": 67,
     "ties": 9
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-20T17:51:23.825Z"
+    "lastSyncAt": "2026-12-20T18:51:19.926Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-20T17:53:42.316Z"
+    "checkedAt": "2026-12-20T18:52:51.160Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -184,8 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "pmResults.carried"
+      "manor.count"
     ],
     "checks": [
       {
@@ -242,8 +241,7 @@
         "ok": false,
         "value": 36,
         "min": 10,
-        "carriedForward": 36,
-        "pagesViaRelay": 1
+        "carriedForward": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -266,23 +264,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 61,
-        "carriedForward": 61,
-        "sources": [
-          "D3:Soccer - Boys",
-          "D3:Tennis - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Girls Varsity Wrestling vs Warwick High School|2026-12-22T23:45:00.000Z",
+      "firstSeenAt": "2026-12-20T18:52:54.557Z",
+      "title": "Girls Varsity Wrestling vs Warwick High School",
+      "source": "PM",
+      "date": "2026-12-22T23:45:00.000Z"
+    },
     {
       "key": "Millersville University Wrestling vs West Liberty|2026-12-20T16:30:00.000Z",
       "firstSeenAt": "2026-12-20T16:52:47.167Z",
@@ -345,16 +339,9 @@
       "title": "Boys Varsity Basketball @ Hempfield High School",
       "source": "PM",
       "date": "2027-12-17T00:30:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Lacrosse – Girls @ Berks Catholic School|2027-03-22T20:00:00.000Z",
-      "firstSeenAt": "2026-12-17T15:43:11.487Z",
-      "title": "Girls Varsity Lacrosse – Girls @ Berks Catholic School",
-      "source": "PM",
-      "date": "2027-03-22T20:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 426,
     "reasons": {
@@ -381,7 +368,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-20T17:52:23.565Z",
+    "generatedAt": "2026-12-20T18:52:20.855Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -566,16 +553,7 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 61,
-    "carriedFrom": [
-      "D3:Soccer - Boys",
-      "D3:Tennis - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

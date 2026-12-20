@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:52:53.039Z",
+  "generatedAt": "2026-12-20T21:52:57.110Z",
   "totalEvents": 1726,
   "withDescription": 648,
   "withImage": 138,
@@ -152,8 +152,8 @@
   },
   "sports": {
     "total": 830,
-    "scored": 166,
-    "wins": 90,
+    "scored": 167,
+    "wins": 91,
     "losses": 67,
     "ties": 9
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-20T20:51:12.967Z"
+    "lastSyncAt": "2026-12-20T21:51:23.630Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-20T20:52:50.225Z"
+    "checkedAt": "2026-12-20T21:52:54.139Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -238,7 +238,8 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "reusedBetweenFetches": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -365,7 +366,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-20T20:52:01.331Z",
+    "generatedAt": "2026-12-20T21:52:22.162Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,

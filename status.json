@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:31:40.999Z",
+  "generatedAt": "2026-12-20T23:52:32.894Z",
   "totalEvents": 1726,
   "withDescription": 648,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-20T23:29:50.867Z"
+    "lastSyncAt": "2026-12-20T23:51:15.194Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-20T23:31:18.370Z"
+    "checkedAt": "2026-12-20T23:52:30.035Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -264,19 +262,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 61,
-        "carriedForward": 61,
-        "sources": [
-          "D3:Soccer - Boys",
-          "D3:Tennis - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -379,7 +366,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-20T23:30:48.348Z",
+    "generatedAt": "2026-12-20T23:52:03.203Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -564,16 +551,7 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 61,
-    "carriedFrom": [
-      "D3:Soccer - Boys",
-      "D3:Tennis - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

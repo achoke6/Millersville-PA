@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T06:52:50.936Z",
-  "totalEvents": 1725,
+  "generatedAt": "2026-12-20T07:52:43.782Z",
+  "totalEvents": 1724,
   "withDescription": 649,
   "withImage": 138,
   "familyFriendly": 49,
@@ -10,7 +10,7 @@
     "arts": 86,
     "civic": 90,
     "greek": 11,
-    "music": 91,
+    "music": 90,
     "food": 110,
     "crafts": 12,
     "active": 4,
@@ -27,7 +27,7 @@
     "pennManor": 579,
     "borough": 47,
     "vfw": 8,
-    "phantomPower": 19,
+    "phantomPower": 18,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-20T01:00:00.000Z",
+      "earliest": "2026-12-21T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-20T06:51:24.008Z"
+    "lastSyncAt": "2026-12-20T07:51:20.036Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-20T06:52:48.612Z"
+    "checkedAt": "2026-12-20T07:52:40.712Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -184,8 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "pmResults.carried"
+      "manor.count"
     ],
     "checks": [
       {
@@ -265,23 +264,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 61,
-        "carriedForward": 61,
-        "sources": [
-          "D3:Soccer - Boys",
-          "D3:Tennis - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "TOILET FEST 4 w. White Beast, Mid Rats, Indeyevid, & Friend|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-20T07:52:43.779Z",
+      "title": "TOILET FEST 4 w. White Beast, Mid Rats, Indeyevid, & Friend",
+      "source": "Other",
+      "date": "2027-01-24T01:00:00.000Z"
+    },
     {
       "key": "ANTHROPHOBIA - \"Rewired\" Vinyl Release Show w. Virgos, Adrenaphine, more|2027-01-23T00:30:00.000Z",
       "firstSeenAt": "2026-12-19T10:52:45.698Z",
@@ -344,16 +339,9 @@
       "title": "Girls JV Lacrosse – Girls vs Hempfield High School",
       "source": "PM",
       "date": "2027-03-25T21:30:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Lacrosse – Girls vs Manheim Township High School|2027-04-07T20:15:00.000Z",
-      "firstSeenAt": "2026-12-17T14:23:41.272Z",
-      "title": "Girls Varsity Lacrosse – Girls vs Manheim Township High School",
-      "source": "PM",
-      "date": "2027-04-07T20:15:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 426,
     "reasons": {
@@ -380,7 +368,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-20T06:52:18.034Z",
+    "generatedAt": "2026-12-20T07:52:10.595Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -565,16 +553,7 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 61,
-    "carriedFrom": [
-      "D3:Soccer - Boys",
-      "D3:Tennis - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

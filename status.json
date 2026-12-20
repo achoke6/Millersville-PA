@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:52:34.010Z",
+  "generatedAt": "2026-12-20T15:52:39.947Z",
   "totalEvents": 1723,
   "withDescription": 648,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-20T14:51:13.813Z"
+    "lastSyncAt": "2026-12-20T15:51:22.070Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-20T14:52:31.526Z"
+    "checkedAt": "2026-12-20T15:52:35.802Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -262,12 +264,30 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 61,
+        "carriedForward": 61,
+        "sources": [
+          "D3:Soccer - Boys",
+          "D3:Tennis - Girls",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Millersville University Wrestling vs Ohio Northern University|2026-12-20T15:00:00.000Z",
+      "firstSeenAt": "2026-12-20T15:52:39.945Z",
+      "title": "Millersville University Wrestling vs Ohio Northern University",
+      "source": "MU",
+      "date": "2026-12-20T15:00:00.000Z"
+    },
     {
       "key": "TOILET FEST 4 w. White Beast, Mid Rats, Indeyevid, & Friend|2027-01-24T01:00:00.000Z",
       "firstSeenAt": "2026-12-20T07:52:43.779Z",
@@ -330,16 +350,9 @@
       "title": "Girls Varsity Lacrosse – Girls vs Hempfield High School",
       "source": "PM",
       "date": "2027-03-25T20:15:00.000Z"
-    },
-    {
-      "key": "Girls JV Lacrosse – Girls vs Hempfield High School|2027-03-25T21:30:00.000Z",
-      "firstSeenAt": "2026-12-17T14:23:41.272Z",
-      "title": "Girls JV Lacrosse – Girls vs Hempfield High School",
-      "source": "PM",
-      "date": "2027-03-25T21:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 426,
     "reasons": {
@@ -366,7 +379,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-20T14:52:03.697Z",
+    "generatedAt": "2026-12-20T15:52:10.149Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -551,7 +564,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 61,
+    "carriedFrom": [
+      "D3:Soccer - Boys",
+      "D3:Tennis - Girls",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:52:39.947Z",
-  "totalEvents": 1723,
+  "generatedAt": "2026-12-20T16:52:47.169Z",
+  "totalEvents": 1726,
   "withDescription": 648,
   "withImage": 138,
   "familyFriendly": 48,
@@ -16,9 +16,9 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 6,
+  "eventsToday": 9,
   "sources": {
-    "muAthletics": 350,
+    "muAthletics": 353,
     "muCalendar": 175,
     "artsmu": 35,
     "eckert": 4,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 827,
+    "total": 830,
     "scored": 162,
     "wins": 87,
     "losses": 66,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-20T15:51:22.070Z"
+    "lastSyncAt": "2026-12-20T16:51:18.615Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-20T15:52:35.802Z"
+    "checkedAt": "2026-12-20T16:52:43.563Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -225,7 +225,7 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 350,
+        "value": 353,
         "min": 100,
         "skipped": false
       },
@@ -282,6 +282,27 @@
   },
   "recentlyAdded": [
     {
+      "key": "Millersville University Wrestling vs West Liberty|2026-12-20T16:30:00.000Z",
+      "firstSeenAt": "2026-12-20T16:52:47.167Z",
+      "title": "Millersville University Wrestling vs West Liberty",
+      "source": "MU",
+      "date": "2026-12-20T16:30:00.000Z"
+    },
+    {
+      "key": "Millersville University Wrestling vs Muskingum University|2026-12-20T18:00:00.000Z",
+      "firstSeenAt": "2026-12-20T16:52:47.167Z",
+      "title": "Millersville University Wrestling vs Muskingum University",
+      "source": "MU",
+      "date": "2026-12-20T18:00:00.000Z"
+    },
+    {
+      "key": "Millersville University Wrestling vs Greensboro College|2026-12-20T19:30:00.000Z",
+      "firstSeenAt": "2026-12-20T16:52:47.167Z",
+      "title": "Millersville University Wrestling vs Greensboro College",
+      "source": "MU",
+      "date": "2026-12-20T19:30:00.000Z"
+    },
+    {
       "key": "Millersville University Wrestling vs Ohio Northern University|2026-12-20T15:00:00.000Z",
       "firstSeenAt": "2026-12-20T15:52:39.945Z",
       "title": "Millersville University Wrestling vs Ohio Northern University",
@@ -329,30 +350,9 @@
       "title": "Girls Varsity Lacrosse – Girls @ Berks Catholic School",
       "source": "PM",
       "date": "2027-03-22T20:00:00.000Z"
-    },
-    {
-      "key": "Boys JV Baseball @ Governor Mifflin High School|2027-04-24T15:00:00.000Z",
-      "firstSeenAt": "2026-12-17T15:43:11.487Z",
-      "title": "Boys JV Baseball @ Governor Mifflin High School",
-      "source": "PM",
-      "date": "2027-04-24T15:00:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Baseball @ Governor Mifflin High School|2027-04-24T15:00:00.000Z",
-      "firstSeenAt": "2026-12-17T15:43:11.487Z",
-      "title": "Boys Varsity Baseball @ Governor Mifflin High School",
-      "source": "PM",
-      "date": "2027-04-24T15:00:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Lacrosse – Girls vs Hempfield High School|2027-03-25T20:15:00.000Z",
-      "firstSeenAt": "2026-12-17T14:23:41.272Z",
-      "title": "Girls Varsity Lacrosse – Girls vs Hempfield High School",
-      "source": "PM",
-      "date": "2027-03-25T20:15:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 3,
   "skippedByRule": {
     "total": 426,
     "reasons": {
@@ -379,7 +379,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-20T15:52:10.149Z",
+    "generatedAt": "2026-12-20T16:52:09.877Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,

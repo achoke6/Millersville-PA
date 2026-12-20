@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:52:43.732Z",
+  "generatedAt": "2026-12-20T04:52:56.508Z",
   "totalEvents": 1725,
   "withDescription": 649,
   "withImage": 138,
@@ -152,9 +152,9 @@
   },
   "sports": {
     "total": 827,
-    "scored": 161,
+    "scored": 162,
     "wins": 87,
-    "losses": 65,
+    "losses": 66,
     "ties": 9
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-20T03:51:17.520Z"
+    "lastSyncAt": "2026-12-20T04:51:13.801Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-20T03:52:40.882Z"
+    "checkedAt": "2026-12-20T04:52:53.939Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -366,7 +366,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-20T03:52:12.160Z",
+    "generatedAt": "2026-12-20T04:52:11.976Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -398,7 +398,7 @@
   },
   "pmResults": {
     "played": 115,
-    "withResult": 73,
+    "withResult": 74,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -450,9 +450,10 @@
       {
         "team": "Girls Basketball",
         "played": 8,
-        "withResult": 6,
+        "withResult": 7,
         "sources": {
-          "District 3": 6
+          "District 3": 6,
+          "Hudl": 1
         },
         "lastPlayed": "2026-12-19"
       },

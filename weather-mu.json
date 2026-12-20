@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "03:00",
+      "temp": "27",
+      "dewpoint": "21",
+      "rh": "77",
+      "windDir": "WNW",
+      "windSpeed": "1",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "02:00",
       "temp": "28",
       "dewpoint": "20",
@@ -178,17 +189,6 @@
       "rh": "55",
       "windDir": "WNW",
       "windSpeed": "3",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "21:00",
-      "temp": "35",
-      "dewpoint": "19",
-      "rh": "52",
-      "windDir": "N",
-      "windSpeed": "6",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
@@ -424,7 +424,36 @@
     "radar": "https://sirocco.accuweather.com/nx_mosaic_640x480c/RE/inmaREPA_.gif",
     "surfaceAnalysis": "https://www.wpc.ncep.noaa.gov/sfc/radsfcus_exp_new.gif"
   },
-  "videos": [],
+  "videos": [
+    {
+      "title": "Short Term Forecast 12/14/2026",
+      "videoId": "dXD6ztq8TmE",
+      "url": "https://www.youtube.com/watch?v=dXD6ztq8TmE",
+      "published": "2026-12-14T16:08:37+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/dXD6ztq8TmE/hqdefault.jpg"
+    },
+    {
+      "title": "Medium Range Forecast 12/14/2026",
+      "videoId": "9mXC5C1BuHY",
+      "url": "https://www.youtube.com/watch?v=9mXC5C1BuHY",
+      "published": "2026-12-14T15:11:25+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/9mXC5C1BuHY/hqdefault.jpg"
+    },
+    {
+      "title": "Medium Range Forecast 12/10/2026",
+      "videoId": "Tbf95kUzAmc",
+      "url": "https://www.youtube.com/watch?v=Tbf95kUzAmc",
+      "published": "2026-12-10T17:16:59+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/Tbf95kUzAmc/hqdefault.jpg"
+    },
+    {
+      "title": "Short Term Forecast 12/07/2026",
+      "videoId": "ulK5dS7sneA",
+      "url": "https://www.youtube.com/watch?v=ulK5dS7sneA",
+      "published": "2026-12-07T14:33:44+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/ulK5dS7sneA/hqdefault.jpg"
+    }
+  ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-20T07:51:21.633Z"
+  "updated": "2026-12-20T08:03:16.780Z"
 }

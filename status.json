@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:52:54.560Z",
+  "generatedAt": "2026-12-20T19:20:02.565Z",
   "totalEvents": 1726,
   "withDescription": 648,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-20T18:51:19.926Z"
+    "lastSyncAt": "2026-12-20T19:18:23.775Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-20T18:52:51.160Z"
+    "checkedAt": "2026-12-20T19:19:39.439Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -184,7 +184,8 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count"
+      "manor.count",
+      "pmResults.carried"
     ],
     "checks": [
       {
@@ -264,8 +265,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 61,
+        "carriedForward": 61,
+        "sources": [
+          "D3:Soccer - Boys",
+          "D3:Tennis - Girls",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
@@ -341,7 +353,7 @@
       "date": "2027-12-17T00:30:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 426,
     "reasons": {
@@ -368,7 +380,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-20T18:52:20.855Z",
+    "generatedAt": "2026-12-20T19:19:12.923Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -553,7 +565,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 61,
+    "carriedFrom": [
+      "D3:Soccer - Boys",
+      "D3:Tennis - Girls",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

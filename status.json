@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:53:14.135Z",
+  "generatedAt": "2026-12-20T20:52:53.039Z",
   "totalEvents": 1726,
   "withDescription": 648,
   "withImage": 138,
@@ -152,8 +152,8 @@
   },
   "sports": {
     "total": 830,
-    "scored": 165,
-    "wins": 89,
+    "scored": 166,
+    "wins": 90,
     "losses": 67,
     "ties": 9
   },
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-20T19:51:23.176Z"
+    "lastSyncAt": "2026-12-20T20:51:12.967Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-20T19:53:11.316Z"
+    "checkedAt": "2026-12-20T20:52:50.225Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -239,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 36,
-        "min": 10,
-        "carriedForward": 36
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,19 +261,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 61,
-        "carriedForward": 61,
-        "sources": [
-          "D3:Soccer - Boys",
-          "D3:Tennis - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -380,7 +365,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-20T19:52:41.627Z",
+    "generatedAt": "2026-12-20T20:52:01.331Z",
     "toleranceMin": 15,
     "hudlEntries": 97,
     "teamsLeveled": 5,
@@ -565,16 +550,7 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 61,
-    "carriedFrom": [
-      "D3:Soccer - Boys",
-      "D3:Tennis - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

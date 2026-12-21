@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:52:59.945Z",
+  "generatedAt": "2026-12-21T10:52:48.955Z",
   "totalEvents": 1710,
   "withDescription": 642,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-21T09:51:19.849Z"
+    "lastSyncAt": "2026-12-21T10:51:21.170Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-21T09:52:57.126Z"
+    "checkedAt": "2026-12-21T10:52:45.832Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -209,7 +209,7 @@
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 315,
+        "value": 314,
         "min": 21,
         "skipped": false
       },
@@ -238,7 +238,8 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "reusedBetweenFetches": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -365,7 +366,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-21T09:52:08.138Z",
+    "generatedAt": "2026-12-21T10:52:12.758Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 5,

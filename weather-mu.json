@@ -1,11 +1,11 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Monday, December 21, 2026 at 07:49 AM (Kyle Elliott, Meteorologist)",
+    "issued": "Monday, December 21, 2026 at 12:11 PM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
-        "period": "Today",
-        "text": "Turning out mostly sunny, breezy and mild. High: 52-56"
+        "period": "This afternoon",
+        "text": "Mostly sunny, breezy and mild. High: 52-56"
       },
       {
         "period": "Tonight",
@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "12:00",
+      "temp": "54",
+      "dewpoint": "23",
+      "rh": "30",
+      "windDir": "NW",
+      "windSpeed": "14",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "11:00",
       "temp": "53",
       "dewpoint": "33",
@@ -178,17 +189,6 @@
       "rh": "54",
       "windDir": "SW",
       "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "06:00",
-      "temp": "46",
-      "dewpoint": "28",
-      "rh": "50",
-      "windDir": "SW",
-      "windSpeed": "4",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
@@ -466,5 +466,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-21T16:51:21.903Z"
+  "updated": "2026-12-21T17:51:27.090Z"
 }

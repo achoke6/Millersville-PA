@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the Lancaster-Lebanon League standings sheets. Do not hand-edit.",
- "fetchedAt": "2026-12-17T15:54:47.473Z",
- "triedAt": "2026-12-17T15:54:47.473Z",
+ "fetchedAt": "2026-12-21T09:53:06.878Z",
+ "triedAt": "2026-12-21T09:53:06.878Z",
  "groups": [
   {
    "label": "Cross Country",
@@ -84,7 +84,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Cross Country",
@@ -167,7 +167,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Field Hockey",
@@ -258,7 +258,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Football",
@@ -333,7 +333,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Golf",
@@ -400,7 +400,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Boys Soccer",
@@ -481,7 +481,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Girls Soccer",
@@ -552,7 +552,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Girls Tennis",
@@ -635,7 +635,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Girls Volleyball",
@@ -710,7 +710,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Boys Basketball",
@@ -730,54 +730,54 @@
      "rank": 1,
      "team": "Cedar Crest",
      "vals": [
-      1,
+      2,
       0
      ]
     },
     {
-     "rank": 1,
+     "rank": 2,
+     "team": "McCaskey",
+     "vals": [
+      2,
+      1
+     ]
+    },
+    {
+     "rank": 3,
+     "team": "Hempfield",
+     "vals": [
+      1,
+      1
+     ]
+    },
+    {
+     "rank": 3,
      "team": "Manheim Township",
      "vals": [
       1,
-      0
+      1
      ]
     },
     {
-     "rank": 1,
+     "rank": 3,
      "team": "Penn Manor",
      "vals": [
       1,
-      0
+      1
      ],
      "pm": true
-    },
-    {
-     "rank": 4,
-     "team": "McCaskey",
-     "vals": [
-      1,
-      1
-     ]
-    },
-    {
-     "rank": 5,
-     "team": "Hempfield",
-     "vals": [
-      0,
-      1
-     ]
     },
     {
      "rank": 6,
      "team": "Lebanon",
      "vals": [
       0,
-      2
+      3
      ]
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Girls Basketball",
@@ -797,7 +797,7 @@
      "rank": 1,
      "team": "Cedar Crest",
      "vals": [
-      1,
+      2,
       0
      ]
     },
@@ -805,7 +805,7 @@
      "rank": 1,
      "team": "Manheim Township",
      "vals": [
-      1,
+      2,
       0
      ]
     },
@@ -813,7 +813,7 @@
      "rank": 1,
      "team": "Penn Manor",
      "vals": [
-      1,
+      2,
       0
      ],
      "pm": true
@@ -823,7 +823,7 @@
      "team": "McCaskey",
      "vals": [
       1,
-      1
+      2
      ]
     },
     {
@@ -831,20 +831,20 @@
      "team": "Hempfield",
      "vals": [
       0,
-      1
+      2
      ]
     },
     {
-     "rank": 6,
+     "rank": 5,
      "team": "Lebanon",
      "vals": [
       0,
-      2
+      3
      ]
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Bowling",
@@ -862,34 +862,34 @@
    "rows": [
     {
      "rank": 1,
-     "team": "Cedar Crest",
+     "team": "Hempfield",
      "vals": [
-      0,
+      1,
       0
      ]
     },
     {
      "rank": 2,
-     "team": "Hempfield",
+     "team": "McCaskey",
      "vals": [
-      0,
+      1,
       0
      ]
     },
     {
      "rank": 3,
-     "team": "Manheim Township",
+     "team": "Cedar Crest",
      "vals": [
       0,
-      0
+      1
      ]
     },
     {
      "rank": 4,
-     "team": "McCaskey",
+     "team": "Manheim Township",
      "vals": [
       0,
-      0
+      1
      ]
     },
     {
@@ -897,13 +897,13 @@
      "team": "Penn Manor",
      "vals": [
       0,
-      0
+      1
      ],
      "pm": true
     }
    ],
-   "empty": true,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "empty": false,
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Swimming",
@@ -929,14 +929,6 @@
     },
     {
      "rank": 2,
-     "team": "Manheim Township",
-     "vals": [
-      1,
-      0
-     ]
-    },
-    {
-     "rank": 3,
      "team": "Penn Manor",
      "vals": [
       1,
@@ -945,11 +937,19 @@
      "pm": true
     },
     {
-     "rank": 4,
+     "rank": 3,
      "team": "Warwick",
      "vals": [
-      1,
+      2,
       0
+     ]
+    },
+    {
+     "rank": 4,
+     "team": "Manheim Township",
+     "vals": [
+      1,
+      1
      ]
     },
     {
@@ -978,7 +978,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Swimming",
@@ -1006,7 +1006,7 @@
      "rank": 2,
      "team": "Manheim Township",
      "vals": [
-      1,
+      2,
       0
      ]
     },
@@ -1024,7 +1024,7 @@
      "team": "Warwick",
      "vals": [
       1,
-      0
+      1
      ]
     },
     {
@@ -1053,7 +1053,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Boys Wrestling",
@@ -1120,7 +1120,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   },
   {
    "label": "Girls Wrestling",
@@ -1179,7 +1179,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-17T15:54:47.473Z"
+   "asOf": "2026-12-21T09:53:06.878Z"
   }
  ]
 }

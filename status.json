@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:53:15.053Z",
+  "generatedAt": "2026-12-21T06:52:47.548Z",
   "totalEvents": 1710,
   "withDescription": 642,
   "withImage": 138,
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-21T00:00:00.000Z",
+      "earliest": "2026-12-24T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-21T05:51:27.734Z"
+    "lastSyncAt": "2026-12-21T06:51:22.044Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-21T05:52:52.455Z"
+    "checkedAt": "2026-12-21T06:52:44.329Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -204,7 +202,7 @@
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 326,
+        "value": 325,
         "min": 30,
         "skipped": false
       },
@@ -264,29 +262,18 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 58,
-        "carriedForward": 58,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Tennis - Girls",
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT TWO|2026-12-21T00:00:00.000Z",
-      "firstSeenAt": "2026-12-21T05:53:15.051Z",
-      "title": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT TWO",
+      "key": "FIRST DAY BACK w. Holidays In United States|2027-01-27T00:00:00.000Z",
+      "firstSeenAt": "2026-12-21T06:52:47.546Z",
+      "title": "FIRST DAY BACK w. Holidays In United States",
       "source": "Other",
-      "date": "2026-12-21T00:00:00.000Z"
+      "date": "2027-01-27T00:00:00.000Z"
     },
     {
       "key": "Girls Varsity Wrestling vs Warwick High School|2026-12-22T23:45:00.000Z",
@@ -379,7 +366,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-21T05:52:23.159Z",
+    "generatedAt": "2026-12-21T06:52:13.410Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 5,
@@ -564,16 +551,7 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 58,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Tennis - Girls",
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

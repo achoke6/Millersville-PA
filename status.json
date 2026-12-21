@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:32:46.704Z",
+  "generatedAt": "2026-12-21T05:53:15.053Z",
   "totalEvents": 1710,
   "withDescription": 642,
   "withImage": 138,
@@ -20,7 +20,7 @@
   "sources": {
     "muAthletics": 350,
     "muCalendar": 174,
-    "artsmu": 35,
+    "artsmu": 34,
     "eckert": 4,
     "campsAlumni": 8,
     "muGetInvolved": 383,
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-24T01:00:00.000Z",
+      "earliest": "2026-12-21T00:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,22 +168,24 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-21T05:31:14.722Z"
+    "lastSyncAt": "2026-12-21T05:51:27.734Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-21T05:32:44.062Z"
+    "checkedAt": "2026-12-21T05:52:52.455Z"
   },
   "artsmuMerge": {
-    "fetched": 35,
-    "merged": 34,
+    "fetched": 34,
+    "merged": 33,
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -262,18 +264,29 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 58,
+        "carriedForward": 58,
+        "sources": [
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "D3:Tennis - Girls",
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "FIRST DAY BACK w. Holidays In United States|2027-01-27T00:00:00.000Z",
-      "firstSeenAt": "2026-12-21T04:52:51.794Z",
-      "title": "FIRST DAY BACK w. Holidays In United States",
+      "key": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT TWO|2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-21T05:53:15.051Z",
+      "title": "APES OF THE STATE 10th Annual Holiday Spectacular - NIGHT TWO",
       "source": "Other",
-      "date": "2027-01-27T00:00:00.000Z"
+      "date": "2026-12-21T00:00:00.000Z"
     },
     {
       "key": "Girls Varsity Wrestling vs Warwick High School|2026-12-22T23:45:00.000Z",
@@ -339,7 +352,7 @@
       "date": "2027-01-18T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 422,
     "reasons": {
@@ -366,7 +379,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-21T05:32:14.982Z",
+    "generatedAt": "2026-12-21T05:52:23.159Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 5,
@@ -551,7 +564,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 58,
+    "carriedFrom": [
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "D3:Tennis - Girls",
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:53:05.500Z",
+  "generatedAt": "2026-12-21T04:52:51.797Z",
   "totalEvents": 1710,
   "withDescription": 642,
   "withImage": 138,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 9,
+  "eventsToday": 8,
   "sources": {
     "muAthletics": 350,
     "muCalendar": 174,
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-21T00:00:00.000Z",
+      "earliest": "2026-12-24T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-21T03:51:20.479Z"
+    "lastSyncAt": "2026-12-21T04:51:20.846Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-21T03:53:02.201Z"
+    "checkedAt": "2026-12-21T04:52:48.866Z"
   },
   "artsmuMerge": {
     "fetched": 35,
@@ -269,6 +269,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "FIRST DAY BACK w. Holidays In United States|2027-01-27T00:00:00.000Z",
+      "firstSeenAt": "2026-12-21T04:52:51.794Z",
+      "title": "FIRST DAY BACK w. Holidays In United States",
+      "source": "Other",
+      "date": "2027-01-27T00:00:00.000Z"
+    },
+    {
       "key": "Girls Varsity Wrestling vs Warwick High School|2026-12-22T23:45:00.000Z",
       "firstSeenAt": "2026-12-20T18:52:54.557Z",
       "title": "Girls Varsity Wrestling vs Warwick High School",
@@ -330,16 +337,9 @@
       "title": "COMEDIAN JUDAH FRIEDLANDER",
       "source": "Other",
       "date": "2027-01-18T01:00:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Basketball @ Hempfield High School|2027-12-17T00:30:00.000Z",
-      "firstSeenAt": "2026-12-18T00:53:26.503Z",
-      "title": "Boys Varsity Basketball @ Hempfield High School",
-      "source": "PM",
-      "date": "2027-12-17T00:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 422,
     "reasons": {
@@ -366,7 +366,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-21T03:52:32.168Z",
+    "generatedAt": "2026-12-21T04:52:17.078Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 5,

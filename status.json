@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:53:25.796Z",
+  "generatedAt": "2026-12-21T13:53:01.233Z",
   "totalEvents": 1710,
   "withDescription": 642,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-21T12:51:26.388Z"
+    "lastSyncAt": "2026-12-21T13:51:16.114Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-21T12:53:03.685Z"
+    "checkedAt": "2026-12-21T13:52:48.435Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -265,17 +265,10 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 58,
-        "carriedForward": 58,
+        "value": 6,
+        "carriedForward": 6,
         "sources": [
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Tennis - Girls",
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
+          "D3:Football"
         ]
       }
     ]
@@ -379,7 +372,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-21T12:52:34.923Z",
+    "generatedAt": "2026-12-21T13:52:19.532Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 5,
@@ -455,8 +448,7 @@
         "played": 8,
         "withResult": 7,
         "sources": {
-          "District 3": 6,
-          "Hudl": 1
+          "District 3": 7
         },
         "lastPlayed": "2026-12-18"
       },
@@ -465,8 +457,7 @@
         "played": 8,
         "withResult": 7,
         "sources": {
-          "District 3": 6,
-          "Hudl": 1
+          "District 3": 7
         },
         "lastPlayed": "2026-12-19"
       },
@@ -564,16 +555,9 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 58,
+    "carried": 6,
     "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Tennis - Girls",
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
+      "D3:Football"
     ]
   }
 }

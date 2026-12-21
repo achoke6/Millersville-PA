@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:53:01.233Z",
+  "generatedAt": "2026-12-21T14:07:41.688Z",
   "totalEvents": 1710,
   "withDescription": 642,
   "withImage": 138,
@@ -152,9 +152,9 @@
   },
   "sports": {
     "total": 822,
-    "scored": 164,
-    "wins": 89,
-    "losses": 66,
+    "scored": 166,
+    "wins": 90,
+    "losses": 67,
     "ties": 9
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-21T13:51:16.114Z"
+    "lastSyncAt": "2026-12-21T14:06:05.152Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-21T13:52:48.435Z"
+    "checkedAt": "2026-12-21T14:07:39.156Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -264,12 +262,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 6,
-        "carriedForward": 6,
-        "sources": [
-          "D3:Football"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -372,7 +366,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-21T13:52:19.532Z",
+    "generatedAt": "2026-12-21T14:07:10.061Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 5,
@@ -404,7 +398,7 @@
   },
   "pmResults": {
     "played": 112,
-    "withResult": 71,
+    "withResult": 74,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -474,9 +468,9 @@
       {
         "team": "Boys Wrestling",
         "played": 7,
-        "withResult": 5,
+        "withResult": 6,
         "sources": {
-          "PA-Wrestling": 5
+          "PA-Wrestling": 6
         },
         "lastPlayed": "2026-12-19"
       },
@@ -506,9 +500,9 @@
       {
         "team": "Girls Wrestling",
         "played": 5,
-        "withResult": 2,
+        "withResult": 4,
         "sources": {
-          "PA-Wrestling": 2
+          "PA-Wrestling": 4
         },
         "lastPlayed": "2026-12-19"
       },
@@ -555,9 +549,7 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 6,
-    "carriedFrom": [
-      "D3:Football"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

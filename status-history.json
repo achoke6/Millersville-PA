@@ -4016,8 +4016,8 @@
     },
     {
       "date": "2026-12-21",
-      "ts": "2026-12-21T18:53:19.864Z",
-      "totalEvents": 1709,
+      "ts": "2026-12-21T19:10:24.401Z",
+      "totalEvents": 1710,
       "sources": {
         "muAthletics": 349,
         "muCalendar": 174,
@@ -4025,7 +4025,7 @@
         "eckert": 4,
         "campsAlumni": 8,
         "muGetInvolved": 383,
-        "pennManor": 573,
+        "pennManor": 574,
         "borough": 46,
         "vfw": 8,
         "phantomPower": 18,
@@ -4051,14 +4051,14 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 18,
+      "runs": 19,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 18,
+          "count": 19,
           "partial": 0,
-          "lastTs": "2026-12-21T18:53:29.956Z",
-          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
+          "lastTs": "2026-12-21T19:10:33.161Z",
+          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "district3": {
           "label": "District 3 results",
@@ -4093,5 +4093,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-21T18:53:19.864Z"
+  "lastUpdated": "2026-12-21T19:10:24.401Z"
 }

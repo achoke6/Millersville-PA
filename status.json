@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-21T18:53:19.864Z",
-  "totalEvents": 1709,
+  "generatedAt": "2026-12-21T19:10:24.401Z",
+  "totalEvents": 1710,
   "withDescription": 642,
   "withImage": 138,
-  "familyFriendly": 48,
+  "familyFriendly": 49,
   "interests": {
     "learn": 54,
     "civic": 88,
     "arts": 85,
     "greek": 11,
     "causes": 25,
-    "music": 90,
+    "music": 91,
     "food": 109,
     "crafts": 12,
     "active": 4,
@@ -24,7 +24,7 @@
     "eckert": 4,
     "campsAlumni": 8,
     "muGetInvolved": 383,
-    "pennManor": 573,
+    "pennManor": 574,
     "borough": 46,
     "vfw": 8,
     "phantomPower": 18,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-21T18:51:25.339Z"
+    "lastSyncAt": "2026-12-21T19:08:40.865Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-21T18:52:57.731Z"
+    "checkedAt": "2026-12-21T19:10:21.037Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -232,7 +230,7 @@
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 101,
+        "value": 102,
         "min": 10,
         "skipped": false
       },
@@ -264,23 +262,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 60,
-        "carriedForward": 60,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Tennis - Girls",
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Central Manor Elementary Spring Concert|2027-04-08T13:45:00.000Z",
+      "firstSeenAt": "2026-12-21T19:10:24.398Z",
+      "title": "Central Manor Elementary Spring Concert",
+      "source": "PM",
+      "date": "2027-04-08T13:45:00.000Z"
+    },
     {
       "key": "FIRST DAY BACK w. Holidays In United States|2027-01-27T00:00:00.000Z",
       "firstSeenAt": "2026-12-21T06:52:47.546Z",
@@ -343,16 +337,9 @@
       "title": "Academic Resilience Speaker Series",
       "source": "MU",
       "date": "2027-03-24T15:00:00"
-    },
-    {
-      "key": "COMEDIAN JUDAH FRIEDLANDER|2027-01-18T01:00:00.000Z",
-      "firstSeenAt": "2026-12-18T08:52:52.342Z",
-      "title": "COMEDIAN JUDAH FRIEDLANDER",
-      "source": "Other",
-      "date": "2027-01-18T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 423,
     "reasons": {
@@ -379,7 +366,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-21T18:52:26.491Z",
+    "generatedAt": "2026-12-21T19:09:43.660Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 5,
@@ -562,16 +549,7 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 60,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Tennis - Girls",
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   }
 }

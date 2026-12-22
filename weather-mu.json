@@ -1,10 +1,10 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Tuesday, December 22, 2026 at 07:56 AM (Kyle Elliott, Meteorologist)",
+    "issued": "Tuesday, December 22, 2026 at 11:40 AM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
-        "period": "Today",
+        "period": "This afternoon",
         "text": "Pleasant with sunshine filtered through high clouds. High: 48-52"
       },
       {
@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "11:00",
+      "temp": "45",
+      "dewpoint": "23",
+      "rh": "42",
+      "windDir": "SE",
+      "windSpeed": "7",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "10:00",
       "temp": "40",
       "dewpoint": "24",
@@ -180,17 +191,6 @@
       "windSpeed": "1",
       "precip": "0.00",
       "visibility": "11.8",
-      "condition": "None"
-    },
-    {
-      "time": "05:00",
-      "temp": "28",
-      "dewpoint": "23",
-      "rh": "84",
-      "windDir": "S",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "11.4",
       "condition": "None"
     }
   ],
@@ -477,5 +477,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-22T15:51:31.628Z"
+  "updated": "2026-12-22T16:51:26.720Z"
 }

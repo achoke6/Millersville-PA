@@ -4074,7 +4074,7 @@
     },
     {
       "date": "2026-12-22",
-      "ts": "2026-12-22T15:53:23.242Z",
+      "ts": "2026-12-22T16:53:38.220Z",
       "totalEvents": 1702,
       "sources": {
         "muAthletics": 349,
@@ -4109,40 +4109,40 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 13,
+      "runs": 14,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 13,
+          "count": 14,
           "partial": 0,
-          "lastTs": "2026-12-22T15:53:27.654Z",
+          "lastTs": "2026-12-22T16:53:48.272Z",
           "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 2,
-          "lastTs": "2026-12-22T15:53:27.654Z",
+          "partial": 3,
+          "lastTs": "2026-12-22T16:53:48.272Z",
           "lastError": "HTTP 403 [kept 6 show(s)]"
         },
         "manor": {
           "label": "Manor Township",
-          "count": 1,
+          "count": 2,
           "partial": 0,
-          "lastTs": "2026-12-22T14:50:40.126Z",
-          "lastError": "page 3: Request failed with status code 403; relay HTTP 502 (manortownship.net answered 503) - partial harvest refused, last full set kept",
+          "lastTs": "2026-12-22T16:53:48.272Z",
+          "lastError": "page 1: Request failed with status code 403; relay fetch failed",
           "lastCarried": 36
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 2,
-          "lastTs": "2026-12-22T15:53:27.654Z",
+          "partial": 3,
+          "lastTs": "2026-12-22T16:53:48.272Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 59
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-22T15:53:23.242Z"
+  "lastUpdated": "2026-12-22T16:53:38.220Z"
 }

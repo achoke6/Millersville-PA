@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:53:22.458Z",
+  "generatedAt": "2026-12-22T22:52:55.305Z",
   "totalEvents": 1702,
   "withDescription": 637,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-22T21:51:24.580Z"
+    "lastSyncAt": "2026-12-22T22:51:24.542Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-22T21:52:59.299Z"
+    "checkedAt": "2026-12-22T22:52:52.345Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,8 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "pmResults.carried"
+      "manor.count"
     ],
     "checks": [
       {
@@ -265,19 +264,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 59,
-        "carriedForward": 59,
-        "sources": [
-          "D3:Tennis - Girls",
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
@@ -385,7 +373,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-22T21:52:22.082Z",
+    "generatedAt": "2026-12-22T22:52:23.863Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 4,
@@ -559,17 +547,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 59,
-    "carriedFrom": [
-      "D3:Tennis - Girls",
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -602,8 +581,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-22T19:22:08.223Z",
-        "triedAt": "2026-12-22T19:22:08.223Z",
+        "fetchedAt": "2026-12-22T22:53:01.583Z",
+        "triedAt": "2026-12-22T22:53:01.583Z",
         "lastFailed": false
       }
     ]

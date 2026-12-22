@@ -10928,6 +10928,212 @@ async function runScraper() {
         }
     } catch (e) { console.error('❌ LL League standings error:', e.message); recordMiss('llStandings', 'LL League standings', e); }
 
+    // ---- District 3 power rankings -> pm-rankings.json, PSAC standings -> mu-standings.json (2026-12-22) ----
+    // Adam 12-22: the District 3 playoff race on each Penn Manor team page (the two teams above
+    // and below Penn Manor, the cut line, "show all") and the PSAC standings on each MU team
+    // page; all sports; no credit line. This block only WRITES the two data files -- app.js
+    // reads them in a later change, so until then nothing on the site changes.
+    //   District 3: powerranking.gimpsoftware.com/Rankings/<Sport>3Ranking.html -- the page the
+    //     results block above already reads for Penn Manor's W-L-T. <h2> "<Sport> as of
+    //     YYYY-MM-DD h:mm pm"; <h3> freeze date + qualifiers per class (wording differs by
+    //     sport); one inner <table> per class whose first header cell is "A".."AAAAAA"; rows
+    //     "<td>rank</td><td>..school link..</td><td>W-</td><td>L-</td><td>T</td><td>rating</td>".
+    //   PSAC: psacsports.org/standings.aspx?path=<code> (Sidearm) -- one
+    //     table.sidearm-standings-table; <caption> "2026-27 Men's Basketball Standings";
+    //     every cell is written twice (the "hide-on-large" copy is the phone layout and is
+    //     skipped); a row holding only <th> names a division; after the season a school reads
+    //     "Millersville * (4)" (clinched, seed).
+    // Both parsers were run in a browser on 12-22 against all 16 District 3 pages and all 13
+    // PSAC pages. FETCH PLAN (the LL League pattern): read every 3 h; a run in between leaves
+    // the file alone; after a run where something failed, wait 1 h; a sport that fails keeps
+    // its last good table for 7 days. A sport is read while its team has a game from 45 days
+    // back to 30 days ahead; a page still showing another season is skipped.
+    // Nothing here touches events.json, eventMatch.js or events.ics.php.
+    try {
+        const RK_EVERY_MS = 3 * 3600 * 1000, RK_RETRY_MS = 3600 * 1000, RK_CARRY_MS = 7 * 86400 * 1000;
+        const RK_BACK_MS = 45 * 86400 * 1000, RK_AHEAD_MS = 30 * 86400 * 1000, RK_STALE_PAGE_MS = 45 * 86400 * 1000;
+        const rkNow = Date.now();
+        const rkGet = async (url) => {
+            const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'Accept': 'text/html,*/*' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            return await r.text();
+        };
+        const rkTxt = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, "'").replace(/\s+/g, ' ').trim();
+        const rkGames = (pred) => events.filter(ev => { if (!ev || !pred(ev.tags || [])) return false; const t = new Date(ev.date).getTime(); return t >= rkNow - RK_BACK_MS && t <= rkNow + RK_AHEAD_MS; });
+        const RK_MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+        // "January 27" / "Apr 28" / "10/10/26" -> "Jan 27" / "Apr 28" / "Oct 10"; '' when unreadable.
+        const rkShortDate = (s) => {
+            let m = /^(\d{1,2})\/(\d{1,2})/.exec(String(s || '').trim());
+            if (m) return (+m[1] >= 1 && +m[1] <= 12) ? RK_MON[+m[1] - 1] + ' ' + (+m[2]) : '';
+            m = /^([A-Za-z]{3})[A-Za-z]*\.?\s+(\d{1,2})/.exec(String(s || '').trim());
+            if (!m) return '';
+            const i = RK_MON.findIndex(x => x.toLowerCase() === m[1].toLowerCase());
+            return i < 0 ? '' : RK_MON[i] + ' ' + (+m[2]);
+        };
+        // District 3 ranking page -> { asOf, asOfMs, freeze, quals: {'6A': 16}, classes: [{ cls, rows }] }
+        const d3RankParse = (html) => {
+            const head = /<h2[^>]*>([\s\S]*?)<\/h2>/i.exec(html);
+            const asOf = /as of\s+(\d{4}-\d{2}-\d{2})\s+(\d{1,2}:\d{2}\s*[ap]m)/i.exec(head ? rkTxt(head[1]) : '');
+            const h3 = /<h3[^>]*>([\s\S]*?)<\/h3>/i.exec(html);
+            const segs = h3 ? h3[1].split(/<br\s*\/?>/i).map(rkTxt) : [];
+            const fz = /Freeze(?:\s+date)?\s*:?\s*([A-Za-z]{3,9}\.?\s+\d{1,2}|\d{1,2}\/\d{1,2}(?:\/\d{2,4})?)/i.exec(segs.join(' | '));
+            const quals = {};
+            const qi = segs.findIndex(s => /qualif/i.test(s));
+            if (qi >= 0) {
+                const qt = /\dA/.test(segs[qi]) ? segs[qi] : segs[qi] + ' ' + (segs[qi + 1] || '');
+                for (const m of qt.slice(qt.search(/qualif/i)).matchAll(/(\d)A\s*(?:[-:(]\s*)?(\d+)/g)) quals[m[1] + 'A'] = +m[2];
+            }
+            const classes = [];
+            for (const m of html.matchAll(/<table[^>]*>\s*<tr[^>]*>\s*<td[^>]*>\s*(A{1,6})\s*<\/td>([\s\S]*?)<\/table>/gi)) {
+                const rows = [];
+                for (const r of m[2].matchAll(/<tr[^>]*>\s*<td[^>]*>\s*(\d+)\s*<\/td>\s*<td[^>]*>([\s\S]*?)<\/td>\s*<td[^>]*>\s*(\d+)-?\s*<\/td>\s*<td[^>]*>\s*(\d+)-?\s*<\/td>\s*<td[^>]*>\s*(\d+)\s*<\/td>\s*<td[^>]*>([\s\S]*?)<\/td>/gi)) {
+                    const rating = parseFloat(rkTxt(r[6])), team = rkTxt(r[2]);
+                    if (!team || !isFinite(rating)) continue;
+                    rows.push({ rank: +r[1], team, w: +r[3], l: +r[4], t: +r[5], rating: Math.round(rating * 1e6) / 1e6 });
+                }
+                if (rows.length) classes.push({ cls: m[1].length + 'A', rows });
+            }
+            return { asOf: asOf ? asOf[1] + ' ' + asOf[2].replace(/\s+/g, ' ') : '', asOfMs: asOf ? Date.parse(asOf[1] + 'T17:00:00Z') : NaN, freeze: fz ? rkShortDate(fz[1]) : '', quals, classes };
+        };
+        // PSAC standings page -> { title, cols, divisions: [{ name, rows: [[cell, ...]] }] } or null (no table).
+        const psacParse = (html) => {
+            const tbl = /<table[^>]*class="[^"]*sidearm-standings-table[^"]*"[\s\S]*?<\/table>/i.exec(html);
+            if (!tbl) return null;
+            const cap = /<caption[^>]*>([\s\S]*?)<\/caption>/i.exec(tbl[0]);
+            const cells = (rowHtml, tag) => [...rowHtml.matchAll(new RegExp('<' + tag + '\\b([^>]*)>([\\s\\S]*?)<\\/' + tag + '>', 'gi'))].filter(m => !/hide-on-large/.test(m[1])).map(m => rkTxt(m[2]));
+            const thead = /<thead[\s\S]*?<\/thead>/i.exec(tbl[0]);
+            const tbody = /<tbody[\s\S]*?<\/tbody>/i.exec(tbl[0]);
+            const divisions = []; let cur = null;
+            for (const r of (tbody ? tbody[0] : '').matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+                const th = cells(r[1], 'th'), td = cells(r[1], 'td');
+                if (th.length && !td.length) { cur = { name: th[0], rows: [] }; divisions.push(cur); continue; }
+                if (!td.length) continue;
+                if (!cur) { cur = { name: '', rows: [] }; divisions.push(cur); }
+                cur.rows.push(td);
+            }
+            return { title: cap ? rkTxt(cap[1]) : '', cols: thead ? cells(thead[0], 'th') : [], divisions };
+        };
+        // One source: decide whether to fetch, fetch each wanted team, carry failures, write the file.
+        const rkRun = async ({ file, name, missKey, comment, wanted, fetchOne }) => {
+            const fp = path.join(__dirname, '../' + file);
+            let prev = null;
+            try { prev = JSON.parse(fs.readFileSync(fp, 'utf8').replace(/^\uFEFF/, '')); } catch (_) { prev = null; }
+            const prevGroups = (prev && Array.isArray(prev.groups)) ? prev.groups : [];
+            const goodAge = prev && prev.fetchedAt ? rkNow - Date.parse(prev.fetchedAt) : Infinity;
+            const tryAge = prev && prev.triedAt ? rkNow - Date.parse(prev.triedAt) : Infinity;
+            const lastFailed = !!(prev && prev.triedAt && (!prev.fetchedAt || Date.parse(prev.triedAt) > Date.parse(prev.fetchedAt)));
+            if (!wanted.length && !prevGroups.length) { console.log(`⏸ ${name}: no team in season - nothing to read`); return; }
+            if (!lastFailed && goodAge >= 0 && goodAge < RK_EVERY_MS) {
+                console.log(`⏸ ${name}: not fetched this run - ${prevGroups.length} table(s) kept from the fetch ${Math.floor(goodAge / 3600000)} h ${Math.floor(goodAge % 3600000 / 60000)} min ago (read every 3 h)`);
+                return;
+            }
+            if (lastFailed && tryAge >= 0 && tryAge < RK_RETRY_MS) {
+                console.log(`⏳ ${name}: last fetch had a failure ${Math.floor(tryAge / 60000)} min ago - next try after 1 h`);
+                return;
+            }
+            console.log(`📡 Fetching ${name} (${wanted.length} team(s))...`);
+            const prevByKey = {};
+            prevGroups.forEach(x => { if (x && x.key) prevByKey[x.key] = x; });
+            const groups = [], failed = [], skipped = [];
+            let okN = 0;
+            for (const w of wanted) {
+                try {
+                    const g = await fetchOne(w);
+                    if (g && g.skip) skipped.push(g.skip);
+                    else { groups.push(Object.assign({ key: w.key }, g, { asOf: new Date(rkNow).toISOString() })); okN++; }
+                } catch (e) {
+                    failed.push(`${w.label}: ${String((e && e.message) || e).slice(0, 70)}`);
+                    const old = prevByKey[w.key];
+                    if (old && old.asOf && rkNow - Date.parse(old.asOf) < RK_CARRY_MS) groups.push(Object.assign({}, old, { carried: true }));
+                }
+                await new Promise(r => setTimeout(r, 250));
+            }
+            const out = {
+                _comment: comment,
+                fetchedAt: failed.length ? ((prev && prev.fetchedAt) || null) : new Date(rkNow).toISOString(),
+                triedAt: new Date(rkNow).toISOString(),
+                groups
+            };
+            fs.writeFileSync(fp, JSON.stringify(out, null, 1));
+            console.log(`${(okN || !failed.length) ? '✅' : '❌'} ${name}: ${okN} table(s) read, ${groups.filter(x => !x.empty).length} with results, ${groups.filter(x => x.carried).length} kept from an earlier fetch, ${skipped.length} for another season skipped${skipped.length ? ' — ' + skipped.join(', ') : ''}`);
+            if (failed.length) {
+                console.log(`  ⚠️ ${name}: ${failed.length} failed — ${failed.join(' | ')}`);
+                recordMiss(missKey, name, failed.slice(0, 3).join(' | ') + (failed.length > 3 ? ` (+${failed.length - 3} more)` : ''), { partial: okN > 0 });
+            }
+        };
+
+        // ---- District 3 (Penn Manor) ----
+        try {
+            // [team-page label, sport tag, gender tag or '', District 3 sport name]
+            const D3_RANK_PAGES = [
+                ['Football', 'Football', '', 'Football'], ['Boys Soccer', 'Soccer', 'Boys', 'Soccer - Boys'], ['Girls Soccer', 'Soccer', 'Girls', 'Soccer - Girls'],
+                ['Field Hockey', 'Field Hockey', '', 'Field Hockey'], ['Girls Volleyball', 'Volleyball', 'Girls', 'Volleyball - Girls'], ['Girls Tennis', 'Tennis', 'Girls', 'Tennis - Girls'],
+                ['Boys Basketball', 'Basketball', 'Boys', 'Basketball - Boys'], ['Girls Basketball', 'Basketball', 'Girls', 'Basketball - Girls'], ['Boys Wrestling', 'Wrestling', 'Boys', 'Wrestling - Boys'],
+                ['Baseball', 'Baseball', '', 'Baseball'], ['Softball', 'Softball', '', 'Softball'], ['Boys Lacrosse', 'Lacrosse', 'Boys', 'Lacrosse - Boys'], ['Girls Lacrosse', 'Lacrosse', 'Girls', 'Lacrosse - Girls'],
+                ['Boys Tennis', 'Tennis', 'Boys', 'Tennis - Boys'], ['Boys Volleyball', 'Volleyball', 'Boys', 'Volleyball - Boys']
+            ];
+            const pmVarsity = (sport, gender) => (t) => t.includes('PM') && t.includes('Athletics') && t.includes(sport) && (!gender || t.includes(gender)) && !t.includes('JV') && !t.includes('Jr High');
+            const wanted = D3_RANK_PAGES.filter(([, sport, gender]) => rkGames(pmVarsity(sport, gender)).length)
+                .map(([label, sport, gender, d3]) => ({ key: d3, label, sport, gender, d3 }));
+            await rkRun({
+                file: 'pm-rankings.json', name: 'District 3 rankings', missKey: 'd3Rankings', wanted,
+                comment: 'Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.',
+                fetchOne: async (w) => {
+                    const page = 'https://powerranking.gimpsoftware.com/Rankings/' + encodeURIComponent(w.d3 + '3Ranking.html');
+                    const p = d3RankParse(await rkGet(page));
+                    if (!p.classes.length) throw new Error('no ranking tables in the answer (challenge page?)');
+                    const c = p.classes.find(x => x.rows.some(r => r.team === 'Penn Manor'));
+                    if (!c) throw new Error('Penn Manor is not on the page');
+                    if (!isFinite(p.asOfMs) || rkNow - p.asOfMs > RK_STALE_PAGE_MS) return { skip: `${w.label} (page last updated ${p.asOf || 'unknown'})` };
+                    const me = c.rows.find(r => r.team === 'Penn Manor');
+                    return {
+                        label: w.label, sport: w.sport, gender: w.gender, d3: w.d3, page, cls: c.cls,
+                        qualifiers: p.quals[c.cls] || null, total: c.rows.length, pmRank: me.rank, freeze: p.freeze, pageAsOf: p.asOf,
+                        rows: c.rows.map(r => (r.team === 'Penn Manor' ? Object.assign({}, r, { pm: true }) : r)),
+                        empty: me.w + me.l + me.t === 0
+                    };
+                }
+            });
+        } catch (e) { console.error('❌ District 3 rankings error:', e.message); recordMiss('d3Rankings', 'District 3 rankings', e); }
+
+        // ---- PSAC (Millersville) ----
+        try {
+            // [PSAC path code, sport tag, gender tag or '']
+            const PSAC_PAGES = [
+                ['football', 'Football', ''], ['fhockey', 'Field Hockey', ''], ['msoc', 'Soccer', "Men's"], ['wsoc', 'Soccer', "Women's"], ['wvball', 'Volleyball', "Women's"],
+                ['mbball', 'Basketball', "Men's"], ['wbball', 'Basketball', "Women's"], ['wrestling', 'Wrestling', ''],
+                ['baseball', 'Baseball', ''], ['softball', 'Softball', ''], ['wlax', 'Lacrosse', "Women's"], ['mten', 'Tennis', "Men's"], ['wten', 'Tennis', "Women's"]
+            ];
+            const muVarsity = (sport, gender) => (t) => t.includes('MU') && t.includes('Athletics') && !t.includes('Club Sports') && t.includes(sport)
+                && (!gender || !t.includes(gender === "Men's" ? "Women's" : "Men's"));
+            const wanted = PSAC_PAGES.map(([code, sport, gender]) => ({ key: code, code, sport, gender, label: gender ? gender + ' ' + sport : sport, games: rkGames(muVarsity(sport, gender)) }))
+                .filter(w => w.games.length);
+            await rkRun({
+                file: 'mu-standings.json', name: 'PSAC standings', missKey: 'psacStandings', wanted,
+                comment: 'Scraper-generated (scripts/scrape.js) from the PSAC standings pages (psacsports.org). Do not hand-edit.',
+                fetchOne: async (w) => {
+                    const page = 'https://psacsports.org/standings.aspx?path=' + w.code;
+                    const p = psacParse(await rkGet(page));
+                    if (!p || !p.divisions.length) throw new Error('no standings table in the answer');
+                    const team = (cell) => { const m = /^(.*?)\s*(\*)?\s*(?:\((\d+)\))?$/.exec(String(cell || '')); return { name: m ? m[1].trim() : String(cell || ''), clinched: !!(m && m[2]), seed: m && m[3] ? +m[3] : null }; };
+                    const divisions = p.divisions.map(d => ({ name: d.name, rows: d.rows.map(cells => { const t = team(cells[0]); const row = { team: t.name, vals: cells.slice(1) }; if (t.seed != null) row.seed = t.seed; if (t.clinched) row.clinched = true; if (t.name === 'Millersville') row.mu = true; return row; }) }));
+                    const mine = divisions.find(d => d.rows.some(r => r.mu));
+                    if (!mine) throw new Error('Millersville is not on the page');
+                    // "2026-27 ..." covers Aug 2026 - Jul 2027; "2026 ..." covers calendar 2026.
+                    const ty = /^(\d{4})(?:-(\d{2}))?\b/.exec(p.title);
+                    const inSeason = ty && w.games.some(g => { const d = new Date(g.date), y = d.getUTCFullYear(); return ty[2] ? (d.getUTCMonth() >= 7 ? y === +ty[1] : y === +ty[1] + 1) : y === +ty[1]; });
+                    if (!inSeason) return { skip: `${w.label} (${p.title || 'no title'})` };
+                    const me = mine.rows.find(r => r.mu);
+                    return {
+                        label: w.label, sport: w.sport, gender: w.gender, path: w.code, page, title: p.title, season: ty[0],
+                        division: mine.name, cols: p.cols.slice(1), divisions,
+                        empty: /^0-0/.test(me.vals[0] || '') && /^0-0/.test(me.vals[p.cols.indexOf('Overall') - 1] || '0-0')
+                    };
+                }
+            });
+        } catch (e) { console.error('❌ PSAC standings error:', e.message); recordMiss('psacStandings', 'PSAC standings', e); }
+    } catch (e) { console.error('❌ Rankings / standings error:', e.message); }
+
     // (Community Board generator REMOVED 2026-07-28 — the Board page was
     // replaced by the Food page (full excision, replacement precedent). The
     // sheet fetch, per-category TTL policy, and board.json write are gone;

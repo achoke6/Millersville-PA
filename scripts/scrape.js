@@ -10945,12 +10945,12 @@ async function runScraper() {
     //     "Millersville * (4)" (clinched, seed).
     // Both parsers were run in a browser on 12-22 against all 16 District 3 pages and all 13
     // PSAC pages. FETCH PLAN (the LL League pattern): read every 3 h; a run in between leaves
-    // the file alone; after a run where something failed, wait 45 min (= the next hourly run); a sport that fails keeps
+    // the file alone; after a run where something failed, wait 10 min (so the next build tries again); a sport that fails keeps
     // its last good table for 7 days. A sport is read while its team has a game from 45 days
     // back to 30 days ahead; a page still showing another season is skipped.
     // Nothing here touches events.json, eventMatch.js or events.ics.php.
     try {
-        const RK_EVERY_MS = 3 * 3600 * 1000, RK_RETRY_MS = 45 * 60 * 1000, RK_CARRY_MS = 7 * 86400 * 1000;
+        const RK_EVERY_MS = 3 * 3600 * 1000, RK_RETRY_MS = 10 * 60 * 1000, RK_CARRY_MS = 7 * 86400 * 1000;
         const RK_BACK_MS = 45 * 86400 * 1000, RK_AHEAD_MS = 30 * 86400 * 1000, RK_STALE_PAGE_MS = 45 * 86400 * 1000;
         const rkNow = Date.now();
         const rkGet = async (url) => {
@@ -11028,7 +11028,7 @@ async function runScraper() {
                 return;
             }
             if (lastFailed && tryAge >= 0 && tryAge < RK_RETRY_MS) {
-                console.log(`⏳ ${name}: last fetch had a failure ${Math.floor(tryAge / 60000)} min ago - next try 45 min after it`);
+                console.log(`⏳ ${name}: last fetch had a failure ${Math.floor(tryAge / 60000)} min ago - next try 10 min after it`);
                 return;
             }
             console.log(`📡 Fetching ${name} (${wanted.length} team(s))...`);

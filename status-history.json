@@ -4074,7 +4074,7 @@
     },
     {
       "date": "2026-12-22",
-      "ts": "2026-12-22T22:52:55.305Z",
+      "ts": "2026-12-22T23:52:19.283Z",
       "totalEvents": 1702,
       "sources": {
         "muAthletics": 349,
@@ -4109,20 +4109,20 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 25,
+      "runs": 26,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 25,
+          "count": 26,
           "partial": 0,
-          "lastTs": "2026-12-22T22:53:03.003Z",
-          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
+          "lastTs": "2026-12-22T23:52:28.269Z",
+          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 6,
-          "lastTs": "2026-12-22T21:53:39.799Z",
+          "partial": 7,
+          "lastTs": "2026-12-22T23:52:28.269Z",
           "lastError": "HTTP 403 [kept 6 show(s)]"
         },
         "manor": {
@@ -4136,16 +4136,16 @@
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 7,
-          "lastTs": "2026-12-22T21:53:39.799Z",
+          "partial": 8,
+          "lastTs": "2026-12-22T23:52:28.269Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 59
         },
         "d3Rankings": {
           "label": "District 3 rankings",
-          "count": 1,
+          "count": 2,
           "partial": 0,
-          "lastTs": "2026-12-22T19:22:11.324Z",
+          "lastTs": "2026-12-22T23:52:28.269Z",
           "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
         },
         "newsBorough": {
@@ -4159,5 +4159,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-22T22:52:55.305Z"
+  "lastUpdated": "2026-12-22T23:52:19.283Z"
 }

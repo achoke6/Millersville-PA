@@ -5361,6 +5361,105 @@ function spTeamStandings(level, label) {
     if (level !== 'pm' || !Array.isArray(spStandings)) return [];
     return spStandings.filter(g => g && g.label === label && !g.empty && Array.isArray(g.rows) && Array.isArray(g.cols) && g.rows.some(r => r && r.pm));
 }
+// ---- District 3 playoff race (Penn Manor) + PSAC standings (MU), 2026-12-22 ----------------
+// Adam 12-22: two more cards on the team page, under the section standings. Penn Manor: the
+// District 3 power ranking for Penn Manor's class -- the two teams above and below, a dashed
+// line where the playoff field ends, "show all". MU: the PSAC table for the team's division
+// (conference record, overall, streak), "show" for the other division. No credit line, no
+// link out; the header row gets jump links down to the cards. Data: pm-rankings.json and
+// mu-standings.json, both written by scripts/scrape.js; a missing or bad file = no card.
+let spRankData = null, spPsacData = null, spRankAsked = false, spRankAll = false, spPsacAll = false;
+function spLoadRankings() {
+    if (spRankAsked) return;
+    spRankAsked = true;
+    const get = f => fetch(f, { cache: 'no-store' }).then(r => (r.ok ? r.json() : null)).then(j => ((j && Array.isArray(j.groups)) ? j.groups : []), () => []);
+    Promise.all([get('pm-rankings.json'), get('mu-standings.json')])
+        .then(a => { spRankData = a[0]; spPsacData = a[1]; })
+        .then(() => { if ((spRankData.length || spPsacData.length) && spSportTag && document.querySelector('#sp-events-container .sp-team-head')) renderSports(); });
+}
+function spTeamRanking(level, label) {
+    if (level !== 'pm' || !Array.isArray(spRankData)) return null;
+    return spRankData.find(g => g && g.label === label && !g.empty && Array.isArray(g.rows) && g.rows.some(r => r && r.pm)) || null;
+}
+function spTeamPsac(level, label, isClub) {
+    if (level !== 'mu' || isClub || !Array.isArray(spPsacData)) return null;
+    return spPsacData.find(g => g && (g.label === label || g.sport === label) && !g.empty && Array.isArray(g.cols) && Array.isArray(g.divisions)
+        && g.divisions.some(d => d && Array.isArray(d.rows) && d.rows.some(r => r && r.mu))) || null;
+}
+window.spToggleRankAll = function() { spRankAll = !spRankAll; renderSports(); };
+window.spTogglePsacAll = function() { spPsacAll = !spPsacAll; renderSports(); };
+window.spJumpTo = function(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    let calm = false;
+    try { calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (_) {}
+    el.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+};
+function spOrdinal(n) { n = +n || 0; const t = n % 100; return n + (t >= 11 && t <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'); }
+const SP_CARD_BOX = 'background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:12px;scroll-margin-top:130px;';
+const SP_CARD_HEAD = 'font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:8px;';
+function spRankCard(g) {
+    const all = g.rows, i = all.findIndex(r => r.pm), me = all[i], q = +g.qualifiers || 0;
+    let rows = all;
+    if (!spRankAll && all.length > 5) { const b = Math.min(all.length, Math.max(0, i - 2) + 5), a = Math.max(0, b - 5); rows = all.slice(a, b); }
+    const ties = all.some(r => +r.t > 0);
+    const grid = 'display:grid;grid-template-columns:26px minmax(0,1fr) ' + (ties ? '62px' : '46px') + ' 50px;align-items:center;gap:2px;';
+    const head = `<div style="${grid}padding:0 8px;font-size:0.72rem;font-weight:800;color:var(--text-muted);"><span></span><span>Team</span><span style="text-align:right;">${ties ? 'W-L-T' : 'W-L'}</span><span style="text-align:right;">Rating</span></div>`;
+    let cutShown = false;
+    const body = rows.map((r, k) => {
+        const cut = q > 0 && r.rank === q + 1 && k > 0, out = q > 0 && r.rank > q && !r.pm;
+        if (cut) cutShown = true;
+        const name = SCHOOL_SHORT_ALIASES[String(r.team).toLowerCase()] || r.team;
+        return (cut ? '<div aria-hidden="true" style="border-top:2px dashed #b45309;margin:3px 8px;"></div>' : '')
+            + `<div style="${grid}padding:7px 8px;border-radius:8px;font-size:0.88rem;${r.pm ? 'background:var(--navy-soft);font-weight:800;' : out ? 'color:var(--text-muted);' : ''}">`
+            + `<span style="color:var(--text-muted);font-weight:400;">${escHtml(String(r.rank))}</span><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${escHtml(String(name))}</span>`
+            + `<span style="text-align:right;">${escHtml(spFmtRec(+r.w || 0, +r.l || 0, ties ? (+r.t || 0) : 0))}</span>`
+            + `<span style="text-align:right;">${escHtml((+r.rating || 0).toFixed(3).replace(/^0\./, '.'))}</span></div>`;
+    }).join('');
+    const line = `<b>Penn Manor is ${escHtml(spOrdinal(me.rank))}.</b>` + (q ? ` The top ${q} teams make the playoffs.` : '');
+    const up = /^(\d{4})-(\d{2})-(\d{2})\s+(\d{1,2}:\d{2})\s*([ap])m$/i.exec(String(g.pageAsOf || ''));
+    const when = up ? ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+up[2] - 1] + ' ' + (+up[3]) + ', ' + up[4] + ' ' + up[5].toUpperCase() + 'M' : '';
+    const foot = [g.freeze ? 'Rankings lock ' + g.freeze : '', when ? 'updated ' + when : ''].filter(Boolean).join(' · ');
+    return `<div id="sp-card-districts" class="sp-standings" style="${SP_CARD_BOX}">`
+        + `<div style="${SP_CARD_HEAD}">${escHtml('DISTRICT 3 PLAYOFF RACE · CLASS ' + (g.cls || ''))}</div>`
+        + `<div style="font-size:0.9rem;line-height:1.4;margin-bottom:8px;">${line}</div>` + head + body
+        + (cutShown ? '<div style="display:flex;align-items:center;gap:8px;font-size:0.76rem;font-weight:700;color:#92400e;margin:6px 8px 0;"><span aria-hidden="true" style="width:22px;border-top:2px dashed #b45309;"></span>Playoff cut line</div>' : '')
+        + (all.length > 5 ? `<button type="button" class="sp-jv-toggle" style="margin-top:10px;" onclick="spToggleRankAll()" aria-expanded="${spRankAll ? 'true' : 'false'}">${spRankAll ? '▾ Show fewer teams' : '▸ Show all of Class ' + escHtml(g.cls || '') + ' (' + all.length + ' teams)'}</button>` : '')
+        + (foot ? `<div style="font-size:0.76rem;color:var(--text-muted);margin-top:8px;">${escHtml(foot)}</div>` : '') + `</div>`;
+}
+function spPsacCard(g) {
+    const mine = g.divisions.find(d => d.rows.some(r => r.mu)), others = g.divisions.filter(d => d !== mine && d.rows.length);
+    const keep = g.cols.map((c, i) => (/pct/i.test(c) ? -1 : i)).filter(i => i >= 0);   // Conf / PSAC, Pts, Overall, Streak -- the percentage columns are left out
+    const wide = c => (/overall/i.test(c) ? '58px' : /streak/i.test(c) ? '48px' : /pts/i.test(c) ? '34px' : '50px');
+    const grid = 'display:grid;grid-template-columns:minmax(0,1fr) ' + keep.map(i => wide(g.cols[i])).join(' ') + ';align-items:center;gap:2px;';
+    const head = `<div style="${grid}padding:0 8px;font-size:0.72rem;font-weight:800;color:var(--text-muted);"><span>Team</span>${keep.map(i => `<span style="text-align:right;">${escHtml(String(g.cols[i]))}</span>`).join('')}</div>`;
+    const rowsOf = d => d.rows.map(r => `<div style="${grid}padding:7px 8px;border-radius:8px;font-size:0.88rem;${r.mu ? 'background:var(--navy-soft);font-weight:800;' : ''}">`
+        + `<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${escHtml(String(r.team))}</span>`
+        + keep.map(i => `<span style="text-align:right;">${escHtml(String((r.vals || [])[i] ?? ''))}</span>`).join('') + `</div>`).join('');
+    // "Tied for 2nd, 1 game behind Shepherd." -- from the conference record as listed; left out when it cannot be read.
+    let line = '';
+    try {
+        const k = mine.rows.findIndex(r => r.mu), me = mine.rows[k], same = r => (r.vals || [])[0] === me.vals[0] && (keep.length < 2 || !/pts/i.test(g.cols[1]) || r.vals[1] === me.vals[1]);
+        const first = mine.rows.findIndex(same), tied = mine.rows.filter(same).length > 1, where = mine.name ? 'the ' + mine.name : 'the PSAC';
+        const wl = s => { const m = /^(\d+)-(\d+)$/.exec(String(s || '')); return m ? [+m[1], +m[2]] : null; };
+        const a = wl(mine.rows[0].vals[0]), b = wl(me.vals[0]);
+        if (first === 0) line = `<b>${tied ? 'Tied for 1st' : 'First'}</b> in ${escHtml(where)}.`;
+        else {
+            const gb = a && b ? ((a[0] - b[0]) + (b[1] - a[1])) / 2 : 0;
+            const gbTxt = gb > 0 ? ', ' + (gb === 0.5 ? '½ game' : (Math.floor(gb) + (gb % 1 ? '½' : '')) + (gb === 1 ? ' game' : ' games')) + ' behind ' + escHtml(String(mine.rows[0].team)) : ' in ' + escHtml(where);
+            line = `<b>${tied ? 'Tied for ' : ''}${escHtml(spOrdinal(first + 1))}</b>${gbTxt}.`;
+        }
+    } catch (_) { line = ''; }
+    const asOf = new Date(g.asOf);
+    const when = isNaN(asOf.getTime()) ? '' : ' · updated ' + asOf.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    const sub = t => `<div style="${SP_CARD_HEAD}margin-top:14px;">${escHtml(t)}</div>`;
+    return `<div id="sp-card-psac" class="sp-standings" style="${SP_CARD_BOX}">`
+        + `<div style="${SP_CARD_HEAD}">${escHtml(('PSAC ' + (mine.name ? mine.name + ' ' : '') + 'standings').toUpperCase())}</div>`
+        + (line ? `<div style="font-size:0.9rem;line-height:1.4;margin-bottom:8px;">${line}</div>` : '') + head + rowsOf(mine)
+        + (spPsacAll ? others.map(d => sub(('PSAC ' + (d.name || '') + ' standings').toUpperCase()) + head + rowsOf(d)).join('') : '')
+        + (others.length ? `<button type="button" class="sp-jv-toggle" style="margin-top:10px;" onclick="spTogglePsacAll()" aria-expanded="${spPsacAll ? 'true' : 'false'}">${spPsacAll ? '▾ Hide PSAC ' + escHtml(others.map(d => d.name).join(' / ')) : '▸ Show PSAC ' + escHtml(others.map(d => d.name).join(' / '))}</button>` : '')
+        + `<div style="font-size:0.76rem;color:var(--text-muted);margin-top:8px;">Order as the conference lists it${escHtml(when)}</div></div>`;
+}
 function spStandingsCard(g) {
     const cols = g.cols.map(c => (c === 'Points' ? 'Pts' : c === 'Tie' ? 'T' : String(c)));
     const grid = `display:grid;grid-template-columns:26px minmax(0,1fr) ${cols.map(() => '34px').join(' ')};align-items:center;gap:2px;`;
@@ -5721,9 +5820,11 @@ function renderTeamView() {
 
     spLoadTeamLinks();
     spLoadStandings();
+    spLoadRankings();
     const spTeamKeyNow = level + '|' + label;
-    if (window.__spTeamSchedFor !== spTeamKeyNow) { window.__spTeamSchedFor = spTeamKeyNow; spTeamAllSched = false; }
+    if (window.__spTeamSchedFor !== spTeamKeyNow) { window.__spTeamSchedFor = spTeamKeyNow; spTeamAllSched = false; spRankAll = false; spPsacAll = false; }
     const tables = spTeamStandings(level, label);
+    const rankG = spTeamRanking(level, label), psacG = spTeamPsac(level, label, isClub);   // 2026-12-22
 
     // ---- title + record chips ----
     // 2026-12-17 (Adam: the record block took too much room, "weird on mobile"): one line of text, not a row of pills.
@@ -5748,14 +5849,22 @@ function renderTeamView() {
     if (hasRecord && rec.played === 0 && nextUp) head += `<div class="sp-team-note">Season opener ${escHtml(new Date(nextUp.date).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }))}</div>`;
     // 2026-12-17 (Adam): JV toggle + Instagram sit in the header card, under the record line -- not at the page's foot.
     const foot = [];
-    if (subs.length) foot.push(`<button type="button" class="sp-jv-toggle" onclick="spToggleTeamJV()" aria-expanded="${spTeamShowJV ? 'true' : 'false'}">JV (${subs.length}) ${spTeamShowJV ? '▾' : '▸'}</button>`);
+    if (subs.length) foot.push(`<button type="button" class="sp-jv-toggle" style="flex:none;white-space:nowrap;" onclick="spToggleTeamJV()" aria-expanded="${spTeamShowJV ? 'true' : 'false'}">JV (${subs.length}) ${spTeamShowJV ? '▾' : '▸'}</button>`);
+    // 2026-12-22 (Adam): jump links down to the standings / rankings cards -- ONE row with JV and Instagram.
+    const jumps = [];
+    const jump = (id, text) => `<a href="#${id}" class="sp-team-link" style="margin-left:0;flex:none;white-space:nowrap;" onclick="event.preventDefault();spJumpTo('${id}')">${text} ↓</a>`;
+    if (tables.length) jumps.push(jump('sp-card-league', 'League'));
+    if (rankG) jumps.push(jump('sp-card-districts', 'Districts'));
+    if (psacG) jumps.push(jump('sp-card-psac', 'PSAC standings'));
+    jumps.forEach(j => foot.push(j));
     const igHandles = spTeamInstagram(level, label);
-    if (igHandles.length) foot.push(`<span style="display:inline-flex;gap:12px;flex-wrap:wrap;margin-left:auto;">`
-        + igHandles.map(h => `<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener" class="sp-team-link" style="margin-left:0;" title="${escHtml(teamName)} on Instagram">📷 @${escHtml(h)} ↗</a>`).join('')
+    if (igHandles.length) foot.push(`<span style="display:inline-flex;gap:12px;margin-left:auto;${jumps.length ? 'flex-wrap:nowrap;min-width:0;overflow:hidden;' : 'flex-wrap:wrap;'}">`
+        + igHandles.map(h => `<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener" class="sp-team-link" style="margin-left:0;${jumps.length ? 'overflow:hidden;text-overflow:ellipsis;white-space:nowrap;' : ''}" title="${escHtml(teamName)} on Instagram (@${escHtml(h)})">📷 ${jumps.length && igHandles.length === 1 ? 'Instagram' : '@' + escHtml(h)} ↗</a>`).join('')
         + `</span>`);
-    head += (foot.length ? `<div class="sp-team-foot" style="margin:4px 0 0;padding:0;border:0;min-height:0;">${foot.join('')}</div>` : '') + `</div>`;
+    head += (foot.length ? `<div class="sp-team-foot" style="margin:4px 0 0;padding:0;border:0;min-height:0;${jumps.length ? 'flex-wrap:nowrap;justify-content:flex-start;gap:12px;' : ''}">${foot.join('')}</div>` : '') + `</div>`;
     const footHtml = '';   // the row moved into the header (above)
-    const standingsHtml = tables.map(spStandingsCard).join('');
+    const standingsHtml = (tables.length ? '<div id="sp-card-league" style="scroll-margin-top:130px;">' + tables.map(spStandingsCard).join('') + '</div>' : '')
+        + (rankG ? spRankCard(rankG) : '') + (psacG ? spPsacCard(psacG) : '');   // 2026-12-22: District 3 / PSAC cards follow the section standings
     const cardLabel = t => `<div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);margin:0 2px 8px;">${t}</div>`;
 
     let body = '';

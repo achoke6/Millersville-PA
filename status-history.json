@@ -4074,8 +4074,8 @@
     },
     {
       "date": "2026-12-22",
-      "ts": "2026-12-22T14:53:17.063Z",
-      "totalEvents": 1700,
+      "ts": "2026-12-22T15:53:23.242Z",
+      "totalEvents": 1702,
       "sources": {
         "muAthletics": 349,
         "muCalendar": 173,
@@ -4083,7 +4083,7 @@
         "eckert": 4,
         "campsAlumni": 8,
         "muGetInvolved": 378,
-        "pennManor": 571,
+        "pennManor": 573,
         "borough": 45,
         "vfw": 8,
         "phantomPower": 18,
@@ -4109,20 +4109,20 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 12,
+      "runs": 13,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 12,
+          "count": 13,
           "partial": 0,
-          "lastTs": "2026-12-22T14:53:20.271Z",
-          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
+          "lastTs": "2026-12-22T15:53:27.654Z",
+          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2026-12-22T14:50:40.126Z",
+          "partial": 2,
+          "lastTs": "2026-12-22T15:53:27.654Z",
           "lastError": "HTTP 403 [kept 6 show(s)]"
         },
         "manor": {
@@ -4136,13 +4136,13 @@
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2026-12-22T14:50:40.126Z",
+          "partial": 2,
+          "lastTs": "2026-12-22T15:53:27.654Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 59
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-22T14:53:17.063Z"
+  "lastUpdated": "2026-12-22T15:53:23.242Z"
 }

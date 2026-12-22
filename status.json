@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T13:52:47.219Z",
-  "totalEvents": 1699,
+  "generatedAt": "2026-12-22T14:50:30.484Z",
+  "totalEvents": 1700,
   "withDescription": 637,
   "withImage": 138,
   "familyFriendly": 49,
@@ -24,7 +24,7 @@
     "eckert": 4,
     "campsAlumni": 8,
     "muGetInvolved": 378,
-    "pennManor": 570,
+    "pennManor": 571,
     "borough": 45,
     "vfw": 8,
     "phantomPower": 18,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 817,
+    "total": 818,
     "scored": 165,
     "wins": 90,
     "losses": 66,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-22T13:51:18.648Z"
+    "lastSyncAt": "2026-12-22T14:47:52.364Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-22T13:52:44.196Z"
+    "checkedAt": "2026-12-22T14:50:26.713Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count",
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -216,7 +219,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 468,
+        "value": 469,
         "min": 150,
         "skipped": false
       },
@@ -236,10 +239,11 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 36,
         "min": 10,
-        "reusedBetweenFetches": 36
+        "carriedForward": 36,
+        "pagesViaRelay": 2
       },
       {
         "key": "muHudl.pairRatio",
@@ -262,12 +266,30 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 59,
+        "carriedForward": 59,
+        "sources": [
+          "D3:Tennis - Girls",
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Boys Varsity Lacrosse – Boys @ Berks Catholic School|2027-03-19T22:00:00.000Z",
+      "firstSeenAt": "2026-12-22T14:50:30.482Z",
+      "title": "Boys Varsity Lacrosse – Boys @ Berks Catholic School",
+      "source": "PM",
+      "date": "2027-03-19T22:00:00.000Z"
+    },
     {
       "key": "Central Manor Elementary Spring Concert|2027-04-08T13:45:00.000Z",
       "firstSeenAt": "2026-12-21T19:10:24.398Z",
@@ -330,16 +352,9 @@
       "title": "ANTHROPHOBIA - \"Rewired\" Vinyl Release Show w. Virgos, Adrenaphine, more",
       "source": "Other",
       "date": "2027-01-23T00:30:00.000Z"
-    },
-    {
-      "key": "Academic Resilience Speaker Series|2027-03-24T15:00:00",
-      "firstSeenAt": "2026-12-18T16:52:58.274Z",
-      "title": "Academic Resilience Speaker Series",
-      "source": "MU",
-      "date": "2027-03-24T15:00:00"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 420,
     "reasons": {
@@ -366,7 +381,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-22T13:52:14.455Z",
+    "generatedAt": "2026-12-22T14:48:54.031Z",
     "toleranceMin": 15,
     "hudlEntries": 94,
     "teamsLeveled": 4,
@@ -540,7 +555,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 59,
+    "carriedFrom": [
+      "D3:Tennis - Girls",
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   }
 }

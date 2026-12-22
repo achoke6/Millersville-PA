@@ -719,6 +719,27 @@ async function render() {
             (prRows || '<div class="status-metric muted"><span class="status-metric-label">No played Penn Manor events in the window</span></div>')
         );
     }
+    // Standings & rankings (2026-12-22, status.json.standings): the three scraper-written files
+    // behind the Sports team pages' tables -- Lancaster-Lebanon League section standings,
+    // District 3 power rankings, PSAC standings. Per file: tables on the site, when it was last
+    // read in full, and any table kept from an earlier read after a failed fetch (amber). The
+    // matching alarm is sourceHealth `standings.fetch` in status.json; no effect on the banner.
+    let standingsCard = '';
+    if (status.standings && Array.isArray(status.standings.sources)) {
+        const stWhen = iso => { const d = new Date(iso); return (!iso || isNaN(d.getTime())) ? '' : d.toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }); };
+        const stRows = status.standings.sources.map(s => {
+            const carried = (s.carried || []).length, bad = !!s.lastFailed || carried > 0, bits = [];
+            if (!s.present) bits.push('file not written yet');
+            else {
+                bits.push(s.fetchedAt ? 'last full read ' + escH(stWhen(s.fetchedAt)) : 'not read in full yet');
+                if (s.lastFailed) bits.push('last try ' + escH(stWhen(s.triedAt)) + ' had a failure');
+                if (s.tables) bits.push(s.withResults + ' with results');
+                if (carried) bits.push(carried + ' kept from an earlier read: ' + escH(s.carried.join(', ')));
+            }
+            return metric(escH(s.label), s.tables + ' table' + (s.tables === 1 ? '' : 's'), { status: bad ? 'warn' : undefined, hint: bits.join(' \u00b7 ') });
+        }).join('');
+        standingsCard = card('Standings &amp; Rankings (team pages)', stRows);
+    }
     let pmCheckCard = '';
     if (status.pmHudlCheck) {
         const pc = status.pmHudlCheck;
@@ -787,7 +808,7 @@ async function render() {
             );
         }
     }
-    document.getElementById('grid').innerHTML = sourcesCard + missesCard + sportsCard + contentCard + interestsCard + registrationsCard + reviewQueueCard + notificationsCard + autoScraperCard + recentAddedCard + skippedCard + gatedCard + pmResultsCard + pmCheckCard;
+    document.getElementById('grid').innerHTML = sourcesCard + missesCard + sportsCard + contentCard + interestsCard + registrationsCard + reviewQueueCard + notificationsCard + autoScraperCard + recentAddedCard + skippedCard + gatedCard + pmResultsCard + standingsCard + pmCheckCard;
 }
 
 render();

@@ -11134,6 +11134,40 @@ async function runScraper() {
         } catch (e) { console.error('❌ PSAC standings error:', e.message); recordMiss('psacStandings', 'PSAC standings', e); }
     } catch (e) { console.error('❌ Rankings / standings error:', e.message); }
 
+    // ---- Standings / rankings state -> status.json (2026-12-22) ------------------------------
+    // Adam 12-22: the status page should show these sources. status.json is written earlier in
+    // the run, before the three standings fetches, so their state is added to it here:
+    // `standings.sources[]` (one entry per file: tables, with results, carried, last full read,
+    // last try) for the status page's "Standings & Rankings" card, and one sourceHealth check,
+    // `standings.fetch`, that fails while any of the three had a failed fetch or shows a table
+    // kept from an earlier read (his 12-08 rule: carried data keeps the status red).
+    try {
+        const stPath = path.join(__dirname, '../status.json');
+        const st = JSON.parse(fs.readFileSync(stPath, 'utf8'));
+        const stOne = (file, label) => {
+            let j = null;
+            try { j = JSON.parse(fs.readFileSync(path.join(__dirname, '../' + file), 'utf8').replace(/^\uFEFF/, '')); } catch (_) { j = null; }
+            if (!j) return { label, file, present: false, tables: 0, withResults: 0, carried: [], fetchedAt: null, triedAt: null, lastFailed: false };
+            const g = (Array.isArray(j.groups) ? j.groups : []).filter(Boolean);
+            const nm = x => String(x.label || '') + (x.group ? ' ' + x.group : '');
+            return { label, file, present: true, tables: g.length, withResults: g.filter(x => !x.empty).length, carried: g.filter(x => x.carried).map(nm),
+                fetchedAt: j.fetchedAt || null, triedAt: j.triedAt || null,
+                lastFailed: !!(j.triedAt && (!j.fetchedAt || Date.parse(j.triedAt) > Date.parse(j.fetchedAt))) };
+        };
+        const stSources = [stOne('pm-standings.json', 'LL League standings'), stOne('pm-rankings.json', 'District 3 rankings'), stOne('mu-standings.json', 'PSAC standings')];
+        st.standings = { sources: stSources };
+        const stBad = stSources.filter(s => s.lastFailed || s.carried.length);
+        if (st.sourceHealth && Array.isArray(st.sourceHealth.checks)) {
+            st.sourceHealth.checks = st.sourceHealth.checks.filter(c => c && c.key !== 'standings.fetch');
+            st.sourceHealth.checks.push({ key: 'standings.fetch', ok: stBad.length === 0, value: stBad.length,
+                ...(stBad.length ? { sources: stBad.map(s => s.label + (s.carried.length ? ` (${s.carried.length} carried)` : ' (last fetch failed)')) } : {}) });
+            st.sourceHealth.failing = st.sourceHealth.checks.filter(c => !c.ok).map(c => c.key);
+            st.sourceHealth.ok = st.sourceHealth.failing.length === 0;
+        }
+        fs.writeFileSync(stPath, JSON.stringify(st, null, 2));
+        console.log(`${stBad.length ? '⚠️' : '✅'} Standings status: ${stSources.map(s => `${s.label} ${s.tables} table(s)${s.carried.length ? ', ' + s.carried.length + ' carried' : ''}${s.lastFailed ? ', last fetch failed' : ''}`).join(' · ')}` + (stBad.length ? ' — sourceHealth standings.fetch FAILING' : ''));
+    } catch (e) { console.log(`  ⚠️ Standings status error: ${e.message}`); }
+
     // (Community Board generator REMOVED 2026-07-28 — the Board page was
     // replaced by the Food page (full excision, replacement precedent). The
     // sheet fetch, per-category TTL policy, and board.json write are gone;

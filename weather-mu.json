@@ -1,10 +1,10 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Tuesday, December 22, 2026 at 07:56 AM (Kyle Elliott, Meteorologist)",
+    "issued": "Tuesday, December 22, 2026 at 11:40 AM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
-        "period": "Today",
+        "period": "This afternoon",
         "text": "Pleasant with sunshine filtered through high clouds. High: 48-52"
       },
       {
@@ -128,69 +128,69 @@
   },
   "observations": [
     {
-      "time": "08:00",
-      "temp": "28",
-      "dewpoint": "23",
-      "rh": "81",
-      "windDir": "W",
-      "windSpeed": "0",
+      "time": "14:00",
+      "temp": "50",
+      "dewpoint": "20",
+      "rh": "31",
+      "windDir": "SSE",
+      "windSpeed": "4",
       "precip": "0.00",
-      "visibility": "10.3",
+      "visibility": "11.9",
       "condition": "None"
     },
     {
-      "time": "07:00",
-      "temp": "27",
+      "time": "13:00",
+      "temp": "50",
       "dewpoint": "23",
-      "rh": "86",
-      "windDir": "SSW",
-      "windSpeed": "1",
+      "rh": "35",
+      "windDir": "SW",
+      "windSpeed": "4",
       "precip": "0.00",
-      "visibility": "10.9",
+      "visibility": "12 +",
       "condition": "None"
     },
     {
-      "time": "06:00",
-      "temp": "28",
-      "dewpoint": "22",
-      "rh": "75",
-      "windDir": "ENE",
-      "windSpeed": "1",
+      "time": "12:00",
+      "temp": "48",
+      "dewpoint": "24",
+      "rh": "39",
+      "windDir": "SE",
+      "windSpeed": "3",
       "precip": "0.00",
-      "visibility": "11.8",
+      "visibility": "12 +",
       "condition": "None"
     },
     {
-      "time": "05:00",
-      "temp": "28",
+      "time": "11:00",
+      "temp": "45",
       "dewpoint": "23",
-      "rh": "84",
-      "windDir": "S",
+      "rh": "42",
+      "windDir": "SE",
+      "windSpeed": "7",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "10:00",
+      "temp": "40",
+      "dewpoint": "24",
+      "rh": "51",
+      "windDir": "E",
+      "windSpeed": "3",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "09:00",
+      "temp": "37",
+      "dewpoint": "28",
+      "rh": "69",
+      "windDir": "N",
       "windSpeed": "1",
       "precip": "0.00",
       "visibility": "11.4",
-      "condition": "None"
-    },
-    {
-      "time": "04:00",
-      "temp": "29",
-      "dewpoint": "24",
-      "rh": "81",
-      "windDir": "SSE",
-      "windSpeed": "1",
-      "precip": "0.00",
-      "visibility": "11.2",
-      "condition": "None"
-    },
-    {
-      "time": "03:00",
-      "temp": "31",
-      "dewpoint": "22",
-      "rh": "67",
-      "windDir": "NW",
-      "windSpeed": "2",
-      "precip": "0.00",
-      "visibility": "12 +",
       "condition": "None"
     }
   ],
@@ -437,9 +437,9 @@
     "yearMinDate": "January 21"
   },
   "discussion": {
-    "headline": "tranquil, dry and seasonable through the weekend",
-    "dateLine": "11:30 a.m. Friday, December 18, 2026, Update",
-    "excerpt": "In the wake of Tuesday's cold frontal passage, northwesterly winds of 15-30 mph with gusts up to 40 mph ushered a much colder air mass into the Commonwealth on Wednesday. An area of high pressure then settled into the Carolinas and southern mid-Atlantic States on Thursday and promoted lighter winds, mostly sunny skies and seasonable conditions across the Lower Susquehanna Valley. The week is now wrapping up on a dry and temperate note ahead of a weak cold front. …",
+    "headline": "major storm system to snarl travel leading up to christmas",
+    "dateLine": "1:30 p.m. Tuesday, December 22, 2026",
+    "excerpt": "Christmas week kicked off on a mostly sunny, breezy and mild note across northern MD and southeastern PA. Westerly winds of 10-20 mph accompanied high temperatures in the mid 50s Monday afternoon, and the weather is equally as nice this afternoon. A high pressure system along the New Jersey coastline is promoting mostly sunny skies across the Commonwealth, and temperatures have reached the upper 40s to low 50s across most of south-central PA (see below). …",
     "url": "https://www.millersville.edu/weathercenter/forecasts/weather-discussion.php"
   },
   "images": {
@@ -477,5 +477,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-22T13:51:20.029Z"
+  "updated": "2026-12-22T19:15:40.695Z"
 }

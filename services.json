@@ -941,6 +941,43 @@
     "lat": 39.996165,
     "lng": -76.353864,
     "slug": "student-memorial-center",
+    "breakHours": [
+      {
+        "from": "2026-12-19",
+        "to": "2026-12-20",
+        "hours": "closed"
+      },
+      {
+        "from": "2026-12-21",
+        "to": "2026-12-23",
+        "hours": "08:00-17:00"
+      },
+      {
+        "from": "2026-12-24",
+        "to": "2027-01-03",
+        "hours": "closed"
+      },
+      {
+        "from": "2027-01-04",
+        "to": "2027-01-08",
+        "hours": "08:00-17:00"
+      },
+      {
+        "from": "2027-01-09",
+        "to": "2027-01-10",
+        "hours": "closed"
+      },
+      {
+        "from": "2027-01-11",
+        "to": "2027-01-15",
+        "hours": "08:00-19:00"
+      },
+      {
+        "from": "2027-01-16",
+        "to": "2027-01-17",
+        "hours": "closed"
+      }
+    ],
     "services": [
       "'Ville Courts",
       "Banking Center",
@@ -1067,6 +1104,13 @@
       "sat": "closed",
       "sun": "closed"
     },
+    "breakHours": [
+      {
+        "from": "2026-12-23",
+        "to": "2027-01-03",
+        "hours": "closed"
+      }
+    ],
     "mapTier": "M",
     "campusType": "Dining & Retail"
   },
@@ -1435,5 +1479,29 @@
     "lng": -76.358864,
     "slug": "bard-hall",
     "campusType": "Academic"
+  },
+  {
+    "name": "SMC Rec Center",
+    "category": "Campus",
+    "address": "",
+    "phone": "",
+    "description": "",
+    "audience": "marauders",
+    "lat": 39.996165,
+    "lng": -76.353864,
+    "slug": "smc-rec-center",
+    "breakHours": [
+      {
+        "from": "2026-12-19",
+        "to": "2027-01-10",
+        "hours": "closed"
+      },
+      {
+        "from": "2027-01-11",
+        "to": "2027-01-15",
+        "hours": "09:00-19:00"
+      }
+    ],
+    "campusType": "Student Life & Arts"
   }
 ]

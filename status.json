@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:55:41.441Z",
+  "generatedAt": "2026-12-22T20:18:03.720Z",
   "totalEvents": 1702,
   "withDescription": 637,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-22T19:54:14.884Z"
+    "lastSyncAt": "2026-12-22T20:16:29.370Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-22T19:55:38.346Z"
+    "checkedAt": "2026-12-22T20:18:01.064Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,8 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "standings.fetch"
+      "manor.count"
     ],
     "checks": [
       {
@@ -270,11 +269,8 @@
       },
       {
         "key": "standings.fetch",
-        "ok": false,
-        "value": 1,
-        "sources": [
-          "District 3 rankings (last fetch failed)"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -377,7 +373,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-22T19:55:10.753Z",
+    "generatedAt": "2026-12-22T20:17:32.026Z",
     "toleranceMin": 15,
     "hudlEntries": 95,
     "teamsLeveled": 4,
@@ -571,12 +567,12 @@
         "label": "District 3 rankings",
         "file": "pm-rankings.json",
         "present": true,
-        "tables": 0,
-        "withResults": 0,
+        "tables": 3,
+        "withResults": 3,
         "carried": [],
-        "fetchedAt": null,
-        "triedAt": "2026-12-22T19:22:08.223Z",
-        "lastFailed": true
+        "fetchedAt": "2026-12-22T20:18:08.298Z",
+        "triedAt": "2026-12-22T20:18:08.298Z",
+        "lastFailed": false
       },
       {
         "label": "PSAC standings",

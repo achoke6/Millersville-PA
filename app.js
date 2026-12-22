@@ -9075,9 +9075,11 @@ function placeHoursDetailsHtml(p, open){
         status = '<span style="color:#15803d;font-weight:700;">Open 24 hours</span>';
     else if (st.open)
         status = '<span style="color:#15803d;font-weight:700;">Open</span> · until ' + hoursFmtMins(st.until);
+    else if (todayVal === undefined)
+        status = '';   // today's cell unknown (closed only per yesterday's) — no claim, same rule as placeHoursText
     else
         status = '<span style="color:#b91c1c;font-weight:700;">Closed</span>';
-    return `<div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:4px;">🕐 ${status}${placeHoursTableHtml(p)}</div>`;
+    return `<div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:4px;">${status ? '🕐 ' + status : ''}${placeHoursTableHtml(p)}</div>`;
 }
 // Directory sort rank from open state: open (0) → closed (1) → unknown (2).
 // Places without structured hours rank unknown, so hours-less listings keep
@@ -9151,6 +9153,9 @@ function isoInMuBreak(iso){
 // against each table column's actual calendar date this ET week (so a
 // boundary week — break ends Wednesday, fall starts Monday — shows each
 // column correctly, not a whole-set flip):
+//   0. dated breakHours entry covering the date       → that entry's
+//      hours (sheet `break_hours`, 2026-12-22) — wins over everything
+//      below, so a break_closed place can still open for part of a break
 //   1. breakClosed listing + date in MU_BREAK_RANGES  → closed
 //   2. date in the computed summer window             → summer_hours_ cell,
 //      blank cell INHERITS that day's regular cell (per-day inheritance)
@@ -9158,23 +9163,44 @@ function isoInMuBreak(iso){
 // No base AND no summer hours → null (breakClosed alone makes no claim).
 // Fast path: listings with neither summerHours nor breakClosed return
 // p.hours untouched — the 53 existing hours listings behave identically.
+// One calendar date's hours cell (undefined = no claim). THE per-date
+// waterfall — placeEffectiveHours builds this week's table from it and
+// foodOpenStateOn asks it about the previewed day, so no surface resolves
+// a date any other way. On overlapping breakHours entries the LATER one
+// in the sheet cell wins. A listing with ONLY dated entries (the SMC)
+// shows hours while an entry covers the week and nothing afterwards.
+function placeHoursCellOn(p, iso){
+    if (!p || typeof p !== 'object') return undefined;
+    iso = String(iso);
+    if (Array.isArray(p.breakHours)){
+        let dated;
+        for (const s of p.breakHours){
+            if (s && typeof s.hours === 'string' && iso >= s.from && iso <= s.to) dated = s.hours;
+        }
+        if (dated !== undefined) return dated;
+    }
+    const base = (p.hours && typeof p.hours === 'object') ? p.hours : null;
+    const summer = (p.summerHours && typeof p.summerHours === 'object') ? p.summerHours : null;
+    if (!base && !summer) return undefined;   // breakClosed alone makes no claim
+    const [y, m, d] = iso.split('-').map(Number);
+    const key = HOURS_DAY_KEYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+    if (p.breakClosed && isoInMuBreak(iso)) return 'closed';
+    if (summer && isoInMuSummer(iso)) return (summer[key] !== undefined) ? summer[key] : (base ? base[key] : undefined);
+    return base ? base[key] : undefined;
+}
 function placeEffectiveHours(p){
     if (!p || typeof p !== 'object') return null;
     const base = (p.hours && typeof p.hours === 'object') ? p.hours : null;
     const summer = (p.summerHours && typeof p.summerHours === 'object') ? p.summerHours : null;
-    if (!base && !summer) return null;
-    if (!summer && !p.breakClosed) return base;
+    const dated = Array.isArray(p.breakHours) && p.breakHours.length > 0;
+    if (!base && !summer && !dated) return null;
+    if (!summer && !p.breakClosed && !dated) return base;
     const todayISO = hoursTodayISO();
     const todayIdx = hoursNowET().dayIdx;
     const out = {};
     for (let i = 0; i < 7; i++){
-        const key = HOURS_DAY_KEYS[i];
-        const dISO = isoAddDays(todayISO, i - todayIdx);
-        let v;
-        if (p.breakClosed && isoInMuBreak(dISO)) v = 'closed';
-        else if (summer && isoInMuSummer(dISO)) v = (summer[key] !== undefined) ? summer[key] : (base ? base[key] : undefined);
-        else v = base ? base[key] : undefined;
-        if (v !== undefined) out[key] = v;
+        const v = placeHoursCellOn(p, isoAddDays(todayISO, i - todayIdx));
+        if (v !== undefined) out[HOURS_DAY_KEYS[i]] = v;
     }
     return Object.keys(out).length ? out : null;
 }
@@ -9820,10 +9846,10 @@ function foodOpenState(p){
 // unlisted. Reads placeEffectiveHours, so break/summer cells resolve per day.
 function foodOpenStateOn(p, iso){
     if (!iso || iso === hoursTodayISO()) return foodOpenState(p);
-    const eh = placeEffectiveHours(p);
-    if (!eh) return { rank: 3 };
-    const [y, m, d] = String(iso).split('-').map(Number);
-    const cell = eh[HOURS_DAY_KEYS[new Date(y, m - 1, d).getDay()]];
+    // Resolve the PREVIEWED date itself (2026-12-22) — the strip reaches
+    // into next week, where this week's table can be the wrong answer
+    // (dated break hours, a break or summer starting/ending in between).
+    const cell = placeHoursCellOn(p, iso);
     if (cell === undefined) return { rank: 3 };
     const rs = hoursParseRanges(cell);
     if (!rs.length) return { rank: 2 };

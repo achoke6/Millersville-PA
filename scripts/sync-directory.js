@@ -23,7 +23,8 @@
  *   name, active, type, category, cuisine, landlord, address, phone, website,
  *   iosLink, status, onCampus, marauderGold, verified, audience, spotlight,
  *   tagline, logo, description, lat, lng, slug, hours_mon..hours_sun,
- *   summer_hours_mon..summer_hours_sun, break_closed, mapTier (A|M|L|blank),
+ *   summer_hours_mon..summer_hours_sun, break_closed, break_hours,
+ *   mapTier (A|M|L|blank),
  *   campusType (Academic | Administrative | Student Housing | Athletics |
  *   Dining & Retail | Student Life & Arts — campus/onCampus rows only)
  *
@@ -71,6 +72,18 @@
  *                winter / spring break — app.js MU_BREAK_RANGES). Emitted as
  *                `breakClosed: true`. Summer is NOT a break — use the
  *                summer_hours_ cells for summer behavior.
+ *   break_hours: optional DATED hours for breaks/holidays (2026-12-22). One
+ *                cell, entries separated by ";" (or a line break):
+ *                  2026-12-23..2027-01-03 closed; 2027-01-04..2027-01-08 08:30-16:00
+ *                Each entry = a date (or FROM..TO, inclusive) then that
+ *                day's hours in the normal cell grammar (ranges, comma-
+ *                joined split hours, or "closed"); the hours apply to
+ *                EVERY date in the range, so weekends that differ get
+ *                their own entry. Emitted as `breakHours`
+ *                [{from,to,hours}]. In app.js a dated entry WINS over
+ *                break_closed, summer and regular cells for its dates;
+ *                past entries simply stop matching (clear them whenever).
+ *                A malformed entry is warned + skipped, never emitted.
  *
  * USAGE:
  *   DIRECTORY_SHEET_CSV_URL="https://docs.google.com/spreadsheets/d/<ID>/export?format=csv&gid=<GID>" \
@@ -188,6 +201,7 @@ async function main() {
   let hoursListings = 0;
   let summerHoursListings = 0;
   let breakClosedListings = 0;
+  let breakHoursListings = 0;
   let servicesListings = 0;
   let mapTierListings = 0;
   let campusTypeListings = 0;
@@ -292,6 +306,36 @@ async function main() {
     if (v) breakClosedListings++;   // counted once per emitted row (canary)
     return v;
   };
+  // break_hours passthrough (2026-12-22): dated hours for breaks/holidays.
+  // "FROM..TO HOURS; DATE HOURS" - see the column doc in the header.
+  // Per-ENTRY warn+skip (a bad entry must never claim a place is open);
+  // returns [{from,to,hours}] or null when no entry is valid.
+  const BREAK_SEG_RE = /^(\d{4}-\d{2}-\d{2})(?:\s*\.\.\s*(\d{4}-\d{2}-\d{2}))?\s+(.+)$/;
+  const realISO = iso => {
+    const [y, m, d] = iso.split('-').map(Number);
+    const t = new Date(Date.UTC(y, m - 1, d));
+    return t.getUTCFullYear() === y && t.getUTCMonth() === m - 1 && t.getUTCDate() === d;
+  };
+  const breakHoursFor = (row, name) => {
+    const raw = get(row, 'break_hours');
+    if (!raw) return null;
+    const out = [];
+    for (const seg of raw.split(/[;\n]/).map(x => x.trim()).filter(Boolean)) {
+      const m = seg.toLowerCase().match(BREAK_SEG_RE);
+      let hours = null;
+      if (m) {
+        const parts = m[3].split(',').map(x => x.trim()).filter(Boolean);
+        if (parts.length === 1 && parts[0] === 'closed') hours = 'closed';
+        else if (parts.length > 0 && parts.every(rg => HOURS_RANGE_RE.test(rg))) hours = parts.join(',');
+      }
+      const from = m ? m[1] : '', to = m ? (m[2] || m[1]) : '';
+      if (hours && realISO(from) && realISO(to) && from <= to) { out.push({ from, to, hours }); continue; }
+      console.warn(`  ⚠ bad break_hours entry ("${seg}") for ${name} — entry skipped`);
+      warnings++;
+    }
+    if (out.length) breakHoursListings++;
+    return out.length ? out : null;
+  };
 
   for (let r = 1; r < rows.length; r++) {
     const row = rows[r];
@@ -327,6 +371,7 @@ async function main() {
       const h = hoursFor(row, name); if (h) o.hours = h;
       const sh = summerHoursFor(row, name); if (sh) o.summerHours = sh;
       if (breakClosedFor(row)) o.breakClosed = true;
+      const bh = breakHoursFor(row, name); if (bh) o.breakHours = bh;
       const mt = tierFor(row, name); if (mt) o.mapTier = mt;
       const ct = campusTypeFor(row, name); if (ct) o.campusType = ct;
       restaurants.push(o);
@@ -341,6 +386,7 @@ async function main() {
       const h = hoursFor(row, name); if (h) o.hours = h;
       const sh = summerHoursFor(row, name); if (sh) o.summerHours = sh;
       if (breakClosedFor(row)) o.breakClosed = true;
+      const bh = breakHoursFor(row, name); if (bh) o.breakHours = bh;
       const mt = tierFor(row, name); if (mt) o.mapTier = mt;
       const ct = campusTypeFor(row, name); if (ct) o.campusType = ct;
       services.push(o);
@@ -364,6 +410,7 @@ async function main() {
       const h = hoursFor(row, name); if (h) o.hours = h;
       const sh = summerHoursFor(row, name); if (sh) o.summerHours = sh;
       if (breakClosedFor(row)) o.breakClosed = true;
+      const bh = breakHoursFor(row, name); if (bh) o.breakHours = bh;
       if (!h) {
         console.warn(`  ⚠ cupboard row "${name}" has no valid hours_ cells — the app will HIDE the Cupboard entirely`);
         warnings++;
@@ -385,6 +432,7 @@ async function main() {
       const h = hoursFor(row, name); if (h) o.hours = h;
       const sh = summerHoursFor(row, name); if (sh) o.summerHours = sh;
       if (breakClosedFor(row)) o.breakClosed = true;
+      const bh = breakHoursFor(row, name); if (bh) o.breakHours = bh;
       const sv = servicesFor(row); if (sv) o.services = sv;
       const mt = tierFor(row, name); if (mt) o.mapTier = mt;
       const ct = campusTypeFor(row, name); if (ct) o.campusType = ct;
@@ -449,6 +497,7 @@ async function main() {
   console.log(`  listings with hours: ${hoursListings}`);
   console.log(`  listings with summer hours: ${summerHoursListings}`);
   console.log(`  listings with break closed: ${breakClosedListings}`);
+  console.log(`  listings with break hours: ${breakHoursListings}`);
   console.log(`  campus listings with services: ${servicesListings}`);
   console.log(`  listings with map tier: ${mapTierListings}`);
   console.log(`  campus listings with type: ${campusTypeListings}`);

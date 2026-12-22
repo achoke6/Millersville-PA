@@ -4074,7 +4074,7 @@
     },
     {
       "date": "2026-12-22",
-      "ts": "2026-12-22T18:53:29.862Z",
+      "ts": "2026-12-22T19:19:10.952Z",
       "totalEvents": 1702,
       "sources": {
         "muAthletics": 349,
@@ -4109,14 +4109,14 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 17,
+      "runs": 18,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 17,
+          "count": 18,
           "partial": 0,
-          "lastTs": "2026-12-22T18:53:39.392Z",
-          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
+          "lastTs": "2026-12-22T19:19:27.925Z",
+          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
@@ -4127,10 +4127,10 @@
         },
         "manor": {
           "label": "Manor Township",
-          "count": 2,
+          "count": 3,
           "partial": 0,
-          "lastTs": "2026-12-22T16:53:48.272Z",
-          "lastError": "page 1: Request failed with status code 403; relay fetch failed",
+          "lastTs": "2026-12-22T19:19:27.925Z",
+          "lastError": "page 4: Request failed with status code 503 - partial harvest refused, last full set kept",
           "lastCarried": 36
         },
         "district3": {
@@ -4144,5 +4144,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-22T18:53:29.862Z"
+  "lastUpdated": "2026-12-22T19:19:10.952Z"
 }

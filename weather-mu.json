@@ -1,55 +1,39 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Monday, December 21, 2026 at 07:49 AM (Kyle Elliott, Meteorologist)",
+    "issued": "Tuesday, December 22, 2026 at 07:56 AM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
         "period": "Today",
-        "text": "Turning out mostly sunny, breezy and mild. High: 52-56"
+        "text": "Pleasant with sunshine filtered through high clouds. High: 48-52"
       },
       {
         "period": "Tonight",
-        "text": "Mainly clear. Low: 24-28"
-      },
-      {
-        "period": "Tuesday",
-        "text": "Pleasant with sunshine filtered through high clouds. High: 46-50"
-      },
-      {
-        "period": "Tuesday Night",
-        "text": "Increasing clouds. Low: 32-36"
+        "text": "Mainly clear this evening, then increasing clouds overnight. Low: 32-36"
       },
       {
         "period": "Wednesday",
         "text": "Mostly cloudy, warm and turning breezy with rain arriving in the afternoon. High: 58-62"
+      },
+      {
+        "period": "Wednesday Night",
+        "text": "Cloudy, windy and warm with periods of heavy rain. Low: 56-60"
+      },
+      {
+        "period": "Thursday",
+        "text": "Cloudy, breezy, warm and humid with periods of rain. High: 64-68"
       }
     ]
   },
   "sevenDay": {
-    "issued": "Monday, December 21, 2026 at 08:23 AM (Kyle Elliott)",
+    "issued": "Tuesday, December 22, 2026 at 08:23 AM (Kyle Elliott)",
     "days": [
-      {
-        "period": "Monday",
-        "sky": "Mostly Sunny",
-        "weather": "Mild",
-        "pop": "<10%",
-        "temp": "54",
-        "conf": "5"
-      },
-      {
-        "period": "Monday night",
-        "sky": "Mainly Clear",
-        "weather": "Fair",
-        "pop": "<10%",
-        "temp": "26",
-        "conf": "5"
-      },
       {
         "period": "Tuesday",
         "sky": "Clouds & Sun",
         "weather": "Pleasant",
         "pop": "<10%",
-        "temp": "48",
+        "temp": "50",
         "conf": "5"
       },
       {
@@ -64,9 +48,9 @@
         "period": "Wednesday",
         "sky": "Mostly Cloudy",
         "weather": "Rain Developing",
-        "pop": "70%",
+        "pop": "90%",
         "temp": "60",
-        "conf": "4"
+        "conf": "5"
       },
       {
         "period": "Wednesday night",
@@ -74,46 +58,54 @@
         "weather": "Heavy Rain",
         "pop": ">90%",
         "temp": "58",
-        "conf": "4"
+        "conf": "5"
       },
       {
         "period": "Thursday",
-        "sky": "Mostly Cloudy",
+        "sky": "Cloudy",
         "weather": "Periods of Rain",
-        "pop": "90%",
+        "pop": ">90%",
         "temp": "66",
-        "conf": "3"
+        "conf": "4"
       },
       {
         "period": "Thursday night",
         "sky": "Mostly Cloudy",
         "weather": "Rain Ending",
-        "pop": "70%",
+        "pop": "90%",
         "temp": "34",
-        "conf": "3"
+        "conf": "4"
       },
       {
         "period": "Friday",
         "sky": "Mostly Sunny",
         "weather": "Windy & Cold",
         "pop": "<10%",
-        "temp": "42",
-        "conf": "3"
+        "temp": "40",
+        "conf": "4"
       },
       {
         "period": "Friday night",
         "sky": "Mainly Clear",
         "weather": "Fair",
         "pop": "<10%",
-        "temp": "26",
-        "conf": "3"
+        "temp": "28",
+        "conf": "4"
       },
       {
         "period": "Saturday",
         "sky": "Partly Sunny",
-        "weather": "Seasonable",
+        "weather": "Milder",
         "pop": "<10%",
-        "temp": "mid 40s",
+        "temp": "48",
+        "conf": "3"
+      },
+      {
+        "period": "Saturday night",
+        "sky": "Partly Cloudy",
+        "weather": "Fair",
+        "pop": "<10%",
+        "temp": "30",
         "conf": "3"
       },
       {
@@ -123,72 +115,80 @@
         "pop": "20%",
         "temp": "mid 40s",
         "conf": "3"
+      },
+      {
+        "period": "Monday",
+        "sky": "Variably Cloudy",
+        "weather": "Breezy",
+        "pop": "20%",
+        "temp": "low 40s",
+        "conf": "3"
       }
     ]
   },
   "observations": [
     {
       "time": "08:00",
-      "temp": "42",
-      "dewpoint": "30",
-      "rh": "63",
-      "windDir": "SW",
-      "windSpeed": "2",
+      "temp": "28",
+      "dewpoint": "23",
+      "rh": "81",
+      "windDir": "W",
+      "windSpeed": "0",
       "precip": "0.00",
-      "visibility": "12 +",
+      "visibility": "10.3",
       "condition": "None"
     },
     {
       "time": "07:00",
-      "temp": "44",
-      "dewpoint": "28",
-      "rh": "54",
-      "windDir": "SW",
+      "temp": "27",
+      "dewpoint": "23",
+      "rh": "86",
+      "windDir": "SSW",
       "windSpeed": "1",
       "precip": "0.00",
-      "visibility": "12 +",
+      "visibility": "10.9",
       "condition": "None"
     },
     {
       "time": "06:00",
-      "temp": "46",
-      "dewpoint": "28",
-      "rh": "50",
-      "windDir": "SW",
-      "windSpeed": "4",
+      "temp": "28",
+      "dewpoint": "22",
+      "rh": "75",
+      "windDir": "ENE",
+      "windSpeed": "1",
       "precip": "0.00",
-      "visibility": "12 +",
+      "visibility": "11.8",
       "condition": "None"
     },
     {
       "time": "05:00",
-      "temp": "46",
-      "dewpoint": "27",
-      "rh": "48",
-      "windDir": "SW",
-      "windSpeed": "5",
+      "temp": "28",
+      "dewpoint": "23",
+      "rh": "84",
+      "windDir": "S",
+      "windSpeed": "1",
       "precip": "0.00",
-      "visibility": "12 +",
+      "visibility": "11.4",
       "condition": "None"
     },
     {
       "time": "04:00",
-      "temp": "42",
-      "dewpoint": "27",
-      "rh": "54",
-      "windDir": "SW",
-      "windSpeed": "3",
+      "temp": "29",
+      "dewpoint": "24",
+      "rh": "81",
+      "windDir": "SSE",
+      "windSpeed": "1",
       "precip": "0.00",
-      "visibility": "12 +",
+      "visibility": "11.2",
       "condition": "None"
     },
     {
       "time": "03:00",
-      "temp": "37",
-      "dewpoint": "27",
-      "rh": "66",
-      "windDir": "SSW",
-      "windSpeed": "1",
+      "temp": "31",
+      "dewpoint": "22",
+      "rh": "67",
+      "windDir": "NW",
+      "windSpeed": "2",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
@@ -416,6 +416,17 @@
         "windSpeed": "13",
         "windTime": "12:28",
         "rain": "0.00"
+      },
+      {
+        "date": "12/21",
+        "max": "55",
+        "maxTime": "13:31",
+        "min": "35",
+        "minTime": "03:08",
+        "windDir": "316",
+        "windSpeed": "19",
+        "windTime": "12:03",
+        "rain": "0.00"
       }
     ],
     "totalRain": "2.05",
@@ -437,6 +448,20 @@
   },
   "videos": [
     {
+      "title": "Short Term Forecast 12/21/2026",
+      "videoId": "M1XdbWkWKS0",
+      "url": "https://www.youtube.com/watch?v=M1XdbWkWKS0",
+      "published": "2026-12-21T14:57:20+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/M1XdbWkWKS0/hqdefault.jpg"
+    },
+    {
+      "title": "Medium Range Forecast 12/21/2026",
+      "videoId": "VAI3qGMWPnw",
+      "url": "https://www.youtube.com/watch?v=VAI3qGMWPnw",
+      "published": "2026-12-21T14:26:41+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/VAI3qGMWPnw/hqdefault.jpg"
+    },
+    {
       "title": "Short Term Forecast 12/14/2026",
       "videoId": "dXD6ztq8TmE",
       "url": "https://www.youtube.com/watch?v=dXD6ztq8TmE",
@@ -449,22 +474,8 @@
       "url": "https://www.youtube.com/watch?v=9mXC5C1BuHY",
       "published": "2026-12-14T15:11:25+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/9mXC5C1BuHY/hqdefault.jpg"
-    },
-    {
-      "title": "Medium Range Forecast 12/10/2026",
-      "videoId": "Tbf95kUzAmc",
-      "url": "https://www.youtube.com/watch?v=Tbf95kUzAmc",
-      "published": "2026-12-10T17:16:59+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/Tbf95kUzAmc/hqdefault.jpg"
-    },
-    {
-      "title": "Short Term Forecast 12/07/2026",
-      "videoId": "ulK5dS7sneA",
-      "url": "https://www.youtube.com/watch?v=ulK5dS7sneA",
-      "published": "2026-12-07T14:33:44+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/ulK5dS7sneA/hqdefault.jpg"
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-21T13:51:18.222Z"
+  "updated": "2026-12-22T13:51:20.029Z"
 }

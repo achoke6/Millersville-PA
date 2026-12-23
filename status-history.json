@@ -4074,24 +4074,24 @@
     },
     {
       "date": "2026-12-22",
-      "ts": "2026-12-22T23:56:42.152Z",
-      "totalEvents": 1702,
+      "ts": "2026-12-23T00:17:43.921Z",
+      "totalEvents": 1688,
       "sources": {
-        "muAthletics": 349,
-        "muCalendar": 173,
+        "muAthletics": 346,
+        "muCalendar": 172,
         "artsmu": 34,
         "eckert": 4,
         "campsAlumni": 8,
-        "muGetInvolved": 378,
-        "pennManor": 573,
+        "muGetInvolved": 374,
+        "pennManor": 568,
         "borough": 45,
         "vfw": 8,
         "phantomPower": 18,
         "community": 13,
         "manor": 36,
         "raneyCellars": 6,
-        "theBackyard": 21,
-        "muHudlBroadcasts": 113
+        "theBackyard": 20,
+        "muHudlBroadcasts": 110
       },
       "newestDates": {
         "muAthletics": "2027-11-13",
@@ -4109,14 +4109,14 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 26,
+      "runs": 27,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 26,
+          "count": 27,
           "partial": 0,
-          "lastTs": "2026-12-23T00:01:14.884Z",
-          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
+          "lastTs": "2026-12-23T00:17:46.560Z",
+          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
@@ -4166,5 +4166,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-22T23:56:42.152Z"
+  "lastUpdated": "2026-12-23T00:17:43.921Z"
 }

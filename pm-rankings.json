@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-22T20:18:08.298Z",
- "triedAt": "2026-12-23T00:01:13.110Z",
+ "fetchedAt": "2026-12-23T00:17:45.260Z",
+ "triedAt": "2026-12-23T00:17:45.260Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -15,7 +15,7 @@
    "total": 32,
    "pmRank": 15,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-22 12:42 pm",
+   "pageAsOf": "2026-12-22 5:12 pm",
    "rows": [
     {
      "rank": 1,
@@ -43,14 +43,6 @@
     },
     {
      "rank": 4,
-     "team": "Spring Grove Area",
-     "w": 7,
-     "l": 1,
-     "t": 0,
-     "rating": 0.740974
-    },
-    {
-     "rank": 5,
      "team": "Elizabethtown",
      "w": 7,
      "l": 1,
@@ -58,12 +50,20 @@
      "rating": 0.737808
     },
     {
-     "rank": 6,
+     "rank": 5,
      "team": "Manheim Township",
      "w": 6,
      "l": 2,
      "t": 0,
      "rating": 0.737292
+    },
+    {
+     "rank": 6,
+     "team": "Spring Grove Area",
+     "w": 7,
+     "l": 1,
+     "t": 0,
+     "rating": 0.735143
     },
     {
      "rank": 7,
@@ -232,7 +232,7 @@
      "w": 3,
      "l": 5,
      "t": 0,
-     "rating": 0.450369
+     "rating": 0.448963
     },
     {
      "rank": 28,
@@ -276,8 +276,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-22T20:18:08.298Z",
-   "carried": true
+   "asOf": "2026-12-23T00:17:45.260Z"
   },
   {
    "key": "Basketball - Girls",
@@ -291,7 +290,7 @@
    "total": 29,
    "pmRank": 11,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-22 12:43 pm",
+   "pageAsOf": "2026-12-22 3:33 pm",
    "rows": [
     {
      "rank": 1,
@@ -524,12 +523,11 @@
      "w": 1,
      "l": 7,
      "t": 0,
-     "rating": 0.231624
+     "rating": 0.230529
     }
    ],
    "empty": false,
-   "asOf": "2026-12-22T20:18:08.298Z",
-   "carried": true
+   "asOf": "2026-12-23T00:17:45.260Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -1044,8 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-22T20:18:08.298Z",
-   "carried": true
+   "asOf": "2026-12-23T00:17:45.260Z"
   }
  ]
 }

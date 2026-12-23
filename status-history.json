@@ -4074,7 +4074,7 @@
     },
     {
       "date": "2026-12-22",
-      "ts": "2026-12-23T00:53:16.334Z",
+      "ts": "2026-12-23T01:52:59.025Z",
       "totalEvents": 1688,
       "sources": {
         "muAthletics": 346,
@@ -4109,20 +4109,20 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 28,
+      "runs": 29,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 28,
+          "count": 29,
           "partial": 0,
-          "lastTs": "2026-12-23T00:53:19.451Z",
+          "lastTs": "2026-12-23T01:53:19.791Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 7,
-          "lastTs": "2026-12-23T00:01:14.884Z",
+          "partial": 8,
+          "lastTs": "2026-12-23T01:53:19.791Z",
           "lastError": "HTTP 403 [kept 6 show(s)]"
         },
         "manor": {
@@ -4136,10 +4136,10 @@
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 8,
-          "lastTs": "2026-12-23T00:01:14.884Z",
+          "partial": 9,
+          "lastTs": "2026-12-23T01:53:19.791Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
-          "lastCarried": 59
+          "lastCarried": 56
         },
         "d3Rankings": {
           "label": "District 3 rankings",
@@ -4150,9 +4150,9 @@
         },
         "newsBorough": {
           "label": "News: Borough",
-          "count": 1,
+          "count": 2,
           "partial": 0,
-          "lastTs": "2026-12-22T21:53:39.799Z",
+          "lastTs": "2026-12-23T01:53:19.791Z",
           "lastError": "fetch failed",
           "lastCarried": 10
         },
@@ -4166,5 +4166,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T00:53:16.334Z"
+  "lastUpdated": "2026-12-23T01:52:59.025Z"
 }

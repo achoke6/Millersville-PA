@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:53:16.334Z",
+  "generatedAt": "2026-12-23T01:52:59.025Z",
   "totalEvents": 1688,
   "withDescription": 632,
   "withImage": 138,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 4,
+  "eventsToday": 3,
   "sources": {
     "muAthletics": 346,
     "muCalendar": 172,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-23T00:51:21.829Z"
+    "lastSyncAt": "2026-12-23T01:51:25.117Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-23T00:53:12.271Z"
+    "checkedAt": "2026-12-23T01:52:55.325Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,7 +184,8 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count"
+      "manor.count",
+      "pmResults.carried"
     ],
     "checks": [
       {
@@ -264,8 +265,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 56,
+        "carriedForward": 56,
+        "sources": [
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "D3:Tennis - Girls",
+          "D3:Football",
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       },
       {
         "key": "standings.fetch",
@@ -275,6 +287,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Trivia Night|2027-01-13T01:00:00.000Z",
+      "firstSeenAt": "2026-12-23T01:52:59.023Z",
+      "title": "Trivia Night",
+      "source": "Jack's Tavern",
+      "date": "2027-01-13T01:00:00.000Z"
+    },
     {
       "key": "Boys JV Lacrosse – Boys @ New Oxford High School|2027-04-22T21:30:00.000Z",
       "firstSeenAt": "2026-12-22T15:53:23.240Z",
@@ -337,16 +356,9 @@
       "title": "Millersville University Wrestling vs Greensboro College",
       "source": "MU",
       "date": "2026-12-20T19:30:00.000Z"
-    },
-    {
-      "key": "Millersville University Wrestling vs Ohio Northern University|2026-12-20T15:00:00.000Z",
-      "firstSeenAt": "2026-12-20T15:52:39.945Z",
-      "title": "Millersville University Wrestling vs Ohio Northern University",
-      "source": "MU",
-      "date": "2026-12-20T15:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 414,
     "reasons": {
@@ -373,7 +385,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-23T00:52:44.154Z",
+    "generatedAt": "2026-12-23T01:52:24.813Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 4,
@@ -547,8 +559,17 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 56,
+    "carriedFrom": [
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "D3:Tennis - Girls",
+      "D3:Football",
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   },
   "standings": {
     "sources": [
@@ -581,8 +602,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-22T22:53:01.583Z",
-        "triedAt": "2026-12-22T22:53:01.583Z",
+        "fetchedAt": "2026-12-23T01:53:18.219Z",
+        "triedAt": "2026-12-23T01:53:18.219Z",
         "lastFailed": false
       }
     ]

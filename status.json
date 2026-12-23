@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:53:25.111Z",
+  "generatedAt": "2026-12-23T03:52:56.559Z",
   "totalEvents": 1688,
   "withDescription": 632,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-23T02:51:22.797Z"
+    "lastSyncAt": "2026-12-23T03:51:13.801Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-23T02:53:20.138Z"
+    "checkedAt": "2026-12-23T03:52:44.015Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -238,7 +240,8 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "reusedBetweenFetches": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -261,8 +264,12 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 6,
+        "carriedForward": 6,
+        "sources": [
+          "D3:Soccer - Boys"
+        ]
       },
       {
         "key": "standings.fetch",
@@ -370,7 +377,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-23T02:52:30.651Z",
+    "generatedAt": "2026-12-23T03:52:15.968Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 4,
@@ -392,7 +399,7 @@
     ]
   },
   "pmResults": {
-    "played": 111,
+    "played": 112,
     "withResult": 70,
     "teams": [
       {
@@ -451,6 +458,15 @@
         "lastPlayed": "2026-10-27"
       },
       {
+        "team": "Boys Wrestling",
+        "played": 8,
+        "withResult": 6,
+        "sources": {
+          "PA-Wrestling": 6
+        },
+        "lastPlayed": "2026-12-22"
+      },
+      {
         "team": "Boys Football",
         "played": 7,
         "withResult": 7,
@@ -459,15 +475,6 @@
           "Hudl": 1
         },
         "lastPlayed": "2026-11-06"
-      },
-      {
-        "team": "Boys Wrestling",
-        "played": 7,
-        "withResult": 6,
-        "sources": {
-          "PA-Wrestling": 6
-        },
-        "lastPlayed": "2026-12-19"
       },
       {
         "team": "Girls Wrestling",
@@ -544,8 +551,10 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 6,
+    "carriedFrom": [
+      "D3:Soccer - Boys"
+    ]
   },
   "standings": {
     "sources": [
@@ -567,8 +576,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-23T00:17:45.260Z",
-        "triedAt": "2026-12-23T00:17:45.260Z",
+        "fetchedAt": "2026-12-23T03:53:02.455Z",
+        "triedAt": "2026-12-23T03:53:02.455Z",
         "lastFailed": false
       },
       {

@@ -7661,6 +7661,9 @@ window.openEventDetails = function(key) {
     // Info/source link. For a free event, fall back to its ticketLink (an info
     // page, not a purchase) so the link still surfaces, and label it "More Info"
     // rather than the generic "View Source".
+    // 2026-12-23 (Adam): a Borough meeting whose agenda the Borough has posted carries agendaLink
+    // (scripts/scrape.js, Borough block) -- the agenda PDF itself, or the Borough's post when no PDF was found.
+    if (e.agendaLink && /^https:\/\/millersvilleborough\.org\//i.test(e.agendaLink)) actions += `<a href="${escHtml(e.agendaLink)}" target="_blank" rel="noopener" class="btn btn-sm btn-outline" style="text-decoration:none;">📄 Agenda${/\.pdf$/i.test(e.agendaLink) ? ' (PDF)' : ''}</a>`;
     const infoUrl = e.sourceLink || (eventIsFree(e) && !e.freeTicket ? e.ticketLink : '');   // freeTicket: the link is already the CTA above
     const regDupesSource = (isRegistrationEvent(e) || isProgramSignup(e)) && infoUrl && infoUrl === getRegisterUrl(e);
     if (infoUrl && !regDupesSource) {

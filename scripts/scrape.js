@@ -1449,6 +1449,60 @@ function crossCheckPmHudl(hudlItems, rowsIn, hudlSportMap, nowMs = Date.now()) {
     };
 }
 
+// ---- Borough agendas (2026-12-23) ------------------------------------------------
+// The Borough posts "<Body> Agenda Posted – <Month D, YYYY>" on its news feed a few days
+// before a meeting; the post's content holds the agenda PDF (and often supporting PDFs).
+// Pure and harness-testable. boroughAgendaParse reads the feed's XML; boroughAgendaAttach
+// puts each agenda on the Borough meeting of that body on that Eastern day (agendaLink).
+// The link is the PDF whose file name says "agenda"; a post with exactly one PDF uses it;
+// otherwise the post itself. Nothing here touches titles, dates or matching of events.
+function boroughAgendaNorm(s) {
+    return String(s || '').toLowerCase().replace(/&amp;|&#0?38;/g, ' and ').replace(/[^a-z0-9]+/g, ' ').replace(/\b(meeting|meetings|mtg|the|millersville)\b/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function boroughAgendaParse(xml) {
+    const out = [];
+    const dec = s => String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&#8211;|&#8212;|&ndash;|&mdash;/g, '–').replace(/&#0?38;|&amp;/g, '&').replace(/&#8217;|&rsquo;/g, "'").replace(/&nbsp;|&#160;/g, ' ').trim();
+    const tag = (it, name) => { const m = it.match(new RegExp('<' + name + '(?:\\s[^>]*)?>([\\s\\S]*?)</' + name + '>', 'i')); return m ? m[1] : ''; };
+    String(xml || '').split(/<item[\s>]/i).slice(1).forEach(it => {
+        const title = dec(tag(it, 'title'));
+        const m = title.match(/^(.+?)\s+agendas?\s+posted\s*[–—:-]\s*(.+?)\s*$/i);
+        if (!m) return;
+        const t = Date.parse(m[2].replace(/(\d)(st|nd|rd|th)\b/i, '$1') + ' 12:00:00 UTC');
+        if (!isFinite(t)) return;
+        const date = new Date(t).toISOString().slice(0, 10);
+        const post = dec(tag(it, 'link'));
+        if (!/^https:\/\/millersvilleborough\.org\//i.test(post)) return;
+        const body = dec(tag(it, 'content:encoded')) + ' ' + dec(tag(it, 'description'));
+        const pdfs = [];
+        (body.match(/https:\/\/millersvilleborough\.org\/wp-content\/uploads\/[^\s"'<>)]+?\.pdf/gi) || []).forEach(u => { if (pdfs.indexOf(u) === -1) pdfs.push(u); });
+        const named = pdfs.filter(u => /agenda/i.test(u.split('/').pop()));
+        const pdf = named[0] || (pdfs.length === 1 ? pdfs[0] : '');
+        out.push({ key: boroughAgendaNorm(m[1]) + '|' + date, body: m[1].trim(), date, link: pdf || post, pdf: !!pdf, post, title });
+    });
+    return out;
+}
+function boroughAgendaAttach(events, agendas) {
+    const etDay = d => { try { return new Date(d).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }); } catch (_) { return ''; } };
+    const attached = [], orphans = [];
+    Object.keys(agendas || {}).forEach(k => {
+        const a = agendas[k];
+        if (!a || !a.date || !a.link || !/^https:\/\/millersvilleborough\.org\//i.test(a.link)) return;
+        const want = boroughAgendaNorm(a.body);
+        if (!want) return;
+        let n = 0;
+        (events || []).forEach(e => {
+            if (!e || !e.tags || e.tags.indexOf('Borough') === -1 || !e.date || e.allDay) return;
+            if (/cancel/i.test(e.title || '') || etDay(e.date) !== a.date) return;
+            const have = boroughAgendaNorm(e.title);
+            if (have !== want && have.indexOf(want + ' ') !== 0 && have.indexOf(' ' + want) === -1) return;
+            e.agendaLink = a.link;
+            n++;
+        });
+        (n ? attached : orphans).push(a);
+    });
+    return { attached, orphans };
+}
+
 // ---- Penn Manor: pair Hudl schedule entries with game rows (2026-12-11) -------
 // Pure and harness-testable. Replaces the old "UTC date | sportId | boys-girls" key, which
 // (a) put an evening game on the WRONG day (7 PM Eastern is past midnight UTC), (b) could
@@ -5994,6 +6048,39 @@ async function runScraper() {
             boroughNoiseSkipped++;
         }
         if (boroughNoiseSkipped) console.log(`  ⏭️ dropped ${boroughNoiseSkipped} unenriched "Reserve Public Meeting Room" reservation(s) (room bookings, not public events)`);
+        // ---- Borough agendas (2026-12-23; Adam: "add the borough agenda to its meeting when they
+        // post it on their news ... linking to the PDF would be best") --------------------------
+        // The news feed is read here as well (the News block reads it later in the run, after
+        // events.json is written). What is found is kept in borough-agendas.json, so a link
+        // outlives the feed's ten items and a run that cannot read the feed changes nothing.
+        // Its own try/catch: a failure here must never count as a Borough calendar miss.
+        try {
+            const agFile = path.join(__dirname, '../borough-agendas.json');
+            let agStore = {};
+            try { const j = JSON.parse(fs.readFileSync(agFile, 'utf8')); if (j && j.agendas && typeof j.agendas === 'object' && !Array.isArray(j.agendas)) agStore = j.agendas; } catch (_) {}
+            const agWas = JSON.stringify(agStore);
+            let agFeed = 'feed read';
+            try {
+                const res = await fetch('https://millersvilleborough.org/category/news-alerts/feed/', { headers: baseHeaders, signal: AbortSignal.timeout(20000) });
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                const xml = await res.text();
+                if (!/<item[\s>]/i.test(xml)) throw new Error('no items in the feed');
+                boroughAgendaParse(xml).forEach(a => {
+                    const old = agStore[a.key];
+                    if (!old || old.link !== a.link || old.post !== a.post) agStore[a.key] = { body: a.body, date: a.date, link: a.link, pdf: a.pdf, post: a.post, seen: new Date().toISOString() };
+                });
+            } catch (e) { agFeed = 'feed NOT read: ' + String(e && e.message || e).slice(0, 80); }
+            const agCut = new Date(Date.now() - 45 * 86400000).toISOString().slice(0, 10);
+            Object.keys(agStore).forEach(k => { if (!agStore[k] || !agStore[k].date || agStore[k].date < agCut) delete agStore[k]; });
+            if (JSON.stringify(agStore) !== agWas) {
+                fs.writeFileSync(agFile, JSON.stringify({ _comment: 'SCRAPER-GENERATED (scripts/scrape.js, Borough block). Agenda posts found on the Borough news feed, keyed "<body>|<meeting date>". Do not hand-edit.', updatedAt: new Date().toISOString(), agendas: agStore }, null, 1) + '\n');
+            }
+            const agRes = boroughAgendaAttach(events, agStore);
+            const agDay = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+            const agN = Object.keys(agStore).length;
+            if (agN || agFeed !== 'feed read') console.log(`  ${agFeed === 'feed read' ? '📄' : '⚠️'} Borough agendas: ${agN} on file (${agFeed}), ${agRes.attached.length} attached to a meeting${agRes.attached.length ? ' — ' + agRes.attached.map(a => `${a.body} ${agDay(a.date)}${a.pdf ? '' : ' (post, no agenda PDF found)'}`).join(' · ') : ''}`);
+            if (agRes.orphans.length) console.log(`     ℹ️ agenda posted, no meeting of that name that day: ${agRes.orphans.map(a => `${a.body} ${agDay(a.date)}`).join(' · ')}`);
+        } catch (e) { console.log(`  ⚠️ Borough agendas error: ${e.message}`); }
     } catch (e) { console.error("❌ Borough Calendar error:", e.message); recordMiss('borough', 'Borough', e); }
 
 

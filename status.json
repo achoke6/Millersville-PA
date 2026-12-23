@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-22T19:55:41.441Z",
-  "totalEvents": 1702,
-  "withDescription": 637,
+  "generatedAt": "2026-12-23T13:53:09.233Z",
+  "totalEvents": 1688,
+  "withDescription": 632,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
-    "learn": 53,
-    "arts": 85,
+    "arts": 84,
     "civic": 87,
     "greek": 11,
     "causes": 25,
+    "learn": 52,
     "music": 91,
     "food": 109,
     "crafts": 12,
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 4,
+  "eventsToday": 2,
   "sources": {
-    "muAthletics": 349,
-    "muCalendar": 173,
+    "muAthletics": 346,
+    "muCalendar": 172,
     "artsmu": 34,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 378,
-    "pennManor": 573,
+    "muGetInvolved": 374,
+    "pennManor": 568,
     "borough": 45,
     "vfw": 8,
     "phantomPower": 18,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
-    "theBackyard": 21,
-    "muHudlBroadcasts": 113
+    "theBackyard": 20,
+    "muHudlBroadcasts": 110
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-23T20:00:00.000Z",
+      "earliest": "2026-09-25T23:00:00.000Z",
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-23T12:00:00.000Z",
+      "earliest": "2026-09-24T12:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,11 +56,11 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-23T11:00:00.000Z",
+      "earliest": "2026-09-24T18:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-23T20:00:00.000Z",
+      "earliest": "2026-09-24T21:30:00.000Z",
       "latest": "2027-12-17T00:30:00.000Z"
     },
     "borough": {
@@ -88,74 +88,74 @@
       "latest": "2026-12-10T23:00:00.000Z"
     },
     "theBackyard": {
-      "earliest": "2026-09-23T15:00:00.000Z",
+      "earliest": "2026-09-30T15:00:00.000Z",
       "latest": "2027-04-28T15:00:00.000Z"
     }
   },
   "staleness": {
     "muAthletics": {
       "newest": "2027-11-13",
-      "daysSinceMoved": 11
+      "daysSinceMoved": 12
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 28
+      "daysSinceMoved": 29
     },
     "artsmu": {
       "newest": "2027-06-04",
-      "daysSinceMoved": 47
+      "daysSinceMoved": 48
     },
     "eckert": {
       "newest": "2027-03-23",
-      "daysSinceMoved": 15
+      "daysSinceMoved": 16
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 64
+      "daysSinceMoved": 65
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 49
+      "daysSinceMoved": 50
     },
     "pennManor": {
       "newest": "2027-12-17",
-      "daysSinceMoved": 5
+      "daysSinceMoved": 6
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 52
+      "daysSinceMoved": 53
     },
     "vfw": {
       "newest": "2027-02-21",
-      "daysSinceMoved": 8
+      "daysSinceMoved": 9
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 20
+      "daysSinceMoved": 21
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 42
+      "daysSinceMoved": 43
     },
     "manor": {
       "newest": "2027-12-07",
-      "daysSinceMoved": 15
+      "daysSinceMoved": 16
     },
     "raneyCellars": {
       "newest": "2026-12-10",
-      "daysSinceMoved": 12
+      "daysSinceMoved": 13
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 75
+      "daysSinceMoved": 76
     }
   },
   "sports": {
-    "total": 820,
-    "scored": 165,
-    "wins": 90,
-    "losses": 66,
-    "ties": 9
+    "total": 812,
+    "scored": 159,
+    "wins": 87,
+    "losses": 64,
+    "ties": 8
   },
   "registrations": {
     "open": 2,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-22T19:54:14.884Z"
+    "lastSyncAt": "2026-12-23T13:51:21.662Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-22T19:55:38.346Z"
+    "checkedAt": "2026-12-23T13:52:46.042Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,49 +184,48 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "standings.fetch"
+      "pmResults.carried"
     ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 359,
+        "value": 358,
         "min": 45,
         "skipped": false
       },
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 326,
+        "value": 325,
         "min": 60,
         "skipped": false
       },
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 324,
+        "value": 323,
         "min": 30,
         "skipped": false
       },
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 313,
+        "value": 312,
         "min": 21,
         "skipped": false
       },
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 471,
+        "value": 466,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 349,
+        "value": 346,
         "min": 100,
         "skipped": false
       },
@@ -239,24 +238,24 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 36,
         "min": 10,
-        "carriedForward": 36
+        "reusedBetweenFetches": 36
       },
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 113,
-        "inWindow": 124,
+        "matched": 110,
+        "inWindow": 121,
         "value": 0.91,
         "min": 0.5
       },
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 41,
-        "withBroadcasts": 45
+        "matched": 40,
+        "withBroadcasts": 44
       },
       {
         "key": "feeds.carried",
@@ -265,20 +264,35 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 56,
+        "carriedForward": 56,
+        "sources": [
+          "D3:Field Hockey",
+          "D3:Volleyball - Girls",
+          "D3:Tennis - Girls",
+          "D3:Football",
+          "D3:Soccer - Girls",
+          "D3:Soccer - Boys",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       },
       {
         "key": "standings.fetch",
-        "ok": false,
-        "value": 1,
-        "sources": [
-          "District 3 rankings (last fetch failed)"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Trivia Night|2027-01-13T01:00:00.000Z",
+      "firstSeenAt": "2026-12-23T01:52:59.023Z",
+      "title": "Trivia Night",
+      "source": "Jack's Tavern",
+      "date": "2027-01-13T01:00:00.000Z"
+    },
     {
       "key": "Boys JV Lacrosse – Boys @ New Oxford High School|2027-04-22T21:30:00.000Z",
       "firstSeenAt": "2026-12-22T15:53:23.240Z",
@@ -341,21 +355,14 @@
       "title": "Millersville University Wrestling vs Greensboro College",
       "source": "MU",
       "date": "2026-12-20T19:30:00.000Z"
-    },
-    {
-      "key": "Millersville University Wrestling vs Ohio Northern University|2026-12-20T15:00:00.000Z",
-      "firstSeenAt": "2026-12-20T15:52:39.945Z",
-      "title": "Millersville University Wrestling vs Ohio Northern University",
-      "source": "MU",
-      "date": "2026-12-20T15:00:00.000Z"
     }
   ],
   "addedLastRun": 0,
   "skippedByRule": {
-    "total": 420,
+    "total": 414,
     "reasons": {
-      "pm-sub-varsity": 268,
-      "mu-calendar-athletics": 94,
+      "pm-sub-varsity": 265,
+      "mu-calendar-athletics": 91,
       "camps-skipped": 28,
       "borough-collection": 13,
       "borough-reservation": 16,
@@ -377,9 +384,9 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-22T19:55:10.753Z",
+    "generatedAt": "2026-12-23T13:52:19.128Z",
     "toleranceMin": 15,
-    "hudlEntries": 95,
+    "hudlEntries": 93,
     "teamsLeveled": 4,
     "checked": 20,
     "agree": 19,
@@ -399,8 +406,8 @@
     ]
   },
   "pmResults": {
-    "played": 113,
-    "withResult": 73,
+    "played": 112,
+    "withResult": 70,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -414,19 +421,10 @@
       },
       {
         "team": "Girls Soccer",
-        "played": 11,
-        "withResult": 9,
+        "played": 10,
+        "withResult": 8,
         "sources": {
-          "District 3": 9
-        },
-        "lastPlayed": "2026-10-27"
-      },
-      {
-        "team": "Boys Soccer",
-        "played": 9,
-        "withResult": 7,
-        "sources": {
-          "District 3": 7
+          "District 3": 8
         },
         "lastPlayed": "2026-10-27"
       },
@@ -458,6 +456,24 @@
         "lastPlayed": "2026-12-18"
       },
       {
+        "team": "Boys Soccer",
+        "played": 8,
+        "withResult": 6,
+        "sources": {
+          "District 3": 6
+        },
+        "lastPlayed": "2026-10-27"
+      },
+      {
+        "team": "Boys Wrestling",
+        "played": 8,
+        "withResult": 6,
+        "sources": {
+          "PA-Wrestling": 6
+        },
+        "lastPlayed": "2026-12-22"
+      },
+      {
         "team": "Boys Football",
         "played": 7,
         "withResult": 7,
@@ -468,22 +484,13 @@
         "lastPlayed": "2026-11-06"
       },
       {
-        "team": "Boys Wrestling",
-        "played": 7,
-        "withResult": 6,
-        "sources": {
-          "PA-Wrestling": 6
-        },
-        "lastPlayed": "2026-12-19"
-      },
-      {
-        "team": "Girls Tennis",
+        "team": "Girls Wrestling",
         "played": 6,
-        "withResult": 5,
+        "withResult": 4,
         "sources": {
-          "District 3": 5
+          "PA-Wrestling": 4
         },
-        "lastPlayed": "2026-10-15"
+        "lastPlayed": "2026-12-22"
       },
       {
         "team": "Boys Bowling",
@@ -500,13 +507,13 @@
         "lastPlayed": "2026-12-17"
       },
       {
-        "team": "Girls Wrestling",
+        "team": "Girls Tennis",
         "played": 5,
         "withResult": 4,
         "sources": {
-          "PA-Wrestling": 4
+          "District 3": 4
         },
-        "lastPlayed": "2026-12-19"
+        "lastPlayed": "2026-10-15"
       },
       {
         "team": "Boys Cross Country",
@@ -551,8 +558,17 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 56,
+    "carriedFrom": [
+      "D3:Field Hockey",
+      "D3:Volleyball - Girls",
+      "D3:Tennis - Girls",
+      "D3:Football",
+      "D3:Soccer - Girls",
+      "D3:Soccer - Boys",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   },
   "standings": {
     "sources": [
@@ -563,20 +579,20 @@
         "tables": 16,
         "withResults": 16,
         "carried": [],
-        "fetchedAt": "2026-12-22T17:53:02.126Z",
-        "triedAt": "2026-12-22T17:53:02.126Z",
+        "fetchedAt": "2026-12-23T12:53:48.681Z",
+        "triedAt": "2026-12-23T12:53:48.681Z",
         "lastFailed": false
       },
       {
         "label": "District 3 rankings",
         "file": "pm-rankings.json",
         "present": true,
-        "tables": 0,
-        "withResults": 0,
+        "tables": 3,
+        "withResults": 3,
         "carried": [],
-        "fetchedAt": null,
-        "triedAt": "2026-12-22T19:22:08.223Z",
-        "lastFailed": true
+        "fetchedAt": "2026-12-23T10:53:12.208Z",
+        "triedAt": "2026-12-23T10:53:12.208Z",
+        "lastFailed": false
       },
       {
         "label": "PSAC standings",
@@ -585,8 +601,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-22T19:22:08.223Z",
-        "triedAt": "2026-12-22T19:22:08.223Z",
+        "fetchedAt": "2026-12-23T12:54:34.450Z",
+        "triedAt": "2026-12-23T12:54:34.450Z",
         "lastFailed": false
       }
     ]

@@ -1,42 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-24",
-      "ts": "2026-09-25T00:26:41.482Z",
-      "totalEvents": 1807,
-      "sources": {
-        "muAthletics": 322,
-        "muCalendar": 162,
-        "artsmu": 22,
-        "campsAlumni": 31,
-        "muGetInvolved": 445,
-        "pennManor": 545,
-        "borough": 63,
-        "vfw": 8,
-        "phantomPower": 12,
-        "community": 19,
-        "manor": 40,
-        "raneyCellars": 3,
-        "theBackyard": 13,
-        "muHudlBroadcasts": 61
-      },
-      "newestDates": {
-        "muAthletics": "2027-05-27",
-        "muCalendar": "2027-06-04",
-        "artsmu": "2027-05-02",
-        "campsAlumni": "2027-04-03",
-        "muGetInvolved": "2027-04-29",
-        "pennManor": "2027-09-24",
-        "borough": "2026-12-25",
-        "vfw": "2026-10-22",
-        "phantomPower": "2026-10-24",
-        "community": "2027-04-16",
-        "manor": "2027-09-06",
-        "raneyCellars": "2026-09-24",
-        "theBackyard": "2026-10-12"
-      }
-    },
-    {
       "date": "2026-09-25",
       "ts": "2026-09-26T03:37:07.150Z",
       "totalEvents": 1846,
@@ -4074,24 +4038,24 @@
     },
     {
       "date": "2026-12-22",
-      "ts": "2026-12-22T19:55:41.441Z",
-      "totalEvents": 1702,
+      "ts": "2026-12-23T04:53:06.631Z",
+      "totalEvents": 1688,
       "sources": {
-        "muAthletics": 349,
-        "muCalendar": 173,
+        "muAthletics": 346,
+        "muCalendar": 172,
         "artsmu": 34,
         "eckert": 4,
         "campsAlumni": 8,
-        "muGetInvolved": 378,
-        "pennManor": 573,
+        "muGetInvolved": 374,
+        "pennManor": 568,
         "borough": 45,
         "vfw": 8,
         "phantomPower": 18,
         "community": 13,
         "manor": 36,
         "raneyCellars": 6,
-        "theBackyard": 21,
-        "muHudlBroadcasts": 113
+        "theBackyard": 20,
+        "muHudlBroadcasts": 110
       },
       "newestDates": {
         "muAthletics": "2027-11-13",
@@ -4109,47 +4073,156 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 21,
+      "runs": 32,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 21,
+          "count": 32,
           "partial": 0,
-          "lastTs": "2026-12-22T19:55:42.951Z",
+          "lastTs": "2026-12-23T04:53:13.946Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 5,
-          "lastTs": "2026-12-22T19:32:15.810Z",
+          "partial": 8,
+          "lastTs": "2026-12-23T01:53:19.791Z",
           "lastError": "HTTP 403 [kept 6 show(s)]"
         },
         "manor": {
           "label": "Manor Township",
-          "count": 3,
+          "count": 5,
           "partial": 0,
-          "lastTs": "2026-12-22T19:19:27.925Z",
-          "lastError": "page 4: Request failed with status code 503 - partial harvest refused, last full set kept",
+          "lastTs": "2026-12-23T00:01:14.884Z",
+          "lastError": "page 1: Request failed with status code 403; relay fetch failed",
           "lastCarried": 36
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 6,
-          "lastTs": "2026-12-22T19:32:15.810Z",
+          "partial": 10,
+          "lastTs": "2026-12-23T03:53:03.865Z",
+          "lastError": "Soccer - Boys: timeout after 10s",
+          "lastCarried": 6
+        },
+        "d3Rankings": {
+          "label": "District 3 rankings",
+          "count": 2,
+          "partial": 0,
+          "lastTs": "2026-12-23T00:01:14.884Z",
+          "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
+        },
+        "newsBorough": {
+          "label": "News: Borough",
+          "count": 2,
+          "partial": 0,
+          "lastTs": "2026-12-23T01:53:19.791Z",
+          "lastError": "fetch failed",
+          "lastCarried": 10
+        },
+        "llStandings": {
+          "label": "LL League standings",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-23T00:01:14.884Z",
+          "lastError": "Baseball: fetch failed | Boys Lacrosse: fetch failed | Girls Lacrosse: fetch failed (+5 more)"
+        }
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "ts": "2026-12-23T13:53:09.233Z",
+      "totalEvents": 1688,
+      "sources": {
+        "muAthletics": 346,
+        "muCalendar": 172,
+        "artsmu": 34,
+        "eckert": 4,
+        "campsAlumni": 8,
+        "muGetInvolved": 374,
+        "pennManor": 568,
+        "borough": 45,
+        "vfw": 8,
+        "phantomPower": 18,
+        "community": 13,
+        "manor": 36,
+        "raneyCellars": 6,
+        "theBackyard": 20,
+        "muHudlBroadcasts": 110
+      },
+      "newestDates": {
+        "muAthletics": "2027-11-13",
+        "muCalendar": "2027-11-11",
+        "artsmu": "2027-06-04",
+        "eckert": "2027-03-23",
+        "campsAlumni": "2027-08-20",
+        "muGetInvolved": "2027-10-27",
+        "pennManor": "2027-12-17",
+        "borough": "2027-10-31",
+        "vfw": "2027-02-21",
+        "phantomPower": "2027-04-30",
+        "community": "2027-05-16",
+        "manor": "2027-12-07",
+        "raneyCellars": "2026-12-10",
+        "theBackyard": "2027-04-28"
+      },
+      "runs": 11,
+      "misses": {
+        "paWrestling": {
+          "label": "PA-Wrestling (Penn Manor wrestling)",
+          "count": 11,
+          "partial": 0,
+          "lastTs": "2026-12-23T13:53:10.721Z",
+          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
+        },
+        "newsMU": {
+          "label": "News: MU",
+          "count": 0,
+          "partial": 11,
+          "lastTs": "2026-12-23T13:53:10.721Z",
+          "lastError": "only 0 article(s) against 15 in the previous file",
+          "lastCarried": 15
+        },
+        "newsReview": {
+          "label": "News: MU Review",
+          "count": 0,
+          "partial": 11,
+          "lastTs": "2026-12-23T13:53:10.721Z",
+          "lastError": "only 0 article(s) against 10 in the previous file",
+          "lastCarried": 10
+        },
+        "phantomJamBase": {
+          "label": "Phantom Power (JamBase listing)",
+          "count": 0,
+          "partial": 2,
+          "lastTs": "2026-12-23T13:43:11.421Z",
+          "lastError": "HTTP 403 [kept 6 show(s)]"
+        },
+        "district3": {
+          "label": "District 3 results",
+          "count": 0,
+          "partial": 4,
+          "lastTs": "2026-12-23T13:53:10.721Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
-          "lastCarried": 59
+          "lastCarried": 56
+        },
+        "manor": {
+          "label": "Manor Township",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-23T09:53:25.532Z",
+          "lastError": "page 4: Request failed with status code 403 - partial harvest refused, last full set kept",
+          "lastCarried": 36
         },
         "d3Rankings": {
           "label": "District 3 rankings",
           "count": 1,
           "partial": 0,
-          "lastTs": "2026-12-22T19:22:11.324Z",
+          "lastTs": "2026-12-23T09:53:25.532Z",
           "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-22T19:55:41.441Z"
+  "lastUpdated": "2026-12-23T13:53:09.233Z"
 }

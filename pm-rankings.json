@@ -1,6 +1,1048 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": null,
- "triedAt": "2026-12-22T19:22:08.223Z",
- "groups": []
+ "fetchedAt": "2026-12-23T10:53:12.208Z",
+ "triedAt": "2026-12-23T10:53:12.208Z",
+ "groups": [
+  {
+   "key": "Basketball - Boys",
+   "label": "Boys Basketball",
+   "sport": "Basketball",
+   "gender": "Boys",
+   "d3": "Basketball - Boys",
+   "page": "https://powerranking.gimpsoftware.com/Rankings/Basketball%20-%20Boys3Ranking.html",
+   "cls": "6A",
+   "qualifiers": 16,
+   "total": 32,
+   "pmRank": 16,
+   "freeze": "Jan 27",
+   "pageAsOf": "2026-12-23 1:25 am",
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Wilson (3)",
+     "w": 6,
+     "l": 1,
+     "t": 0,
+     "rating": 0.79756
+    },
+    {
+     "rank": 2,
+     "team": "Reading",
+     "w": 5,
+     "l": 1,
+     "t": 0,
+     "rating": 0.79567
+    },
+    {
+     "rank": 3,
+     "team": "Muhlenberg",
+     "w": 6,
+     "l": 1,
+     "t": 0,
+     "rating": 0.79156
+    },
+    {
+     "rank": 4,
+     "team": "Elizabethtown",
+     "w": 7,
+     "l": 1,
+     "t": 0,
+     "rating": 0.748037
+    },
+    {
+     "rank": 5,
+     "team": "Manheim Township",
+     "w": 6,
+     "l": 2,
+     "t": 0,
+     "rating": 0.738343
+    },
+    {
+     "rank": 6,
+     "team": "Spring Grove Area",
+     "w": 7,
+     "l": 1,
+     "t": 0,
+     "rating": 0.733938
+    },
+    {
+     "rank": 7,
+     "team": "William Penn",
+     "w": 5,
+     "l": 2,
+     "t": 0,
+     "rating": 0.733619
+    },
+    {
+     "rank": 8,
+     "team": "Chambersburg Area",
+     "w": 5,
+     "l": 2,
+     "t": 0,
+     "rating": 0.711323
+    },
+    {
+     "rank": 9,
+     "team": "Lower Dauphin",
+     "w": 4,
+     "l": 2,
+     "t": 0,
+     "rating": 0.69504
+    },
+    {
+     "rank": 10,
+     "team": "Central York",
+     "w": 6,
+     "l": 4,
+     "t": 0,
+     "rating": 0.677882
+    },
+    {
+     "rank": 11,
+     "team": "Central Dauphin",
+     "w": 3,
+     "l": 2,
+     "t": 0,
+     "rating": 0.670465
+    },
+    {
+     "rank": 12,
+     "team": "Harrisburg",
+     "w": 3,
+     "l": 2,
+     "t": 0,
+     "rating": 0.665248
+    },
+    {
+     "rank": 13,
+     "team": "Conestoga Valley",
+     "w": 4,
+     "l": 3,
+     "t": 0,
+     "rating": 0.658696
+    },
+    {
+     "rank": 14,
+     "team": "Red Lion",
+     "w": 5,
+     "l": 4,
+     "t": 0,
+     "rating": 0.652535
+    },
+    {
+     "rank": 15,
+     "team": "Cedar Cliff",
+     "w": 3,
+     "l": 3,
+     "t": 0,
+     "rating": 0.639629
+    },
+    {
+     "rank": 16,
+     "team": "Penn Manor",
+     "w": 4,
+     "l": 3,
+     "t": 0,
+     "rating": 0.639335,
+     "pm": true
+    },
+    {
+     "rank": 17,
+     "team": "Exeter Township",
+     "w": 3,
+     "l": 3,
+     "t": 0,
+     "rating": 0.634505
+    },
+    {
+     "rank": 18,
+     "team": "Cedar Crest",
+     "w": 4,
+     "l": 4,
+     "t": 0,
+     "rating": 0.620495
+    },
+    {
+     "rank": 19,
+     "team": "J P McCaskey",
+     "w": 4,
+     "l": 5,
+     "t": 0,
+     "rating": 0.611217
+    },
+    {
+     "rank": 20,
+     "team": "Ephrata",
+     "w": 4,
+     "l": 4,
+     "t": 0,
+     "rating": 0.594268
+    },
+    {
+     "rank": 21,
+     "team": "Mechanicsburg",
+     "w": 2,
+     "l": 4,
+     "t": 0,
+     "rating": 0.556959
+    },
+    {
+     "rank": 22,
+     "team": "Carlisle",
+     "w": 3,
+     "l": 4,
+     "t": 0,
+     "rating": 0.555236
+    },
+    {
+     "rank": 23,
+     "team": "Central Dauphin East",
+     "w": 2,
+     "l": 5,
+     "t": 0,
+     "rating": 0.535066
+    },
+    {
+     "rank": 24,
+     "team": "Hempfield (3)",
+     "w": 2,
+     "l": 5,
+     "t": 0,
+     "rating": 0.50846
+    },
+    {
+     "rank": 25,
+     "team": "Cumberland Valley",
+     "w": 2,
+     "l": 5,
+     "t": 0,
+     "rating": 0.505534
+    },
+    {
+     "rank": 26,
+     "team": "Governor Mifflin",
+     "w": 2,
+     "l": 5,
+     "t": 0,
+     "rating": 0.491523
+    },
+    {
+     "rank": 27,
+     "team": "York County School of Technology",
+     "w": 3,
+     "l": 5,
+     "t": 0,
+     "rating": 0.451419
+    },
+    {
+     "rank": 28,
+     "team": "Dallastown",
+     "w": 1,
+     "l": 6,
+     "t": 0,
+     "rating": 0.408057
+    },
+    {
+     "rank": 29,
+     "team": "Lebanon",
+     "w": 1,
+     "l": 6,
+     "t": 0,
+     "rating": 0.404383
+    },
+    {
+     "rank": 30,
+     "team": "South Western",
+     "w": 1,
+     "l": 8,
+     "t": 0,
+     "rating": 0.389761
+    },
+    {
+     "rank": 31,
+     "team": "Waynesboro",
+     "w": 1,
+     "l": 5,
+     "t": 0,
+     "rating": 0.36169
+    },
+    {
+     "rank": 32,
+     "team": "Northeastern",
+     "w": 1,
+     "l": 8,
+     "t": 0,
+     "rating": 0.35362
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-23T10:53:12.208Z"
+  },
+  {
+   "key": "Basketball - Girls",
+   "label": "Girls Basketball",
+   "sport": "Basketball",
+   "gender": "Girls",
+   "d3": "Basketball - Girls",
+   "page": "https://powerranking.gimpsoftware.com/Rankings/Basketball%20-%20Girls3Ranking.html",
+   "cls": "6A",
+   "qualifiers": 14,
+   "total": 29,
+   "pmRank": 12,
+   "freeze": "Jan 27",
+   "pageAsOf": "2026-12-23 1:30 am",
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Wilson (3)",
+     "w": 6,
+     "l": 0,
+     "t": 0,
+     "rating": 0.834828
+    },
+    {
+     "rank": 2,
+     "team": "Dallastown",
+     "w": 5,
+     "l": 1,
+     "t": 0,
+     "rating": 0.806665
+    },
+    {
+     "rank": 3,
+     "team": "Central York",
+     "w": 7,
+     "l": 1,
+     "t": 0,
+     "rating": 0.79099
+    },
+    {
+     "rank": 4,
+     "team": "Governor Mifflin",
+     "w": 4,
+     "l": 1,
+     "t": 0,
+     "rating": 0.776421
+    },
+    {
+     "rank": 5,
+     "team": "Red Lion",
+     "w": 6,
+     "l": 2,
+     "t": 0,
+     "rating": 0.75728
+    },
+    {
+     "rank": 6,
+     "team": "Ephrata",
+     "w": 6,
+     "l": 1,
+     "t": 0,
+     "rating": 0.742719
+    },
+    {
+     "rank": 7,
+     "team": "Exeter Township",
+     "w": 6,
+     "l": 2,
+     "t": 0,
+     "rating": 0.737519
+    },
+    {
+     "rank": 8,
+     "team": "Mechanicsburg",
+     "w": 4,
+     "l": 1,
+     "t": 0,
+     "rating": 0.735822
+    },
+    {
+     "rank": 9,
+     "team": "Cedar Cliff",
+     "w": 7,
+     "l": 2,
+     "t": 0,
+     "rating": 0.729643
+    },
+    {
+     "rank": 10,
+     "team": "Cumberland Valley",
+     "w": 5,
+     "l": 2,
+     "t": 0,
+     "rating": 0.714651
+    },
+    {
+     "rank": 11,
+     "team": "Cedar Crest",
+     "w": 5,
+     "l": 2,
+     "t": 0,
+     "rating": 0.66839
+    },
+    {
+     "rank": 12,
+     "team": "Penn Manor",
+     "w": 5,
+     "l": 3,
+     "t": 0,
+     "rating": 0.666558,
+     "pm": true
+    },
+    {
+     "rank": 13,
+     "team": "Manheim Township",
+     "w": 4,
+     "l": 3,
+     "t": 0,
+     "rating": 0.648115
+    },
+    {
+     "rank": 14,
+     "team": "Harrisburg",
+     "w": 3,
+     "l": 3,
+     "t": 0,
+     "rating": 0.597414
+    },
+    {
+     "rank": 15,
+     "team": "Central Dauphin",
+     "w": 3,
+     "l": 3,
+     "t": 0,
+     "rating": 0.58253
+    },
+    {
+     "rank": 16,
+     "team": "Reading",
+     "w": 3,
+     "l": 5,
+     "t": 0,
+     "rating": 0.548879
+    },
+    {
+     "rank": 17,
+     "team": "Carlisle",
+     "w": 2,
+     "l": 3,
+     "t": 0,
+     "rating": 0.530499
+    },
+    {
+     "rank": 18,
+     "team": "J P McCaskey",
+     "w": 2,
+     "l": 5,
+     "t": 0,
+     "rating": 0.472698
+    },
+    {
+     "rank": 19,
+     "team": "Chambersburg Area",
+     "w": 2,
+     "l": 5,
+     "t": 0,
+     "rating": 0.455498
+    },
+    {
+     "rank": 20,
+     "team": "Muhlenberg",
+     "w": 1,
+     "l": 4,
+     "t": 0,
+     "rating": 0.446215
+    },
+    {
+     "rank": 21,
+     "team": "William Penn",
+     "w": 1,
+     "l": 5,
+     "t": 0,
+     "rating": 0.426928
+    },
+    {
+     "rank": 22,
+     "team": "South Western",
+     "w": 1,
+     "l": 8,
+     "t": 0,
+     "rating": 0.37793
+    },
+    {
+     "rank": 23,
+     "team": "Central Dauphin East",
+     "w": 1,
+     "l": 6,
+     "t": 0,
+     "rating": 0.376858
+    },
+    {
+     "rank": 24,
+     "team": "Elizabethtown",
+     "w": 1,
+     "l": 6,
+     "t": 0,
+     "rating": 0.375803
+    },
+    {
+     "rank": 25,
+     "team": "Waynesboro",
+     "w": 1,
+     "l": 5,
+     "t": 0,
+     "rating": 0.361242
+    },
+    {
+     "rank": 26,
+     "team": "Hempfield (3)",
+     "w": 1,
+     "l": 6,
+     "t": 0,
+     "rating": 0.359009
+    },
+    {
+     "rank": 27,
+     "team": "Conestoga Valley",
+     "w": 0,
+     "l": 8,
+     "t": 0,
+     "rating": 0.329284
+    },
+    {
+     "rank": 28,
+     "team": "Lebanon",
+     "w": 0,
+     "l": 8,
+     "t": 0,
+     "rating": 0.2783
+    },
+    {
+     "rank": 29,
+     "team": "York County School of Technology",
+     "w": 1,
+     "l": 7,
+     "t": 0,
+     "rating": 0.235557
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-23T10:53:12.208Z"
+  },
+  {
+   "key": "Wrestling - Boys",
+   "label": "Boys Wrestling",
+   "sport": "Wrestling",
+   "gender": "Boys",
+   "d3": "Wrestling - Boys",
+   "page": "https://powerranking.gimpsoftware.com/Rankings/Wrestling%20-%20Boys3Ranking.html",
+   "cls": "3A",
+   "qualifiers": 16,
+   "total": 62,
+   "pmRank": 9,
+   "freeze": "Jan 16",
+   "pageAsOf": "2026-12-22 11:20 pm",
+   "rows": [
+    {
+     "rank": 1,
+     "team": "Solanco",
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "rating": 0.836364
+    },
+    {
+     "rank": 2,
+     "team": "Donegal",
+     "w": 3,
+     "l": 0,
+     "t": 0,
+     "rating": 0.828233
+    },
+    {
+     "rank": 3,
+     "team": "Central Dauphin",
+     "w": 7,
+     "l": 0,
+     "t": 0,
+     "rating": 0.795243
+    },
+    {
+     "rank": 4,
+     "team": "Northern York",
+     "w": 8,
+     "l": 0,
+     "t": 0,
+     "rating": 0.775298
+    },
+    {
+     "rank": 5,
+     "team": "Warwick",
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "rating": 0.759423
+    },
+    {
+     "rank": 6,
+     "team": "Lower Dauphin",
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "rating": 0.755116
+    },
+    {
+     "rank": 7,
+     "team": "Hempfield (3)",
+     "w": 6,
+     "l": 1,
+     "t": 0,
+     "rating": 0.74891
+    },
+    {
+     "rank": 8,
+     "team": "Chambersburg Area",
+     "w": 6,
+     "l": 2,
+     "t": 0,
+     "rating": 0.709797
+    },
+    {
+     "rank": 9,
+     "team": "Penn Manor",
+     "w": 4,
+     "l": 1,
+     "t": 0,
+     "rating": 0.698021,
+     "pm": true
+    },
+    {
+     "rank": 10,
+     "team": "Mechanicsburg",
+     "w": 8,
+     "l": 2,
+     "t": 0,
+     "rating": 0.694891
+    },
+    {
+     "rank": 11,
+     "team": "Exeter Township",
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "rating": 0.693814
+    },
+    {
+     "rank": 12,
+     "team": "Palmyra",
+     "w": 6,
+     "l": 2,
+     "t": 0,
+     "rating": 0.693742
+    },
+    {
+     "rank": 13,
+     "team": "Eastern Lebanon County",
+     "w": 4,
+     "l": 2,
+     "t": 0,
+     "rating": 0.67137
+    },
+    {
+     "rank": 14,
+     "team": "Conrad Weiser",
+     "w": 4,
+     "l": 1,
+     "t": 0,
+     "rating": 0.658015
+    },
+    {
+     "rank": 15,
+     "team": "Spring Grove Area",
+     "w": 6,
+     "l": 3,
+     "t": 0,
+     "rating": 0.646
+    },
+    {
+     "rank": 16,
+     "team": "Northern Lebanon",
+     "w": 6,
+     "l": 4,
+     "t": 0,
+     "rating": 0.619719
+    },
+    {
+     "rank": 17,
+     "team": "Dallastown",
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "rating": 0.613642
+    },
+    {
+     "rank": 18,
+     "team": "J P McCaskey",
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "rating": 0.610546
+    },
+    {
+     "rank": 19,
+     "team": "Governor Mifflin",
+     "w": 5,
+     "l": 3,
+     "t": 0,
+     "rating": 0.605959
+    },
+    {
+     "rank": 20,
+     "team": "Garden Spot",
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "rating": 0.602601
+    },
+    {
+     "rank": 21,
+     "team": "Cocalico",
+     "w": 3,
+     "l": 2,
+     "t": 0,
+     "rating": 0.599444
+    },
+    {
+     "rank": 22,
+     "team": "Gettysburg",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "rating": 0.5894
+    },
+    {
+     "rank": 23,
+     "team": "Central York",
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "rating": 0.587669
+    },
+    {
+     "rank": 24,
+     "team": "Susquehannock",
+     "w": 7,
+     "l": 3,
+     "t": 0,
+     "rating": 0.583051
+    },
+    {
+     "rank": 25,
+     "team": "Milton Hershey",
+     "w": 6,
+     "l": 3,
+     "t": 0,
+     "rating": 0.582669
+    },
+    {
+     "rank": 26,
+     "team": "Daniel Boone",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "rating": 0.569891
+    },
+    {
+     "rank": 27,
+     "team": "Lampeter Strasburg",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "rating": 0.569773
+    },
+    {
+     "rank": 28,
+     "team": "Carlisle",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "rating": 0.567022
+    },
+    {
+     "rank": 29,
+     "team": "Twin Valley",
+     "w": 5,
+     "l": 5,
+     "t": 0,
+     "rating": 0.548731
+    },
+    {
+     "rank": 30,
+     "team": "Northeastern",
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "rating": 0.546119
+    },
+    {
+     "rank": 31,
+     "team": "Ephrata",
+     "w": 3,
+     "l": 4,
+     "t": 0,
+     "rating": 0.537987
+    },
+    {
+     "rank": 32,
+     "team": "East Pennsboro",
+     "w": 4,
+     "l": 3,
+     "t": 0,
+     "rating": 0.528815
+    },
+    {
+     "rank": 33,
+     "team": "Wilson (3)",
+     "w": 3,
+     "l": 3,
+     "t": 0,
+     "rating": 0.52876
+    },
+    {
+     "rank": 34,
+     "team": "Elizabethtown",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "rating": 0.52205
+    },
+    {
+     "rank": 35,
+     "team": "York Suburban",
+     "w": 4,
+     "l": 5,
+     "t": 0,
+     "rating": 0.500421
+    },
+    {
+     "rank": 36,
+     "team": "Big Spring",
+     "w": 4,
+     "l": 5,
+     "t": 0,
+     "rating": 0.495823
+    },
+    {
+     "rank": 37,
+     "team": "South Western",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "rating": 0.490385
+    },
+    {
+     "rank": 38,
+     "team": "Greencastle Antrim",
+     "w": 3,
+     "l": 5,
+     "t": 0,
+     "rating": 0.469226
+    },
+    {
+     "rank": 39,
+     "team": "Conestoga Valley",
+     "w": 1,
+     "l": 4,
+     "t": 0,
+     "rating": 0.456154
+    },
+    {
+     "rank": 40,
+     "team": "Muhlenberg",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "rating": 0.45008
+    },
+    {
+     "rank": 41,
+     "team": "Oley Valley",
+     "w": 3,
+     "l": 7,
+     "t": 0,
+     "rating": 0.419646
+    },
+    {
+     "rank": 42,
+     "team": "Susquehanna Township",
+     "w": 2,
+     "l": 7,
+     "t": 0,
+     "rating": 0.382402
+    },
+    {
+     "rank": 43,
+     "team": "New Oxford",
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "rating": 0.369596
+    },
+    {
+     "rank": 44,
+     "team": "Lebanon",
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "rating": 0.363838
+    },
+    {
+     "rank": 45,
+     "team": "Cumberland Valley",
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "rating": 0.361957
+    },
+    {
+     "rank": 46,
+     "team": "Reading",
+     "w": 1,
+     "l": 9,
+     "t": 0,
+     "rating": 0.351325
+    },
+    {
+     "rank": 47,
+     "team": "Manheim Township",
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "rating": 0.315584
+    },
+    {
+     "rank": 48,
+     "team": "Central Dauphin East",
+     "w": 0,
+     "l": 6,
+     "t": 0,
+     "rating": 0.30977
+    },
+    {
+     "rank": 49,
+     "team": "Shippensburg",
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "rating": 0.306949
+    },
+    {
+     "rank": 50,
+     "team": "Hershey",
+     "w": 0,
+     "l": 4,
+     "t": 0,
+     "rating": 0.29822
+    },
+    {
+     "rank": 51,
+     "team": "Red Land",
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "rating": 0.287349
+    },
+    {
+     "rank": 52,
+     "team": "West York",
+     "w": 1,
+     "l": 7,
+     "t": 0,
+     "rating": 0.269349
+    },
+    {
+     "rank": 53,
+     "team": "Manheim Central",
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "rating": 0.265385
+    },
+    {
+     "rank": 54,
+     "team": "James Buchanan",
+     "w": 1,
+     "l": 8,
+     "t": 0,
+     "rating": 0.257642
+    },
+    {
+     "rank": 55,
+     "team": "Cedar Crest",
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "rating": 0.256667
+    },
+    {
+     "rank": 56,
+     "team": "Red Lion",
+     "w": 0,
+     "l": 7,
+     "t": 0,
+     "rating": 0.252
+    },
+    {
+     "rank": 57,
+     "team": "Cedar Cliff",
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "rating": 0.238158
+    },
+    {
+     "rank": 58,
+     "team": "Middletown",
+     "w": 0,
+     "l": 3,
+     "t": 0,
+     "rating": 0.229737
+    },
+    {
+     "rank": 59,
+     "team": "Dover",
+     "w": 0,
+     "l": 3,
+     "t": 0,
+     "rating": 0.224176
+    },
+    {
+     "rank": 60,
+     "team": "Waynesboro",
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "rating": 0.219512
+    },
+    {
+     "rank": 61,
+     "team": "York County School of Technology",
+     "w": 0,
+     "l": 3,
+     "t": 0,
+     "rating": 0.18944
+    },
+    {
+     "rank": 62,
+     "team": "Harrisburg",
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "rating": 0.127461
+    }
+   ],
+   "empty": false,
+   "asOf": "2026-12-23T10:53:12.208Z"
+  }
+ ]
 }

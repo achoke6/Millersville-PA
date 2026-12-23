@@ -1,54 +1,38 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Tuesday, December 22, 2026 at 11:40 AM (Kyle Elliott, Meteorologist)",
+    "issued": "Wednesday, December 23, 2026 at 08:24 AM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
-        "period": "This afternoon",
-        "text": "Pleasant with sunshine filtered through high clouds. High: 48-52"
+        "period": "Today",
+        "text": "Cloudy, turning warm and breezy with passing showers. High: 58-62"
       },
       {
         "period": "Tonight",
-        "text": "Mainly clear this evening, then increasing clouds overnight. Low: 32-36"
-      },
-      {
-        "period": "Wednesday",
-        "text": "Mostly cloudy, warm and turning breezy with rain arriving in the afternoon. High: 58-62"
-      },
-      {
-        "period": "Wednesday Night",
-        "text": "Cloudy, windy and warm with periods of heavy rain. Low: 56-60"
+        "text": "Overcast, windy and warm with periods of rain, some heavy at times. Low: 56-60"
       },
       {
         "period": "Thursday",
         "text": "Cloudy, breezy, warm and humid with periods of rain. High: 64-68"
+      },
+      {
+        "period": "Thursday Night",
+        "text": "Mostly cloudy, breezy and turning colder with light rain ending late. Low: 32-36"
+      },
+      {
+        "period": "Friday",
+        "text": "Turning out mostly sunny, blustery and cold. High: 38-42"
       }
     ]
   },
   "sevenDay": {
-    "issued": "Tuesday, December 22, 2026 at 08:23 AM (Kyle Elliott)",
+    "issued": "Wednesday, December 23, 2026 at 08:48 AM (Kyle Elliott)",
     "days": [
       {
-        "period": "Tuesday",
-        "sky": "Clouds & Sun",
-        "weather": "Pleasant",
-        "pop": "<10%",
-        "temp": "50",
-        "conf": "5"
-      },
-      {
-        "period": "Tuesday night",
-        "sky": "Increasing Clouds",
-        "weather": "Fair",
-        "pop": "<10%",
-        "temp": "34",
-        "conf": "5"
-      },
-      {
         "period": "Wednesday",
-        "sky": "Mostly Cloudy",
-        "weather": "Rain Developing",
-        "pop": "90%",
+        "sky": "Cloudy",
+        "weather": "Passing Showers",
+        "pop": ">90%",
         "temp": "60",
         "conf": "5"
       },
@@ -66,13 +50,13 @@
         "weather": "Periods of Rain",
         "pop": ">90%",
         "temp": "66",
-        "conf": "4"
+        "conf": "5"
       },
       {
         "period": "Thursday night",
         "sky": "Mostly Cloudy",
         "weather": "Rain Ending",
-        "pop": "90%",
+        "pop": ">90%",
         "temp": "34",
         "conf": "4"
       },
@@ -94,11 +78,11 @@
       },
       {
         "period": "Saturday",
-        "sky": "Partly Sunny",
+        "sky": "Mostly Sunny",
         "weather": "Milder",
         "pop": "<10%",
         "temp": "48",
-        "conf": "3"
+        "conf": "4"
       },
       {
         "period": "Saturday night",
@@ -106,21 +90,37 @@
         "weather": "Fair",
         "pop": "<10%",
         "temp": "30",
-        "conf": "3"
+        "conf": "4"
       },
       {
         "period": "Sunday",
         "sky": "Mostly Cloudy",
         "weather": "Seasonable",
-        "pop": "20%",
-        "temp": "mid 40s",
+        "pop": "<10%",
+        "temp": "45",
+        "conf": "3"
+      },
+      {
+        "period": "Sunday night",
+        "sky": "Mostly Cloudy",
+        "weather": "Chance of Rain",
+        "pop": "30%",
+        "temp": "34",
         "conf": "3"
       },
       {
         "period": "Monday",
         "sky": "Variably Cloudy",
-        "weather": "Breezy",
+        "weather": "Blustery",
         "pop": "20%",
+        "temp": "low 40s",
+        "conf": "3"
+      },
+      {
+        "period": "Tuesday",
+        "sky": "Clouds & Sun",
+        "weather": "Seasonable",
+        "pop": "<10%",
         "temp": "low 40s",
         "conf": "3"
       }
@@ -128,69 +128,69 @@
   },
   "observations": [
     {
-      "time": "14:00",
-      "temp": "50",
-      "dewpoint": "20",
-      "rh": "31",
-      "windDir": "SSE",
-      "windSpeed": "4",
-      "precip": "0.00",
-      "visibility": "11.9",
-      "condition": "None"
-    },
-    {
-      "time": "13:00",
-      "temp": "50",
-      "dewpoint": "23",
-      "rh": "35",
-      "windDir": "SW",
-      "windSpeed": "4",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "12:00",
-      "temp": "48",
-      "dewpoint": "24",
-      "rh": "39",
-      "windDir": "SE",
+      "time": "08:00",
+      "temp": "44",
+      "dewpoint": "38",
+      "rh": "80",
+      "windDir": "NE",
       "windSpeed": "3",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
     },
     {
-      "time": "11:00",
-      "temp": "45",
-      "dewpoint": "23",
-      "rh": "42",
-      "windDir": "SE",
-      "windSpeed": "7",
+      "time": "07:00",
+      "temp": "43",
+      "dewpoint": "37",
+      "rh": "79",
+      "windDir": "NE",
+      "windSpeed": "1",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
     },
     {
-      "time": "10:00",
+      "time": "06:00",
       "temp": "40",
-      "dewpoint": "24",
-      "rh": "51",
+      "dewpoint": "36",
+      "rh": "82",
       "windDir": "E",
       "windSpeed": "3",
       "precip": "0.00",
       "visibility": "12 +",
+      "condition": "Light Showers Rain"
+    },
+    {
+      "time": "05:00",
+      "temp": "41",
+      "dewpoint": "35",
+      "rh": "77",
+      "windDir": "NE",
+      "windSpeed": "2",
+      "precip": "0.00",
+      "visibility": "12 +",
       "condition": "None"
     },
     {
-      "time": "09:00",
-      "temp": "37",
-      "dewpoint": "28",
-      "rh": "69",
-      "windDir": "N",
+      "time": "04:00",
+      "temp": "40",
+      "dewpoint": "34",
+      "rh": "77",
+      "windDir": "NNE",
       "windSpeed": "1",
       "precip": "0.00",
-      "visibility": "11.4",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "03:00",
+      "temp": "41",
+      "dewpoint": "33",
+      "rh": "75",
+      "windDir": "NNE",
+      "windSpeed": "3",
+      "precip": "0.00",
+      "visibility": "12 +",
       "condition": "None"
     }
   ],
@@ -427,6 +427,17 @@
         "windSpeed": "19",
         "windTime": "12:03",
         "rain": "0.00"
+      },
+      {
+        "date": "12/22",
+        "max": "51",
+        "maxTime": "13:24",
+        "min": "27",
+        "minTime": "07:01",
+        "windDir": "87",
+        "windSpeed": "13",
+        "windTime": "10:36",
+        "rain": "0.00"
       }
     ],
     "totalRain": "2.05",
@@ -477,5 +488,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-22T19:54:16.169Z"
+  "updated": "2026-12-23T13:51:23.205Z"
 }

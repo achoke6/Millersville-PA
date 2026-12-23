@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-23T17:53:08.993Z",
- "triedAt": "2026-12-23T20:53:27.754Z",
+ "fetchedAt": "2026-12-23T21:52:56.299Z",
+ "triedAt": "2026-12-23T21:52:56.299Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -13,9 +13,9 @@
    "cls": "6A",
    "qualifiers": 16,
    "total": 32,
-   "pmRank": 15,
+   "pmRank": 14,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-23 12:38 pm",
+   "pageAsOf": "2026-12-23 4:22 pm",
    "rows": [
     {
      "rank": 1,
@@ -23,7 +23,7 @@
      "w": 5,
      "l": 1,
      "t": 0,
-     "rating": 0.785194
+     "rating": 0.779343
     },
     {
      "rank": 2,
@@ -31,79 +31,79 @@
      "w": 6,
      "l": 1,
      "t": 0,
-     "rating": 0.782038
+     "rating": 0.779001
     },
     {
      "rank": 3,
-     "team": "Elizabethtown",
-     "w": 7,
-     "l": 1,
-     "t": 0,
-     "rating": 0.749487
-    },
-    {
-     "rank": 4,
      "team": "Wilson (3)",
      "w": 6,
      "l": 2,
      "t": 0,
-     "rating": 0.748063
+     "rating": 0.750591
     },
     {
-     "rank": 5,
-     "team": "Spring Grove Area",
+     "rank": 4,
+     "team": "Elizabethtown",
      "w": 7,
      "l": 1,
      "t": 0,
-     "rating": 0.739817
+     "rating": 0.748289
     },
     {
-     "rank": 6,
+     "rank": 5,
      "team": "Manheim Township",
      "w": 6,
      "l": 2,
      "t": 0,
-     "rating": 0.734565
+     "rating": 0.737526
+    },
+    {
+     "rank": 6,
+     "team": "Spring Grove Area",
+     "w": 7,
+     "l": 1,
+     "t": 0,
+     "rating": 0.737411
     },
     {
      "rank": 7,
+     "team": "Chambersburg Area",
+     "w": 6,
+     "l": 2,
+     "t": 0,
+     "rating": 0.724189
+    },
+    {
+     "rank": 8,
      "team": "William Penn",
      "w": 5,
      "l": 2,
      "t": 0,
-     "rating": 0.727353
-    },
-    {
-     "rank": 8,
-     "team": "Chambersburg Area",
-     "w": 5,
-     "l": 2,
-     "t": 0,
-     "rating": 0.711689
+     "rating": 0.723924
     },
     {
      "rank": 9,
+     "team": "Central Dauphin",
+     "w": 4,
+     "l": 2,
+     "t": 0,
+     "rating": 0.70179
+    },
+    {
+     "rank": 10,
      "team": "Lower Dauphin",
      "w": 4,
      "l": 2,
      "t": 0,
-     "rating": 0.684394
+     "rating": 0.682834
     },
     {
-     "rank": 10,
+     "rank": 11,
      "team": "Central York",
      "w": 6,
      "l": 4,
      "t": 0,
-     "rating": 0.673881
-    },
-    {
-     "rank": 11,
-     "team": "Central Dauphin",
-     "w": 3,
-     "l": 2,
-     "t": 0,
-     "rating": 0.670484
+     "rating": 0.673712
     },
     {
      "rank": 12,
@@ -111,7 +111,7 @@
      "w": 3,
      "l": 2,
      "t": 0,
-     "rating": 0.664028
+     "rating": 0.665603
     },
     {
      "rank": 13,
@@ -119,32 +119,32 @@
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.658696
+     "rating": 0.655501
     },
     {
      "rank": 14,
-     "team": "Red Lion",
-     "w": 5,
-     "l": 4,
-     "t": 0,
-     "rating": 0.649325
-    },
-    {
-     "rank": 15,
      "team": "Penn Manor",
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.633451,
+     "rating": 0.636699,
      "pm": true
     },
     {
-     "rank": 16,
+     "rank": 15,
      "team": "Cedar Cliff",
      "w": 3,
      "l": 3,
      "t": 0,
-     "rating": 0.63068
+     "rating": 0.631933
+    },
+    {
+     "rank": 16,
+     "team": "Red Lion",
+     "w": 5,
+     "l": 5,
+     "t": 0,
+     "rating": 0.622782
     },
     {
      "rank": 17,
@@ -152,7 +152,7 @@
      "w": 4,
      "l": 4,
      "t": 0,
-     "rating": 0.617333
+     "rating": 0.620129
     },
     {
      "rank": 18,
@@ -160,23 +160,23 @@
      "w": 4,
      "l": 5,
      "t": 0,
-     "rating": 0.612162
+     "rating": 0.617389
     },
     {
      "rank": 19,
-     "team": "Ephrata",
-     "w": 4,
-     "l": 4,
-     "t": 0,
-     "rating": 0.592575
-    },
-    {
-     "rank": 20,
      "team": "Exeter Township",
      "w": 3,
      "l": 4,
      "t": 0,
-     "rating": 0.576682
+     "rating": 0.577925
+    },
+    {
+     "rank": 20,
+     "team": "Ephrata",
+     "w": 4,
+     "l": 5,
+     "t": 0,
+     "rating": 0.559123
     },
     {
      "rank": 21,
@@ -184,10 +184,18 @@
      "w": 3,
      "l": 4,
      "t": 0,
-     "rating": 0.552969
+     "rating": 0.557075
     },
     {
      "rank": 22,
+     "team": "Hempfield (3)",
+     "w": 3,
+     "l": 5,
+     "t": 0,
+     "rating": 0.556323
+    },
+    {
+     "rank": 23,
      "team": "Mechanicsburg",
      "w": 2,
      "l": 4,
@@ -195,28 +203,20 @@
      "rating": 0.545928
     },
     {
-     "rank": 23,
+     "rank": 24,
      "team": "Central Dauphin East",
      "w": 2,
-     "l": 5,
+     "l": 6,
      "t": 0,
-     "rating": 0.532547
+     "rating": 0.513741
     },
     {
-     "rank": 24,
+     "rank": 25,
      "team": "Cumberland Valley",
      "w": 2,
      "l": 5,
      "t": 0,
-     "rating": 0.505226
-    },
-    {
-     "rank": 25,
-     "team": "Hempfield (3)",
-     "w": 2,
-     "l": 5,
-     "t": 0,
-     "rating": 0.500343
+     "rating": 0.508838
     },
     {
      "rank": 26,
@@ -224,7 +224,7 @@
      "w": 2,
      "l": 6,
      "t": 0,
-     "rating": 0.459953
+     "rating": 0.460008
     },
     {
      "rank": 27,
@@ -232,7 +232,7 @@
      "w": 3,
      "l": 5,
      "t": 0,
-     "rating": 0.450321
+     "rating": 0.451625
     },
     {
      "rank": 28,
@@ -240,7 +240,7 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.403096
+     "rating": 0.405349
     },
     {
      "rank": 29,
@@ -248,7 +248,7 @@
      "w": 1,
      "l": 7,
      "t": 0,
-     "rating": 0.394969
+     "rating": 0.391693
     },
     {
      "rank": 30,
@@ -256,7 +256,7 @@
      "w": 1,
      "l": 8,
      "t": 0,
-     "rating": 0.389267
+     "rating": 0.387039
     },
     {
      "rank": 31,
@@ -264,7 +264,7 @@
      "w": 1,
      "l": 5,
      "t": 0,
-     "rating": 0.356867
+     "rating": 0.358574
     },
     {
      "rank": 32,
@@ -272,12 +272,11 @@
      "w": 1,
      "l": 8,
      "t": 0,
-     "rating": 0.349843
+     "rating": 0.346196
     }
    ],
    "empty": false,
-   "asOf": "2026-12-23T17:53:08.993Z",
-   "carried": true
+   "asOf": "2026-12-23T21:52:56.299Z"
   },
   {
    "key": "Basketball - Girls",
@@ -291,7 +290,7 @@
    "total": 29,
    "pmRank": 12,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-23 12:37 pm",
+   "pageAsOf": "2026-12-23 4:35 pm",
    "rows": [
     {
      "rank": 1,
@@ -299,7 +298,7 @@
      "w": 6,
      "l": 0,
      "t": 0,
-     "rating": 0.837932
+     "rating": 0.830965
     },
     {
      "rank": 2,
@@ -307,7 +306,7 @@
      "w": 5,
      "l": 1,
      "t": 0,
-     "rating": 0.806665
+     "rating": 0.807706
     },
     {
      "rank": 3,
@@ -315,7 +314,7 @@
      "w": 7,
      "l": 1,
      "t": 0,
-     "rating": 0.793271
+     "rating": 0.794539
     },
     {
      "rank": 4,
@@ -323,7 +322,7 @@
      "w": 5,
      "l": 1,
      "t": 0,
-     "rating": 0.791663
+     "rating": 0.782176
     },
     {
      "rank": 5,
@@ -331,15 +330,15 @@
      "w": 6,
      "l": 2,
      "t": 0,
-     "rating": 0.756347
+     "rating": 0.757453
     },
     {
      "rank": 6,
      "team": "Ephrata",
-     "w": 6,
+     "w": 7,
      "l": 1,
      "t": 0,
-     "rating": 0.742534
+     "rating": 0.742766
     },
     {
      "rank": 7,
@@ -347,7 +346,7 @@
      "w": 6,
      "l": 2,
      "t": 0,
-     "rating": 0.739739
+     "rating": 0.7334
     },
     {
      "rank": 8,
@@ -359,19 +358,19 @@
     },
     {
      "rank": 9,
-     "team": "Cedar Cliff",
-     "w": 7,
-     "l": 2,
-     "t": 0,
-     "rating": 0.721126
-    },
-    {
-     "rank": 10,
      "team": "Cumberland Valley",
      "w": 5,
      "l": 2,
      "t": 0,
-     "rating": 0.719204
+     "rating": 0.72056
+    },
+    {
+     "rank": 10,
+     "team": "Cedar Cliff",
+     "w": 7,
+     "l": 2,
+     "t": 0,
+     "rating": 0.719606
     },
     {
      "rank": 11,
@@ -379,7 +378,7 @@
      "w": 5,
      "l": 2,
      "t": 0,
-     "rating": 0.674684
+     "rating": 0.676612
     },
     {
      "rank": 12,
@@ -387,7 +386,7 @@
      "w": 5,
      "l": 3,
      "t": 0,
-     "rating": 0.672578,
+     "rating": 0.6723,
      "pm": true
     },
     {
@@ -396,7 +395,7 @@
      "w": 5,
      "l": 3,
      "t": 0,
-     "rating": 0.671397
+     "rating": 0.671155
     },
     {
      "rank": 14,
@@ -404,15 +403,15 @@
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.635779
+     "rating": 0.636043
     },
     {
      "rank": 15,
      "team": "Central Dauphin",
-     "w": 3,
+     "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.586845
+     "rating": 0.620894
     },
     {
      "rank": 16,
@@ -420,7 +419,7 @@
      "w": 3,
      "l": 5,
      "t": 0,
-     "rating": 0.553621
+     "rating": 0.547034
     },
     {
      "rank": 17,
@@ -428,7 +427,7 @@
      "w": 2,
      "l": 3,
      "t": 0,
-     "rating": 0.535195
+     "rating": 0.536146
     },
     {
      "rank": 18,
@@ -436,31 +435,31 @@
      "w": 2,
      "l": 5,
      "t": 0,
-     "rating": 0.475117
+     "rating": 0.472179
     },
     {
      "rank": 19,
      "team": "Chambersburg Area",
      "w": 2,
-     "l": 5,
+     "l": 6,
      "t": 0,
-     "rating": 0.455601
+     "rating": 0.436787
     },
     {
      "rank": 20,
-     "team": "Muhlenberg",
-     "w": 1,
-     "l": 4,
-     "t": 0,
-     "rating": 0.448979
-    },
-    {
-     "rank": 21,
      "team": "William Penn",
      "w": 1,
      "l": 5,
      "t": 0,
-     "rating": 0.428289
+     "rating": 0.426437
+    },
+    {
+     "rank": 21,
+     "team": "Muhlenberg",
+     "w": 1,
+     "l": 6,
+     "t": 0,
+     "rating": 0.411141
     },
     {
      "rank": 22,
@@ -468,7 +467,7 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.377832
+     "rating": 0.377886
     },
     {
      "rank": 23,
@@ -480,19 +479,19 @@
     },
     {
      "rank": 24,
-     "team": "Elizabethtown",
-     "w": 1,
-     "l": 7,
-     "t": 0,
-     "rating": 0.36615
-    },
-    {
-     "rank": 25,
      "team": "Hempfield (3)",
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.363427
+     "rating": 0.366548
+    },
+    {
+     "rank": 25,
+     "team": "Elizabethtown",
+     "w": 1,
+     "l": 7,
+     "t": 0,
+     "rating": 0.366535
     },
     {
      "rank": 26,
@@ -500,7 +499,7 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.346958
+     "rating": 0.34485
     },
     {
      "rank": 27,
@@ -508,7 +507,7 @@
      "w": 0,
      "l": 8,
      "t": 0,
-     "rating": 0.326763
+     "rating": 0.325256
     },
     {
      "rank": 28,
@@ -516,7 +515,7 @@
      "w": 0,
      "l": 8,
      "t": 0,
-     "rating": 0.278528
+     "rating": 0.279843
     },
     {
      "rank": 29,
@@ -524,12 +523,11 @@
      "w": 1,
      "l": 7,
      "t": 0,
-     "rating": 0.236102
+     "rating": 0.237573
     }
    ],
    "empty": false,
-   "asOf": "2026-12-23T17:53:08.993Z",
-   "carried": true
+   "asOf": "2026-12-23T21:52:56.299Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -541,9 +539,9 @@
    "cls": "3A",
    "qualifiers": 16,
    "total": 62,
-   "pmRank": 9,
+   "pmRank": 8,
    "freeze": "Jan 16",
-   "pageAsOf": "2026-12-23 11:36 am",
+   "pageAsOf": "2026-12-23 4:48 pm",
    "rows": [
     {
      "rank": 1,
@@ -559,7 +557,7 @@
      "w": 3,
      "l": 0,
      "t": 0,
-     "rating": 0.84263
+     "rating": 0.8332
     },
     {
      "rank": 3,
@@ -571,68 +569,68 @@
     },
     {
      "rank": 4,
-     "team": "Warwick",
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "rating": 0.785052
-    },
-    {
-     "rank": 5,
      "team": "Northern York",
      "w": 8,
      "l": 0,
      "t": 0,
-     "rating": 0.772066
+     "rating": 0.769491
     },
     {
-     "rank": 6,
+     "rank": 5,
      "team": "Lower Dauphin",
      "w": 2,
      "l": 0,
      "t": 0,
-     "rating": 0.755116
+     "rating": 0.752294
     },
     {
-     "rank": 7,
+     "rank": 6,
      "team": "Hempfield (3)",
      "w": 6,
      "l": 1,
      "t": 0,
-     "rating": 0.751657
+     "rating": 0.747793
     },
     {
-     "rank": 8,
+     "rank": 7,
      "team": "Chambersburg Area",
      "w": 6,
      "l": 2,
      "t": 0,
-     "rating": 0.709797
+     "rating": 0.700763
     },
     {
-     "rank": 9,
+     "rank": 8,
      "team": "Penn Manor",
      "w": 4,
      "l": 1,
      "t": 0,
-     "rating": 0.703053,
+     "rating": 0.693682,
      "pm": true
     },
     {
-     "rank": 10,
+     "rank": 9,
      "team": "Mechanicsburg",
      "w": 8,
      "l": 2,
      "t": 0,
-     "rating": 0.694452
+     "rating": 0.691364
     },
     {
-     "rank": 11,
+     "rank": 10,
      "team": "Palmyra",
      "w": 6,
      "l": 2,
      "t": 0,
-     "rating": 0.693742
+     "rating": 0.686961
+    },
+    {
+     "rank": 11,
+     "team": "Harrisburg",
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "rating": 0.685149
     },
     {
      "rank": 12,
@@ -640,7 +638,7 @@
      "w": 1,
      "l": 0,
      "t": 0,
-     "rating": 0.687438
+     "rating": 0.678919
     },
     {
      "rank": 13,
@@ -648,7 +646,7 @@
      "w": 4,
      "l": 2,
      "t": 0,
-     "rating": 0.677256
+     "rating": 0.667528
     },
     {
      "rank": 14,
@@ -656,7 +654,7 @@
      "w": 4,
      "l": 1,
      "t": 0,
-     "rating": 0.662887
+     "rating": 0.657764
     },
     {
      "rank": 15,
@@ -692,14 +690,6 @@
     },
     {
      "rank": 19,
-     "team": "J P McCaskey",
-     "w": 3,
-     "l": 1,
-     "t": 0,
-     "rating": 0.617693
-    },
-    {
-     "rank": 20,
      "team": "Dallastown",
      "w": 2,
      "l": 1,
@@ -707,20 +697,28 @@
      "rating": 0.613642
     },
     {
-     "rank": 21,
-     "team": "Cocalico",
+     "rank": 20,
+     "team": "J P McCaskey",
      "w": 3,
-     "l": 2,
+     "l": 1,
      "t": 0,
-     "rating": 0.60743
+     "rating": 0.609622
     },
     {
-     "rank": 22,
+     "rank": 21,
      "team": "Elizabethtown",
      "w": 2,
      "l": 1,
      "t": 0,
-     "rating": 0.60731
+     "rating": 0.603666
+    },
+    {
+     "rank": 22,
+     "team": "Cocalico",
+     "w": 3,
+     "l": 2,
+     "t": 0,
+     "rating": 0.599126
     },
     {
      "rank": 23,
@@ -740,14 +738,6 @@
     },
     {
      "rank": 25,
-     "team": "Milton Hershey",
-     "w": 6,
-     "l": 3,
-     "t": 0,
-     "rating": 0.583538
-    },
-    {
-     "rank": 26,
      "team": "Susquehannock",
      "w": 7,
      "l": 3,
@@ -755,12 +745,20 @@
      "rating": 0.583051
     },
     {
-     "rank": 27,
+     "rank": 26,
      "team": "Lampeter Strasburg",
      "w": 1,
      "l": 1,
      "t": 0,
      "rating": 0.580214
+    },
+    {
+     "rank": 27,
+     "team": "Milton Hershey",
+     "w": 6,
+     "l": 3,
+     "t": 0,
+     "rating": 0.580018
     },
     {
      "rank": 28,
@@ -772,14 +770,22 @@
     },
     {
      "rank": 29,
+     "team": "Warwick",
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "rating": 0.574052
+    },
+    {
+     "rank": 30,
      "team": "Carlisle",
      "w": 1,
      "l": 1,
      "t": 0,
-     "rating": 0.567022
+     "rating": 0.562945
     },
     {
-     "rank": 30,
+     "rank": 31,
      "team": "Northeastern",
      "w": 2,
      "l": 1,
@@ -787,7 +793,7 @@
      "rating": 0.546119
     },
     {
-     "rank": 31,
+     "rank": 32,
      "team": "Twin Valley",
      "w": 5,
      "l": 5,
@@ -795,20 +801,12 @@
      "rating": 0.542473
     },
     {
-     "rank": 32,
-     "team": "Ephrata",
-     "w": 3,
-     "l": 4,
-     "t": 0,
-     "rating": 0.540096
-    },
-    {
      "rank": 33,
      "team": "East Pennsboro",
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.525884
+     "rating": 0.5292
     },
     {
      "rank": 34,
@@ -816,10 +814,18 @@
      "w": 1,
      "l": 2,
      "t": 0,
-     "rating": 0.524205
+     "rating": 0.511736
     },
     {
      "rank": 35,
+     "team": "Ephrata",
+     "w": 3,
+     "l": 5,
+     "t": 0,
+     "rating": 0.504341
+    },
+    {
+     "rank": 36,
      "team": "York Suburban",
      "w": 4,
      "l": 5,
@@ -827,15 +833,15 @@
      "rating": 0.50317
     },
     {
-     "rank": 36,
+     "rank": 37,
      "team": "Big Spring",
      "w": 4,
      "l": 5,
      "t": 0,
-     "rating": 0.493138
+     "rating": 0.493614
     },
     {
-     "rank": 37,
+     "rank": 38,
      "team": "South Western",
      "w": 1,
      "l": 1,
@@ -843,7 +849,7 @@
      "rating": 0.490385
     },
     {
-     "rank": 38,
+     "rank": 39,
      "team": "Wilson (3)",
      "w": 3,
      "l": 4,
@@ -851,31 +857,31 @@
      "rating": 0.489303
     },
     {
-     "rank": 39,
-     "team": "Manheim Central",
-     "w": 1,
-     "l": 2,
-     "t": 0,
-     "rating": 0.474818
-    },
-    {
      "rank": 40,
-     "team": "Greencastle Antrim",
-     "w": 3,
-     "l": 5,
-     "t": 0,
-     "rating": 0.46884
-    },
-    {
-     "rank": 41,
      "team": "Conestoga Valley",
      "w": 1,
      "l": 4,
      "t": 0,
-     "rating": 0.460969
+     "rating": 0.46714
+    },
+    {
+     "rank": 41,
+     "team": "Greencastle Antrim",
+     "w": 3,
+     "l": 5,
+     "t": 0,
+     "rating": 0.466178
     },
     {
      "rank": 42,
+     "team": "Manheim Central",
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "rating": 0.465163
+    },
+    {
+     "rank": 43,
      "team": "Muhlenberg",
      "w": 1,
      "l": 1,
@@ -883,7 +889,7 @@
      "rating": 0.454456
     },
     {
-     "rank": 43,
+     "rank": 44,
      "team": "Oley Valley",
      "w": 3,
      "l": 7,
@@ -891,23 +897,23 @@
      "rating": 0.415982
     },
     {
-     "rank": 44,
+     "rank": 45,
      "team": "Susquehanna Township",
      "w": 2,
      "l": 7,
      "t": 0,
-     "rating": 0.385951
+     "rating": 0.387109
     },
     {
-     "rank": 45,
+     "rank": 46,
      "team": "Lebanon",
      "w": 1,
      "l": 2,
      "t": 0,
-     "rating": 0.379991
+     "rating": 0.376114
     },
     {
-     "rank": 46,
+     "rank": 47,
      "team": "New Oxford",
      "w": 1,
      "l": 3,
@@ -915,7 +921,7 @@
      "rating": 0.369596
     },
     {
-     "rank": 47,
+     "rank": 48,
      "team": "Cumberland Valley",
      "w": 0,
      "l": 1,
@@ -923,60 +929,52 @@
      "rating": 0.361957
     },
     {
-     "rank": 48,
+     "rank": 49,
      "team": "Reading",
      "w": 1,
      "l": 9,
      "t": 0,
-     "rating": 0.350458
-    },
-    {
-     "rank": 49,
-     "team": "Central Dauphin East",
-     "w": 0,
-     "l": 6,
-     "t": 0,
-     "rating": 0.30977
+     "rating": 0.352264
     },
     {
      "rank": 50,
+     "team": "Central Dauphin East",
+     "w": 0,
+     "l": 7,
+     "t": 0,
+     "rating": 0.30625
+    },
+    {
+     "rank": 51,
      "team": "Shippensburg",
      "w": 0,
      "l": 2,
      "t": 0,
-     "rating": 0.302598
+     "rating": 0.29837
     },
     {
-     "rank": 51,
+     "rank": 52,
      "team": "Hershey",
      "w": 0,
      "l": 4,
      "t": 0,
-     "rating": 0.29822
+     "rating": 0.29374
     },
     {
-     "rank": 52,
+     "rank": 53,
      "team": "Red Land",
      "w": 0,
      "l": 2,
      "t": 0,
-     "rating": 0.287349
+     "rating": 0.28125
     },
     {
-     "rank": 53,
+     "rank": 54,
      "team": "West York",
      "w": 1,
      "l": 7,
      "t": 0,
-     "rating": 0.266783
-    },
-    {
-     "rank": 54,
-     "team": "Cedar Crest",
-     "w": 0,
-     "l": 2,
-     "t": 0,
-     "rating": 0.262903
+     "rating": 0.26768
     },
     {
      "rank": 55,
@@ -984,7 +982,7 @@
      "w": 1,
      "l": 8,
      "t": 0,
-     "rating": 0.254156
+     "rating": 0.259587
     },
     {
      "rank": 56,
@@ -992,26 +990,34 @@
      "w": 0,
      "l": 7,
      "t": 0,
-     "rating": 0.244819
+     "rating": 0.254926
     },
     {
      "rank": 57,
-     "team": "Cedar Cliff",
+     "team": "Cedar Crest",
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
-     "rating": 0.238158
+     "rating": 0.247003
     },
     {
      "rank": 58,
      "team": "Middletown",
      "w": 0,
-     "l": 3,
+     "l": 4,
      "t": 0,
-     "rating": 0.236842
+     "rating": 0.239951
     },
     {
      "rank": 59,
+     "team": "Cedar Cliff",
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "rating": 0.232051
+    },
+    {
+     "rank": 60,
      "team": "Dover",
      "w": 0,
      "l": 3,
@@ -1019,7 +1025,7 @@
      "rating": 0.224176
     },
     {
-     "rank": 60,
+     "rank": 61,
      "team": "Waynesboro",
      "w": 0,
      "l": 2,
@@ -1027,25 +1033,16 @@
      "rating": 0.216123
     },
     {
-     "rank": 61,
+     "rank": 62,
      "team": "York County School of Technology",
      "w": 0,
      "l": 4,
      "t": 0,
-     "rating": 0.193494
-    },
-    {
-     "rank": 62,
-     "team": "Harrisburg",
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "rating": 0.132398
+     "rating": 0.197423
     }
    ],
    "empty": false,
-   "asOf": "2026-12-23T17:53:08.993Z",
-   "carried": true
+   "asOf": "2026-12-23T21:52:56.299Z"
   }
  ]
 }

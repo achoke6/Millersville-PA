@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:53:09.233Z",
+  "generatedAt": "2026-12-23T14:15:07.065Z",
   "totalEvents": 1688,
   "withDescription": 632,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-23T13:51:21.662Z"
+    "lastSyncAt": "2026-12-23T14:13:30.663Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-23T13:52:46.042Z"
+    "checkedAt": "2026-12-23T14:15:03.843Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -264,19 +262,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 56,
-        "carriedForward": 56,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Tennis - Girls",
-          "D3:Football",
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
@@ -384,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-23T13:52:19.128Z",
+    "generatedAt": "2026-12-23T14:14:33.580Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 4,
@@ -558,17 +545,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 56,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Tennis - Girls",
-      "D3:Football",
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -590,8 +568,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-23T10:53:12.208Z",
-        "triedAt": "2026-12-23T10:53:12.208Z",
+        "fetchedAt": "2026-12-23T14:15:09.840Z",
+        "triedAt": "2026-12-23T14:15:09.840Z",
         "lastFailed": false
       },
       {

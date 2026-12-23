@@ -25,7 +25,7 @@
  * key = getEventKey(): "<title>|<date>" exactly as events.json carries it.
  */
 
-const THRESHOLD      = 5;      // distinct reporters that publish a score
+const THRESHOLD      = 3;      // distinct reporters that publish a score (2026-12-23: 3, was 5 -- keep equal to SP_FAN_THRESHOLD in app.js)
 const CONFLICT_MIN   = 2;      // a second score with this many reporters = conflict email
 const WINDOW_AFTER_H = 72;     // reports accepted this long after the game ends
 const DAILY_IP_CAP   = 20;     // reports per hashed IP per day
@@ -98,9 +98,10 @@ function event_sport(array $e): ?string {
 /** Why a game can't take reports right now, or null when it can. Mirrors spCanReport() in app.js. */
 function ineligible_reason(array $e): ?string {
     $t = $e['tags'] ?? [];
-    $pmVarsity = in_array('PM', $t, true) && in_array('Athletics', $t, true) && !in_array('JV', $t, true) && !in_array('Jr High', $t, true);
+    // 2026-12-23: JV games take reports too (Jr High still does not) -- mirrors spCanReport in app.js
+    $pmVarsity = in_array('PM', $t, true) && in_array('Athletics', $t, true) && !in_array('Jr High', $t, true);
     $club = in_array('Club Sports', $t, true);
-    if (!$pmVarsity && !$club) return 'Only Penn Manor varsity and MU club-sport games take score reports.';
+    if (!$pmVarsity && !$club) return 'Only Penn Manor varsity, JV and MU club-sport games take score reports.';
     if (!event_sport($e)) return 'This sport has no single final score to report.';
     $title = (string)($e['title'] ?? '');
     if ($club && !preg_match('/\b(vs\.?|@|at|game|match)\b/i', $title)) return 'That listing is not a game.';

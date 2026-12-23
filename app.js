@@ -5107,7 +5107,7 @@ function spRowHints(e) {
 // people (hashed IPs) agree; those scores overlay the feed here as scoreSource 'fan'
 // (fanStatus 'fan' | 'verified') ONLY where no official score exists — D3/MaxPreps/Hudl
 // always win at build. Eligibility mirrors ineligible_reason() in report-score.php.
-const SP_FAN_THRESHOLD = 5;
+const SP_FAN_THRESHOLD = 3;   // 2026-12-23 (Adam): 3, was 5 -- keep equal to THRESHOLD in report-score.php
 const SP_FAN_CAPS = { 'Football': 90, 'Basketball': 150, 'Soccer': 15, 'Field Hockey': 15, 'Lacrosse': 30, 'Baseball': 30, 'Softball': 30, 'Ice Hockey': 20, 'Hockey': 20, 'Rugby': 120, 'Ultimate': 20, 'Volleyball': 3, 'Wrestling': 84, 'Tennis': 9, 'Water Polo': 30 };
 let spFanScores = null;   // fan-scores.json payload once loaded
 function spFanSport(e) { const t = e.tags || []; return Object.keys(SP_FAN_CAPS).find(s => t.includes(s)) || null; }
@@ -5115,7 +5115,8 @@ function spCanReport(e) {
     if (!e || spIsScored(e) || !spGameEnded(e)) return false;
     if (e.placement || e.placementEvent || e.tournament) return false;   // a tournament has a placement, never a score (2026-12-07; 12-11)
     const t = e.tags || [];
-    const pmVarsity = t.includes('PM') && t.includes('Athletics') && !t.includes('JV') && !t.includes('Jr High');
+    // 2026-12-23 (Adam: "lets add report score for JV games as well"): JV rows qualify; Jr High still does not.
+    const pmVarsity = t.includes('PM') && t.includes('Athletics') && !t.includes('Jr High');
     const club = t.includes('Club Sports');
     if (!pmVarsity && !club) return false;
     if (!spFanSport(e)) return false;

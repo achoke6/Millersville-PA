@@ -1,7 +1,13 @@
 {
   "_readme": "Manor Township news, read from the township's Facebook page by the weekday Facebook-scan Cowork task (PART 6). scripts/scrape.js merges .items into news.json as source 'Manor Township'. Each item: date (YYYY-MM-DD, or full ISO with offset), title, summary, link (the post's own https://www.facebook.com/ManorTownship/posts/... address). Newest first; the task removes items older than 45 days.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "date": "2026-12-22T15:29:00-05:00",
+      "title": "Township office closed December 25 and January 1",
+      "summary": "Manor Township wishes you a Merry Christmas and a Happy New Year! We will be closed on Friday, December 25th, and Friday, January 1st.",
+      "link": "https://www.facebook.com/ManorTownship/posts/pfbid0sWgxRfuKAvqscUGCfwmCiKWuxZyAgG2GoVQ746sK8PCNDgpfzwkszGsSgMK2DN7sl"
+    },
     {
       "date": "2026-12-08T15:38:00-05:00",
       "title": "Traffic Commission meeting on December 30 canceled",

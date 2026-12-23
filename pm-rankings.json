@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-23T03:53:02.455Z",
- "triedAt": "2026-12-23T03:53:02.455Z",
+ "fetchedAt": "2026-12-23T06:53:05.598Z",
+ "triedAt": "2026-12-23T06:53:05.598Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -15,7 +15,7 @@
    "total": 32,
    "pmRank": 16,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-22 10:19 pm",
+   "pageAsOf": "2026-12-23 1:25 am",
    "rows": [
     {
      "rank": 1,
@@ -23,7 +23,7 @@
      "w": 6,
      "l": 1,
      "t": 0,
-     "rating": 0.796292
+     "rating": 0.79756
     },
     {
      "rank": 2,
@@ -71,7 +71,7 @@
      "w": 5,
      "l": 2,
      "t": 0,
-     "rating": 0.7323
+     "rating": 0.733619
     },
     {
      "rank": 8,
@@ -127,7 +127,7 @@
      "w": 5,
      "l": 4,
      "t": 0,
-     "rating": 0.651193
+     "rating": 0.652535
     },
     {
      "rank": 15,
@@ -248,7 +248,7 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.403421
+     "rating": 0.404383
     },
     {
      "rank": 30,
@@ -276,7 +276,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-23T03:53:02.455Z"
+   "asOf": "2026-12-23T06:53:05.598Z"
   },
   {
    "key": "Basketball - Girls",
@@ -290,7 +290,7 @@
    "total": 29,
    "pmRank": 12,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-22 10:20 pm",
+   "pageAsOf": "2026-12-23 1:30 am",
    "rows": [
     {
      "rank": 1,
@@ -298,7 +298,7 @@
      "w": 6,
      "l": 0,
      "t": 0,
-     "rating": 0.833488
+     "rating": 0.834828
     },
     {
      "rank": 2,
@@ -322,7 +322,7 @@
      "w": 4,
      "l": 1,
      "t": 0,
-     "rating": 0.775163
+     "rating": 0.776421
     },
     {
      "rank": 5,
@@ -342,6 +342,14 @@
     },
     {
      "rank": 7,
+     "team": "Exeter Township",
+     "w": 6,
+     "l": 2,
+     "t": 0,
+     "rating": 0.737519
+    },
+    {
+     "rank": 8,
      "team": "Mechanicsburg",
      "w": 4,
      "l": 1,
@@ -349,7 +357,7 @@
      "rating": 0.735822
     },
     {
-     "rank": 8,
+     "rank": 9,
      "team": "Cedar Cliff",
      "w": 7,
      "l": 2,
@@ -357,20 +365,12 @@
      "rating": 0.729643
     },
     {
-     "rank": 9,
-     "team": "Exeter Township",
-     "w": 5,
-     "l": 2,
-     "t": 0,
-     "rating": 0.723839
-    },
-    {
      "rank": 10,
      "team": "Cumberland Valley",
      "w": 5,
      "l": 2,
      "t": 0,
-     "rating": 0.713366
+     "rating": 0.714651
     },
     {
      "rank": 11,
@@ -386,7 +386,7 @@
      "w": 5,
      "l": 3,
      "t": 0,
-     "rating": 0.66546,
+     "rating": 0.666558,
      "pm": true
     },
     {
@@ -395,7 +395,7 @@
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.646987
+     "rating": 0.648115
     },
     {
      "rank": 14,
@@ -419,7 +419,7 @@
      "w": 3,
      "l": 5,
      "t": 0,
-     "rating": 0.547502
+     "rating": 0.548879
     },
     {
      "rank": 17,
@@ -451,7 +451,7 @@
      "w": 1,
      "l": 4,
      "t": 0,
-     "rating": 0.445019
+     "rating": 0.446215
     },
     {
      "rank": 21,
@@ -527,7 +527,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-23T03:53:02.455Z"
+   "asOf": "2026-12-23T06:53:05.598Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -541,7 +541,7 @@
    "total": 62,
    "pmRank": 9,
    "freeze": "Jan 16",
-   "pageAsOf": "2026-12-22 9:50 pm",
+   "pageAsOf": "2026-12-22 11:20 pm",
    "rows": [
     {
      "rank": 1,
@@ -734,7 +734,7 @@
      "w": 7,
      "l": 3,
      "t": 0,
-     "rating": 0.587087
+     "rating": 0.583051
     },
     {
      "rank": 25,
@@ -830,7 +830,7 @@
      "w": 4,
      "l": 5,
      "t": 0,
-     "rating": 0.499098
+     "rating": 0.495823
     },
     {
      "rank": 37,
@@ -910,7 +910,7 @@
      "w": 1,
      "l": 9,
      "t": 0,
-     "rating": 0.354713
+     "rating": 0.351325
     },
     {
      "rank": 47,
@@ -956,9 +956,9 @@
      "rank": 52,
      "team": "West York",
      "w": 1,
-     "l": 6,
+     "l": 7,
      "t": 0,
-     "rating": 0.278701
+     "rating": 0.269349
     },
     {
      "rank": 53,
@@ -974,7 +974,7 @@
      "w": 1,
      "l": 8,
      "t": 0,
-     "rating": 0.261251
+     "rating": 0.257642
     },
     {
      "rank": 55,
@@ -1014,7 +1014,7 @@
      "w": 0,
      "l": 3,
      "t": 0,
-     "rating": 0.228785
+     "rating": 0.224176
     },
     {
      "rank": 60,
@@ -1030,7 +1030,7 @@
      "w": 0,
      "l": 3,
      "t": 0,
-     "rating": 0.192482
+     "rating": 0.18944
     },
     {
      "rank": 62,
@@ -1042,7 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-23T03:53:02.455Z"
+   "asOf": "2026-12-23T06:53:05.598Z"
   }
  ]
 }

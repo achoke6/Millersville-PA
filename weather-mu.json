@@ -1,11 +1,11 @@
 {
   "forecast": {
     "synopsis": "",
-    "issued": "Wednesday, December 23, 2026 at 11:13 AM (Kyle Elliott, Meteorologist)",
+    "issued": "Wednesday, December 23, 2026 at 12:21 PM (Kyle Elliott, Meteorologist)",
     "periods": [
       {
         "period": "This afternoon",
-        "text": "Mostly cloudy, warm and breezy with passing showers. High: 60-64"
+        "text": "Mostly cloudy, warm and breezy with scattered showers. High: 62-66"
       },
       {
         "period": "Tonight",
@@ -128,6 +128,17 @@
   },
   "observations": [
     {
+      "time": "12:00",
+      "temp": "62",
+      "dewpoint": "55",
+      "rh": "77",
+      "windDir": "S",
+      "windSpeed": "7",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
       "time": "11:00",
       "temp": "54",
       "dewpoint": "49",
@@ -181,17 +192,6 @@
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
-    },
-    {
-      "time": "06:00",
-      "temp": "40",
-      "dewpoint": "36",
-      "rh": "82",
-      "windDir": "E",
-      "windSpeed": "3",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "Light Showers Rain"
     }
   ],
   "dailySummary": {
@@ -488,5 +488,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-23T16:56:15.160Z"
+  "updated": "2026-12-23T17:51:21.256Z"
 }

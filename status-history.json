@@ -4074,7 +4074,7 @@
     },
     {
       "date": "2026-12-22",
-      "ts": "2026-12-22T23:52:19.283Z",
+      "ts": "2026-12-22T23:56:42.152Z",
       "totalEvents": 1702,
       "sources": {
         "muAthletics": 349,
@@ -4115,21 +4115,21 @@
           "label": "PA-Wrestling (Penn Manor wrestling)",
           "count": 26,
           "partial": 0,
-          "lastTs": "2026-12-22T23:52:28.269Z",
+          "lastTs": "2026-12-23T00:01:14.884Z",
           "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
           "partial": 7,
-          "lastTs": "2026-12-22T23:52:28.269Z",
+          "lastTs": "2026-12-23T00:01:14.884Z",
           "lastError": "HTTP 403 [kept 6 show(s)]"
         },
         "manor": {
           "label": "Manor Township",
-          "count": 4,
+          "count": 5,
           "partial": 0,
-          "lastTs": "2026-12-22T21:53:39.799Z",
+          "lastTs": "2026-12-23T00:01:14.884Z",
           "lastError": "page 1: Request failed with status code 403; relay fetch failed",
           "lastCarried": 36
         },
@@ -4137,7 +4137,7 @@
           "label": "District 3 results",
           "count": 0,
           "partial": 8,
-          "lastTs": "2026-12-22T23:52:28.269Z",
+          "lastTs": "2026-12-23T00:01:14.884Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 59
         },
@@ -4145,7 +4145,7 @@
           "label": "District 3 rankings",
           "count": 2,
           "partial": 0,
-          "lastTs": "2026-12-22T23:52:28.269Z",
+          "lastTs": "2026-12-23T00:01:14.884Z",
           "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
         },
         "newsBorough": {
@@ -4155,9 +4155,16 @@
           "lastTs": "2026-12-22T21:53:39.799Z",
           "lastError": "fetch failed",
           "lastCarried": 10
+        },
+        "llStandings": {
+          "label": "LL League standings",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-23T00:01:14.884Z",
+          "lastError": "Baseball: fetch failed | Boys Lacrosse: fetch failed | Girls Lacrosse: fetch failed (+5 more)"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-22T23:52:19.283Z"
+  "lastUpdated": "2026-12-22T23:56:42.152Z"
 }

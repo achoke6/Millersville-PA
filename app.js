@@ -3235,7 +3235,8 @@ let evMode='upcoming', evAnchorDate=new Date();
 let spActiveSources=new Set(['PM','MU','Clubs']), spSportTag=null, spHomeOnly=false;
 let spStripOpen={};        // team strip: per-row "Off season" line expanded (level -> bool), session-only (Patch G)
 let spTeamLevel=null;      // team view: 'pm' | 'mu' — the school the chosen spSportTag belongs to (2026-09-18)
-let spTeamShowJV=false;    // team view: PM sub-varsity rows expanded (session-only)
+let spTeamShowJV=false;    // team view: the Varsity | JV switch is on JV (session-only; back to Varsity on every team change)
+let spTeamJVView=false;    // set by renderTeamView: the page on screen is the JV view (labels say JV, rows drop the "JV · " prefix)
 let spTeamAllResults=false; // team view: earlier results expanded — default shows only the latest (2026-09-18 Patch C)
 let spTeamShowNext=false;   // team view: next season's rows expanded past the season gap (2026-11-04)
 const SP_STRIP_OTHER_KEY='mapp_sports_strip_other'; // '1' = team strip also shows the OTHER school's row (display setting; survives Clear Favs)
@@ -4910,7 +4911,7 @@ function spSetTeamChrome(on) {
     if (sticky) sticky.style.display = on ? 'none' : '';
     const tb = sticky && sticky.querySelector('.toolbar-compact');
     if (tb) tb.style.display = '';
-    if (!on) spSetTeamBar(null);
+    if (!on) { spSetTeamBar(null); spTeamJVView = false; }
     const noSrc = document.getElementById('sp-no-source');
     if (noSrc && on) noSrc.style.display = 'none';
 }
@@ -5244,7 +5245,7 @@ function spGameRow(e, mode) {
         // never "@ X" — the opponent isn't hosting either.
         const neutral = !home && e.neutralSite === true;
         title = mu.opp ? ((home || neutral) ? 'vs ' : '@ ') + mu.opp : e.tournament ? (e.placementEvent || 'Tournament') : mu.rest;   // 2026-12-11: a folded tournament day
-        if (lvl) title = lvl + ' · ' + title;
+        if (lvl && !(spTeamJVView && lvl === 'JV')) title = lvl + ' · ' + title;   // 2026-12-23: every row of the JV view is JV
         // Single-pill both-gender PM sports (Bowling, XC, Swimming, Track, Golf)
         // pool boys and girls into ONE team view, so paired rows read as
         // duplicates ("vs Warwick" twice, 2026-10-13). Name the gender on the
@@ -5485,7 +5486,7 @@ function spTeamGameLabel(e) {
         const gw = (e.tags || []).find(x => x === 'Boys' || x === 'Girls');
         if (gw) t = gw + ' · ' + t;
     }
-    return (lvl ? lvl + ' · ' : '') + t;
+    return (lvl && !(spTeamJVView && lvl === 'JV') ? lvl + ' · ' : '') + t;
 }
 function spTeamWhen(e) {
     const d = new Date(e.date);
@@ -5517,7 +5518,7 @@ function spNextGameCard(upcoming) {
     const more = upcoming.slice(1, 3).map(x => `<a href="#" data-event-key="${evKeyJs(getEventKey(x))}" onclick="event.preventDefault();window.openEventDetails(${evKeyJs(getEventKey(x))})" style="display:block;color:#fff;text-decoration:none;font-size:0.82rem;padding:5px 0;"><b>${escHtml(spTeamWhen(x))}</b> · ${escHtml(spTimeCell(x))} · ${escHtml(spTeamGameLabel(x))}${x.streamLink ? ' · 📺\u00a0Stream' : ''}</a>`).join('');
     return `<div class="sp-next-card" id="sp-next-divider" style="background:var(--navy);color:#fff;border-radius:12px;padding:16px;margin-bottom:12px;">`
         + `<a href="#" data-event-key="${key}" onclick="event.preventDefault();window.openEventDetails(${key})" style="display:block;color:#fff;text-decoration:none;">`
-        + `<span class="sp-next-label" style="display:block;color:#fcd34d;">${liveNow ? '🔴 LIVE NOW' : started ? 'IN PROGRESS' : 'NEXT GAME · ' + escHtml(spNextGameLabel(d))}</span>`
+        + `<span class="sp-next-label" style="display:block;color:#fcd34d;">${liveNow ? '🔴 LIVE NOW' : started ? 'IN PROGRESS' : (spTeamJVView ? 'NEXT JV GAME · ' : 'NEXT GAME · ') + escHtml(spNextGameLabel(d))}</span>`
         + `<span style="display:block;font-size:1.45rem;font-weight:800;line-height:1.2;margin:6px 0 4px;">${escHtml(spTeamGameLabel(e))}</span>`
         + `<span style="display:block;font-size:0.88rem;">${escHtml(line)}</span>${live}</a>`
         + (acts.length ? `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">${acts.join('')}</div>` : '')
@@ -5535,7 +5536,7 @@ function spLatestResultCard(e) {
     const where = spIsHome(e) ? 'Home' : e.neutralSite === true ? 'Neutral' : 'Away';
     const report = (!spIsScored(e) && !e.placement && spCanReport(e)) ? `<div style="margin-top:10px;">${spFinalCell(e)}</div>` : '';
     return `<div class="sp-latest" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:12px;">`
-        + `<div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:10px;">LATEST RESULT</div>`
+        + `<div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:10px;">${spTeamJVView ? 'LATEST JV RESULT' : 'LATEST RESULT'}</div>`
         + `<div style="display:flex;gap:12px;align-items:center;">${clip ? spClipThumb(e, 132) : ''}`
         + `<a href="#" data-event-key="${key}" onclick="event.preventDefault();window.openEventDetails(${key})" style="flex:1;min-width:0;text-decoration:none;color:var(--text);">`
         + (spResText(e) ? `<span style="display:flex;align-items:center;gap:8px;">${spResPill(e)}<span style="font-size:1.3rem;font-weight:800;">${escHtml(spResText(e))}</span></span>`
@@ -5808,7 +5809,13 @@ function spNextGameLabel(d) {
     if (diff > 1 && diff < 7) return d.toLocaleDateString('en-US', { weekday: 'long' }).toUpperCase();
     return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }).toUpperCase();
 }
-window.spToggleTeamJV = function() { spTeamShowJV = !spTeamShowJV; renderSports(); };
+// 2026-12-23 (Adam: "lets do the switch"): Varsity | JV is a two-way switch, not a toggle that mixed JV rows into the varsity page.
+window.spSetTeamJV = function(on) {
+    on = !!on;
+    if (spTeamShowJV === on) return;
+    spTeamShowJV = on; spTeamAllResults = false; spTeamAllSched = false; spTeamShowNext = false;
+    renderSports();
+};
 window.spToggleTeamResults = function() { spTeamAllResults = !spTeamAllResults; renderSports(); };
 window.spTeamStar = function(prefId, btn) {
     toggleCardFavorite(prefId, btn);
@@ -5856,7 +5863,12 @@ function renderTeamView() {
     const isSub = e => !!spLevelWord(e);
     const varsity = pool.filter(e => !isSub(e));
     const subs = level === 'pm' ? pool.filter(isSub) : [];
-    let games = spTeamShowJV ? pool : varsity;
+    // 2026-12-23 (Adam): JV is its OWN view -- JV games only, no standings or rankings (those are
+    // varsity's), no win-loss record (JV scores are mostly unreported). It used to add the JV rows
+    // to a page whose record, standings and rankings were all varsity.
+    const jv = spTeamShowJV && subs.length > 0;
+    spTeamJVView = jv;
+    let games = jv ? subs : varsity;
     games = games.slice().sort((a, b) => new Date(a.date) - new Date(b.date));
 
     const school = level === 'pm' ? 'Comets' : isClub ? '' : 'Marauders';
@@ -5871,8 +5883,9 @@ function renderTeamView() {
     spLoadRankings();
     const spTeamKeyNow = level + '|' + label;
     if (window.__spTeamSchedFor !== spTeamKeyNow) { window.__spTeamSchedFor = spTeamKeyNow; spTeamAllSched = false; spRankAll = false; spPsacAll = false; }
-    const tables = spTeamStandings(level, label);
-    const rankG = spTeamRanking(level, label), psacG = spTeamPsac(level, label, isClub);   // 2026-12-22
+    const vTables = spTeamStandings(level, label), vRankG = spTeamRanking(level, label);
+    const tables = jv ? [] : vTables;
+    const rankG = jv ? null : vRankG, psacG = spTeamPsac(level, label, isClub);   // 2026-12-22
 
     // ---- title + record chips ----
     // 2026-12-17 (Adam: the record block took too much room, "weird on mobile"): one line of text, not a row of pills.
@@ -5887,21 +5900,35 @@ function renderTeamView() {
         // 2026-12-17 (Adam: "drop home and away"): no Home / Away / Neutral splits on the record line -- overall, section, streak only.
         if (rec.streak) chips.push(chip(`<b>${escHtml(rec.streak)}</b>`, rec.streak.charAt(0) === 'W' ? 'color:#047857;' : 'color:#b91c1c;'));
     }
+    if (jv) {   // the JV view counts what was played and what was reported -- never a record
+        const jvPlayed = subs.filter(e => new Date(e.date).getTime() < nowMs && (spIsScored(e) || spGameEnded(e)));
+        const jvKnown = jvPlayed.filter(e => !!spResText(e)).length;
+        chips.length = 0;
+        if (jvPlayed.length) {
+            if (jvKnown) chips.push(chip(`<b>${jvKnown} of ${jvPlayed.length}</b> result${jvPlayed.length === 1 ? '' : 's'} reported`));
+            else chips.push(chip(`<b>${jvPlayed.length} played</b>`), chip('no results reported yet'));
+        }
+    }
     // 2026-12-23 (Adam: "We already have the name listed twice"): the strip's active tile is the
     // title, so the card drops the icon and the team name and leads with level, season and record.
+    const seasonTxt = escHtml(spSeasonLabel(games)) + ' season';
+    const subLine = subs.length
+        ? `<span class="sp-team-sub" style="display:flex;align-items:center;gap:8px;margin-bottom:4px;"><span class="sp-lvl-switch" role="group" aria-label="Team level">`
+            + `<button type="button"${jv ? '' : ' class="on"'} aria-pressed="${jv ? 'false' : 'true'}" onclick="spSetTeamJV(false)">Varsity</button>`
+            + `<button type="button"${jv ? ' class="on"' : ''} aria-pressed="${jv ? 'true' : 'false'}" onclick="spSetTeamJV(true)">JV</button></span><span>${seasonTxt}</span></span>`
+        : `<span class="sp-team-sub">${level === 'pm' ? 'Varsity' : isClub ? 'MU club sport' : 'MU varsity'} · ${seasonTxt}</span>`;
     let head = `<div class="sp-team-head">`
-        + `<div class="sp-team-title"><span class="sp-team-name"><span class="sp-team-sub">${level === 'pm' ? 'Varsity' : isClub ? 'MU club sport' : 'MU varsity'} · ${escHtml(spSeasonLabel(varsity))} season</span>`
+        + `<div class="sp-team-title"><span class="sp-team-name">${subLine}`
         + (chips.length ? `<span class="sp-record-chips" style="font-size:0.98rem;font-weight:500;line-height:1.4;color:var(--text);">${chips.join(' <span aria-hidden="true">·</span> ')}</span>` : '')
         + `</span>`
         + (prefId ? `<button type="button" class="sp-team-star${isFav ? ' active' : ''}" onclick="spTeamStar('${prefId}', this)" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}" aria-label="${isFav ? 'Remove from favorites' : 'Add to favorites'}">${isFav ? '★' : '☆'}</button>` : '')
         + `</div>`;
-    spSetTeamBar(`<span class="sp-team-bar-icon" aria-hidden="true">${icon}</span><span class="sp-team-bar-name"><b>${escHtml(label)}</b>${isClub ? '' : ' · ' + (level === 'pm' ? 'Penn Manor' : 'Millersville')}</span>`
+    spSetTeamBar(`<span class="sp-team-bar-icon" aria-hidden="true">${icon}</span><span class="sp-team-bar-name"><b>${escHtml(label)}${jv ? ' JV' : ''}</b>${isClub ? '' : ' · ' + (level === 'pm' ? 'Penn Manor' : 'Millersville')}</span>`
         + `<button type="button" class="sp-team-bar-up" onclick="spShowTeams()">Show teams ▴</button>`);
     // 2026-12-17 (Adam): the "N games unreported" line is gone -- the record block was too tall.
-    if (hasRecord && rec.played === 0 && nextUp) head += `<div class="sp-team-note">Season opener ${escHtml(new Date(nextUp.date).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }))}</div>`;
+    if (!jv && hasRecord && rec.played === 0 && nextUp) head += `<div class="sp-team-note">Season opener ${escHtml(new Date(nextUp.date).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }))}</div>`;
     // 2026-12-17 (Adam): JV toggle + Instagram sit in the header card, under the record line -- not at the page's foot.
     const foot = [];
-    if (subs.length) foot.push(`<button type="button" class="sp-jv-toggle" style="flex:none;height:36px;padding:0 8px;white-space:nowrap;" onclick="spToggleTeamJV()" aria-expanded="${spTeamShowJV ? 'true' : 'false'}">JV (${subs.length}) ${spTeamShowJV ? '▾' : '▸'}</button>`);
     // 2026-12-22 (Adam): jump links down to the standings / rankings cards -- ONE row with JV and Instagram.
     // 2026-12-23 (Adam: "I thought they would be buttons and not small text links"): every item is a button.
     const jumps = [];
@@ -5912,7 +5939,9 @@ function renderTeamView() {
     jumps.forEach(j => foot.push(j));
     const igHandles = spTeamInstagram(level, label);
     igHandles.forEach(h => foot.push(`<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener" class="sp-team-btn" title="${escHtml(teamName)} on Instagram (@${escHtml(h)})">${jumps.length && igHandles.length === 1 ? 'Instagram' : '📷 @' + escHtml(h)} ↗</a>`));
-    head += (foot.length ? `<div class="sp-team-foot" style="margin:0;padding:0;border:0;min-height:0;flex-wrap:nowrap;justify-content:flex-start;gap:6px;">${foot.join('')}</div>` : '') + `</div>`;
+    head += (foot.length ? `<div class="sp-team-foot" style="margin:0;padding:0;border:0;min-height:0;flex-wrap:nowrap;justify-content:flex-start;gap:6px;">${foot.join('')}</div>` : '')
+        + (jv && (vTables.length || vRankG) ? `<div class="sp-team-note">${vTables.length && vRankG ? 'Standings and rankings are' : vTables.length ? 'Standings are' : 'Rankings are'} varsity only.</div>` : '')
+        + `</div>`;
     const footHtml = '';   // the row moved into the header (above)
     const standingsHtml = (tables.length ? '<div id="sp-card-league" style="scroll-margin-top:calc(var(--header-h, 56px) + 52px);">' + tables.map(spStandingsCard).join('') + '</div>' : '')
         + (rankG ? spRankCard(rankG) : '') + (psacG ? spPsacCard(psacG) : '');   // 2026-12-22: District 3 / PSAC cards follow the section standings
@@ -5936,7 +5965,7 @@ function renderTeamView() {
                 const shown = spTeamAllResults ? older : older.filter((e, i) => i < SP_TEAM_RECENT || e.postseason);
                 const hiddenN = older.length - shown.length;
                 body += `<div class="sp-recent" style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:12px;">`
-                    + cardLabel(spTeamAllResults ? 'ALL RESULTS' : 'RECENT RESULTS') + shown.map(spResultRow).join('')
+                    + cardLabel((spTeamAllResults ? 'ALL ' : 'RECENT ') + (jv ? 'JV ' : '') + 'RESULTS') + shown.map(spResultRow).join('')
                     + `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px;">`
                     + ((hiddenN || spTeamAllResults) && older.length > SP_TEAM_RECENT ? `<button type="button" class="sp-jv-toggle" onclick="spToggleTeamResults()" aria-expanded="${spTeamAllResults ? 'true' : 'false'}">${spTeamAllResults ? '▾ Show fewer results' : '▸ Show all ' + (older.length + 1) + ' results'}</button>` : '<span></span>')
                     + (level === 'pm' && pool.some(e => spIsHudlUrl(e.highlightLink)) ? `<a href="${SP_HL_ALL}" target="_blank" rel="noopener" class="sp-team-link" style="margin-left:auto;">All highlights on Hudl ↗</a>` : '')
@@ -5949,7 +5978,7 @@ function renderTeamView() {
         const rest = upcoming.slice(1);
         if (rest.length) {
             const shownRest = spTeamAllSched ? rest : rest.slice(0, SP_TEAM_SCHED);
-            body += cardLabel(`SCHEDULE · ${upcoming.length} GAME${upcoming.length === 1 ? '' : 'S'} LEFT`) + '<div class="sp-team-list" style="margin-bottom:8px;">' + shownRest.map(e => spGameRow(e, 'team')).join('') + '</div>';
+            body += cardLabel(`${jv ? 'JV ' : ''}SCHEDULE · ${upcoming.length} GAME${upcoming.length === 1 ? '' : 'S'} LEFT`) + '<div class="sp-team-list" style="margin-bottom:8px;">' + shownRest.map(e => spGameRow(e, 'team')).join('') + '</div>';
             if (rest.length > SP_TEAM_SCHED) body += `<button type="button" class="sp-results-toggle" onclick="spToggleTeamSched()" aria-expanded="${spTeamAllSched ? 'true' : 'false'}">${spTeamAllSched ? '▾ Show fewer games' : '▸ Show full schedule (' + rest.length + ' games)'}</button>`;
         }
         if (nextSeason.length) {   // next season's posted schedule, collapsed (2026-11-04)
@@ -5958,7 +5987,7 @@ function renderTeamView() {
             if (spTeamShowNext) body += '<div class="sp-team-list">' + nextSeason.map(e => spGameRow(e, 'team')).join('') + '</div>';
         }
         body += footHtml;
-        if (level === 'pm' && hasRecord) body += `<div class="load-more-note">Scores from District 3, PA-Wrestling &amp; Hudl${pool.some(spIsScrimmageZero) ? ' · scrimmages not counted' : ''}</div>`;
+        if (level === 'pm' && hasRecord && !jv) body += `<div class="load-more-note">Scores from District 3, PA-Wrestling &amp; Hudl${pool.some(spIsScrimmageZero) ? ' · scrimmages not counted' : ''}</div>`;
     }
     container.innerHTML = head + body;   // 2026-12-16: clips sit on their games; the strip is gone
 }

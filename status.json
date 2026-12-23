@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:52:56.560Z",
+  "generatedAt": "2026-12-23T12:53:39.115Z",
   "totalEvents": 1688,
   "withDescription": 632,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-23T11:51:16.086Z"
+    "lastSyncAt": "2026-12-23T12:51:24.994Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-23T11:52:53.979Z"
+    "checkedAt": "2026-12-23T12:53:35.115Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,15 +182,13 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 359,
+        "value": 358,
         "min": 45,
         "skipped": false
       },
@@ -238,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 36,
-        "min": 10,
-        "carriedForward": 36
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -373,7 +370,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-23T11:52:25.246Z",
+    "generatedAt": "2026-12-23T12:52:30.384Z",
     "toleranceMin": 15,
     "hudlEntries": 93,
     "teamsLeveled": 4,
@@ -559,8 +556,8 @@
         "tables": 16,
         "withResults": 16,
         "carried": [],
-        "fetchedAt": "2026-12-23T05:57:12.233Z",
-        "triedAt": "2026-12-23T05:57:12.233Z",
+        "fetchedAt": "2026-12-23T12:53:48.681Z",
+        "triedAt": "2026-12-23T12:53:48.681Z",
         "lastFailed": false
       },
       {
@@ -581,8 +578,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-23T09:53:21.327Z",
-        "triedAt": "2026-12-23T09:53:21.327Z",
+        "fetchedAt": "2026-12-23T12:54:34.450Z",
+        "triedAt": "2026-12-23T12:54:34.450Z",
         "lastFailed": false
       }
     ]

@@ -4903,11 +4903,14 @@ function spResolveTeamLevel(label) {
 function spTeamModeActive() { return !!(spSportTag && spTeamLevel); }
 // Hide/show the mixed-view chrome (sticky toolbar + filter drawer, signups block).
 function spSetTeamChrome(on) {
-    // 2026-11-13: hide only the toolbar row — the team strip lives INSIDE the sticky bar
-    // now and must stay pinned in a team view (switch teams without scrolling up).
+    // 2026-12-23 (Adam: "stop anchoring them at the top when scrolling any sports page"): the team
+    // strip is no longer inside the sticky bar, so a team view hides the whole bar (it would be an
+    // empty strip of background); the slim #sp-team-bar names the team once the strip is out of view.
     const sticky = document.querySelector('#view-sports .sticky-nav-bar');
+    if (sticky) sticky.style.display = on ? 'none' : '';
     const tb = sticky && sticky.querySelector('.toolbar-compact');
-    if (tb) tb.style.display = on ? 'none' : '';
+    if (tb) tb.style.display = '';
+    if (!on) spSetTeamBar(null);
     const noSrc = document.getElementById('sp-no-source');
     if (noSrc && on) noSrc.style.display = 'none';
 }
@@ -5396,7 +5399,7 @@ window.spJumpTo = function(id) {
     el.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
 };
 function spOrdinal(n) { n = +n || 0; const t = n % 100; return n + (t >= 11 && t <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'); }
-const SP_CARD_BOX = 'background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:12px;scroll-margin-top:130px;';
+const SP_CARD_BOX = 'background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:12px;scroll-margin-top:calc(var(--header-h, 56px) + 52px);';
 const SP_CARD_HEAD = 'font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:8px;';
 function spRankCard(g) {
     const all = g.rows, i = all.findIndex(r => r.pm), me = all[i], q = +g.qualifiers || 0;
@@ -5650,9 +5653,10 @@ function renderTeamStrip() {
         strip = document.createElement('div');
         strip.id = 'sp-team-strip';
     }
-    // 2026-11-13: the strip lives INSIDE the sticky bar, first — so it pins under the
-    // header while a schedule scrolls (spUpdatePin compacts it once scrolled).
-    if (strip.parentNode !== sticky || sticky.firstElementChild !== strip) sticky.insertBefore(strip, sticky.firstChild);
+    // 2026-12-23 (Adam): the strip sits BEFORE the sticky bar and scrolls away with the page.
+    // (11-13 had it inside the bar, shrinking to icon chips: icons alone could not tell boys
+    // from girls, and the shrink moved the page under a jump link.)
+    if (strip.parentNode !== sticky.parentNode || strip.nextElementSibling !== sticky) sticky.parentNode.insertBefore(strip, sticky);
     if (!allEvents || allEvents.length === 0) { strip.innerHTML = ''; return; }
     const primary = spPrimaryLevel(), other = primary === 'pm' ? 'mu' : 'clubs';
     const name = l => l === 'pm' ? 'Penn Manor Comets' : l === 'mu' ? '🏴‍☠️ Marauders' : '🎓 MU Clubs';
@@ -5673,24 +5677,68 @@ function renderTeamStrip() {
     let html = spStripRow(primary, name(primary), chip);
     if (on) html += spStripRow(other, name(other), '');
     if (cometsOn) html += spStripRow('pm', '☄️ Penn Manor Comets', '');
+    // 2026-12-23: the open team's tile is the page's title now (the header card no longer repeats
+    // the name), so its row is always on the page and the tile is scrolled into sight.
+    const shownLv = [primary].concat(on ? [other] : [], cometsOn ? ['pm'] : []);
+    if (spTeamModeActive() && shownLv.indexOf(spTeamLevel) === -1) html += spStripRow(spTeamLevel, name(spTeamLevel), '');
     strip.innerHTML = html;
     strip.style.display = html ? '' : 'none';
+    const actTile = strip.querySelector('.sp-tile.active');
+    if (actTile && actTile.parentNode) {
+        const row = actTile.parentNode, a = actTile.getBoundingClientRect(), r = row.getBoundingClientRect();
+        if (r.width > 0 && (a.left < r.left || a.right > r.right)) row.scrollLeft += a.left - r.left - (r.width - a.width) / 2;
+    }
+    spUpdateTeamBar();
 }
-// Pinned compact strip (2026-11-13). The strip sits in the Sports sticky bar; once the page
-// has scrolled, .sp-pinned shrinks it to icon chips (CSS in index.html). Hysteresis: pin
-// past 40 px, un-pin only back under 4 px — the strip's own height change can't make it
-// flicker. Off the Sports view the class is dropped on the next scroll.
-let spPinned = false, spPinRaf = 0;
-function spUpdatePin() {
-    spPinRaf = 0;
-    const view = document.getElementById('view-sports');
-    const sticky = view && view.querySelector('.sticky-nav-bar');
-    if (!sticky) return;
-    const y = window.scrollY || document.documentElement.scrollTop || 0;
-    const want = view.classList.contains('active') && (spPinned ? y > 4 : y > 40);
-    if (want !== spPinned) { spPinned = want; sticky.classList.toggle('sp-pinned', want); }
+// Slim team bar (2026-12-23; replaces the pinned icon strip of 11-13). In a team view, once the
+// strip has scrolled out from under the site header, a one-line bar names the open team and
+// offers "Show teams" (back to the top, where the strip is). position:fixed, so showing or
+// hiding it never moves the page -- the old strip changed height mid-scroll and a jump link
+// landed about 65 px low. CSS in index.html (#sp-team-bar).
+let spBarOn = false, spBarRaf = 0;
+function spSetTeamBar(html) {
+    let bar = document.getElementById('sp-team-bar');
+    if (!bar) {
+        const view = document.getElementById('view-sports');
+        if (!view || !html) return;
+        bar = document.createElement('div');
+        bar.id = 'sp-team-bar';
+        view.appendChild(bar);
+    }
+    bar.innerHTML = html ? `<div class="sp-team-bar-in">${html}</div>` : '';
+    spUpdateTeamBar();
 }
-window.addEventListener('scroll', () => { if (!spPinRaf) spPinRaf = requestAnimationFrame(spUpdatePin); }, { passive: true });
+function spUpdateTeamBar() {
+    spBarRaf = 0;
+    const bar = document.getElementById('sp-team-bar');
+    if (!bar) return;
+    const view = document.getElementById('view-sports'), strip = document.getElementById('sp-team-strip'), hdr = document.querySelector('header');
+    let want = false;
+    if (bar.firstChild && view && view.classList.contains('active') && spTeamModeActive() && strip && strip.offsetHeight > 0) {
+        want = strip.getBoundingClientRect().bottom < (hdr ? hdr.getBoundingClientRect().bottom : 0) + 2;
+    }
+    if (want !== spBarOn) { spBarOn = want; bar.classList.toggle('show', want); }
+}
+window.addEventListener('scroll', () => { if (!spBarRaf) spBarRaf = requestAnimationFrame(spUpdateTeamBar); }, { passive: true });
+window.spShowTeams = function() {
+    let calm = false;
+    try { calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (_) {}
+    window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+};
+// "2026-27" for a season that crosses New Year, "2026" otherwise -- from the run of games around
+// today (no gap over 60 days), so next year's early-posted schedule does not stretch it.
+function spSeasonLabel(games) {
+    const ms = (games || []).map(e => new Date(e.date).getTime()).filter(t => isFinite(t)).sort((a, b) => a - b);
+    const now = Date.now(), GAP = 60 * 86400000;
+    if (!ms.length) return String(new Date().getFullYear());
+    let k = 0;
+    ms.forEach((t, i) => { if (Math.abs(t - now) < Math.abs(ms[k] - now)) k = i; });
+    let a = k, b = k;
+    while (a > 0 && ms[a] - ms[a - 1] <= GAP) a--;
+    while (b < ms.length - 1 && ms[b + 1] - ms[b] <= GAP) b++;
+    const y1 = new Date(ms[a]).getFullYear(), y2 = new Date(ms[b]).getFullYear();
+    return y1 === y2 ? String(y1) : y1 + '-' + String(y2).slice(2);
+}
 window.spStripToggle = function(level) {
     spStripOpen[level] = !spStripOpen[level];
     renderTeamStrip();
@@ -5839,31 +5887,34 @@ function renderTeamView() {
         // 2026-12-17 (Adam: "drop home and away"): no Home / Away / Neutral splits on the record line -- overall, section, streak only.
         if (rec.streak) chips.push(chip(`<b>${escHtml(rec.streak)}</b>`, rec.streak.charAt(0) === 'W' ? 'color:#047857;' : 'color:#b91c1c;'));
     }
+    // 2026-12-23 (Adam: "We already have the name listed twice"): the strip's active tile is the
+    // title, so the card drops the icon and the team name and leads with level, season and record.
     let head = `<div class="sp-team-head">`
-        + `<div class="sp-team-title"><span class="sp-team-icon">${icon}</span><span class="sp-team-name"><span>${escHtml(teamName)}</span>`
-        + `<span class="sp-team-sub">${level === 'pm' ? 'Varsity' : isClub ? 'MU club sport' : 'MU varsity'} · ${escHtml(String(new Date().getFullYear()))} season</span></span>`
+        + `<div class="sp-team-title"><span class="sp-team-name"><span class="sp-team-sub">${level === 'pm' ? 'Varsity' : isClub ? 'MU club sport' : 'MU varsity'} · ${escHtml(spSeasonLabel(varsity))} season</span>`
+        + (chips.length ? `<span class="sp-record-chips" style="font-size:0.98rem;font-weight:500;line-height:1.4;color:var(--text);">${chips.join(' <span aria-hidden="true">·</span> ')}</span>` : '')
+        + `</span>`
         + (prefId ? `<button type="button" class="sp-team-star${isFav ? ' active' : ''}" onclick="spTeamStar('${prefId}', this)" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}" aria-label="${isFav ? 'Remove from favorites' : 'Add to favorites'}">${isFav ? '★' : '☆'}</button>` : '')
         + `</div>`;
-    if (chips.length) head += `<div class="sp-record-chips" style="font-size:0.84rem;line-height:1.55;color:var(--text-muted);">${chips.join(' <span aria-hidden="true">·</span> ')}</div>`;
+    spSetTeamBar(`<span class="sp-team-bar-icon" aria-hidden="true">${icon}</span><span class="sp-team-bar-name"><b>${escHtml(label)}</b>${isClub ? '' : ' · ' + (level === 'pm' ? 'Penn Manor' : 'Millersville')}</span>`
+        + `<button type="button" class="sp-team-bar-up" onclick="spShowTeams()">Show teams ▴</button>`);
     // 2026-12-17 (Adam): the "N games unreported" line is gone -- the record block was too tall.
     if (hasRecord && rec.played === 0 && nextUp) head += `<div class="sp-team-note">Season opener ${escHtml(new Date(nextUp.date).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }))}</div>`;
     // 2026-12-17 (Adam): JV toggle + Instagram sit in the header card, under the record line -- not at the page's foot.
     const foot = [];
-    if (subs.length) foot.push(`<button type="button" class="sp-jv-toggle" style="flex:none;white-space:nowrap;" onclick="spToggleTeamJV()" aria-expanded="${spTeamShowJV ? 'true' : 'false'}">JV (${subs.length}) ${spTeamShowJV ? '▾' : '▸'}</button>`);
+    if (subs.length) foot.push(`<button type="button" class="sp-jv-toggle" style="flex:none;height:36px;padding:0 8px;white-space:nowrap;" onclick="spToggleTeamJV()" aria-expanded="${spTeamShowJV ? 'true' : 'false'}">JV (${subs.length}) ${spTeamShowJV ? '▾' : '▸'}</button>`);
     // 2026-12-22 (Adam): jump links down to the standings / rankings cards -- ONE row with JV and Instagram.
+    // 2026-12-23 (Adam: "I thought they would be buttons and not small text links"): every item is a button.
     const jumps = [];
-    const jump = (id, text) => `<a href="#${id}" class="sp-team-link" style="margin-left:0;flex:none;white-space:nowrap;" onclick="event.preventDefault();spJumpTo('${id}')">${text} ↓</a>`;
+    const jump = (id, text) => `<a href="#${id}" class="sp-team-btn" style="flex-shrink:0;" onclick="event.preventDefault();spJumpTo('${id}')">${text} ↓</a>`;
     if (tables.length) jumps.push(jump('sp-card-league', 'League'));
     if (rankG) jumps.push(jump('sp-card-districts', 'Districts'));
     if (psacG) jumps.push(jump('sp-card-psac', 'PSAC standings'));
     jumps.forEach(j => foot.push(j));
     const igHandles = spTeamInstagram(level, label);
-    if (igHandles.length) foot.push(`<span style="display:inline-flex;gap:12px;margin-left:auto;${jumps.length ? 'flex-wrap:nowrap;min-width:0;overflow:hidden;' : 'flex-wrap:wrap;'}">`
-        + igHandles.map(h => `<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener" class="sp-team-link" style="margin-left:0;${jumps.length ? 'overflow:hidden;text-overflow:ellipsis;white-space:nowrap;' : ''}" title="${escHtml(teamName)} on Instagram (@${escHtml(h)})">📷 ${jumps.length && igHandles.length === 1 ? 'Instagram' : '@' + escHtml(h)} ↗</a>`).join('')
-        + `</span>`);
-    head += (foot.length ? `<div class="sp-team-foot" style="margin:4px 0 0;padding:0;border:0;min-height:0;${jumps.length ? 'flex-wrap:nowrap;justify-content:flex-start;gap:12px;' : ''}">${foot.join('')}</div>` : '') + `</div>`;
+    igHandles.forEach(h => foot.push(`<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener" class="sp-team-btn" title="${escHtml(teamName)} on Instagram (@${escHtml(h)})">${jumps.length && igHandles.length === 1 ? 'Instagram' : '📷 @' + escHtml(h)} ↗</a>`));
+    head += (foot.length ? `<div class="sp-team-foot" style="margin:0;padding:0;border:0;min-height:0;flex-wrap:nowrap;justify-content:flex-start;gap:6px;">${foot.join('')}</div>` : '') + `</div>`;
     const footHtml = '';   // the row moved into the header (above)
-    const standingsHtml = (tables.length ? '<div id="sp-card-league" style="scroll-margin-top:130px;">' + tables.map(spStandingsCard).join('') + '</div>' : '')
+    const standingsHtml = (tables.length ? '<div id="sp-card-league" style="scroll-margin-top:calc(var(--header-h, 56px) + 52px);">' + tables.map(spStandingsCard).join('') + '</div>' : '')
         + (rankG ? spRankCard(rankG) : '') + (psacG ? spPsacCard(psacG) : '');   // 2026-12-22: District 3 / PSAC cards follow the section standings
     const cardLabel = t => `<div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:var(--text-muted);margin:0 2px 8px;">${t}</div>`;
 

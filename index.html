@@ -246,16 +246,16 @@
     .sp-tile-sub { font-size: 0.58rem; color: var(--text-muted); line-height: 1; white-space: nowrap; }
     .sp-tile-tba { border-style: dashed; opacity: 0.65; }
     .sp-strip-empty { font-size: 0.82rem; color: var(--text-muted); padding: 4px 0 8px; }
-    /* Pinned team strip (2026-11-13): #sp-team-strip lives inside the Sports sticky bar; .sp-pinned (set on scroll by spUpdatePin) shrinks it to one icon-chip row per school. */
-    #view-sports .sticky-nav-bar #sp-team-strip { margin: 4px 0 6px; }
-    #view-sports .sp-pinned #sp-team-strip { margin: 0 0 2px; }
-    #view-sports .sp-pinned .sp-strip-head, #view-sports .sp-pinned .sp-tile-label, #view-sports .sp-pinned .sp-tile-sub { display: none; }
-    #view-sports .sp-pinned .sp-strip-row { padding: 5px 0 3px; margin-bottom: 0; align-items: center; gap: 6px; }
-    #view-sports .sp-pinned .sp-tile, #view-sports .sp-pinned .sp-strip-off .sp-tile { height: 40px; min-width: 40px; padding: 0 9px; border-radius: 999px; gap: 0; }
-    #view-sports .sp-pinned .sp-tile-icon { font-size: 1.15rem; }
-    #view-sports .sp-pinned .sp-tile-star { top: -4px; right: -4px; width: 15px; height: 15px; line-height: 15px; font-size: 0.55rem; }
-    #view-sports .sp-pinned .sp-tile-livedot { top: -3px; left: -3px; width: 10px; height: 10px; }
-    #view-sports .sp-pinned .sp-strip-row[data-lv]::before { content: attr(data-lv); flex: 0 0 auto; font-size: 0.6rem; font-weight: 800; letter-spacing: .04em; color: var(--text-muted); min-width: 26px; }
+    /* 2026-12-23: the team strip is no longer pinned (it sits BEFORE the Sports sticky bar and scrolls away); the bar's pull-up margin would cover the tiles, so it is dropped after a filled strip. */
+    #view-sports #sp-team-strip:not(:empty) + .sticky-nav-bar { margin-top: 0; padding-top: 8px; }
+    /* Slim team bar: shown by spUpdateTeamBar once the strip is out of view in a team view. Fixed, so it never moves the page. */
+    #sp-team-bar { display: none; position: fixed; top: var(--header-h, 56px); left: 0; right: 0; z-index: 60; background: var(--surface); border-bottom: 1px solid var(--border); box-shadow: 0 2px 6px rgba(15,23,42,0.08); }
+    #sp-team-bar.show { display: block; }
+    .sp-team-bar-in { max-width: 1100px; margin: 0 auto; height: 42px; padding: 0 6px 0 16px; display: flex; align-items: center; gap: 8px; box-sizing: border-box; }
+    .sp-team-bar-icon { font-size: 1.05rem; line-height: 1; flex: none; }
+    .sp-team-bar-name { flex: 1; min-width: 0; font-size: 0.88rem; font-weight: 600; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sp-team-bar-name b { font-weight: 800; color: var(--text); }
+    .sp-team-bar-up { flex: none; height: 42px; padding: 0 10px; background: none; border: 0; font-family: inherit; font-size: 0.8rem; font-weight: 700; color: var(--navy); cursor: pointer; }
     /* Team view */
     .sp-team-head { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 12px; margin-bottom: 12px; }
     .sp-team-title { display: flex; align-items: center; gap: 10px; }
@@ -283,6 +283,8 @@
     .sp-team-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
     .sp-jv-toggle { height: 32px; padding: 0 10px; background: var(--surface); border: 1px dashed #cbd5e1; border-radius: 8px; font-size: 0.76rem; font-weight: 600; color: #4b5563; cursor: pointer; font-family: inherit; }
     .sp-team-link { font-size: 0.76rem; font-weight: 600; color: var(--navy); text-decoration: none; margin-left: auto; }
+    .sp-team-btn { flex: 0 1 auto; min-width: 0; box-sizing: border-box; height: 36px; line-height: 34px; padding: 0 6px; background: var(--surface); border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.76rem; font-weight: 700; color: var(--navy); text-decoration: none; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    @media (max-width: 380px) { .sp-team-btn, .sp-team-foot .sp-jv-toggle { font-size: 0.7rem; padding: 0 4px !important; } .sp-team-foot { gap: 4px !important; } }
     .sp-team-list { display: flex; flex-direction: column; }
     .sp-team-list .sp-row { border-top: none; }
     .sp-team-list .sp-row:first-child, .sp-results-toggle + .sp-row { border-top: 1px solid var(--border); border-radius: 12px 12px 0 0; }
@@ -328,8 +330,7 @@
        again, take its selector out of this list. */
     .tl-src, .tl-badge, .tl-free, .tl-item .badge-live, .home-news-src, .home-special-note,
     .spotlight-tagline, .card-tag, .badge-members-only,
-    .sp-tile-label, .sp-lvl, .sp-school, .specials-tag, #food-day-bar button > span,
-    #view-sports .sp-pinned .sp-strip-row[data-lv]::before { font-size: 0.7rem !important; }
+    .sp-tile-label, .sp-lvl, .sp-school, .specials-tag, #food-day-bar button > span { font-size: 0.7rem !important; }
     .tl-loc, .home-signup-days, .home-strip-label small, .sp-row-tag { font-size: 0.75rem !important; }
     /* 2026-12-10 scan pass (impeccable, every page).
        Bright gold TEXT on a light background is 2:1 - text uses --gold-text (5.3:1). Gold stays for

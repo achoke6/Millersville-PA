@@ -4131,7 +4131,7 @@
     },
     {
       "date": "2026-12-23",
-      "ts": "2026-12-23T14:38:35.420Z",
+      "ts": "2026-12-23T14:56:01.675Z",
       "totalEvents": 1688,
       "sources": {
         "muAthletics": 346,
@@ -4166,43 +4166,43 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 13,
+      "runs": 14,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 13,
+          "count": 14,
           "partial": 0,
-          "lastTs": "2026-12-23T14:38:43.625Z",
+          "lastTs": "2026-12-23T14:56:05.538Z",
           "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
         },
         "newsMU": {
           "label": "News: MU",
           "count": 0,
-          "partial": 13,
-          "lastTs": "2026-12-23T14:38:43.625Z",
+          "partial": 14,
+          "lastTs": "2026-12-23T14:56:05.538Z",
           "lastError": "only 0 article(s) against 15 in the previous file",
           "lastCarried": 15
         },
         "newsReview": {
           "label": "News: MU Review",
           "count": 0,
-          "partial": 13,
-          "lastTs": "2026-12-23T14:38:43.625Z",
+          "partial": 14,
+          "lastTs": "2026-12-23T14:56:05.538Z",
           "lastError": "only 0 article(s) against 10 in the previous file",
           "lastCarried": 10
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 2,
-          "lastTs": "2026-12-23T13:43:11.421Z",
+          "partial": 3,
+          "lastTs": "2026-12-23T14:56:05.538Z",
           "lastError": "HTTP 403 [kept 6 show(s)]"
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 5,
-          "lastTs": "2026-12-23T14:38:43.625Z",
+          "partial": 6,
+          "lastTs": "2026-12-23T14:56:05.538Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 56
         },
@@ -4224,5 +4224,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T14:38:35.420Z"
+  "lastUpdated": "2026-12-23T14:56:01.675Z"
 }

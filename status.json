@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:53:04.007Z",
+  "generatedAt": "2026-12-24T09:52:47.631Z",
   "totalEvents": 1681,
   "withDescription": 628,
   "withImage": 138,
@@ -7,9 +7,9 @@
   "interests": {
     "greek": 11,
     "causes": 25,
-    "arts": 82,
+    "arts": 83,
     "learn": 52,
-    "music": 92,
+    "music": 91,
     "food": 109,
     "civic": 86,
     "crafts": 12,
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-27T01:30:00.000Z",
+      "earliest": "2026-12-24T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T08:51:27.073Z"
+    "lastSyncAt": "2026-12-24T09:51:22.500Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T08:53:01.613Z"
+    "checkedAt": "2026-12-24T09:52:44.625Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -264,19 +262,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 54,
-        "carriedForward": 54,
-        "sources": [
-          "D3:Tennis - Girls",
-          "D3:Football",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Soccer - Boys",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
@@ -287,11 +274,11 @@
   },
   "recentlyAdded": [
     {
-      "key": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive|2027-01-31T01:00:00.000Z",
-      "firstSeenAt": "2026-12-24T08:53:04.005Z",
-      "title": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive",
+      "key": "MENTALIA'S STUPID DRAG SHOW|2026-12-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-24T09:52:47.608Z",
+      "title": "MENTALIA'S STUPID DRAG SHOW",
       "source": "Other",
-      "date": "2027-01-31T01:00:00.000Z"
+      "date": "2026-12-24T01:00:00.000Z"
     },
     {
       "key": "Karaoke Night|2027-01-14T03:00:00.000Z",
@@ -384,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T08:52:31.312Z",
+    "generatedAt": "2026-12-24T09:52:17.685Z",
     "toleranceMin": 15,
     "hudlEntries": 92,
     "teamsLeveled": 4,
@@ -558,17 +545,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 54,
-    "carriedFrom": [
-      "D3:Tennis - Girls",
-      "D3:Football",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Soccer - Boys",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -579,8 +557,8 @@
         "tables": 16,
         "withResults": 16,
         "carried": [],
-        "fetchedAt": "2026-12-24T02:54:03.908Z",
-        "triedAt": "2026-12-24T02:54:03.908Z",
+        "fetchedAt": "2026-12-24T09:52:54.516Z",
+        "triedAt": "2026-12-24T09:52:54.516Z",
         "lastFailed": false
       },
       {
@@ -601,8 +579,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-24T06:16:05.490Z",
-        "triedAt": "2026-12-24T06:16:05.490Z",
+        "fetchedAt": "2026-12-24T09:53:38.177Z",
+        "triedAt": "2026-12-24T09:53:38.177Z",
         "lastFailed": false
       }
     ]

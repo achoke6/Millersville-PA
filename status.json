@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:52:50.794Z",
+  "generatedAt": "2026-12-24T22:53:36.237Z",
   "totalEvents": 1680,
   "withDescription": 628,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T21:51:21.375Z"
+    "lastSyncAt": "2026-12-24T22:51:26.626Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T21:52:47.598Z"
+    "checkedAt": "2026-12-24T22:53:13.648Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,7 +184,8 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count"
+      "manor.count",
+      "pmResults.carried"
     ],
     "checks": [
       {
@@ -264,8 +265,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 54,
+        "carriedForward": 54,
+        "sources": [
+          "D3:Tennis - Girls",
+          "D3:Football",
+          "D3:Volleyball - Girls",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Soccer - Boys",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       },
       {
         "key": "standings.fetch",
@@ -275,6 +287,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Millersville University Men's Basketball vs #12 Fairmont State|2026-11-24T22:00:00.000Z",
+      "firstSeenAt": "2026-12-24T22:53:36.235Z",
+      "title": "Millersville University Men's Basketball vs #12 Fairmont State",
+      "source": "MU",
+      "date": "2026-11-24T22:00:00.000Z"
+    },
     {
       "key": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive|2027-01-31T01:00:00.000Z",
       "firstSeenAt": "2026-12-24T10:52:53.721Z",
@@ -337,16 +356,9 @@
       "title": "Central Manor Elementary Spring Concert",
       "source": "PM",
       "date": "2027-04-08T13:45:00.000Z"
-    },
-    {
-      "key": "FIRST DAY BACK w. Holidays In United States|2027-01-27T00:00:00.000Z",
-      "firstSeenAt": "2026-12-21T06:52:47.546Z",
-      "title": "FIRST DAY BACK w. Holidays In United States",
-      "source": "Other",
-      "date": "2027-01-27T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 408,
     "reasons": {
@@ -373,7 +385,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T21:52:18.651Z",
+    "generatedAt": "2026-12-24T22:52:29.374Z",
     "toleranceMin": 15,
     "hudlEntries": 92,
     "teamsLeveled": 4,
@@ -547,8 +559,17 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 54,
+    "carriedFrom": [
+      "D3:Tennis - Girls",
+      "D3:Football",
+      "D3:Volleyball - Girls",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Soccer - Boys",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   },
   "standings": {
     "sources": [
@@ -559,8 +580,8 @@
         "tables": 16,
         "withResults": 16,
         "carried": [],
-        "fetchedAt": "2026-12-24T15:53:19.022Z",
-        "triedAt": "2026-12-24T15:53:19.022Z",
+        "fetchedAt": "2026-12-24T22:53:44.913Z",
+        "triedAt": "2026-12-24T22:53:44.913Z",
         "lastFailed": false
       },
       {

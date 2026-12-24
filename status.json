@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:54:03.969Z",
+  "generatedAt": "2026-12-24T13:53:00.137Z",
   "totalEvents": 1680,
   "withDescription": 628,
   "withImage": 138,
@@ -7,9 +7,9 @@
   "interests": {
     "greek": 11,
     "causes": 25,
-    "arts": 82,
+    "arts": 83,
     "learn": 52,
-    "music": 91,
+    "music": 90,
     "food": 109,
     "civic": 86,
     "crafts": 12,
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-27T01:30:00.000Z",
+      "earliest": "2026-12-24T01:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T12:51:16.148Z"
+    "lastSyncAt": "2026-12-24T13:51:27.080Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T12:54:00.714Z"
+    "checkedAt": "2026-12-24T13:52:57.843Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried",
+      "standings.fetch"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -238,7 +241,8 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "reusedBetweenFetches": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -261,23 +265,37 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 54,
+        "carriedForward": 54,
+        "sources": [
+          "D3:Tennis - Girls",
+          "D3:Football",
+          "D3:Volleyball - Girls",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Soccer - Boys",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       },
       {
         "key": "standings.fetch",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 1,
+        "sources": [
+          "District 3 rankings (3 carried)"
+        ]
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive|2027-01-31T01:00:00.000Z",
-      "firstSeenAt": "2026-12-24T10:52:53.721Z",
-      "title": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive",
+      "key": "MENTALIA'S STUPID DRAG SHOW|2026-12-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-24T13:53:00.135Z",
+      "title": "MENTALIA'S STUPID DRAG SHOW",
       "source": "Other",
-      "date": "2027-01-31T01:00:00.000Z"
+      "date": "2026-12-24T01:00:00.000Z"
     },
     {
       "key": "Karaoke Night|2027-01-14T03:00:00.000Z",
@@ -343,7 +361,7 @@
       "date": "2027-01-27T00:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 408,
     "reasons": {
@@ -370,7 +388,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T12:52:22.501Z",
+    "generatedAt": "2026-12-24T13:52:26.889Z",
     "toleranceMin": 15,
     "hudlEntries": 92,
     "teamsLeveled": 4,
@@ -544,8 +562,17 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 54,
+    "carriedFrom": [
+      "D3:Tennis - Girls",
+      "D3:Football",
+      "D3:Volleyball - Girls",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Soccer - Boys",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   },
   "standings": {
     "sources": [
@@ -566,10 +593,14 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [],
+        "carried": [
+          "Boys Basketball",
+          "Girls Basketball",
+          "Boys Wrestling"
+        ],
         "fetchedAt": "2026-12-24T10:53:01.102Z",
-        "triedAt": "2026-12-24T10:53:01.102Z",
-        "lastFailed": false
+        "triedAt": "2026-12-24T13:53:09.005Z",
+        "lastFailed": true
       },
       {
         "label": "PSAC standings",

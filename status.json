@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:18:40.072Z",
+  "generatedAt": "2026-12-24T00:52:54.149Z",
   "totalEvents": 1681,
   "withDescription": 628,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T00:17:07.472Z"
+    "lastSyncAt": "2026-12-24T00:51:22.607Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T00:18:37.300Z"
+    "checkedAt": "2026-12-24T00:52:51.126Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pennManorAthletics.count",
+      "pennManorGeneral.count"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -215,10 +218,11 @@
       },
       {
         "key": "pennManorAthletics.count",
-        "ok": true,
+        "ok": false,
         "value": 464,
         "min": 150,
-        "skipped": false
+        "skipped": false,
+        "carriedForward": 464
       },
       {
         "key": "muAthletics.count",
@@ -229,10 +233,11 @@
       },
       {
         "key": "pennManorGeneral.count",
-        "ok": true,
+        "ok": false,
         "value": 102,
         "min": 10,
-        "skipped": false
+        "skipped": false,
+        "carriedForward": 102
       },
       {
         "key": "manor.count",
@@ -344,16 +349,14 @@
       "date": "2026-12-20T16:30:00.000Z"
     }
   ],
-  "addedLastRun": 2,
+  "addedLastRun": 0,
   "skippedByRule": {
-    "total": 408,
+    "total": 148,
     "reasons": {
-      "pm-sub-varsity": 259,
       "mu-calendar-athletics": 91,
       "camps-skipped": 28,
       "borough-collection": 13,
-      "borough-reservation": 16,
-      "pm-stale-twin": 1
+      "borough-reservation": 16
     }
   },
   "gatedToStudents": {
@@ -371,7 +374,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T00:18:07.121Z",
+    "generatedAt": "2026-12-24T00:51:52.325Z",
     "toleranceMin": 15,
     "hudlEntries": 92,
     "teamsLeveled": 4,
@@ -568,8 +571,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-23T21:52:56.299Z",
-        "triedAt": "2026-12-23T21:52:56.299Z",
+        "fetchedAt": "2026-12-24T00:53:01.616Z",
+        "triedAt": "2026-12-24T00:53:01.616Z",
         "lastFailed": false
       },
       {

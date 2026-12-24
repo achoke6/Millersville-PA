@@ -4131,7 +4131,7 @@
     },
     {
       "date": "2026-12-23",
-      "ts": "2026-12-24T00:18:40.072Z",
+      "ts": "2026-12-24T00:52:54.149Z",
       "totalEvents": 1681,
       "sources": {
         "muAthletics": 346,
@@ -4166,13 +4166,13 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 29,
+      "runs": 30,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 29,
+          "count": 30,
           "partial": 0,
-          "lastTs": "2026-12-24T00:18:45.490Z",
+          "lastTs": "2026-12-24T00:53:03.064Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "newsMU": {
@@ -4220,9 +4220,25 @@
           "partial": 0,
           "lastTs": "2026-12-23T20:53:39.835Z",
           "lastError": "Field Hockey: fetch failed | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no ranking tables in the answer (challenge p"
+        },
+        "pennManorGeneral": {
+          "label": "Penn Manor calendar",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-24T00:53:03.064Z",
+          "lastError": "HTTP 503 on page 20",
+          "lastCarried": 102
+        },
+        "pennManorAthletics": {
+          "label": "Penn Manor Athletics",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-24T00:53:03.064Z",
+          "lastError": "Request failed with status code 503",
+          "lastCarried": 464
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-24T00:18:40.072Z"
+  "lastUpdated": "2026-12-24T00:52:54.149Z"
 }

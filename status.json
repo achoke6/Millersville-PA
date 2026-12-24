@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-23T23:52:53.154Z",
-  "totalEvents": 1688,
-  "withDescription": 632,
+  "generatedAt": "2026-12-24T00:18:40.072Z",
+  "totalEvents": 1681,
+  "withDescription": 628,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
-    "arts": 84,
-    "civic": 87,
     "greek": 11,
     "causes": 25,
+    "arts": 83,
     "learn": 52,
     "music": 91,
     "food": 109,
+    "civic": 86,
     "crafts": 12,
     "active": 4,
     "reshall": 2
@@ -19,13 +19,13 @@
   "eventsToday": 2,
   "sources": {
     "muAthletics": 346,
-    "muCalendar": 172,
+    "muCalendar": 169,
     "artsmu": 34,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 374,
-    "pennManor": 568,
-    "borough": 45,
+    "muGetInvolved": 373,
+    "pennManor": 566,
+    "borough": 44,
     "vfw": 8,
     "phantomPower": 18,
     "community": 13,
@@ -40,7 +40,7 @@
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-24T12:00:00.000Z",
+      "earliest": "2026-09-25T12:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,15 +56,15 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-24T18:00:00.000Z",
+      "earliest": "2026-09-25T12:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-24T21:30:00.000Z",
-      "latest": "2027-12-17T00:30:00.000Z"
+      "earliest": "2026-09-25T18:00:00.000Z",
+      "latest": "2027-12-23T00:30:00.000Z"
     },
     "borough": {
-      "earliest": "2026-09-24T22:30:00.000Z",
+      "earliest": "2026-10-05T22:00:00.000Z",
       "latest": "2027-10-31T22:00:00.000Z"
     },
     "vfw": {
@@ -118,8 +118,8 @@
       "daysSinceMoved": 50
     },
     "pennManor": {
-      "newest": "2027-12-17",
-      "daysSinceMoved": 6
+      "newest": "2027-12-23",
+      "daysSinceMoved": 0
     },
     "borough": {
       "newest": "2027-10-31",
@@ -151,10 +151,10 @@
     }
   },
   "sports": {
-    "total": 812,
-    "scored": 160,
-    "wins": 88,
-    "losses": 64,
+    "total": 810,
+    "scored": 158,
+    "wins": 87,
+    "losses": 63,
     "ties": 8
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-23T23:51:14.675Z"
+    "lastSyncAt": "2026-12-24T00:17:07.472Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-23T23:52:50.712Z"
+    "checkedAt": "2026-12-24T00:18:37.300Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -188,7 +188,7 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 358,
+        "value": 364,
         "min": 45,
         "skipped": false
       },
@@ -216,7 +216,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 466,
+        "value": 464,
         "min": 150,
         "skipped": false
       },
@@ -274,6 +274,20 @@
   },
   "recentlyAdded": [
     {
+      "key": "Boys Varsity Swimming @ Warwick High School|2027-12-23T00:30:00.000Z",
+      "firstSeenAt": "2026-12-24T00:18:40.070Z",
+      "title": "Boys Varsity Swimming @ Warwick High School",
+      "source": "PM",
+      "date": "2027-12-23T00:30:00.000Z"
+    },
+    {
+      "key": "Girls Varsity Swimming @ Warwick High School|2027-12-23T00:30:00.000Z",
+      "firstSeenAt": "2026-12-24T00:18:40.070Z",
+      "title": "Girls Varsity Swimming @ Warwick High School",
+      "source": "PM",
+      "date": "2027-12-23T00:30:00.000Z"
+    },
+    {
       "key": "Trivia Night|2027-01-13T01:00:00.000Z",
       "firstSeenAt": "2026-12-23T01:52:59.023Z",
       "title": "Trivia Night",
@@ -328,27 +342,13 @@
       "title": "Millersville University Wrestling vs West Liberty",
       "source": "MU",
       "date": "2026-12-20T16:30:00.000Z"
-    },
-    {
-      "key": "Millersville University Wrestling vs Muskingum University|2026-12-20T18:00:00.000Z",
-      "firstSeenAt": "2026-12-20T16:52:47.167Z",
-      "title": "Millersville University Wrestling vs Muskingum University",
-      "source": "MU",
-      "date": "2026-12-20T18:00:00.000Z"
-    },
-    {
-      "key": "Millersville University Wrestling vs Greensboro College|2026-12-20T19:30:00.000Z",
-      "firstSeenAt": "2026-12-20T16:52:47.167Z",
-      "title": "Millersville University Wrestling vs Greensboro College",
-      "source": "MU",
-      "date": "2026-12-20T19:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
-    "total": 416,
+    "total": 408,
     "reasons": {
-      "pm-sub-varsity": 267,
+      "pm-sub-varsity": 259,
       "mu-calendar-athletics": 91,
       "camps-skipped": 28,
       "borough-collection": 13,
@@ -371,9 +371,9 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-23T23:52:22.690Z",
+    "generatedAt": "2026-12-24T00:18:07.121Z",
     "toleranceMin": 15,
-    "hudlEntries": 93,
+    "hudlEntries": 92,
     "teamsLeveled": 4,
     "checked": 20,
     "agree": 19,
@@ -393,15 +393,15 @@
     ]
   },
   "pmResults": {
-    "played": 112,
-    "withResult": 71,
+    "played": 110,
+    "withResult": 69,
     "teams": [
       {
         "team": "Girls Field Hockey",
-        "played": 17,
-        "withResult": 11,
+        "played": 16,
+        "withResult": 10,
         "sources": {
-          "District 3": 8,
+          "District 3": 7,
           "Playoff file": 3
         },
         "lastPlayed": "2026-11-17"
@@ -423,15 +423,6 @@
           "District 3": 8
         },
         "lastPlayed": "2026-12-21"
-      },
-      {
-        "team": "Girls Volleyball",
-        "played": 9,
-        "withResult": 9,
-        "sources": {
-          "District 3": 9
-        },
-        "lastPlayed": "2026-10-15"
       },
       {
         "team": "Boys Basketball",
@@ -459,6 +450,15 @@
           "PA-Wrestling": 6
         },
         "lastPlayed": "2026-12-22"
+      },
+      {
+        "team": "Girls Volleyball",
+        "played": 8,
+        "withResult": 8,
+        "sources": {
+          "District 3": 8
+        },
+        "lastPlayed": "2026-10-15"
       },
       {
         "team": "Boys Football",

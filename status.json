@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:52:54.149Z",
+  "generatedAt": "2026-12-24T01:53:25.732Z",
   "totalEvents": 1681,
   "withDescription": 628,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T00:51:22.607Z"
+    "lastSyncAt": "2026-12-24T01:51:22.771Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T00:52:51.126Z"
+    "checkedAt": "2026-12-24T01:53:23.034Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pennManorAthletics.count",
-      "pennManorGeneral.count"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -218,11 +215,10 @@
       },
       {
         "key": "pennManorAthletics.count",
-        "ok": false,
+        "ok": true,
         "value": 464,
         "min": 150,
-        "skipped": false,
-        "carriedForward": 464
+        "skipped": false
       },
       {
         "key": "muAthletics.count",
@@ -233,11 +229,10 @@
       },
       {
         "key": "pennManorGeneral.count",
-        "ok": false,
+        "ok": true,
         "value": 102,
         "min": 10,
-        "skipped": false,
-        "carriedForward": 102
+        "skipped": false
       },
       {
         "key": "manor.count",
@@ -351,12 +346,14 @@
   ],
   "addedLastRun": 0,
   "skippedByRule": {
-    "total": 148,
+    "total": 408,
     "reasons": {
+      "pm-sub-varsity": 259,
       "mu-calendar-athletics": 91,
       "camps-skipped": 28,
       "borough-collection": 13,
-      "borough-reservation": 16
+      "borough-reservation": 16,
+      "pm-stale-twin": 1
     }
   },
   "gatedToStudents": {
@@ -374,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T00:51:52.325Z",
+    "generatedAt": "2026-12-24T01:52:25.309Z",
     "toleranceMin": 15,
     "hudlEntries": 92,
     "teamsLeveled": 4,

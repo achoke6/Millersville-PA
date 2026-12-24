@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:52:54.007Z",
+ "generatedAt": "2026-12-24T01:53:25.572Z",
  "scope": "content-rule skips only — no date-window drops, no duplicates; gated (mu-only/townie-only) rows are emitted, not listed here",
  "itemCap": 40,
  "labels": {
@@ -22,10 +22,12 @@
   "pm-stale-twin": "Penn Manor: game listed twice, the copy with no location dropped"
  },
  "counts": {
+  "pm-sub-varsity": 259,
   "mu-calendar-athletics": 91,
   "camps-skipped": 28,
   "borough-collection": 13,
-  "borough-reservation": 16
+  "borough-reservation": 16,
+  "pm-stale-twin": 1
  },
  "items": {
   "borough-reservation": [
@@ -156,6 +158,16 @@
     "location": "Millersville Area Historical Society",
     "link": "https://millersvilleborough.org/resident-info/calendar/",
     "note": "enrich via borough-overrides.json if this is a real event"
+   }
+  ],
+  "pm-stale-twin": [
+   {
+    "source": "Penn Manor Athletics",
+    "title": "Boys Varsity Basketball @ Chambersburg Area High School",
+    "date": "2026-12-05T00:00:00.000Z",
+    "location": "TBA",
+    "link": "https://www.pennmanor.net/event/boys-varsity-basketball-chambersburg-area-high-school/",
+    "note": "kept the GOV MIFFLIN GMACC copy"
    }
   ]
  }

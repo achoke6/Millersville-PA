@@ -4212,7 +4212,7 @@
     },
     {
       "date": "2026-12-24",
-      "ts": "2026-12-24T17:53:21.889Z",
+      "ts": "2026-12-24T18:52:44.750Z",
       "totalEvents": 1680,
       "sources": {
         "muAthletics": 346,
@@ -4247,39 +4247,39 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 14,
+      "runs": 15,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 14,
+          "count": 15,
           "partial": 0,
-          "lastTs": "2026-12-24T17:53:32.020Z",
-          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
+          "lastTs": "2026-12-24T18:52:52.993Z",
+          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 3,
-          "lastTs": "2026-12-24T17:53:32.020Z",
+          "partial": 4,
+          "lastTs": "2026-12-24T18:52:52.993Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 54
         },
         "d3Rankings": {
           "label": "District 3 rankings",
-          "count": 2,
+          "count": 3,
           "partial": 0,
-          "lastTs": "2026-12-24T17:53:32.020Z",
+          "lastTs": "2026-12-24T18:52:52.993Z",
           "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2026-12-24T17:53:32.020Z",
+          "partial": 2,
+          "lastTs": "2026-12-24T18:52:52.993Z",
           "lastError": "HTTP 403 [kept 5 show(s)]"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-24T17:53:21.889Z"
+  "lastUpdated": "2026-12-24T18:52:44.750Z"
 }

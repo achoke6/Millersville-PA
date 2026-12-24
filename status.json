@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:53:31.061Z",
+  "generatedAt": "2026-12-24T06:15:57.690Z",
   "totalEvents": 1681,
   "withDescription": 628,
   "withImage": 138,
@@ -7,9 +7,9 @@
   "interests": {
     "greek": 11,
     "causes": 25,
-    "arts": 83,
+    "arts": 82,
     "learn": 52,
-    "music": 91,
+    "music": 92,
     "food": 109,
     "civic": 86,
     "crafts": 12,
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-24T01:00:00.000Z",
+      "earliest": "2026-12-27T01:30:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T05:51:32.034Z"
+    "lastSyncAt": "2026-12-24T06:14:24.900Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T05:53:27.976Z"
+    "checkedAt": "2026-12-24T06:15:54.595Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -202,7 +202,7 @@
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 323,
+        "value": 322,
         "min": 30,
         "skipped": false
       },
@@ -238,7 +238,8 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "reusedBetweenFetches": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -272,6 +273,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive|2027-01-31T01:00:00.000Z",
+      "firstSeenAt": "2026-12-24T06:15:57.687Z",
+      "title": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive",
+      "source": "Other",
+      "date": "2027-01-31T01:00:00.000Z"
+    },
     {
       "key": "Karaoke Night|2027-01-14T03:00:00.000Z",
       "firstSeenAt": "2026-12-24T03:53:36.831Z",
@@ -334,16 +342,9 @@
       "title": "FIRST DAY BACK w. Holidays In United States",
       "source": "Other",
       "date": "2027-01-27T00:00:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Wrestling vs Warwick High School|2026-12-22T23:45:00.000Z",
-      "firstSeenAt": "2026-12-20T18:52:54.557Z",
-      "title": "Girls Varsity Wrestling vs Warwick High School",
-      "source": "PM",
-      "date": "2026-12-22T23:45:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 408,
     "reasons": {
@@ -370,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T05:52:34.206Z",
+    "generatedAt": "2026-12-24T06:15:24.738Z",
     "toleranceMin": 15,
     "hudlEntries": 92,
     "teamsLeveled": 4,
@@ -578,8 +579,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-24T02:58:34.447Z",
-        "triedAt": "2026-12-24T02:58:34.447Z",
+        "fetchedAt": "2026-12-24T06:16:05.490Z",
+        "triedAt": "2026-12-24T06:16:05.490Z",
         "lastFailed": false
       }
     ]

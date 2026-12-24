@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T11:52:49.874Z",
-  "totalEvents": 1681,
+  "generatedAt": "2026-12-24T12:54:03.969Z",
+  "totalEvents": 1680,
   "withDescription": 628,
   "withImage": 138,
   "familyFriendly": 49,
@@ -9,7 +9,7 @@
     "causes": 25,
     "arts": 82,
     "learn": 52,
-    "music": 92,
+    "music": 91,
     "food": 109,
     "civic": 86,
     "crafts": 12,
@@ -27,7 +27,7 @@
     "pennManor": 566,
     "borough": 44,
     "vfw": 8,
-    "phantomPower": 18,
+    "phantomPower": 17,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T11:51:19.332Z"
+    "lastSyncAt": "2026-12-24T12:51:16.148Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T11:52:47.397Z"
+    "checkedAt": "2026-12-24T12:54:00.714Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -188,7 +188,7 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 364,
+        "value": 363,
         "min": 45,
         "skipped": false
       },
@@ -238,8 +238,7 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10,
-        "reusedBetweenFetches": 36
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -371,7 +370,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T11:52:17.219Z",
+    "generatedAt": "2026-12-24T12:52:22.501Z",
     "toleranceMin": 15,
     "hudlEntries": 92,
     "teamsLeveled": 4,
@@ -579,8 +578,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-24T09:53:38.177Z",
-        "triedAt": "2026-12-24T09:53:38.177Z",
+        "fetchedAt": "2026-12-24T12:54:11.473Z",
+        "triedAt": "2026-12-24T12:54:11.473Z",
         "lastFailed": false
       }
     ]

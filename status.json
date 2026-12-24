@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:52:44.750Z",
+  "generatedAt": "2026-12-24T19:54:41.102Z",
   "totalEvents": 1680,
   "withDescription": 628,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T18:51:26.413Z"
+    "lastSyncAt": "2026-12-24T19:51:16.828Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T18:52:42.247Z"
+    "checkedAt": "2026-12-24T19:54:38.812Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,8 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "pmResults.carried",
-      "standings.fetch"
+      "manor.count"
     ],
     "checks": [
       {
@@ -239,10 +238,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 36,
         "min": 10,
-        "reusedBetweenFetches": 36
+        "carriedForward": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,27 +264,13 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 54,
-        "carriedForward": 54,
-        "sources": [
-          "D3:Tennis - Girls",
-          "D3:Football",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Soccer - Boys",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
-        "ok": false,
-        "value": 1,
-        "sources": [
-          "District 3 rankings (3 carried)"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -388,7 +373,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T18:52:15.908Z",
+    "generatedAt": "2026-12-24T19:52:09.406Z",
     "toleranceMin": 15,
     "hudlEntries": 92,
     "teamsLeveled": 4,
@@ -562,17 +547,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 54,
-    "carriedFrom": [
-      "D3:Tennis - Girls",
-      "D3:Football",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Soccer - Boys",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -593,14 +569,10 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [
-          "Boys Basketball",
-          "Girls Basketball",
-          "Boys Wrestling"
-        ],
-        "fetchedAt": "2026-12-24T14:52:58.351Z",
-        "triedAt": "2026-12-24T18:52:51.238Z",
-        "lastFailed": true
+        "carried": [],
+        "fetchedAt": "2026-12-24T19:54:45.852Z",
+        "triedAt": "2026-12-24T19:54:45.852Z",
+        "lastFailed": false
       },
       {
         "label": "PSAC standings",
@@ -609,8 +581,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-24T16:52:48.679Z",
-        "triedAt": "2026-12-24T16:52:48.679Z",
+        "fetchedAt": "2026-12-24T19:54:45.852Z",
+        "triedAt": "2026-12-24T19:54:45.852Z",
         "lastFailed": false
       }
     ]

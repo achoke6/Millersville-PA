@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:53:36.237Z",
+  "generatedAt": "2026-12-24T23:52:51.031Z",
   "totalEvents": 1680,
   "withDescription": 628,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T22:51:26.626Z"
+    "lastSyncAt": "2026-12-24T23:51:19.013Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T22:53:13.648Z"
+    "checkedAt": "2026-12-24T23:52:48.322Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,8 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "pmResults.carried"
+      "manor.count"
     ],
     "checks": [
       {
@@ -265,19 +264,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 54,
-        "carriedForward": 54,
-        "sources": [
-          "D3:Tennis - Girls",
-          "D3:Football",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Soccer - Boys",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
@@ -358,7 +346,7 @@
       "date": "2027-04-08T13:45:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 408,
     "reasons": {
@@ -385,7 +373,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T22:52:29.374Z",
+    "generatedAt": "2026-12-24T23:52:17.426Z",
     "toleranceMin": 15,
     "hudlEntries": 92,
     "teamsLeveled": 4,
@@ -559,17 +547,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 54,
-    "carriedFrom": [
-      "D3:Tennis - Girls",
-      "D3:Football",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Soccer - Boys",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -591,8 +570,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-24T19:54:45.852Z",
-        "triedAt": "2026-12-24T19:54:45.852Z",
+        "fetchedAt": "2026-12-24T23:52:59.650Z",
+        "triedAt": "2026-12-24T23:52:59.650Z",
         "lastFailed": false
       },
       {
@@ -602,8 +581,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-24T19:54:45.852Z",
-        "triedAt": "2026-12-24T19:54:45.852Z",
+        "fetchedAt": "2026-12-24T23:52:59.650Z",
+        "triedAt": "2026-12-24T23:52:59.650Z",
         "lastFailed": false
       }
     ]

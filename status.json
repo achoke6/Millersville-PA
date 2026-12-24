@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:53:54.741Z",
+  "generatedAt": "2026-12-24T03:53:36.834Z",
   "totalEvents": 1681,
   "withDescription": 628,
   "withImage": 138,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 2,
+  "eventsToday": 1,
   "sources": {
     "muAthletics": 346,
     "muCalendar": 169,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T02:51:25.195Z"
+    "lastSyncAt": "2026-12-24T03:51:27.313Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T02:53:32.147Z"
+    "checkedAt": "2026-12-24T03:53:33.618Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,8 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count",
-      "pmResults.carried"
+      "manor.count"
     ],
     "checks": [
       {
@@ -265,19 +264,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 54,
-        "carriedForward": 54,
-        "sources": [
-          "D3:Tennis - Girls",
-          "D3:Football",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Soccer - Boys",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
@@ -287,6 +275,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Karaoke Night|2027-01-14T03:00:00.000Z",
+      "firstSeenAt": "2026-12-24T03:53:36.831Z",
+      "title": "Karaoke Night",
+      "source": "Jack's Tavern",
+      "date": "2027-01-14T03:00:00.000Z"
+    },
     {
       "key": "Boys Varsity Swimming @ Warwick High School|2027-12-23T00:30:00.000Z",
       "firstSeenAt": "2026-12-24T00:18:40.070Z",
@@ -349,16 +344,9 @@
       "title": "Girls Varsity Wrestling vs Warwick High School",
       "source": "PM",
       "date": "2026-12-22T23:45:00.000Z"
-    },
-    {
-      "key": "Millersville University Wrestling vs West Liberty|2026-12-20T16:30:00.000Z",
-      "firstSeenAt": "2026-12-20T16:52:47.167Z",
-      "title": "Millersville University Wrestling vs West Liberty",
-      "source": "MU",
-      "date": "2026-12-20T16:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 408,
     "reasons": {
@@ -385,7 +373,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T02:52:24.222Z",
+    "generatedAt": "2026-12-24T03:52:31.539Z",
     "toleranceMin": 15,
     "hudlEntries": 92,
     "teamsLeveled": 4,
@@ -559,17 +547,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 54,
-    "carriedFrom": [
-      "D3:Tennis - Girls",
-      "D3:Football",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Soccer - Boys",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -591,8 +570,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-24T00:53:01.616Z",
-        "triedAt": "2026-12-24T00:53:01.616Z",
+        "fetchedAt": "2026-12-24T03:53:40.674Z",
+        "triedAt": "2026-12-24T03:53:40.674Z",
         "lastFailed": false
       },
       {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:52:44.443Z",
+  "generatedAt": "2026-12-25T11:52:54.831Z",
   "totalEvents": 1675,
   "withDescription": 625,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-25T10:51:26.143Z"
+    "lastSyncAt": "2026-12-25T11:51:15.823Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-25T10:52:42.016Z"
+    "checkedAt": "2026-12-25T11:52:52.250Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "manor.count",
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -239,10 +236,9 @@
       },
       {
         "key": "manor.count",
-        "ok": false,
+        "ok": true,
         "value": 36,
-        "min": 10,
-        "carriedForward": 36
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -265,19 +261,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 52,
-        "carriedForward": 52,
-        "sources": [
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Tennis - Girls",
-          "D3:Soccer - Boys",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
@@ -385,7 +370,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-25T10:52:16.284Z",
+    "generatedAt": "2026-12-25T11:52:06.152Z",
     "toleranceMin": 15,
     "hudlEntries": 91,
     "teamsLeveled": 4,
@@ -559,17 +544,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 52,
-    "carriedFrom": [
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Tennis - Girls",
-      "D3:Soccer - Boys",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -580,8 +556,8 @@
         "tables": 16,
         "withResults": 16,
         "carried": [],
-        "fetchedAt": "2026-12-25T05:52:46.302Z",
-        "triedAt": "2026-12-25T05:52:46.302Z",
+        "fetchedAt": "2026-12-25T11:52:56.789Z",
+        "triedAt": "2026-12-25T11:52:56.789Z",
         "lastFailed": false
       },
       {

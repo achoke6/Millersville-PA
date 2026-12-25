@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:53:01.076Z",
+  "generatedAt": "2026-12-25T10:52:44.443Z",
   "totalEvents": 1675,
   "withDescription": 625,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-25T09:51:26.907Z"
+    "lastSyncAt": "2026-12-25T10:51:26.143Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-25T09:52:57.987Z"
+    "checkedAt": "2026-12-25T10:52:42.016Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,7 +184,8 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "manor.count"
+      "manor.count",
+      "pmResults.carried"
     ],
     "checks": [
       {
@@ -211,7 +212,7 @@
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 311,
+        "value": 310,
         "min": 21,
         "skipped": false
       },
@@ -264,8 +265,19 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 52,
+        "carriedForward": 52,
+        "sources": [
+          "D3:Volleyball - Girls",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Tennis - Girls",
+          "D3:Soccer - Boys",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       },
       {
         "key": "standings.fetch",
@@ -373,7 +385,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-25T09:52:26.000Z",
+    "generatedAt": "2026-12-25T10:52:16.284Z",
     "toleranceMin": 15,
     "hudlEntries": 91,
     "teamsLeveled": 4,
@@ -547,8 +559,17 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 52,
+    "carriedFrom": [
+      "D3:Volleyball - Girls",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Tennis - Girls",
+      "D3:Soccer - Boys",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   },
   "standings": {
     "sources": [

@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-24T23:52:51.031Z",
-  "totalEvents": 1680,
-  "withDescription": 628,
+  "generatedAt": "2026-12-25T00:13:26.816Z",
+  "totalEvents": 1675,
+  "withDescription": 625,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
-    "greek": 11,
-    "causes": 25,
-    "arts": 82,
+    "arts": 81,
     "learn": 52,
     "music": 91,
     "food": 109,
+    "causes": 24,
     "civic": 86,
+    "greek": 10,
     "crafts": 12,
     "active": 4,
     "reshall": 2
   },
   "eventsToday": 2,
   "sources": {
-    "muAthletics": 346,
-    "muCalendar": 169,
+    "muAthletics": 345,
+    "muCalendar": 168,
     "artsmu": 34,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 373,
-    "pennManor": 566,
+    "muGetInvolved": 371,
+    "pennManor": 565,
     "borough": 44,
     "vfw": 8,
     "phantomPower": 17,
@@ -32,15 +32,15 @@
     "manor": 36,
     "raneyCellars": 6,
     "theBackyard": 20,
-    "muHudlBroadcasts": 110
+    "muHudlBroadcasts": 109
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-25T23:00:00.000Z",
+      "earliest": "2026-09-26T04:00:00.000Z",
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-25T12:00:00.000Z",
+      "earliest": "2026-09-26T08:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,12 +56,12 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-25T12:00:00.000Z",
+      "earliest": "2026-09-27T15:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-25T18:00:00.000Z",
-      "latest": "2027-12-23T00:30:00.000Z"
+      "earliest": "2026-09-26T13:00:00.000Z",
+      "latest": "2027-12-24T00:30:00.000Z"
     },
     "borough": {
       "earliest": "2026-10-05T22:00:00.000Z",
@@ -118,8 +118,8 @@
       "daysSinceMoved": 51
     },
     "pennManor": {
-      "newest": "2027-12-23",
-      "daysSinceMoved": 1
+      "newest": "2027-12-24",
+      "daysSinceMoved": 0
     },
     "borough": {
       "newest": "2027-10-31",
@@ -151,10 +151,10 @@
     }
   },
   "sports": {
-    "total": 810,
-    "scored": 158,
-    "wins": 87,
-    "losses": 63,
+    "total": 809,
+    "scored": 155,
+    "wins": 85,
+    "losses": 62,
     "ties": 8
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-24T23:51:19.013Z"
+    "lastSyncAt": "2026-12-25T00:11:55.493Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-24T23:52:48.322Z"
+    "checkedAt": "2026-12-25T00:13:24.153Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -190,7 +190,7 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 363,
+        "value": 364,
         "min": 45,
         "skipped": false
       },
@@ -225,14 +225,14 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 346,
+        "value": 345,
         "min": 100,
         "skipped": false
       },
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 102,
+        "value": 101,
         "min": 10,
         "skipped": false
       },
@@ -246,8 +246,8 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 110,
-        "inWindow": 121,
+        "matched": 109,
+        "inWindow": 120,
         "value": 0.91,
         "min": 0.5
       },
@@ -275,6 +275,20 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Boys Varsity Swimming @ Warwick High School|2027-12-24T00:30:00.000Z",
+      "firstSeenAt": "2026-12-25T00:13:26.813Z",
+      "title": "Boys Varsity Swimming @ Warwick High School",
+      "source": "PM",
+      "date": "2027-12-24T00:30:00.000Z"
+    },
+    {
+      "key": "Girls Varsity Swimming @ Warwick High School|2027-12-24T00:30:00.000Z",
+      "firstSeenAt": "2026-12-25T00:13:26.813Z",
+      "title": "Girls Varsity Swimming @ Warwick High School",
+      "source": "PM",
+      "date": "2027-12-24T00:30:00.000Z"
+    },
     {
       "key": "Millersville University Men's Basketball vs #12 Fairmont State|2026-11-24T22:00:00.000Z",
       "firstSeenAt": "2026-12-24T22:53:36.235Z",
@@ -330,27 +344,13 @@
       "title": "Boys Varsity Lacrosse – Boys @ New Oxford High School",
       "source": "PM",
       "date": "2027-04-22T23:00:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Lacrosse – Boys @ Berks Catholic School|2027-03-19T22:00:00.000Z",
-      "firstSeenAt": "2026-12-22T14:50:30.482Z",
-      "title": "Boys Varsity Lacrosse – Boys @ Berks Catholic School",
-      "source": "PM",
-      "date": "2027-03-19T22:00:00.000Z"
-    },
-    {
-      "key": "Central Manor Elementary Spring Concert|2027-04-08T13:45:00.000Z",
-      "firstSeenAt": "2026-12-21T19:10:24.398Z",
-      "title": "Central Manor Elementary Spring Concert",
-      "source": "PM",
-      "date": "2027-04-08T13:45:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
-    "total": 408,
+    "total": 402,
     "reasons": {
-      "pm-sub-varsity": 259,
+      "pm-sub-varsity": 253,
       "mu-calendar-athletics": 91,
       "camps-skipped": 28,
       "borough-collection": 13,
@@ -373,9 +373,9 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-24T23:52:17.426Z",
+    "generatedAt": "2026-12-25T00:12:55.525Z",
     "toleranceMin": 15,
-    "hudlEntries": 92,
+    "hudlEntries": 91,
     "teamsLeveled": 4,
     "checked": 20,
     "agree": 19,
@@ -395,8 +395,8 @@
     ]
   },
   "pmResults": {
-    "played": 110,
-    "withResult": 69,
+    "played": 108,
+    "withResult": 67,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -464,10 +464,10 @@
       },
       {
         "team": "Boys Football",
-        "played": 7,
-        "withResult": 7,
+        "played": 6,
+        "withResult": 6,
         "sources": {
-          "District 3": 6,
+          "District 3": 5,
           "Hudl": 1
         },
         "lastPlayed": "2026-11-06"
@@ -496,19 +496,19 @@
         "lastPlayed": "2026-12-17"
       },
       {
-        "team": "Girls Tennis",
-        "played": 5,
-        "withResult": 4,
-        "sources": {
-          "District 3": 4
-        },
-        "lastPlayed": "2026-10-15"
-      },
-      {
         "team": "Boys Cross Country",
         "played": 4,
         "withResult": 0,
         "sources": {},
+        "lastPlayed": "2026-10-15"
+      },
+      {
+        "team": "Girls Tennis",
+        "played": 4,
+        "withResult": 3,
+        "sources": {
+          "District 3": 3
+        },
         "lastPlayed": "2026-10-15"
       },
       {

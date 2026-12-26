@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-26T18:52:59.611Z",
- "triedAt": "2026-12-26T21:53:11.041Z",
+ "fetchedAt": "2026-12-26T22:53:07.376Z",
+ "triedAt": "2026-12-26T22:53:07.376Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -15,7 +15,7 @@
    "total": 32,
    "pmRank": 14,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-25 5:57 pm",
+   "pageAsOf": "2026-12-26 5:16 pm",
    "rows": [
     {
      "rank": 1,
@@ -35,19 +35,19 @@
     },
     {
      "rank": 3,
+     "team": "Elizabethtown",
+     "w": 7,
+     "l": 1,
+     "t": 0,
+     "rating": 0.754318
+    },
+    {
+     "rank": 4,
      "team": "Wilson (3)",
      "w": 6,
      "l": 2,
      "t": 0,
      "rating": 0.753653
-    },
-    {
-     "rank": 4,
-     "team": "Elizabethtown",
-     "w": 7,
-     "l": 1,
-     "t": 0,
-     "rating": 0.751087
     },
     {
      "rank": 5,
@@ -119,7 +119,7 @@
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.65661
+     "rating": 0.65919
     },
     {
      "rank": 14,
@@ -172,6 +172,14 @@
     },
     {
      "rank": 20,
+     "team": "Ephrata",
+     "w": 4,
+     "l": 5,
+     "t": 0,
+     "rating": 0.559075
+    },
+    {
+     "rank": 21,
      "team": "Carlisle",
      "w": 3,
      "l": 4,
@@ -179,20 +187,12 @@
      "rating": 0.557075
     },
     {
-     "rank": 21,
+     "rank": 22,
      "team": "Hempfield (3)",
      "w": 3,
      "l": 5,
      "t": 0,
      "rating": 0.556323
-    },
-    {
-     "rank": 22,
-     "team": "Ephrata",
-     "w": 4,
-     "l": 5,
-     "t": 0,
-     "rating": 0.556178
     },
     {
      "rank": 23,
@@ -276,7 +276,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-26T21:53:11.041Z"
+   "asOf": "2026-12-26T22:53:07.376Z"
   },
   {
    "key": "Basketball - Girls",
@@ -290,7 +290,7 @@
    "total": 29,
    "pmRank": 11,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-24 11:10 pm",
+   "pageAsOf": "2026-12-26 5:14 pm",
    "rows": [
     {
      "rank": 1,
@@ -338,7 +338,7 @@
      "w": 7,
      "l": 1,
      "t": 0,
-     "rating": 0.739179
+     "rating": 0.737119
     },
     {
      "rank": 7,
@@ -483,7 +483,7 @@
      "w": 1,
      "l": 7,
      "t": 0,
-     "rating": 0.365785
+     "rating": 0.363273
     },
     {
      "rank": 25,
@@ -507,7 +507,7 @@
      "w": 0,
      "l": 9,
      "t": 0,
-     "rating": 0.325449
+     "rating": 0.322816
     },
     {
      "rank": 28,
@@ -527,7 +527,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-26T21:53:11.041Z"
+   "asOf": "2026-12-26T22:53:07.376Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -1042,7 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-26T21:53:11.041Z"
+   "asOf": "2026-12-26T22:53:07.376Z"
   }
  ]
 }

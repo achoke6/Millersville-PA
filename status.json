@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:52:47.058Z",
+  "generatedAt": "2026-12-26T21:47:06.330Z",
   "totalEvents": 1662,
   "withDescription": 623,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-26T20:51:17.441Z"
+    "lastSyncAt": "2026-12-26T21:45:34.490Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-26T20:52:44.503Z"
+    "checkedAt": "2026-12-26T21:47:03.603Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -371,16 +371,25 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-26T20:52:14.476Z",
+    "generatedAt": "2026-12-26T21:46:32.982Z",
     "toleranceMin": 15,
-    "hudlEntries": 89,
+    "hudlEntries": 90,
     "teamsLeveled": 4,
-    "checked": 20,
+    "checked": 21,
     "agree": 19,
     "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 1,
+    "flagCount": 2,
     "flags": [
+      {
+        "kind": "time",
+        "team": "Boys Varsity Basketball",
+        "title": "Boys Varsity Basketball @ Palmyra Area High School",
+        "key": "Boys Varsity Basketball @ Palmyra Area High School|2027-01-03T00:00:00.000Z",
+        "link": "https://www.pennmanor.net/event/boys-varsity-basketball-palmyra-area-high-school/",
+        "site": "Sat, Jan 2, 7:00 PM · Palmyra Area High School",
+        "hudl": "Sat, Jan 2, 5:30 PM · Palmyra Area High School"
+      },
       {
         "kind": "opponent",
         "team": "Boys Varsity Basketball",
@@ -557,8 +566,8 @@
         "tables": 16,
         "withResults": 15,
         "carried": [],
-        "fetchedAt": "2026-12-26T14:54:24.087Z",
-        "triedAt": "2026-12-26T14:54:24.087Z",
+        "fetchedAt": "2026-12-26T21:47:15.044Z",
+        "triedAt": "2026-12-26T21:47:15.044Z",
         "lastFailed": false
       },
       {
@@ -579,8 +588,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-26T18:05:25.183Z",
-        "triedAt": "2026-12-26T18:05:25.183Z",
+        "fetchedAt": "2026-12-26T21:47:54.231Z",
+        "triedAt": "2026-12-26T21:47:54.231Z",
         "lastFailed": false
       }
     ]

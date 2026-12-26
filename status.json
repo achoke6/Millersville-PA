@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:53:24.861Z",
+  "generatedAt": "2026-12-26T03:10:03.201Z",
   "totalEvents": 1662,
   "withDescription": 623,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-26T02:51:30.981Z"
+    "lastSyncAt": "2026-12-26T03:08:39.316Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-26T02:53:02.260Z"
+    "checkedAt": "2026-12-26T03:10:00.359Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried",
-      "standings.fetch"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -265,27 +262,13 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 50,
-        "carriedForward": 50,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Tennis - Girls",
-          "D3:Soccer - Boys",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
-        "ok": false,
-        "value": 1,
-        "sources": [
-          "District 3 rankings (3 carried)"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -388,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-26T02:52:33.332Z",
+    "generatedAt": "2026-12-26T03:09:32.624Z",
     "toleranceMin": 15,
     "hudlEntries": 89,
     "teamsLeveled": 4,
@@ -562,17 +545,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 50,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Tennis - Girls",
-      "D3:Soccer - Boys",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -593,14 +567,10 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [
-          "Boys Basketball",
-          "Girls Basketball",
-          "Boys Wrestling"
-        ],
-        "fetchedAt": "2026-12-25T23:52:54.998Z",
-        "triedAt": "2026-12-26T02:53:34.373Z",
-        "lastFailed": true
+        "carried": [],
+        "fetchedAt": "2026-12-26T03:10:04.595Z",
+        "triedAt": "2026-12-26T03:10:04.595Z",
+        "lastFailed": false
       },
       {
         "label": "PSAC standings",

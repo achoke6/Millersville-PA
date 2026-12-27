@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:52:46.789Z",
+  "generatedAt": "2026-12-27T23:52:50.589Z",
   "totalEvents": 1659,
   "withDescription": 621,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-27T22:51:25.242Z"
+    "lastSyncAt": "2026-12-27T23:51:18.788Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-27T22:52:44.136Z"
+    "checkedAt": "2026-12-27T23:52:37.642Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -262,8 +264,12 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 5,
+        "carriedForward": 5,
+        "sources": [
+          "D3:Football"
+        ]
       },
       {
         "key": "standings.fetch",
@@ -371,7 +377,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-27T22:52:15.904Z",
+    "generatedAt": "2026-12-27T23:52:08.268Z",
     "toleranceMin": 15,
     "hudlEntries": 90,
     "teamsLeveled": 4,
@@ -554,8 +560,10 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 5,
+    "carriedFrom": [
+      "D3:Football"
+    ]
   },
   "standings": {
     "sources": [

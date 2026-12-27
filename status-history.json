@@ -4296,15 +4296,15 @@
     },
     {
       "date": "2026-12-26",
-      "ts": "2026-12-26T23:52:38.376Z",
-      "totalEvents": 1662,
+      "ts": "2026-12-27T00:53:12.458Z",
+      "totalEvents": 1659,
       "sources": {
-        "muAthletics": 338,
-        "muCalendar": 166,
+        "muAthletics": 337,
+        "muCalendar": 165,
         "artsmu": 34,
         "eckert": 4,
         "campsAlumni": 8,
-        "muGetInvolved": 371,
+        "muGetInvolved": 370,
         "pennManor": 561,
         "borough": 44,
         "vfw": 8,
@@ -4331,13 +4331,13 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 23,
+      "runs": 24,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 23,
+          "count": 24,
           "partial": 0,
-          "lastTs": "2026-12-26T23:52:44.850Z",
+          "lastTs": "2026-12-27T00:53:22.922Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "newsBorough": {
@@ -4351,17 +4351,17 @@
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 5,
-          "lastTs": "2026-12-26T18:05:28.296Z",
+          "partial": 6,
+          "lastTs": "2026-12-27T00:53:22.922Z",
           "lastError": "HTTP 403 [kept 5 show(s)]"
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 6,
-          "lastTs": "2026-12-26T21:53:22.700Z",
-          "lastError": "Football: timeout after 10s",
-          "lastCarried": 5
+          "partial": 7,
+          "lastTs": "2026-12-27T00:53:22.922Z",
+          "lastError": "Football: no schedule rows in the answer (challenge page?)",
+          "lastCarried": 50
         },
         "llStandings": {
           "label": "LL League standings",
@@ -4380,5 +4380,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-26T23:52:38.376Z"
+  "lastUpdated": "2026-12-27T00:53:12.458Z"
 }

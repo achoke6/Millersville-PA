@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-27T09:52:44.860Z",
+  "generatedAt": "2026-12-27T10:53:09.977Z",
   "totalEvents": 1659,
   "withDescription": 621,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
     "learn": 51,
-    "arts": 80,
+    "arts": 81,
     "food": 109,
     "causes": 24,
-    "music": 90,
+    "music": 89,
     "civic": 86,
     "greek": 10,
     "crafts": 12,
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-27T01:30:00.000Z",
+      "earliest": "2026-12-27T20:00:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-27T09:51:19.134Z"
+    "lastSyncAt": "2026-12-27T10:51:21.475Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-27T09:52:41.828Z"
+    "checkedAt": "2026-12-27T10:53:07.303Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -209,7 +209,7 @@
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 309,
+        "value": 308,
         "min": 21,
         "skipped": false
       },
@@ -274,11 +274,11 @@
   },
   "recentlyAdded": [
     {
-      "key": "Emo Night Brooklyn: An Emo & Pop Punk Party|2026-12-27T01:30:00.000Z",
-      "firstSeenAt": "2026-12-27T06:53:02.104Z",
-      "title": "Emo Night Brooklyn: An Emo & Pop Punk Party",
+      "key": "COMEDIAN ADRIENNE IAPALUCCI|2027-02-08T01:00:00.000Z",
+      "firstSeenAt": "2026-12-27T10:53:09.975Z",
+      "title": "COMEDIAN ADRIENNE IAPALUCCI",
       "source": "Other",
-      "date": "2026-12-27T01:30:00.000Z"
+      "date": "2027-02-08T01:00:00.000Z"
     },
     {
       "key": "Boys Varsity Swimming @ Warwick High School|2027-12-24T00:30:00.000Z",
@@ -344,7 +344,7 @@
       "date": "2027-04-22T21:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 399,
     "reasons": {
@@ -371,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-27T09:52:13.205Z",
+    "generatedAt": "2026-12-27T10:52:34.030Z",
     "toleranceMin": 15,
     "hudlEntries": 90,
     "teamsLeveled": 4,
@@ -566,8 +566,8 @@
         "tables": 16,
         "withResults": 15,
         "carried": [],
-        "fetchedAt": "2026-12-27T03:52:57.654Z",
-        "triedAt": "2026-12-27T03:52:57.654Z",
+        "fetchedAt": "2026-12-27T10:53:17.598Z",
+        "triedAt": "2026-12-27T10:53:17.598Z",
         "lastFailed": false
       },
       {
@@ -577,8 +577,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-27T06:53:10.391Z",
-        "triedAt": "2026-12-27T06:53:10.391Z",
+        "fetchedAt": "2026-12-27T10:54:02.446Z",
+        "triedAt": "2026-12-27T10:54:02.446Z",
         "lastFailed": false
       },
       {
@@ -588,8 +588,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-27T07:52:58.953Z",
-        "triedAt": "2026-12-27T07:52:58.953Z",
+        "fetchedAt": "2026-12-27T10:54:02.446Z",
+        "triedAt": "2026-12-27T10:54:02.446Z",
         "lastFailed": false
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:30:45.287Z",
+  "generatedAt": "2026-12-27T01:53:12.290Z",
   "totalEvents": 1659,
   "withDescription": 621,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-27T01:28:45.772Z"
+    "lastSyncAt": "2026-12-27T01:51:27.217Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-27T01:30:22.686Z"
+    "checkedAt": "2026-12-27T01:52:49.189Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,7 +184,8 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "pmResults.carried"
+      "pmResults.carried",
+      "standings.fetch"
     ],
     "checks": [
       {
@@ -280,8 +281,11 @@
       },
       {
         "key": "standings.fetch",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 1,
+        "sources": [
+          "District 3 rankings (3 carried)"
+        ]
       }
     ]
   },
@@ -384,7 +388,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-27T01:29:53.035Z",
+    "generatedAt": "2026-12-27T01:52:19.963Z",
     "toleranceMin": 15,
     "hudlEntries": 90,
     "teamsLeveled": 4,
@@ -598,10 +602,14 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [],
+        "carried": [
+          "Boys Basketball",
+          "Girls Basketball",
+          "Boys Wrestling"
+        ],
         "fetchedAt": "2026-12-26T22:53:07.376Z",
-        "triedAt": "2026-12-26T22:53:07.376Z",
-        "lastFailed": false
+        "triedAt": "2026-12-27T01:53:18.411Z",
+        "lastFailed": true
       },
       {
         "label": "PSAC standings",

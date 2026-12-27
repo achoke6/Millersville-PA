@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-27T05:52:52.111Z",
+  "generatedAt": "2026-12-27T06:53:02.106Z",
   "totalEvents": 1659,
   "withDescription": 621,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
     "learn": 51,
-    "arts": 81,
+    "arts": 80,
     "food": 109,
     "causes": 24,
-    "music": 89,
+    "music": 90,
     "civic": 86,
     "greek": 10,
     "crafts": 12,
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-27T20:00:00.000Z",
+      "earliest": "2026-12-27T01:30:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-27T05:51:24.485Z"
+    "lastSyncAt": "2026-12-27T06:51:22.117Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-27T05:52:49.646Z"
+    "checkedAt": "2026-12-27T06:52:58.656Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried",
-      "standings.fetch"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -205,7 +202,7 @@
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 320,
+        "value": 319,
         "min": 30,
         "skipped": false
       },
@@ -265,37 +262,23 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 50,
-        "carriedForward": 50,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Tennis - Girls",
-          "D3:Soccer - Boys",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
-        "ok": false,
-        "value": 1,
-        "sources": [
-          "District 3 rankings (3 carried)"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "COMEDIAN ADRIENNE IAPALUCCI|2027-02-08T01:00:00.000Z",
-      "firstSeenAt": "2026-12-27T05:52:52.108Z",
-      "title": "COMEDIAN ADRIENNE IAPALUCCI",
+      "key": "Emo Night Brooklyn: An Emo & Pop Punk Party|2026-12-27T01:30:00.000Z",
+      "firstSeenAt": "2026-12-27T06:53:02.104Z",
+      "title": "Emo Night Brooklyn: An Emo & Pop Punk Party",
       "source": "Other",
-      "date": "2027-02-08T01:00:00.000Z"
+      "date": "2026-12-27T01:30:00.000Z"
     },
     {
       "key": "Boys Varsity Swimming @ Warwick High School|2027-12-24T00:30:00.000Z",
@@ -388,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-27T05:52:22.716Z",
+    "generatedAt": "2026-12-27T06:52:23.726Z",
     "toleranceMin": 15,
     "hudlEntries": 90,
     "teamsLeveled": 4,
@@ -571,17 +554,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 50,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Tennis - Girls",
-      "D3:Soccer - Boys",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -602,14 +576,10 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [
-          "Boys Basketball",
-          "Girls Basketball",
-          "Boys Wrestling"
-        ],
-        "fetchedAt": "2026-12-27T02:11:35.325Z",
-        "triedAt": "2026-12-27T05:52:53.686Z",
-        "lastFailed": true
+        "carried": [],
+        "fetchedAt": "2026-12-27T06:53:10.391Z",
+        "triedAt": "2026-12-27T06:53:10.391Z",
+        "lastFailed": false
       },
       {
         "label": "PSAC standings",

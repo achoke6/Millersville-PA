@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:52:54.017Z",
+  "generatedAt": "2026-12-27T14:53:22.953Z",
   "totalEvents": 1659,
   "withDescription": 621,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-27T13:51:32.004Z"
+    "lastSyncAt": "2026-12-27T14:51:22.882Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-27T13:52:50.648Z"
+    "checkedAt": "2026-12-27T14:52:59.805Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,7 +184,9 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "pmResults.carried"
+      "manor.count",
+      "pmResults.carried",
+      "standings.fetch"
     ],
     "checks": [
       {
@@ -238,10 +240,10 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 36,
         "min": 10,
-        "reusedBetweenFetches": 36
+        "carriedForward": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -280,8 +282,11 @@
       },
       {
         "key": "standings.fetch",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 1,
+        "sources": [
+          "District 3 rankings (3 carried)"
+        ]
       }
     ]
   },
@@ -384,7 +389,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-27T13:52:24.991Z",
+    "generatedAt": "2026-12-27T14:52:22.633Z",
     "toleranceMin": 15,
     "hudlEntries": 90,
     "teamsLeveled": 4,
@@ -598,10 +603,14 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [],
+        "carried": [
+          "Boys Basketball",
+          "Girls Basketball",
+          "Boys Wrestling"
+        ],
         "fetchedAt": "2026-12-27T10:54:02.446Z",
-        "triedAt": "2026-12-27T10:54:02.446Z",
-        "lastFailed": false
+        "triedAt": "2026-12-27T14:53:24.853Z",
+        "lastFailed": true
       },
       {
         "label": "PSAC standings",
@@ -610,8 +619,8 @@
         "tables": 4,
         "withResults": 4,
         "carried": [],
-        "fetchedAt": "2026-12-27T10:54:02.446Z",
-        "triedAt": "2026-12-27T10:54:02.446Z",
+        "fetchedAt": "2026-12-27T14:53:24.853Z",
+        "triedAt": "2026-12-27T14:53:24.853Z",
         "lastFailed": false
       }
     ]

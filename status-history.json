@@ -4346,7 +4346,7 @@
     },
     {
       "date": "2026-12-27",
-      "ts": "2026-12-27T13:52:54.017Z",
+      "ts": "2026-12-27T14:53:22.953Z",
       "totalEvents": 1659,
       "sources": {
         "muAthletics": 337,
@@ -4381,39 +4381,47 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 10,
+      "runs": 11,
       "misses": {
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2026-12-27T05:52:55.446Z",
+          "partial": 2,
+          "lastTs": "2026-12-27T14:53:27.951Z",
           "lastError": "HTTP 403 [kept 5 show(s)]"
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 3,
-          "lastTs": "2026-12-27T13:52:59.884Z",
+          "partial": 4,
+          "lastTs": "2026-12-27T14:53:27.951Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 50
         },
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 10,
+          "count": 11,
           "partial": 0,
-          "lastTs": "2026-12-27T13:52:59.884Z",
-          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
+          "lastTs": "2026-12-27T14:53:27.951Z",
+          "lastError": "Boys: relay fetch failed | Girls: relay fetch failed"
         },
         "d3Rankings": {
           "label": "District 3 rankings",
+          "count": 2,
+          "partial": 0,
+          "lastTs": "2026-12-27T14:53:27.951Z",
+          "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
+        },
+        "manor": {
+          "label": "Manor Township",
           "count": 1,
           "partial": 0,
-          "lastTs": "2026-12-27T05:52:55.446Z",
-          "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
+          "lastTs": "2026-12-27T14:53:27.951Z",
+          "lastError": "page 1: Request failed with status code 403; relay fetch failed",
+          "lastCarried": 36
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-27T13:52:54.017Z"
+  "lastUpdated": "2026-12-27T14:53:22.953Z"
 }

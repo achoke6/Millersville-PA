@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-28T17:52:56.325Z",
- "triedAt": "2026-12-28T17:52:56.325Z",
+ "fetchedAt": "2026-12-28T21:54:12.708Z",
+ "triedAt": "2026-12-28T21:54:12.708Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -15,7 +15,7 @@
    "total": 32,
    "pmRank": 15,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-28 9:41 am",
+   "pageAsOf": "2026-12-28 3:50 pm",
    "rows": [
     {
      "rank": 1,
@@ -172,14 +172,6 @@
     },
     {
      "rank": 20,
-     "team": "Ephrata",
-     "w": 4,
-     "l": 5,
-     "t": 0,
-     "rating": 0.559075
-    },
-    {
-     "rank": 21,
      "team": "Hempfield (3)",
      "w": 3,
      "l": 5,
@@ -187,12 +179,20 @@
      "rating": 0.558336
     },
     {
-     "rank": 22,
+     "rank": 21,
      "team": "Carlisle",
      "w": 3,
      "l": 4,
      "t": 0,
      "rating": 0.558302
+    },
+    {
+     "rank": 22,
+     "team": "Ephrata",
+     "w": 4,
+     "l": 5,
+     "t": 0,
+     "rating": 0.557129
     },
     {
      "rank": 23,
@@ -240,7 +240,7 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.405424
+     "rating": 0.403517
     },
     {
      "rank": 29,
@@ -276,7 +276,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-28T17:52:56.325Z"
+   "asOf": "2026-12-28T21:54:12.708Z"
   },
   {
    "key": "Basketball - Girls",
@@ -290,7 +290,7 @@
    "total": 29,
    "pmRank": 11,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-28 11:01 am",
+   "pageAsOf": "2026-12-28 4:32 pm",
    "rows": [
     {
      "rank": 1,
@@ -326,19 +326,19 @@
     },
     {
      "rank": 5,
-     "team": "Ephrata",
-     "w": 7,
-     "l": 1,
-     "t": 0,
-     "rating": 0.737119
-    },
-    {
-     "rank": 6,
      "team": "Exeter Township",
      "w": 6,
      "l": 2,
      "t": 0,
      "rating": 0.737076
+    },
+    {
+     "rank": 6,
+     "team": "Ephrata",
+     "w": 7,
+     "l": 1,
+     "t": 0,
+     "rating": 0.736101
     },
     {
      "rank": 7,
@@ -378,7 +378,7 @@
      "w": 5,
      "l": 3,
      "t": 0,
-     "rating": 0.668227,
+     "rating": 0.665886,
      "pm": true
     },
     {
@@ -387,23 +387,23 @@
      "w": 5,
      "l": 3,
      "t": 0,
-     "rating": 0.665277
+     "rating": 0.662901
     },
     {
      "rank": 13,
-     "team": "Cedar Crest",
-     "w": 5,
-     "l": 3,
-     "t": 0,
-     "rating": 0.632923
-    },
-    {
-     "rank": 14,
      "team": "Harrisburg",
      "w": 4,
      "l": 3,
      "t": 0,
      "rating": 0.631583
+    },
+    {
+     "rank": 14,
+     "team": "Cedar Crest",
+     "w": 5,
+     "l": 3,
+     "t": 0,
+     "rating": 0.63021
     },
     {
      "rank": 15,
@@ -419,7 +419,7 @@
      "w": 4,
      "l": 5,
      "t": 0,
-     "rating": 0.581906
+     "rating": 0.58052
     },
     {
      "rank": 17,
@@ -427,7 +427,7 @@
      "w": 2,
      "l": 3,
      "t": 0,
-     "rating": 0.529746
+     "rating": 0.528541
     },
     {
      "rank": 18,
@@ -435,7 +435,7 @@
      "w": 2,
      "l": 5,
      "t": 0,
-     "rating": 0.47093
+     "rating": 0.468333
     },
     {
      "rank": 19,
@@ -491,7 +491,7 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.360672
+     "rating": 0.357027
     },
     {
      "rank": 26,
@@ -521,13 +521,13 @@
      "rank": 29,
      "team": "Lebanon",
      "w": 0,
-     "l": 8,
+     "l": 9,
      "t": 0,
-     "rating": 0.28067
+     "rating": 0.27242
     }
    ],
    "empty": false,
-   "asOf": "2026-12-28T17:52:56.325Z"
+   "asOf": "2026-12-28T21:54:12.708Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -1042,7 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-28T17:52:56.325Z"
+   "asOf": "2026-12-28T21:54:12.708Z"
   }
  ]
 }

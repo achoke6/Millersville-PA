@@ -10,6 +10,17 @@
   },
   "observations": [
     {
+      "time": "11:00",
+      "temp": "44",
+      "dewpoint": "42",
+      "rh": "91",
+      "windDir": "NNE",
+      "windSpeed": "12",
+      "precip": "0.09",
+      "visibility": "4.5",
+      "condition": "Rain"
+    },
+    {
       "time": "10:00",
       "temp": "44",
       "dewpoint": "42",
@@ -63,17 +74,6 @@
       "precip": "0.03",
       "visibility": "2.4",
       "condition": "Rain"
-    },
-    {
-      "time": "05:00",
-      "temp": "42",
-      "dewpoint": "40",
-      "rh": "93",
-      "windDir": "NE",
-      "windSpeed": "11",
-      "precip": "0.06",
-      "visibility": "6.7",
-      "condition": "Light Rain"
     }
   ],
   "dailySummary": {
@@ -425,5 +425,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-28T15:51:23.817Z"
+  "updated": "2026-12-28T16:51:22.850Z"
 }

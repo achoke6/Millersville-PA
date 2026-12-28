@@ -4346,19 +4346,19 @@
     },
     {
       "date": "2026-12-27",
-      "ts": "2026-12-27T23:52:50.589Z",
-      "totalEvents": 1659,
+      "ts": "2026-12-28T00:52:50.599Z",
+      "totalEvents": 1650,
       "sources": {
-        "muAthletics": 337,
-        "muCalendar": 165,
+        "muAthletics": 336,
+        "muCalendar": 164,
         "artsmu": 34,
         "eckert": 4,
         "campsAlumni": 8,
-        "muGetInvolved": 370,
-        "pennManor": 561,
+        "muGetInvolved": 368,
+        "pennManor": 557,
         "borough": 44,
         "vfw": 8,
-        "phantomPower": 17,
+        "phantomPower": 16,
         "community": 13,
         "manor": 36,
         "raneyCellars": 6,
@@ -4381,28 +4381,28 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 22,
+      "runs": 23,
       "misses": {
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 3,
-          "lastTs": "2026-12-27T20:53:08.875Z",
+          "partial": 4,
+          "lastTs": "2026-12-28T00:53:20.706Z",
           "lastError": "HTTP 403 [kept 5 show(s)]"
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 7,
-          "lastTs": "2026-12-27T23:52:56.195Z",
-          "lastError": "Football: timeout after 10s",
-          "lastCarried": 5
+          "partial": 8,
+          "lastTs": "2026-12-28T00:53:20.706Z",
+          "lastError": "Football: no schedule rows in the answer (challenge page?)",
+          "lastCarried": 48
         },
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 22,
+          "count": 23,
           "partial": 0,
-          "lastTs": "2026-12-27T23:52:56.195Z",
+          "lastTs": "2026-12-28T00:53:20.706Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "d3Rankings": {
@@ -4419,9 +4419,16 @@
           "lastTs": "2026-12-27T17:54:06.969Z",
           "lastError": "page 4: Request failed with status code 403 - partial harvest refused, last full set kept",
           "lastCarried": 36
+        },
+        "llStandings": {
+          "label": "LL League standings",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-28T00:53:20.706Z",
+          "lastError": "Baseball: HTTP 403 | Boys Lacrosse: HTTP 403 | Girls Lacrosse: HTTP 403 (+5 more)"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-27T23:52:50.589Z"
+  "lastUpdated": "2026-12-28T00:52:50.599Z"
 }

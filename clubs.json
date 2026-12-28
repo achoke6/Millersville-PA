@@ -1,31 +1,34 @@
 [
   {
     "name": "Acacia",
-    "category": "Service",
+    "category": "Service & Civic Engagement",
     "categories": [
+      "Service & Civic Engagement",
+      "Fraternity & Sorority Life",
       "Service"
     ],
     "shortName": "",
-    "id": ""
+    "id": "acacia"
   },
   {
     "name": "ADAPT",
-    "category": "Meeting",
+    "category": "Identity-Based",
     "categories": [
-      "Meeting"
+      "Identity-Based"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "MUADAPT",
+    "id": "adaptatmillervilleuniversity"
   },
   {
     "name": "African Caribbean Student Association",
-    "category": "Performance",
+    "category": "Identity-Based",
     "categories": [
+      "Identity-Based",
       "Performance",
       "Social"
     ],
     "shortName": "ACSA",
-    "id": ""
+    "id": "acsa"
   },
   {
     "name": "All Greek Council",
@@ -48,12 +51,12 @@
   },
   {
     "name": "Alliance for Social Change",
-    "category": "Meeting",
+    "category": "Academic",
     "categories": [
-      "Meeting"
+      "Academic"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "ASC",
+    "id": "allianceforsocialchange"
   },
   {
     "name": "Alpha Sigma Alpha",
@@ -87,10 +90,12 @@
   },
   {
     "name": "American Chemical Society",
-    "category": "",
-    "categories": [],
-    "shortName": "",
-    "id": ""
+    "category": "Academic",
+    "categories": [
+      "Academic"
+    ],
+    "shortName": "ACS",
+    "id": "acs"
   },
   {
     "name": "American Meteorological Society",
@@ -136,15 +141,6 @@
     ],
     "shortName": "",
     "id": "rotc"
-  },
-  {
-    "name": "Art Club",
-    "category": "Meeting",
-    "categories": [
-      "Meeting"
-    ],
-    "shortName": "",
-    "id": ""
   },
   {
     "name": "Asian Student Inclusivity Association",
@@ -216,21 +212,21 @@
   },
   {
     "name": "Biology Club",
-    "category": "Social",
+    "category": "Academic",
     "categories": [
-      "Social"
+      "Academic"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "Bio Club",
+    "id": "bioclub"
   },
   {
     "name": "Black Student Union",
-    "category": "Meeting",
+    "category": "Identity-Based",
     "categories": [
-      "Meeting"
+      "Identity-Based"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "BSU",
+    "id": "blackstudentunion"
   },
   {
     "name": "Board Game Club",
@@ -253,13 +249,12 @@
   },
   {
     "name": "Bowling Club",
-    "category": "Meeting",
+    "category": "Sports and Leisure",
     "categories": [
-      "Meeting",
-      "Sporting"
+      "Sports and Leisure"
     ],
     "shortName": "",
-    "id": ""
+    "id": "bowlingclub"
   },
   {
     "name": "Campus Life",
@@ -372,22 +367,22 @@
   },
   {
     "name": "Club Baseball",
-    "category": "Competition",
+    "category": "Sports and Leisure",
     "categories": [
-      "Competition"
+      "Sports and Leisure"
     ],
     "shortName": "Club Baseball",
-    "id": ""
+    "id": "millersvilleclubbaseball"
   },
   {
-    "name": "Club cheerleading",
-    "category": "Meeting",
+    "name": "Club Cheerleading",
+    "category": "Sports and Leisure",
     "categories": [
-      "Meeting",
-      "Social"
+      "Sports and Leisure",
+      "Meeting"
     ],
     "shortName": "Club Cheerleading",
-    "id": ""
+    "id": "na"
   },
   {
     "name": "Club Softball of Millersville University",
@@ -410,15 +405,16 @@
   },
   {
     "name": "Club Tennis",
-    "category": "Sporting",
+    "category": "Academic",
     "categories": [
-      "Sporting"
+      "Academic",
+      "Sports and Leisure"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "MUCT",
+    "id": "muct"
   },
   {
-    "name": "Coding Club",
+    "name": "Coding Club of Millersville University",
     "category": "Meeting",
     "categories": [
       "Meeting",
@@ -585,14 +581,12 @@
   },
   {
     "name": "Delta Sigma Theta Sorority, Inc.",
-    "category": "Educational Program",
+    "category": "Fraternity & Sorority Life",
     "categories": [
-      "Educational Program",
-      "Social",
-      "Tabling"
+      "Fraternity & Sorority Life"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "DST",
+    "id": "deltasigmatheta"
   },
   {
     "name": "Delta Zeta",
@@ -653,7 +647,7 @@
     "category": "",
     "categories": [],
     "shortName": "",
-    "id": ""
+    "id": "eckertartgallery"
   },
   {
     "name": "Employee Wellness Committee",
@@ -847,12 +841,12 @@
   },
   {
     "name": "Horror Movies and Media",
-    "category": "Meeting",
+    "category": "Arts & Culture",
     "categories": [
-      "Meeting"
+      "Arts & Culture"
     ],
     "shortName": "Horror Movies",
-    "id": ""
+    "id": "hmm"
   },
   {
     "name": "Housing & Residential Programs",
@@ -870,10 +864,12 @@
   },
   {
     "name": "Identity Based Organization Council",
-    "category": "",
-    "categories": [],
+    "category": "Identity-Based",
+    "categories": [
+      "Identity-Based"
+    ],
     "shortName": "IBOC",
-    "id": ""
+    "id": "iboc"
   },
   {
     "name": "Inter-Fraternity Council",
@@ -936,10 +932,12 @@
   },
   {
     "name": "Kappa Alpha Psi Fraternity, Inc.",
-    "category": "",
-    "categories": [],
+    "category": "Fraternity & Sorority Life",
+    "categories": [
+      "Fraternity & Sorority Life"
+    ],
     "shortName": "Kappa Alpha Psi",
-    "id": ""
+    "id": "kappaalphapsi"
   },
   {
     "name": "Korea Defense Veterans Association Campus Club - Millersville University",
@@ -960,10 +958,13 @@
   },
   {
     "name": "Letters of Love",
-    "category": "",
-    "categories": [],
-    "shortName": "",
-    "id": ""
+    "category": "Arts & Culture",
+    "categories": [
+      "Arts & Culture",
+      "Service & Civic Engagement"
+    ],
+    "shortName": "LOL",
+    "id": "lettersoflove"
   },
   {
     "name": "Lombardo College of Business",
@@ -990,12 +991,12 @@
   },
   {
     "name": "Marauder Graphics Club",
-    "category": "Meeting",
+    "category": "Arts & Culture",
     "categories": [
-      "Meeting"
+      "Arts & Culture"
     ],
     "shortName": "MGC",
-    "id": ""
+    "id": "maraudergraphics"
   },
   {
     "name": "Marauder Music",
@@ -1004,15 +1005,6 @@
       "Performance"
     ],
     "shortName": "",
-    "id": ""
-  },
-  {
-    "name": "Marauder Music Productions",
-    "category": "Meeting",
-    "categories": [
-      "Meeting"
-    ],
-    "shortName": "MMP",
     "id": ""
   },
   {
@@ -1072,20 +1064,21 @@
   },
   {
     "name": "Men's Club Lacrosse",
-    "category": "Competition",
+    "category": "Sports and Leisure",
     "categories": [
-      "Competition",
-      "Sporting"
+      "Sports and Leisure"
     ],
     "shortName": "",
-    "id": ""
+    "id": "menslacrosse"
   },
   {
     "name": "Men's Club Soccer",
-    "category": "",
-    "categories": [],
+    "category": "Sports and Leisure",
+    "categories": [
+      "Sports and Leisure"
+    ],
     "shortName": "Men's Club Soccer",
-    "id": ""
+    "id": "mensclubsoccer"
   },
   {
     "name": "Men's Club Volleyball",
@@ -1113,13 +1106,14 @@
     "id": ""
   },
   {
-    "name": "Men's Rugby Club of Millersville University",
-    "category": "Fundraiser",
+    "name": "Men's Rugby Club",
+    "category": "Sports and Leisure",
     "categories": [
+      "Sports and Leisure",
       "Fundraiser"
     ],
-    "shortName": "Men's Rugby Club",
-    "id": ""
+    "shortName": "Men's rugby",
+    "id": "rugbymens"
   },
   {
     "name": "Men's Soccer",
@@ -1162,13 +1156,13 @@
   },
   {
     "name": "Millersville University Cable Station",
-    "category": "Meeting",
+    "category": "Academic",
     "categories": [
-      "Meeting",
-      "Movie or Film"
+      "Academic",
+      "Arts & Culture"
     ],
     "shortName": "MUCS",
-    "id": ""
+    "id": "mutv99"
   },
   {
     "name": "Millersville University Choirs",
@@ -1249,10 +1243,12 @@
   },
   {
     "name": "National Science Teachers Association MU",
-    "category": "",
-    "categories": [],
-    "shortName": "",
-    "id": ""
+    "category": "Academic",
+    "categories": [
+      "Academic"
+    ],
+    "shortName": "NSTA MU",
+    "id": "nsta-mu"
   },
   {
     "name": "National Society of Black Engineers",
@@ -1321,10 +1317,12 @@
   },
   {
     "name": "Orientation Programs",
-    "category": "",
-    "categories": [],
+    "category": "University Departments ",
+    "categories": [
+      "University Departments "
+    ],
     "shortName": "",
-    "id": ""
+    "id": "transitionprograms"
   },
   {
     "name": "Orthodox Christian Fellowship at MU",
@@ -1346,12 +1344,12 @@
   },
   {
     "name": "Paws On Deck",
-    "category": "Meeting",
+    "category": "Service & Civic Engagement",
     "categories": [
-      "Meeting"
+      "Service & Civic Engagement"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "POD",
+    "id": "pawsondeck"
   },
   {
     "name": "Peer Educators",
@@ -1412,12 +1410,12 @@
   },
   {
     "name": "Pre-Health Club",
-    "category": "Meeting",
+    "category": "Academic",
     "categories": [
-      "Meeting"
+      "Academic"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "PHC",
+    "id": "pre-healthclub"
   },
   {
     "name": "President's Commission on Gender and Sexual Diversity",
@@ -1560,15 +1558,6 @@
     "id": ""
   },
   {
-    "name": "Spanish Club",
-    "category": "Social",
-    "categories": [
-      "Social"
-    ],
-    "shortName": "",
-    "id": ""
-  },
-  {
     "name": "Student Affairs Division at Millersville University",
     "category": "University Departments ",
     "categories": [
@@ -1588,10 +1577,12 @@
   },
   {
     "name": "Student Business Association",
-    "category": "",
-    "categories": [],
+    "category": "Academic",
+    "categories": [
+      "Academic"
+    ],
     "shortName": "SBA",
-    "id": ""
+    "id": "sba"
   },
   {
     "name": "Student Conduct & Community Standards",
@@ -1620,12 +1611,10 @@
   },
   {
     "name": "Student Memorial Center",
-    "category": "Social",
-    "categories": [
-      "Social"
-    ],
-    "shortName": "",
-    "id": ""
+    "category": "",
+    "categories": [],
+    "shortName": "SMC",
+    "id": "studentcenter"
   },
   {
     "name": "Student PSEA at Millersville University",
@@ -1649,8 +1638,8 @@
     "name": "Students for Life",
     "category": "",
     "categories": [],
-    "shortName": "",
-    "id": ""
+    "shortName": "SFL at Millersville",
+    "id": "studentsforlife"
   },
   {
     "name": "Super Smash Club",
@@ -1665,14 +1654,12 @@
   },
   {
     "name": "Tau Kappa Epsilon",
-    "category": "Fundraiser",
+    "category": "Fraternity & Sorority Life",
     "categories": [
-      "Fundraiser",
-      "Meeting",
-      "Social"
+      "Fraternity & Sorority Life"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "TKE",
+    "id": "taukappaepsilon"
   },
   {
     "name": "TCG Players of Millersville",
@@ -1765,10 +1752,12 @@
   },
   {
     "name": "The Snapper",
-    "category": "",
-    "categories": [],
+    "category": "University Sponsored",
+    "categories": [
+      "University Sponsored"
+    ],
     "shortName": "",
-    "id": ""
+    "id": "thesnapper"
   },
   {
     "name": "Ticket Office",
@@ -1818,8 +1807,8 @@
     "name": "University College",
     "category": "",
     "categories": [],
-    "shortName": "",
-    "id": ""
+    "shortName": "SSN",
+    "id": "ssn"
   },
   {
     "name": "University Theatre",
@@ -1869,12 +1858,12 @@
   },
   {
     "name": "WIXQ 91.7 FM",
-    "category": "Meeting",
+    "category": "University Sponsored",
     "categories": [
-      "Meeting"
+      "University Sponsored"
     ],
-    "shortName": "",
-    "id": ""
+    "shortName": "WIXQ",
+    "id": "wixq"
   },
   {
     "name": "Women's Basketball",
@@ -1892,12 +1881,12 @@
   },
   {
     "name": "Women's Club Soccer",
-    "category": "Service",
+    "category": "Sports and Leisure",
     "categories": [
-      "Service"
+      "Sports and Leisure"
     ],
     "shortName": "Women's Club Soccer",
-    "id": ""
+    "id": "womenclubsoccer"
   },
   {
     "name": "Women's Club Volleyball",
@@ -1915,10 +1904,12 @@
   },
   {
     "name": "Women's Rugby Club",
-    "category": "",
-    "categories": [],
+    "category": "Sports and Leisure",
+    "categories": [
+      "Sports and Leisure"
+    ],
     "shortName": "",
-    "id": ""
+    "id": "wrugby"
   },
   {
     "name": "Women's Soccer",
@@ -1969,7 +1960,7 @@
     "category": "",
     "categories": [],
     "shortName": "",
-    "id": ""
+    "id": "yogaclubmu"
   },
   {
     "name": "Young Democratic Socialists of America",

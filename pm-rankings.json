@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-28T01:53:18.642Z",
- "triedAt": "2026-12-28T01:53:18.642Z",
+ "fetchedAt": "2026-12-28T05:53:18.503Z",
+ "triedAt": "2026-12-28T05:53:18.503Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -276,7 +276,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-28T01:53:18.642Z"
+   "asOf": "2026-12-28T05:53:18.503Z"
   },
   {
    "key": "Basketball - Girls",
@@ -290,7 +290,7 @@
    "total": 29,
    "pmRank": 11,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-26 5:14 pm",
+   "pageAsOf": "2026-12-27 10:58 pm",
    "rows": [
     {
      "rank": 1,
@@ -499,7 +499,7 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.348028
+     "rating": 0.344972
     },
     {
      "rank": 27,
@@ -527,7 +527,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-28T01:53:18.642Z"
+   "asOf": "2026-12-28T05:53:18.503Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -541,7 +541,7 @@
    "total": 62,
    "pmRank": 8,
    "freeze": "Jan 16",
-   "pageAsOf": "2026-12-24 7:35 am",
+   "pageAsOf": "2026-12-27 10:59 pm",
    "rows": [
     {
      "rank": 1,
@@ -565,7 +565,7 @@
      "w": 7,
      "l": 0,
      "t": 0,
-     "rating": 0.799798
+     "rating": 0.794604
     },
     {
      "rank": 4,
@@ -573,7 +573,7 @@
      "w": 8,
      "l": 0,
      "t": 0,
-     "rating": 0.772134
+     "rating": 0.774858
     },
     {
      "rank": 5,
@@ -642,14 +642,6 @@
     },
     {
      "rank": 13,
-     "team": "Dallastown",
-     "w": 3,
-     "l": 1,
-     "t": 0,
-     "rating": 0.664755
-    },
-    {
-     "rank": 14,
      "team": "Eastern Lebanon County",
      "w": 4,
      "l": 2,
@@ -657,12 +649,20 @@
      "rating": 0.663511
     },
     {
+     "rank": 14,
+     "team": "Dallastown",
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "rating": 0.659401
+    },
+    {
      "rank": 15,
      "team": "Conrad Weiser",
      "w": 4,
      "l": 1,
      "t": 0,
-     "rating": 0.651059
+     "rating": 0.658488
     },
     {
      "rank": 16,
@@ -690,19 +690,19 @@
     },
     {
      "rank": 19,
+     "team": "J P McCaskey",
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "rating": 0.620306
+    },
+    {
+     "rank": 20,
      "team": "Garden Spot",
      "w": 2,
      "l": 1,
      "t": 0,
      "rating": 0.612069
-    },
-    {
-     "rank": 20,
-     "team": "J P McCaskey",
-     "w": 3,
-     "l": 1,
-     "t": 0,
-     "rating": 0.609622
     },
     {
      "rank": 21,
@@ -754,19 +754,19 @@
     },
     {
      "rank": 27,
-     "team": "Milton Hershey",
-     "w": 6,
-     "l": 3,
-     "t": 0,
-     "rating": 0.580018
-    },
-    {
-     "rank": 28,
      "team": "Warwick",
      "w": 2,
      "l": 2,
      "t": 0,
      "rating": 0.574052
+    },
+    {
+     "rank": 28,
+     "team": "Milton Hershey",
+     "w": 6,
+     "l": 3,
+     "t": 0,
+     "rating": 0.571432
     },
     {
      "rank": 29,
@@ -850,6 +850,14 @@
     },
     {
      "rank": 39,
+     "team": "Manheim Central",
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "rating": 0.477143
+    },
+    {
+     "rank": 40,
      "team": "Daniel Boone",
      "w": 1,
      "l": 2,
@@ -857,28 +865,20 @@
      "rating": 0.471767
     },
     {
-     "rank": 40,
-     "team": "Manheim Central",
-     "w": 1,
-     "l": 2,
+     "rank": 41,
+     "team": "Greencastle Antrim",
+     "w": 3,
+     "l": 5,
      "t": 0,
-     "rating": 0.46906
+     "rating": 0.468391
     },
     {
-     "rank": 41,
+     "rank": 42,
      "team": "Conestoga Valley",
      "w": 1,
      "l": 4,
      "t": 0,
      "rating": 0.46714
-    },
-    {
-     "rank": 42,
-     "team": "Greencastle Antrim",
-     "w": 3,
-     "l": 5,
-     "t": 0,
-     "rating": 0.463003
     },
     {
      "rank": 43,
@@ -894,10 +894,18 @@
      "w": 3,
      "l": 7,
      "t": 0,
-     "rating": 0.411937
+     "rating": 0.414363
     },
     {
      "rank": 45,
+     "team": "Middletown",
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "rating": 0.391201
+    },
+    {
+     "rank": 46,
      "team": "Susquehanna Township",
      "w": 2,
      "l": 7,
@@ -905,7 +913,7 @@
      "rating": 0.383966
     },
     {
-     "rank": 46,
+     "rank": 47,
      "team": "New Oxford",
      "w": 1,
      "l": 3,
@@ -913,7 +921,7 @@
      "rating": 0.378142
     },
     {
-     "rank": 47,
+     "rank": 48,
      "team": "Lebanon",
      "w": 1,
      "l": 2,
@@ -921,7 +929,7 @@
      "rating": 0.376114
     },
     {
-     "rank": 48,
+     "rank": 49,
      "team": "Cumberland Valley",
      "w": 0,
      "l": 1,
@@ -929,7 +937,7 @@
      "rating": 0.361957
     },
     {
-     "rank": 49,
+     "rank": 50,
      "team": "Reading",
      "w": 1,
      "l": 9,
@@ -937,7 +945,7 @@
      "rating": 0.349235
     },
     {
-     "rank": 50,
+     "rank": 51,
      "team": "Central Dauphin East",
      "w": 0,
      "l": 7,
@@ -945,15 +953,15 @@
      "rating": 0.30625
     },
     {
-     "rank": 51,
+     "rank": 52,
      "team": "Shippensburg",
      "w": 0,
      "l": 2,
      "t": 0,
-     "rating": 0.29837
+     "rating": 0.305108
     },
     {
-     "rank": 52,
+     "rank": 53,
      "team": "Hershey",
      "w": 0,
      "l": 4,
@@ -961,7 +969,7 @@
      "rating": 0.296557
     },
     {
-     "rank": 53,
+     "rank": 54,
      "team": "Red Land",
      "w": 0,
      "l": 2,
@@ -969,7 +977,7 @@
      "rating": 0.28125
     },
     {
-     "rank": 54,
+     "rank": 55,
      "team": "Red Lion",
      "w": 0,
      "l": 7,
@@ -977,7 +985,7 @@
      "rating": 0.260072
     },
     {
-     "rank": 55,
+     "rank": 56,
      "team": "West York",
      "w": 1,
      "l": 8,
@@ -985,7 +993,7 @@
      "rating": 0.255895
     },
     {
-     "rank": 56,
+     "rank": 57,
      "team": "James Buchanan",
      "w": 1,
      "l": 9,
@@ -993,20 +1001,12 @@
      "rating": 0.255139
     },
     {
-     "rank": 57,
+     "rank": 58,
      "team": "Cedar Crest",
      "w": 0,
      "l": 2,
      "t": 0,
      "rating": 0.247003
-    },
-    {
-     "rank": 58,
-     "team": "Middletown",
-     "w": 0,
-     "l": 4,
-     "t": 0,
-     "rating": 0.239951
     },
     {
      "rank": 59,
@@ -1042,7 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-28T01:53:18.642Z"
+   "asOf": "2026-12-28T05:53:18.503Z"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-28T10:53:03.167Z",
- "triedAt": "2026-12-28T13:53:07.765Z",
+ "fetchedAt": "2026-12-28T14:52:53.685Z",
+ "triedAt": "2026-12-28T14:52:53.685Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -13,9 +13,9 @@
    "cls": "6A",
    "qualifiers": 16,
    "total": 32,
-   "pmRank": 14,
+   "pmRank": 15,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-27 6:00 pm",
+   "pageAsOf": "2026-12-28 9:41 am",
    "rows": [
     {
      "rank": 1,
@@ -23,7 +23,7 @@
      "w": 6,
      "l": 1,
      "t": 0,
-     "rating": 0.792112
+     "rating": 0.79302
     },
     {
      "rank": 2,
@@ -63,7 +63,7 @@
      "w": 6,
      "l": 2,
      "t": 0,
-     "rating": 0.735614
+     "rating": 0.737817
     },
     {
      "rank": 7,
@@ -79,7 +79,7 @@
      "w": 4,
      "l": 2,
      "t": 0,
-     "rating": 0.70179
+     "rating": 0.703047
     },
     {
      "rank": 9,
@@ -103,7 +103,7 @@
      "w": 6,
      "l": 4,
      "t": 0,
-     "rating": 0.674891
+     "rating": 0.675751
     },
     {
      "rank": 12,
@@ -111,7 +111,7 @@
      "w": 3,
      "l": 2,
      "t": 0,
-     "rating": 0.66523
+     "rating": 0.666349
     },
     {
      "rank": 13,
@@ -123,15 +123,23 @@
     },
     {
      "rank": 14,
+     "team": "J P McCaskey",
+     "w": 5,
+     "l": 5,
+     "t": 0,
+     "rating": 0.641751
+    },
+    {
+     "rank": 15,
      "team": "Penn Manor",
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.638089,
+     "rating": 0.640341,
      "pm": true
     },
     {
-     "rank": 15,
+     "rank": 16,
      "team": "Cedar Cliff",
      "w": 3,
      "l": 3,
@@ -139,7 +147,7 @@
      "rating": 0.632303
     },
     {
-     "rank": 16,
+     "rank": 17,
      "team": "Red Lion",
      "w": 5,
      "l": 5,
@@ -147,20 +155,12 @@
      "rating": 0.622434
     },
     {
-     "rank": 17,
+     "rank": 18,
      "team": "Cedar Crest",
      "w": 4,
      "l": 4,
      "t": 0,
-     "rating": 0.619449
-    },
-    {
-     "rank": 18,
-     "team": "J P McCaskey",
-     "w": 4,
-     "l": 5,
-     "t": 0,
-     "rating": 0.618665
+     "rating": 0.621493
     },
     {
      "rank": 19,
@@ -180,19 +180,19 @@
     },
     {
      "rank": 21,
-     "team": "Carlisle",
-     "w": 3,
-     "l": 4,
-     "t": 0,
-     "rating": 0.557075
-    },
-    {
-     "rank": 22,
      "team": "Hempfield (3)",
      "w": 3,
      "l": 5,
      "t": 0,
-     "rating": 0.556323
+     "rating": 0.558336
+    },
+    {
+     "rank": 22,
+     "team": "Carlisle",
+     "w": 3,
+     "l": 4,
+     "t": 0,
+     "rating": 0.558302
     },
     {
      "rank": 23,
@@ -240,7 +240,7 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.403746
+     "rating": 0.405424
     },
     {
      "rank": 29,
@@ -276,8 +276,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-28T10:53:03.167Z",
-   "carried": true
+   "asOf": "2026-12-28T14:52:53.685Z"
   },
   {
    "key": "Basketball - Girls",
@@ -291,7 +290,7 @@
    "total": 29,
    "pmRank": 11,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-27 10:58 pm",
+   "pageAsOf": "2026-12-28 9:49 am",
    "rows": [
     {
      "rank": 1,
@@ -299,7 +298,7 @@
      "w": 6,
      "l": 1,
      "t": 0,
-     "rating": 0.820525
+     "rating": 0.815992
     },
     {
      "rank": 2,
@@ -307,7 +306,7 @@
      "w": 7,
      "l": 1,
      "t": 0,
-     "rating": 0.794004
+     "rating": 0.790447
     },
     {
      "rank": 3,
@@ -327,14 +326,6 @@
     },
     {
      "rank": 5,
-     "team": "Red Lion",
-     "w": 6,
-     "l": 2,
-     "t": 0,
-     "rating": 0.757674
-    },
-    {
-     "rank": 6,
      "team": "Ephrata",
      "w": 7,
      "l": 1,
@@ -342,12 +333,20 @@
      "rating": 0.737119
     },
     {
-     "rank": 7,
+     "rank": 6,
      "team": "Exeter Township",
      "w": 6,
      "l": 2,
      "t": 0,
      "rating": 0.737076
+    },
+    {
+     "rank": 7,
+     "team": "Mechanicsburg",
+     "w": 4,
+     "l": 1,
+     "t": 0,
+     "rating": 0.727849
     },
     {
      "rank": 8,
@@ -359,19 +358,19 @@
     },
     {
      "rank": 9,
-     "team": "Mechanicsburg",
-     "w": 4,
-     "l": 1,
-     "t": 0,
-     "rating": 0.721637
-    },
-    {
-     "rank": 10,
      "team": "Cumberland Valley",
      "w": 5,
      "l": 2,
      "t": 0,
      "rating": 0.717496
+    },
+    {
+     "rank": 10,
+     "team": "Red Lion",
+     "w": 6,
+     "l": 3,
+     "t": 0,
+     "rating": 0.709038
     },
     {
      "rank": 11,
@@ -388,7 +387,7 @@
      "w": 5,
      "l": 3,
      "t": 0,
-     "rating": 0.666966
+     "rating": 0.665277
     },
     {
      "rank": 13,
@@ -428,7 +427,7 @@
      "w": 2,
      "l": 3,
      "t": 0,
-     "rating": 0.531453
+     "rating": 0.529746
     },
     {
      "rank": 18,
@@ -448,14 +447,6 @@
     },
     {
      "rank": 20,
-     "team": "William Penn",
-     "w": 1,
-     "l": 6,
-     "t": 0,
-     "rating": 0.414333
-    },
-    {
-     "rank": 21,
      "team": "Muhlenberg",
      "w": 1,
      "l": 6,
@@ -463,20 +454,28 @@
      "rating": 0.411624
     },
     {
-     "rank": 22,
-     "team": "South Western",
+     "rank": 21,
+     "team": "William Penn",
      "w": 1,
-     "l": 8,
+     "l": 6,
      "t": 0,
-     "rating": 0.375452
+     "rating": 0.410312
     },
     {
-     "rank": 23,
+     "rank": 22,
      "team": "Central Dauphin East",
      "w": 1,
      "l": 6,
      "t": 0,
      "rating": 0.374981
+    },
+    {
+     "rank": 23,
+     "team": "South Western",
+     "w": 1,
+     "l": 8,
+     "t": 0,
+     "rating": 0.372221
     },
     {
      "rank": 24,
@@ -508,7 +507,7 @@
      "w": 0,
      "l": 9,
      "t": 0,
-     "rating": 0.322816
+     "rating": 0.320998
     },
     {
      "rank": 28,
@@ -528,8 +527,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-28T10:53:03.167Z",
-   "carried": true
+   "asOf": "2026-12-28T14:52:53.685Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -543,7 +541,7 @@
    "total": 62,
    "pmRank": 8,
    "freeze": "Jan 16",
-   "pageAsOf": "2026-12-27 10:59 pm",
+   "pageAsOf": "2026-12-28 8:54 am",
    "rows": [
     {
      "rank": 1,
@@ -583,7 +581,7 @@
      "w": 2,
      "l": 0,
      "t": 0,
-     "rating": 0.760355
+     "rating": 0.757591
     },
     {
      "rank": 6,
@@ -632,7 +630,7 @@
      "w": 1,
      "l": 0,
      "t": 0,
-     "rating": 0.682739
+     "rating": 0.680831
     },
     {
      "rank": 12,
@@ -652,14 +650,6 @@
     },
     {
      "rank": 14,
-     "team": "Dallastown",
-     "w": 3,
-     "l": 1,
-     "t": 0,
-     "rating": 0.659401
-    },
-    {
-     "rank": 15,
      "team": "Conrad Weiser",
      "w": 4,
      "l": 1,
@@ -667,12 +657,20 @@
      "rating": 0.658488
     },
     {
+     "rank": 15,
+     "team": "Dallastown",
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "rating": 0.654263
+    },
+    {
      "rank": 16,
      "team": "Spring Grove Area",
      "w": 6,
      "l": 3,
      "t": 0,
-     "rating": 0.648526
+     "rating": 0.645375
     },
     {
      "rank": 17,
@@ -716,14 +714,6 @@
     },
     {
      "rank": 22,
-     "team": "Central York",
-     "w": 2,
-     "l": 1,
-     "t": 0,
-     "rating": 0.602296
-    },
-    {
-     "rank": 23,
      "team": "Northeastern",
      "w": 3,
      "l": 1,
@@ -731,12 +721,20 @@
      "rating": 0.600406
     },
     {
-     "rank": 24,
+     "rank": 23,
      "team": "Cocalico",
      "w": 3,
      "l": 2,
      "t": 0,
      "rating": 0.599126
+    },
+    {
+     "rank": 24,
+     "team": "Central York",
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "rating": 0.597392
     },
     {
      "rank": 25,
@@ -828,19 +826,19 @@
     },
     {
      "rank": 36,
-     "team": "South Western",
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "rating": 0.497514
-    },
-    {
-     "rank": 37,
      "team": "Big Spring",
      "w": 4,
      "l": 5,
      "t": 0,
-     "rating": 0.491166
+     "rating": 0.493473
+    },
+    {
+     "rank": 37,
+     "team": "South Western",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "rating": 0.492116
     },
     {
      "rank": 38,
@@ -916,19 +914,19 @@
     },
     {
      "rank": 47,
-     "team": "New Oxford",
-     "w": 1,
-     "l": 3,
-     "t": 0,
-     "rating": 0.378142
-    },
-    {
-     "rank": 48,
      "team": "Lebanon",
      "w": 1,
      "l": 2,
      "t": 0,
      "rating": 0.376114
+    },
+    {
+     "rank": 48,
+     "team": "New Oxford",
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "rating": 0.374342
     },
     {
      "rank": 49,
@@ -982,25 +980,25 @@
      "rank": 55,
      "team": "Red Lion",
      "w": 0,
-     "l": 7,
+     "l": 8,
      "t": 0,
      "rating": 0.260072
     },
     {
      "rank": 56,
-     "team": "West York",
-     "w": 1,
-     "l": 8,
-     "t": 0,
-     "rating": 0.255895
-    },
-    {
-     "rank": 57,
      "team": "James Buchanan",
      "w": 1,
      "l": 9,
      "t": 0,
-     "rating": 0.255139
+     "rating": 0.258234
+    },
+    {
+     "rank": 57,
+     "team": "West York",
+     "w": 1,
+     "l": 8,
+     "t": 0,
+     "rating": 0.258187
     },
     {
      "rank": 58,
@@ -1040,12 +1038,11 @@
      "w": 0,
      "l": 4,
      "t": 0,
-     "rating": 0.195861
+     "rating": 0.196545
     }
    ],
    "empty": false,
-   "asOf": "2026-12-28T10:53:03.167Z",
-   "carried": true
+   "asOf": "2026-12-28T14:52:53.685Z"
   }
  ]
 }

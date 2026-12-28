@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:52:59.838Z",
+  "generatedAt": "2026-12-28T08:04:46.641Z",
   "totalEvents": 1651,
   "withDescription": 618,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-28T07:51:24.787Z"
+    "lastSyncAt": "2026-12-28T08:03:10.541Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-28T07:52:56.820Z"
+    "checkedAt": "2026-12-28T08:04:34.381Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -262,8 +264,12 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 5,
+        "carriedForward": 5,
+        "sources": [
+          "D3:Football"
+        ]
       },
       {
         "key": "standings.fetch",
@@ -371,7 +377,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-28T07:52:26.841Z",
+    "generatedAt": "2026-12-28T08:04:04.780Z",
     "toleranceMin": 15,
     "hudlEntries": 91,
     "teamsLeveled": 4,
@@ -402,7 +408,7 @@
     ]
   },
   "pmResults": {
-    "played": 104,
+    "played": 105,
     "withResult": 63,
     "teams": [
       {
@@ -414,6 +420,15 @@
           "Playoff file": 3
         },
         "lastPlayed": "2026-11-17"
+      },
+      {
+        "team": "Boys Basketball",
+        "played": 9,
+        "withResult": 7,
+        "sources": {
+          "District 3": 7
+        },
+        "lastPlayed": "2026-12-28"
       },
       {
         "team": "Girls Basketball",
@@ -432,15 +447,6 @@
           "District 3": 7
         },
         "lastPlayed": "2026-10-27"
-      },
-      {
-        "team": "Boys Basketball",
-        "played": 8,
-        "withResult": 7,
-        "sources": {
-          "District 3": 7
-        },
-        "lastPlayed": "2026-12-18"
       },
       {
         "team": "Boys Soccer",
@@ -554,8 +560,10 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 5,
+    "carriedFrom": [
+      "D3:Football"
+    ]
   },
   "standings": {
     "sources": [

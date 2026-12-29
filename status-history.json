@@ -4445,18 +4445,18 @@
     },
     {
       "date": "2026-12-29",
-      "ts": "2026-12-29T12:53:30.630Z",
-      "totalEvents": 1634,
+      "ts": "2026-12-29T17:53:39.236Z",
+      "totalEvents": 1633,
       "sources": {
         "muAthletics": 334,
         "muCalendar": 164,
-        "artsmu": 33,
+        "artsmu": 34,
         "eckert": 4,
         "campsAlumni": 8,
         "muGetInvolved": 361,
         "pennManor": 548,
         "borough": 44,
-        "vfw": 8,
+        "vfw": 7,
         "phantomPower": 18,
         "community": 13,
         "manor": 36,
@@ -4467,7 +4467,7 @@
       "newestDates": {
         "muAthletics": "2027-11-13",
         "muCalendar": "2027-11-11",
-        "artsmu": "2027-05-07",
+        "artsmu": "2027-06-04",
         "eckert": "2027-03-23",
         "campsAlumni": "2027-08-20",
         "muGetInvolved": "2027-10-27",
@@ -4480,21 +4480,21 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 8,
+      "runs": 14,
       "misses": {
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 3,
-          "lastTs": "2026-12-29T10:54:51.398Z",
+          "partial": 4,
+          "lastTs": "2026-12-29T13:07:45.813Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 44
         },
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 8,
+          "count": 14,
           "partial": 0,
-          "lastTs": "2026-12-29T12:53:42.360Z",
+          "lastTs": "2026-12-29T17:53:44.326Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "d3Rankings": {
@@ -4507,8 +4507,8 @@
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 2,
-          "lastTs": "2026-12-29T10:54:51.398Z",
+          "partial": 3,
+          "lastTs": "2026-12-29T13:07:45.813Z",
           "lastError": "HTTP 403 [kept 6 show(s)]"
         },
         "manor": {
@@ -4522,5 +4522,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-29T12:53:30.630Z"
+  "lastUpdated": "2026-12-29T17:53:39.236Z"
 }

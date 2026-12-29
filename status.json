@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T12:53:30.630Z",
-  "totalEvents": 1634,
-  "withDescription": 611,
+  "generatedAt": "2026-12-29T17:53:39.236Z",
+  "totalEvents": 1633,
+  "withDescription": 610,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
     "learn": 48,
-    "food": 109,
+    "food": 108,
     "arts": 81,
     "causes": 24,
     "music": 90,
@@ -20,13 +20,13 @@
   "sources": {
     "muAthletics": 334,
     "muCalendar": 164,
-    "artsmu": 33,
+    "artsmu": 34,
     "eckert": 4,
     "campsAlumni": 8,
     "muGetInvolved": 361,
     "pennManor": 548,
     "borough": 44,
-    "vfw": 8,
+    "vfw": 7,
     "phantomPower": 18,
     "community": 13,
     "manor": 36,
@@ -45,7 +45,7 @@
     },
     "artsmu": {
       "earliest": "2026-12-04T22:00:00.000Z",
-      "latest": "2027-05-07T22:30:00.000Z"
+      "latest": "2027-06-04T22:30:00.000Z"
     },
     "eckert": {
       "earliest": "2026-10-15T21:30:00.000Z",
@@ -68,7 +68,7 @@
       "latest": "2027-10-31T22:00:00.000Z"
     },
     "vfw": {
-      "earliest": "2026-12-12T20:00:00.000Z",
+      "earliest": "2026-12-16T23:00:00.000Z",
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
@@ -102,8 +102,8 @@
       "daysSinceMoved": 35
     },
     "artsmu": {
-      "newest": "2027-05-07",
-      "daysSinceMoved": 0
+      "newest": "2027-06-04",
+      "daysSinceMoved": 54
     },
     "eckert": {
       "newest": "2027-03-23",
@@ -168,17 +168,17 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-29T12:51:23.791Z"
+    "lastSyncAt": "2026-12-29T17:51:22.746Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-29T12:53:28.318Z"
+    "checkedAt": "2026-12-29T17:53:35.850Z"
   },
   "artsmuMerge": {
-    "fetched": 33,
-    "merged": 32,
+    "fetched": 34,
+    "merged": 33,
     "standalone": 1
   },
   "sourceHealth": {
@@ -238,8 +238,7 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10,
-        "reusedBetweenFetches": 36
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -371,7 +370,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-29T12:52:21.654Z",
+    "generatedAt": "2026-12-29T17:52:18.021Z",
     "toleranceMin": 15,
     "hudlEntries": 88,
     "teamsLeveled": 4,
@@ -402,7 +401,7 @@
     ]
   },
   "pmResults": {
-    "played": 100,
+    "played": 101,
     "withResult": 59,
     "teams": [
       {
@@ -416,20 +415,20 @@
         "lastPlayed": "2026-11-17"
       },
       {
+        "team": "Boys Wrestling",
+        "played": 10,
+        "withResult": 6,
+        "sources": {
+          "PA-Wrestling": 6
+        },
+        "lastPlayed": "2026-12-29"
+      },
+      {
         "team": "Boys Basketball",
         "played": 9,
         "withResult": 7,
         "sources": {
           "District 3": 7
-        },
-        "lastPlayed": "2026-12-28"
-      },
-      {
-        "team": "Boys Wrestling",
-        "played": 9,
-        "withResult": 6,
-        "sources": {
-          "PA-Wrestling": 6
         },
         "lastPlayed": "2026-12-28"
       },
@@ -566,8 +565,8 @@
         "tables": 16,
         "withResults": 15,
         "carried": [],
-        "fetchedAt": "2026-12-29T07:53:30.285Z",
-        "triedAt": "2026-12-29T07:53:30.285Z",
+        "fetchedAt": "2026-12-29T14:53:23.117Z",
+        "triedAt": "2026-12-29T14:53:23.117Z",
         "lastFailed": false
       },
       {
@@ -577,8 +576,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-29T10:58:37.151Z",
-        "triedAt": "2026-12-29T10:58:37.151Z",
+        "fetchedAt": "2026-12-29T14:54:09.474Z",
+        "triedAt": "2026-12-29T14:54:09.474Z",
         "lastFailed": false
       },
       {
@@ -588,8 +587,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-29T12:53:39.953Z",
-        "triedAt": "2026-12-29T12:53:39.953Z",
+        "fetchedAt": "2026-12-29T16:53:23.456Z",
+        "triedAt": "2026-12-29T16:53:23.456Z",
         "lastFailed": false
       }
     ]

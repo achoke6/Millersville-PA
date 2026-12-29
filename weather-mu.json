@@ -10,21 +10,10 @@
   },
   "observations": [
     {
-      "time": "07:00",
-      "temp": "40",
+      "time": "12:00",
+      "temp": "44",
       "dewpoint": "33",
-      "rh": "76",
-      "windDir": "WNW",
-      "windSpeed": "3",
-      "precip": "0.00",
-      "visibility": "12 +",
-      "condition": "None"
-    },
-    {
-      "time": "06:00",
-      "temp": "40",
-      "dewpoint": "33",
-      "rh": "76",
+      "rh": "64",
       "windDir": "NW",
       "windSpeed": "7",
       "precip": "0.00",
@@ -32,21 +21,32 @@
       "condition": "None"
     },
     {
-      "time": "05:00",
-      "temp": "41",
-      "dewpoint": "34",
-      "rh": "76",
-      "windDir": "NW",
-      "windSpeed": "8",
+      "time": "11:00",
+      "temp": "45",
+      "dewpoint": "32",
+      "rh": "62",
+      "windDir": "NNW",
+      "windSpeed": "6",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
     },
     {
-      "time": "04:00",
-      "temp": "41",
-      "dewpoint": "34",
-      "rh": "74",
+      "time": "10:00",
+      "temp": "43",
+      "dewpoint": "32",
+      "rh": "65",
+      "windDir": "NNW",
+      "windSpeed": "6",
+      "precip": "0.00",
+      "visibility": "12 +",
+      "condition": "None"
+    },
+    {
+      "time": "09:00",
+      "temp": "42",
+      "dewpoint": "33",
+      "rh": "69",
       "windDir": "NW",
       "windSpeed": "9",
       "precip": "0.00",
@@ -54,23 +54,23 @@
       "condition": "None"
     },
     {
-      "time": "03:00",
-      "temp": "41",
-      "dewpoint": "35",
+      "time": "08:00",
+      "temp": "39",
+      "dewpoint": "33",
       "rh": "78",
-      "windDir": "NW",
-      "windSpeed": "10",
+      "windDir": "WSW",
+      "windSpeed": "2",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
     },
     {
-      "time": "02:00",
-      "temp": "41",
-      "dewpoint": "36",
-      "rh": "80",
-      "windDir": "NW",
-      "windSpeed": "7",
+      "time": "07:00",
+      "temp": "40",
+      "dewpoint": "33",
+      "rh": "76",
+      "windDir": "WNW",
+      "windSpeed": "3",
       "precip": "0.00",
       "visibility": "12 +",
       "condition": "None"
@@ -436,5 +436,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2026-12-29T12:51:25.530Z"
+  "updated": "2026-12-29T17:51:24.569Z"
 }

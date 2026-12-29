@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:53:20.394Z",
+  "generatedAt": "2026-12-29T23:53:23.917Z",
   "totalEvents": 1634,
   "withDescription": 610,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-29T22:51:21.886Z"
+    "lastSyncAt": "2026-12-29T23:51:23.566Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-29T22:53:16.872Z"
+    "checkedAt": "2026-12-29T23:53:20.795Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -344,7 +344,7 @@
       "date": "2027-12-24T00:30:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 387,
     "reasons": {
@@ -371,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-29T22:52:21.637Z",
+    "generatedAt": "2026-12-29T23:52:20.557Z",
     "toleranceMin": 15,
     "hudlEntries": 88,
     "teamsLeveled": 4,
@@ -393,7 +393,7 @@
     ]
   },
   "pmResults": {
-    "played": 101,
+    "played": 102,
     "withResult": 59,
     "teams": [
       {
@@ -416,6 +416,15 @@
         "lastPlayed": "2026-12-29"
       },
       {
+        "team": "Girls Basketball",
+        "played": 10,
+        "withResult": 8,
+        "sources": {
+          "District 3": 8
+        },
+        "lastPlayed": "2026-12-29"
+      },
+      {
         "team": "Boys Basketball",
         "played": 9,
         "withResult": 7,
@@ -423,15 +432,6 @@
           "District 3": 7
         },
         "lastPlayed": "2026-12-28"
-      },
-      {
-        "team": "Girls Basketball",
-        "played": 9,
-        "withResult": 8,
-        "sources": {
-          "District 3": 8
-        },
-        "lastPlayed": "2026-12-21"
       },
       {
         "team": "Girls Soccer",
@@ -579,8 +579,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-29T19:54:07.402Z",
-        "triedAt": "2026-12-29T19:54:07.402Z",
+        "fetchedAt": "2026-12-29T23:53:34.526Z",
+        "triedAt": "2026-12-29T23:53:34.526Z",
         "lastFailed": false
       }
     ]

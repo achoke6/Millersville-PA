@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:07:40.992Z",
+  "generatedAt": "2026-12-29T13:53:21.338Z",
   "totalEvents": 1633,
   "withDescription": 610,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-29T13:05:53.295Z"
+    "lastSyncAt": "2026-12-29T13:51:21.809Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-29T13:07:38.668Z"
+    "checkedAt": "2026-12-29T13:53:18.369Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,10 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -264,19 +262,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 44,
-        "carriedForward": 44,
-        "sources": [
-          "D3:Tennis - Girls",
-          "D3:Soccer - Boys",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
@@ -384,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-29T13:06:48.721Z",
+    "generatedAt": "2026-12-29T13:52:26.661Z",
     "toleranceMin": 15,
     "hudlEntries": 88,
     "teamsLeveled": 4,
@@ -567,17 +554,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 44,
-    "carriedFrom": [
-      "D3:Tennis - Girls",
-      "D3:Soccer - Boys",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [

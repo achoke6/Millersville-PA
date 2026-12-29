@@ -2,78 +2,82 @@
     "_comment": "Hand-maintained John Herr's Village Market weekly deals. Maintained weekly via Claude Cowork — circular runs Thursday-Wednesday. Transcribe ~15 top deals from the weekly circular. Update validThrough to one day past the last valid day so deals auto-disappear when the new week starts (Thursday morning).",
     "_format": "dateRange: human-readable string shown in UI (e.g. 'Thursday, May 7 through Wednesday, May 13'). validThrough: ISO date (YYYY-MM-DD), exclusive end. deals: array of { item, salePrice, regularPrice (optional), savings (optional) }. salePrice can be flexible — '$2.99/lb', '2 for $5', 'BOGO Free', etc.",
     "_source": "Circular page typically at https://www.familyownedmarkets.com/print-weekly-specials/?circularstoreidentifier=54348 or via the store's main page.",
-    "dateRange": "Thursday, December 17 through Sunday, December 27",
-    "validThrough": "2026-12-28",
+    "dateRange": "Monday, December 28 through Wednesday, January 6",
+    "validThrough": "2027-01-07",
     "deals": [
         {
-            "item": "Premium Smoked Ham Butt or Shank Portion",
-            "salePrice": "$0.98/lb",
-            "regularPrice": "$1.98/lb sale price",
-            "savings": "$1.00/lb digital coupon (limit 1 per household)"
+            "item": "Whole Boneless Pork Loin (Cut Into Chops or Roast at No Extra Cost)",
+            "salePrice": "$1.39/lb",
+            "regularPrice": "$1.99/lb without minimum purchase",
+            "savings": "With additional $30 purchase using Rewards Card"
         },
         {
-            "item": "Premium Spiraled Sliced Half Ham (Regular or Brown Sugar)",
-            "salePrice": "$1.48/lb",
-            "regularPrice": "$2.48/lb sale price",
-            "savings": "$1.00/lb digital coupon (limit 1 per household)"
+            "item": "Fresh Grade A Boneless & Skinless Chicken Breasts (Sold in 10-lb Bag Only @ $19.90)",
+            "salePrice": "$1.99/lb"
         },
         {
-            "item": "Frozen Lobster Tails (2.5 to 3-oz)",
-            "salePrice": "2 for $7"
+            "item": "Fresh Whole Bone-In Pork Butt",
+            "salePrice": "$1.88/lb"
         },
         {
-            "item": "Fresh Boneless & Skinless Chicken Breast Tenders (Value Pack; 5-lb bag $12.45)",
-            "salePrice": "$2.49/lb"
-        },
-        {
-            "item": "Boneless Pork Sirloin Chops (Value Pack)",
-            "salePrice": "$2.49/lb"
-        },
-        {
-            "item": "Fresh 80% Lean Ground Beef (Value Pack, Our Own Store Made)",
-            "salePrice": "$5.49/lb",
-            "regularPrice": "$6.49/lb (less amount)",
-            "savings": "$1.00/lb"
-        },
-        {
-            "item": "Southern Seas 26/30 Ct. Cooked Shrimp (1-lb, Peeled & Deveined, Tail-On)",
-            "salePrice": "$8.99"
-        },
-        {
-            "item": "Whole Atlantic Salmon Fillets",
-            "salePrice": "$9.99/lb"
-        },
-        {
-            "item": "Certified Angus Beef Boneless Chuck Roast",
-            "salePrice": "$7.49/lb"
-        },
-        {
-            "item": "Wild Caught Snow Crab Clusters (10-lb box)",
-            "salePrice": "$99.00"
-        },
-        {
-            "item": "Yukon Gold or Red Skin Potatoes (5-lb bag)",
-            "salePrice": "$2.99"
-        },
-        {
-            "item": "Red Seedless Grapes",
-            "salePrice": "$1.69/lb"
-        },
-        {
-            "item": "Jumbo California Navel Oranges",
-            "salePrice": "4 for $5"
-        },
-        {
-            "item": "Martin's Original or Kettle Cooked Potato Chips (Selected)",
+            "item": "General Mills Giant Size Cereal (20 to 29-Oz, Selected)",
             "salePrice": "Buy 1 Get 1 FREE"
         },
         {
-            "item": "Domino Pure Granulated Sugar (4-lb bag) — Weekly Door Buster (limit per Rewards card)",
-            "salePrice": "$2.98"
+            "item": "Family Owned Markets Large White Eggs (18-Ct)",
+            "salePrice": "$1.99"
         },
         {
-            "item": "John F. Martin Cherrywood Smoked Deli Ham — Weekly Door Buster",
-            "salePrice": "$5.49/lb"
+            "item": "John F. Martin Deli Tavern Ham — Weekly Door Buster (limit 5 lbs per Rewards Card)",
+            "salePrice": "$4.49/lb"
+        },
+        {
+            "item": "Kunzler Bacon (1-lb, Selected) — Weekly Door Buster (limit 4 per Rewards Card)",
+            "salePrice": "$3.69"
+        },
+        {
+            "item": "Jiffy Corn Muffin Mix (8.5-Oz) — Crazy Digital Coupon, good Thu Dec 31 - Sun Jan 3 only",
+            "salePrice": "$0.28",
+            "regularPrice": "$0.68 sale price",
+            "savings": "$0.40 digital coupon (limit 1 offer)"
+        },
+        {
+            "item": "Food Club 100% Apple Juice (64-Oz) — Crazy Digital Coupon, good Thu Dec 31 - Sun Jan 3 only",
+            "salePrice": "$0.98",
+            "regularPrice": "$1.98 sale price",
+            "savings": "$1.00 digital coupon (limit 1 offer)"
+        },
+        {
+            "item": "Jumbo Hass Avocados (3-lb Bag)",
+            "salePrice": "$3.98",
+            "regularPrice": "$6.98 sale price",
+            "savings": "$3.00 digital coupon (limit 1 offer)"
+        },
+        {
+            "item": "Frozen Lobster Tails (2.5 to 3-Oz Average)",
+            "salePrice": "2 for $7"
+        },
+        {
+            "item": "Canadian Snow Crab Clusters (2-lb Box, 5 to 8 Avg.)",
+            "salePrice": "$29.99"
+        },
+        {
+            "item": "Southern Seas 41/50 Ct. Cooked Shrimp (1-lb Bag, Peeled & Deveined, Tail-On)",
+            "salePrice": "$7.99"
+        },
+        {
+            "item": "Fresh Ground Sirloin (Value Pack, Certified Angus Beef, Our Own Store Made)",
+            "salePrice": "$6.99/lb",
+            "regularPrice": "$7.99/lb (less amount)",
+            "savings": "$1.00/lb"
+        },
+        {
+            "item": "Boneless Center Cut Pork Loin Roast",
+            "salePrice": "$2.49/lb"
+        },
+        {
+            "item": "All Purpose Russet Potatoes (10-lb Bag)",
+            "salePrice": "$3.99"
         }
     ]
 }

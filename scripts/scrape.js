@@ -1963,6 +1963,80 @@ function pmHighlightsAttach(events, reels, schedItems, sportMap, dayOf, minMs = 
     return out;
 }
 
+// ---- Penn Manor games inside a named tournament (2026-12-29) ----------------
+// Pure and harness-testable. For a tournament Penn Manor ENTERS, the district posts
+// two things: one multi-day row that carries only the event's name (no opponent, no
+// site -- it printed "Penn Manor School District"), and a row per game titled
+// "<Sport>, <team> @ <opponent>" whose Site: is the HOST's gym (12-29: Girls
+// Basketball "@ Lampeter Strasburg High School" played at Solanco High School).
+// For each name-only row with a game of the same team + level inside its days:
+//   - the game takes the event's name as `round` (the row hint and popup line)
+//   - an "@" game whose site names neither the opponent nor Penn Manor is a
+//     neutral-site game: "@" -> "vs" + neutralSite (the pm-postseason "N" rule)
+//   - the name-only row goes when every one of its days has a game; otherwise it
+//     moves to the first day without one as "Time TBA" at the tournament's site
+// Any Penn Manor athletics title that repeats its sport up front ("Basketball, Girls
+// Varsity Basketball ...") loses the repeat. A second run is a no-op.
+// dayOf(ms) -> 'YYYY-MM-DD' Eastern. Edits `events` in place.
+const PM_EVENT_SPAN_MAX_DAYS = 7;
+function pmNamedEventGames(events, dayOf) {
+    const out = { named: 0, neutral: 0, dropped: 0, moved: 0, retitled: 0, notes: [] };
+    const META = new Set(['PM', 'Athletics', 'Home Game Mode']);
+    const MATCHUP = /\s(?:vs\.?|@|at)\s+(.+)$/i;
+    const GENERIC = new Set(['high', 'school', 'senior', 'junior', 'middle', 'area', 'the', 'and', 'for', 'district', 'campus', 'gym', 'gymnasium', 'large', 'small', 'main', 'field', 'stadium', 'center', 'complex', 'athletic', 'county', 'township', 'twp']);
+    const words = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').split(' ').filter(w => w.length >= 3 && !GENERIC.has(w));
+    const shares = (a, b) => { const B = new Set(words(b)); return words(a).some(w => B.has(w)); };
+    const rows = [];
+    for (const ev of (Array.isArray(events) ? events : [])) {
+        const t = (ev && ev.tags) || [];
+        if (!t.includes('PM') || !t.includes('Athletics')) continue;
+        const dup = /^([A-Za-z][A-Za-z&' ]*?),\s+(.+)$/.exec(String(ev.title || ''));
+        if (dup && new RegExp('\\b' + dup[1].replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i').test(dup[2])) { ev.title = dup[2].trim(); out.retitled++; }
+        const ms = new Date(ev.date).getTime();
+        const level = t.includes('Varsity') ? 'Varsity' : t.includes('JV') ? 'JV' : '';
+        const team = t.filter(x => !META.has(x) && x !== 'Varsity' && x !== 'JV').sort().join('+');
+        if (isNaN(ms) || !level || !team) continue;
+        rows.push({ ev, ms, key: team + '|' + level, m: MATCHUP.exec(String(ev.title || '')) });
+    }
+    const drop = new Set();
+    for (const u of rows) {
+        const name = String(u.ev.title || '').trim();
+        if (u.m || u.ev.tournament || u.ev.timeTBA || u.ev.allDay || !name) continue;
+        const endMs = u.ev.endTime ? new Date(u.ev.endTime).getTime() : NaN;
+        const days = [dayOf(u.ms)];
+        if (endMs > u.ms) {
+            const last = dayOf(endMs - 1);
+            for (let d = Date.parse(days[0] + 'T12:00:00Z') + 864e5; days.length < PM_EVENT_SPAN_MAX_DAYS && days[days.length - 1] < last; d += 864e5) days.push(new Date(d).toISOString().slice(0, 10));
+        }
+        const games = rows.filter(r => r !== u && r.m && r.key === u.key && days.includes(dayOf(r.ms)));
+        if (!games.length) continue;
+        for (const g of games) {
+            if (!g.ev.round) { g.ev.round = name; out.named++; }
+            const loc = String(g.ev.location || '').trim();
+            if (/\s@\s/.test(g.ev.title) && !g.ev.neutralSite && words(loc).length && !shares(loc, g.m[1]) && !/penn\s+manor|millersville|comet/i.test(loc)) {
+                g.ev.title = String(g.ev.title).replace(/\s@\s/, ' vs ');
+                g.ev.neutralSite = true;
+                out.neutral++;
+            }
+        }
+        const open = days.filter(d => !games.some(g => dayOf(g.ms) === d));
+        if (!open.length) { drop.add(u.ev); out.dropped++; }
+        else {
+            const sites = [...new Set(games.map(g => String(g.ev.location || '').trim()).filter(Boolean))];
+            // Noon EST / 1 PM EDT: the same Eastern day either way. JV sits one minute later so the
+            // exact-match dedupe (title + instant + location) keeps both the Varsity and the JV row.
+            u.ev.date = open[0] + (u.key.endsWith('|JV') ? 'T17:01:00.000Z' : 'T17:00:00.000Z');
+            if (!(endMs > new Date(u.ev.date).getTime())) u.ev.endTime = new Date(Date.parse(u.ev.date) + 11 * 3600e3).toISOString();
+            u.ev.allDay = true; u.ev.timeTBA = true;
+            if (sites.length === 1) u.ev.location = sites[0];
+            out.moved++;
+        }
+        out.notes.push(`${days[0]} ${name} (${u.key.replace(/\|/, ' ')}: ${games.length} game${games.length === 1 ? '' : 's'}${open.length ? ', ' + open[0] + ' still to be posted' : ''})`);
+    }
+    if (drop.size) for (let i = events.length - 1; i >= 0; i--) if (drop.has(events[i])) events.splice(i, 1);
+    return out;
+}
+
 // ---- Penn Manor tournament days (2026-12-11) --------------------------------
 // Pure and harness-testable. The district enters a tournament it HOSTS as one
 // "<team> vs <school>" event per visiting school, per day, with arbitrary times (the
@@ -3611,6 +3685,13 @@ async function runScraper() {
         const pmT = pmTournamentCollapse(events, deriveDayET);
         if (pmT.days) console.log(`🏟 Penn Manor tournaments: ${pmT.days} team-day(s) folded into one row each, ${pmT.folded} per-school row(s) removed — ${pmT.notes.slice(0, 12).join('; ')}${pmT.notes.length > 12 ? '; …' : ''}`);
     } catch (e) { console.log('  ⚠️ Penn Manor tournaments: fold skipped — ' + e.message); }
+
+    // ===== 2a-named. PENN MANOR GAMES INSIDE A NAMED TOURNAMENT (2026-12-29) -- see pmNamedEventGames() =====
+    // Must stay AFTER 2a-fold and BEFORE 2a-post, section 2b (Hudl pairs by opponent) and every results pass.
+    try {
+        const pmN = pmNamedEventGames(events, deriveDayET);
+        if (pmN.named || pmN.neutral || pmN.dropped || pmN.moved || pmN.retitled) console.log(`🏷 Penn Manor named events: ${pmN.named} game(s) given the event's name, ${pmN.neutral} neutral-site ("@" → "vs"), ${pmN.dropped} name-only row(s) removed, ${pmN.moved} moved to a day still to be posted, ${pmN.retitled} repeated-sport title(s) trimmed — ${pmN.notes.slice(0, 8).join('; ')}${pmN.notes.length > 8 ? '; …' : ''}`);
+    } catch (e) { console.log('  ⚠️ Penn Manor named events: skipped — ' + e.message); }
 
     // ===== 2a-post. PENN MANOR POSTSEASON — pm-postseason.json (hand-curated, 2026-11-04) =====
     // The district's TEC feed carries NO playoff marker (tonight's D3 semifinal looked like any

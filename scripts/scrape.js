@@ -2029,6 +2029,9 @@ function pmNamedEventGames(events, dayOf) {
             if (!(endMs > new Date(u.ev.date).getTime())) u.ev.endTime = new Date(Date.parse(u.ev.date) + 11 * 3600e3).toISOString();
             u.ev.allDay = true; u.ev.timeTBA = true;
             if (sites.length === 1) u.ev.location = sites[0];
+            // 2026-12-29 (Adam): the Varsity and JV rows read alike on Home -- name the team.
+            const teamName = String(games[0].ev.title || '').slice(0, games[0].m.index).trim();
+            if (teamName && !name.toLowerCase().includes(teamName.toLowerCase())) u.ev.title = teamName + ' · ' + name;
             out.moved++;
         }
         out.notes.push(`${days[0]} ${name} (${u.key.replace(/\|/, ' ')}: ${games.length} game${games.length === 1 ? '' : 's'}${open.length ? ', ' + open[0] + ' still to be posted' : ''})`);

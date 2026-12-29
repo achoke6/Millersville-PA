@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-28T23:53:07.592Z",
-  "totalEvents": 1651,
-  "withDescription": 618,
+  "generatedAt": "2026-12-29T00:53:10.911Z",
+  "totalEvents": 1634,
+  "withDescription": 611,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
-    "learn": 49,
+    "learn": 48,
     "food": 109,
     "arts": 81,
     "causes": 24,
-    "music": 89,
+    "music": 90,
     "civic": 86,
     "greek": 10,
     "crafts": 12,
@@ -18,16 +18,16 @@
   },
   "eventsToday": 5,
   "sources": {
-    "muAthletics": 336,
+    "muAthletics": 334,
     "muCalendar": 164,
     "artsmu": 34,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 368,
-    "pennManor": 557,
+    "muGetInvolved": 361,
+    "pennManor": 548,
     "borough": 44,
     "vfw": 8,
-    "phantomPower": 17,
+    "phantomPower": 18,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
@@ -36,7 +36,7 @@
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-29T19:00:00.000Z",
+      "earliest": "2026-09-30T20:00:00.000Z",
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
@@ -56,11 +56,11 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-29T11:30:00.000Z",
+      "earliest": "2026-09-30T12:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-29T20:00:00.000Z",
+      "earliest": "2026-09-30T04:00:00.000Z",
       "latest": "2027-12-24T00:30:00.000Z"
     },
     "borough": {
@@ -151,10 +151,10 @@
     }
   },
   "sports": {
-    "total": 792,
-    "scored": 146,
-    "wins": 80,
-    "losses": 60,
+    "total": 781,
+    "scored": 140,
+    "wins": 78,
+    "losses": 56,
     "ties": 6
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-28T23:51:17.642Z"
+    "lastSyncAt": "2026-12-29T00:51:21.698Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-28T23:53:04.488Z"
+    "checkedAt": "2026-12-29T00:53:07.505Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -216,14 +216,14 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 456,
+        "value": 447,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 336,
+        "value": 334,
         "min": 100,
         "skipped": false
       },
@@ -252,8 +252,8 @@
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 40,
-        "withBroadcasts": 44
+        "matched": 39,
+        "withBroadcasts": 43
       },
       {
         "key": "feeds.carried",
@@ -273,6 +273,20 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "TOILET FEST 4 w. Disaster Artist, Mid Rats, Indeyevid, Friend, & Dibs|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-29T00:53:10.908Z",
+      "title": "TOILET FEST 4 w. Disaster Artist, Mid Rats, Indeyevid, Friend, & Dibs",
+      "source": "Other",
+      "date": "2027-01-24T01:00:00.000Z"
+    },
+    {
+      "key": "White Beast|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-29T00:53:10.908Z",
+      "title": "White Beast",
+      "source": "Other",
+      "date": "2027-01-24T01:00:00.000Z"
+    },
     {
       "key": "HEATED DANCE PARTY - The Ultimate Rivalry Night|2027-02-14T01:30:00.000Z",
       "firstSeenAt": "2026-12-28T09:53:26.928Z",
@@ -328,27 +342,13 @@
       "title": "Boys Varsity Swimming @ Warwick High School",
       "source": "PM",
       "date": "2027-12-23T00:30:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Swimming @ Warwick High School|2027-12-23T00:30:00.000Z",
-      "firstSeenAt": "2026-12-24T00:18:40.070Z",
-      "title": "Girls Varsity Swimming @ Warwick High School",
-      "source": "PM",
-      "date": "2027-12-23T00:30:00.000Z"
-    },
-    {
-      "key": "Trivia Night|2027-01-13T01:00:00.000Z",
-      "firstSeenAt": "2026-12-23T01:52:59.023Z",
-      "title": "Trivia Night",
-      "source": "Jack's Tavern",
-      "date": "2027-01-13T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
-    "total": 393,
+    "total": 387,
     "reasons": {
-      "pm-sub-varsity": 247,
+      "pm-sub-varsity": 241,
       "mu-calendar-athletics": 88,
       "camps-skipped": 28,
       "borough-collection": 13,
@@ -371,13 +371,13 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-28T23:52:09.880Z",
+    "generatedAt": "2026-12-29T00:52:15.794Z",
     "toleranceMin": 15,
-    "hudlEntries": 91,
+    "hudlEntries": 88,
     "teamsLeveled": 4,
     "checked": 21,
     "agree": 19,
-    "unlisted": 2,
+    "unlisted": 1,
     "skippedTeams": 0,
     "flagCount": 2,
     "flags": [
@@ -402,8 +402,8 @@
     ]
   },
   "pmResults": {
-    "played": 106,
-    "withResult": 63,
+    "played": 100,
+    "withResult": 59,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -444,15 +444,6 @@
       },
       {
         "team": "Girls Soccer",
-        "played": 9,
-        "withResult": 7,
-        "sources": {
-          "District 3": 7
-        },
-        "lastPlayed": "2026-10-27"
-      },
-      {
-        "team": "Boys Soccer",
         "played": 8,
         "withResult": 6,
         "sources": {
@@ -461,13 +452,13 @@
         "lastPlayed": "2026-10-27"
       },
       {
-        "team": "Girls Volleyball",
+        "team": "Boys Soccer",
         "played": 7,
-        "withResult": 7,
+        "withResult": 5,
         "sources": {
-          "District 3": 7
+          "District 3": 5
         },
-        "lastPlayed": "2026-10-15"
+        "lastPlayed": "2026-10-27"
       },
       {
         "team": "Boys Football",
@@ -478,6 +469,15 @@
           "Hudl": 1
         },
         "lastPlayed": "2026-11-06"
+      },
+      {
+        "team": "Girls Volleyball",
+        "played": 6,
+        "withResult": 6,
+        "sources": {
+          "District 3": 6
+        },
+        "lastPlayed": "2026-10-15"
       },
       {
         "team": "Girls Wrestling",
@@ -504,7 +504,7 @@
       },
       {
         "team": "Boys Cross Country",
-        "played": 4,
+        "played": 3,
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-10-15"
@@ -524,15 +524,6 @@
         "lastPlayed": "2026-12-21"
       },
       {
-        "team": "Girls Tennis",
-        "played": 3,
-        "withResult": 2,
-        "sources": {
-          "District 3": 2
-        },
-        "lastPlayed": "2026-10-15"
-      },
-      {
         "team": "Cheerleading",
         "played": 2,
         "withResult": 0,
@@ -540,8 +531,17 @@
         "lastPlayed": "2026-10-16"
       },
       {
-        "team": "Girls Cross Country",
+        "team": "Girls Tennis",
         "played": 2,
+        "withResult": 1,
+        "sources": {
+          "District 3": 1
+        },
+        "lastPlayed": "2026-10-15"
+      },
+      {
+        "team": "Girls Cross Country",
+        "played": 1,
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-10-06"

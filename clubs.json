@@ -1072,13 +1072,12 @@
   },
   {
     "name": "Men's Club Lacrosse",
-    "category": "Competition",
+    "category": "Sports and Leisure",
     "categories": [
-      "Competition",
-      "Sporting"
+      "Sports and Leisure"
     ],
     "shortName": "",
-    "id": ""
+    "id": "menslacrosse"
   },
   {
     "name": "Men's Club Soccer",
@@ -1588,10 +1587,12 @@
   },
   {
     "name": "Student Business Association",
-    "category": "",
-    "categories": [],
+    "category": "Academic",
+    "categories": [
+      "Academic"
+    ],
     "shortName": "SBA",
-    "id": ""
+    "id": "sba"
   },
   {
     "name": "Student Conduct & Community Standards",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:53:08.361Z",
+  "generatedAt": "2026-12-29T12:53:30.630Z",
   "totalEvents": 1634,
   "withDescription": 611,
   "withImage": 138,
@@ -20,7 +20,7 @@
   "sources": {
     "muAthletics": 334,
     "muCalendar": 164,
-    "artsmu": 34,
+    "artsmu": 33,
     "eckert": 4,
     "campsAlumni": 8,
     "muGetInvolved": 361,
@@ -45,7 +45,7 @@
     },
     "artsmu": {
       "earliest": "2026-12-04T22:00:00.000Z",
-      "latest": "2027-06-04T22:30:00.000Z"
+      "latest": "2027-05-07T22:30:00.000Z"
     },
     "eckert": {
       "earliest": "2026-10-15T21:30:00.000Z",
@@ -102,8 +102,8 @@
       "daysSinceMoved": 35
     },
     "artsmu": {
-      "newest": "2027-06-04",
-      "daysSinceMoved": 54
+      "newest": "2027-05-07",
+      "daysSinceMoved": 0
     },
     "eckert": {
       "newest": "2027-03-23",
@@ -168,17 +168,17 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-29T11:51:20.255Z"
+    "lastSyncAt": "2026-12-29T12:51:23.791Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-29T11:53:05.787Z"
+    "checkedAt": "2026-12-29T12:53:28.318Z"
   },
   "artsmuMerge": {
-    "fetched": 34,
-    "merged": 33,
+    "fetched": 33,
+    "merged": 32,
     "standalone": 1
   },
   "sourceHealth": {
@@ -188,7 +188,7 @@
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 360,
+        "value": 359,
         "min": 45,
         "skipped": false
       },
@@ -371,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-29T11:52:12.715Z",
+    "generatedAt": "2026-12-29T12:52:21.654Z",
     "toleranceMin": 15,
     "hudlEntries": 88,
     "teamsLeveled": 4,
@@ -588,8 +588,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-29T09:53:13.186Z",
-        "triedAt": "2026-12-29T09:53:13.186Z",
+        "fetchedAt": "2026-12-29T12:53:39.953Z",
+        "triedAt": "2026-12-29T12:53:39.953Z",
         "lastFailed": false
       }
     ]

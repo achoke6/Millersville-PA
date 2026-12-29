@@ -4445,7 +4445,7 @@
     },
     {
       "date": "2026-12-29",
-      "ts": "2026-12-29T07:53:22.497Z",
+      "ts": "2026-12-29T08:53:23.212Z",
       "totalEvents": 1634,
       "sources": {
         "muAthletics": 334,
@@ -4480,21 +4480,21 @@
         "raneyCellars": "2026-12-10",
         "theBackyard": "2027-04-28"
       },
-      "runs": 3,
+      "runs": 4,
       "misses": {
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2026-12-29T05:53:43.633Z",
-          "lastError": "Football: timeout after 10s",
-          "lastCarried": 5
+          "partial": 2,
+          "lastTs": "2026-12-29T08:53:31.039Z",
+          "lastError": "Football: no schedule rows in the answer (challenge page?)",
+          "lastCarried": 44
         },
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 3,
+          "count": 4,
           "partial": 0,
-          "lastTs": "2026-12-29T07:54:11.263Z",
+          "lastTs": "2026-12-29T08:53:31.039Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "d3Rankings": {
@@ -4503,9 +4503,16 @@
           "partial": 1,
           "lastTs": "2026-12-29T05:53:43.633Z",
           "lastError": "Field Hockey: fetch failed"
+        },
+        "phantomJamBase": {
+          "label": "Phantom Power (JamBase listing)",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-29T08:53:31.039Z",
+          "lastError": "HTTP 403 [kept 6 show(s)]"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-29T07:53:22.497Z"
+  "lastUpdated": "2026-12-29T08:53:23.212Z"
 }

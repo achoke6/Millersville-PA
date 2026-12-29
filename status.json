@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:53:39.236Z",
+  "generatedAt": "2026-12-29T18:53:42.167Z",
   "totalEvents": 1633,
   "withDescription": 610,
   "withImage": 138,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 8,
+  "eventsToday": 6,
   "sources": {
     "muAthletics": 334,
     "muCalendar": 164,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-29T17:51:22.746Z"
+    "lastSyncAt": "2026-12-29T18:51:49.436Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-29T17:53:35.850Z"
+    "checkedAt": "2026-12-29T18:53:37.350Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -238,7 +238,8 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "reusedBetweenFetches": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -272,6 +273,34 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Girls JV Basketball vs Lampeter Strasburg High School|2026-12-29T18:30:00.000Z",
+      "firstSeenAt": "2026-12-29T18:44:42.525Z",
+      "title": "Girls JV Basketball vs Lampeter Strasburg High School",
+      "source": "PM",
+      "date": "2026-12-29T18:30:00.000Z"
+    },
+    {
+      "key": "Girls Varsity Basketball vs Lampeter Strasburg High School|2026-12-29T20:00:00.000Z",
+      "firstSeenAt": "2026-12-29T18:44:42.525Z",
+      "title": "Girls Varsity Basketball vs Lampeter Strasburg High School",
+      "source": "PM",
+      "date": "2026-12-29T20:00:00.000Z"
+    },
+    {
+      "key": "Coach McDowell Holiday Tournament|2026-12-30T17:00:00.000Z",
+      "firstSeenAt": "2026-12-29T18:44:42.525Z",
+      "title": "Coach McDowell Holiday Tournament",
+      "source": "PM",
+      "date": "2026-12-30T17:00:00.000Z"
+    },
+    {
+      "key": "Coach McDowell Holiday Tournament|2026-12-30T17:01:00.000Z",
+      "firstSeenAt": "2026-12-29T18:44:42.525Z",
+      "title": "Coach McDowell Holiday Tournament",
+      "source": "PM",
+      "date": "2026-12-30T17:01:00.000Z"
+    },
     {
       "key": "TOILET FEST 4 w. Disaster Artist, Mid Rats, Indeyevid, Friend, & Dibs|2027-01-24T01:00:00.000Z",
       "firstSeenAt": "2026-12-29T02:24:57.739Z",
@@ -313,34 +342,6 @@
       "title": "Girls Varsity Swimming @ Warwick High School",
       "source": "PM",
       "date": "2027-12-24T00:30:00.000Z"
-    },
-    {
-      "key": "Millersville University Men's Basketball vs #12 Fairmont State|2026-11-24T22:00:00.000Z",
-      "firstSeenAt": "2026-12-24T22:53:36.235Z",
-      "title": "Millersville University Men's Basketball vs #12 Fairmont State",
-      "source": "MU",
-      "date": "2026-11-24T22:00:00.000Z"
-    },
-    {
-      "key": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive|2027-01-31T01:00:00.000Z",
-      "firstSeenAt": "2026-12-24T10:52:53.721Z",
-      "title": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive",
-      "source": "Other",
-      "date": "2027-01-31T01:00:00.000Z"
-    },
-    {
-      "key": "Karaoke Night|2027-01-14T03:00:00.000Z",
-      "firstSeenAt": "2026-12-24T03:53:36.831Z",
-      "title": "Karaoke Night",
-      "source": "Jack's Tavern",
-      "date": "2027-01-14T03:00:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Swimming @ Warwick High School|2027-12-23T00:30:00.000Z",
-      "firstSeenAt": "2026-12-24T00:18:40.070Z",
-      "title": "Boys Varsity Swimming @ Warwick High School",
-      "source": "PM",
-      "date": "2027-12-23T00:30:00.000Z"
     }
   ],
   "addedLastRun": 0,
@@ -370,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-29T17:52:18.021Z",
+    "generatedAt": "2026-12-29T18:52:41.932Z",
     "toleranceMin": 15,
     "hudlEntries": 88,
     "teamsLeveled": 4,
@@ -576,8 +577,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-29T14:54:09.474Z",
-        "triedAt": "2026-12-29T14:54:09.474Z",
+        "fetchedAt": "2026-12-29T18:44:44.302Z",
+        "triedAt": "2026-12-29T18:44:44.302Z",
         "lastFailed": false
       },
       {

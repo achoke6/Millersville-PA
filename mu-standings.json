@@ -1,164 +1,8 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PSAC standings pages (psacsports.org). Do not hand-edit.",
- "fetchedAt": "2026-12-23T16:08:23.281Z",
- "triedAt": "2026-12-23T16:08:23.281Z",
+ "fetchedAt": "2026-12-29T12:53:39.953Z",
+ "triedAt": "2026-12-29T12:53:39.953Z",
  "groups": [
-  {
-   "key": "msoc",
-   "label": "Men's Soccer",
-   "sport": "Soccer",
-   "gender": "Men's",
-   "path": "msoc",
-   "page": "https://psacsports.org/standings.aspx?path=msoc",
-   "title": "2026 Men's Soccer Standings",
-   "season": "2026",
-   "division": "East",
-   "cols": [
-    "PSAC",
-    "Pts",
-    "Overall",
-    "Pct"
-   ],
-   "divisions": [
-    {
-     "name": "East",
-     "rows": [
-      {
-       "team": "Millersville",
-       "vals": [
-        "6-3-1",
-        "19",
-        "13-6-2",
-        ".667"
-       ],
-       "seed": 1,
-       "clinched": true,
-       "mu": true
-      },
-      {
-       "team": "West Chester",
-       "vals": [
-        "6-3-1",
-        "19",
-        "7-4-7",
-        ".583"
-       ],
-       "seed": 2,
-       "clinched": true
-      },
-      {
-       "team": "E. Stroudsburg",
-       "vals": [
-        "4-3-3",
-        "15",
-        "9-7-5",
-        ".548"
-       ],
-       "seed": 3,
-       "clinched": true
-      },
-      {
-       "team": "Shepherd",
-       "vals": [
-        "4-4-2",
-        "14",
-        "9-5-3",
-        ".618"
-       ],
-       "seed": 4,
-       "clinched": true
-      },
-      {
-       "team": "Shippensburg",
-       "vals": [
-        "3-7",
-        "9",
-        "4-7-5",
-        ".406"
-       ]
-      },
-      {
-       "team": "Bloomsburg",
-       "vals": [
-        "2-5-3",
-        "9",
-        "6-7-5",
-        ".472"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "West",
-     "rows": [
-      {
-       "team": "Gannon",
-       "vals": [
-        "7-2-1",
-        "22",
-        "15-4-3",
-        ".750"
-       ],
-       "seed": 1,
-       "clinched": true
-      },
-      {
-       "team": "Lock Haven",
-       "vals": [
-        "5-1-4",
-        "19",
-        "6-4-9",
-        ".553"
-       ],
-       "seed": 2,
-       "clinched": true
-      },
-      {
-       "team": "Seton Hill",
-       "vals": [
-        "5-2-3",
-        "18",
-        "7-6-7",
-        ".525"
-       ],
-       "seed": 3,
-       "clinched": true
-      },
-      {
-       "team": "Slippery Rock",
-       "vals": [
-        "3-3-4",
-        "13",
-        "5-6-7",
-        ".472"
-       ],
-       "seed": 4,
-       "clinched": true
-      },
-      {
-       "team": "California (Pa.)",
-       "vals": [
-        "3-6-1",
-        "10",
-        "4-9-4",
-        ".353"
-       ]
-      },
-      {
-       "team": "Pitt-Johnstown",
-       "vals": [
-        "0-9-1",
-        "1",
-        "1-13-2",
-        ".125"
-       ]
-      }
-     ]
-    }
-   ],
-   "empty": false,
-   "asOf": "2026-12-23T16:08:23.281Z"
-  },
   {
    "key": "mbball",
    "label": "Men's Basketball",
@@ -360,7 +204,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-23T16:08:23.281Z"
+   "asOf": "2026-12-29T12:53:39.953Z"
   },
   {
    "key": "wbball",
@@ -563,7 +407,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-23T16:08:23.281Z"
+   "asOf": "2026-12-29T12:53:39.953Z"
   },
   {
    "key": "wrestling",
@@ -661,7 +505,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-23T16:08:23.281Z"
+   "asOf": "2026-12-29T12:53:39.953Z"
   }
  ]
 }

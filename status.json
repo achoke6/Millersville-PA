@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-23T16:53:16.487Z",
-  "totalEvents": 1688,
-  "withDescription": 632,
+  "generatedAt": "2026-12-29T12:53:30.630Z",
+  "totalEvents": 1634,
+  "withDescription": 611,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
-    "arts": 84,
-    "civic": 87,
-    "greek": 11,
-    "causes": 25,
-    "learn": 52,
-    "music": 91,
+    "learn": 48,
     "food": 109,
+    "arts": 81,
+    "causes": 24,
+    "music": 90,
+    "civic": 86,
+    "greek": 10,
     "crafts": 12,
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 2,
+  "eventsToday": 8,
   "sources": {
-    "muAthletics": 346,
-    "muCalendar": 172,
-    "artsmu": 34,
+    "muAthletics": 334,
+    "muCalendar": 164,
+    "artsmu": 33,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 374,
-    "pennManor": 568,
-    "borough": 45,
+    "muGetInvolved": 361,
+    "pennManor": 548,
+    "borough": 44,
     "vfw": 8,
     "phantomPower": 18,
     "community": 13,
     "manor": 36,
     "raneyCellars": 6,
     "theBackyard": 20,
-    "muHudlBroadcasts": 110
+    "muHudlBroadcasts": 107
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-25T23:00:00.000Z",
+      "earliest": "2026-09-30T20:00:00.000Z",
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-09-24T12:00:00.000Z",
+      "earliest": "2026-10-01T17:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
       "earliest": "2026-12-04T22:00:00.000Z",
-      "latest": "2027-06-04T22:30:00.000Z"
+      "latest": "2027-05-07T22:30:00.000Z"
     },
     "eckert": {
       "earliest": "2026-10-15T21:30:00.000Z",
@@ -56,15 +56,15 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-24T18:00:00.000Z",
+      "earliest": "2026-09-30T12:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-24T21:30:00.000Z",
-      "latest": "2027-12-17T00:30:00.000Z"
+      "earliest": "2026-09-30T04:00:00.000Z",
+      "latest": "2027-12-24T00:30:00.000Z"
     },
     "borough": {
-      "earliest": "2026-09-24T22:30:00.000Z",
+      "earliest": "2026-10-05T22:00:00.000Z",
       "latest": "2027-10-31T22:00:00.000Z"
     },
     "vfw": {
@@ -72,7 +72,7 @@
       "latest": "2027-02-21T18:30:00.000Z"
     },
     "phantomPower": {
-      "earliest": "2026-12-24T01:00:00.000Z",
+      "earliest": "2027-01-01T02:30:00.000Z",
       "latest": "2027-04-30T00:00:00.000Z"
     },
     "community": {
@@ -95,67 +95,67 @@
   "staleness": {
     "muAthletics": {
       "newest": "2027-11-13",
-      "daysSinceMoved": 12
+      "daysSinceMoved": 18
     },
     "muCalendar": {
       "newest": "2027-11-11",
-      "daysSinceMoved": 29
+      "daysSinceMoved": 35
     },
     "artsmu": {
-      "newest": "2027-06-04",
-      "daysSinceMoved": 48
+      "newest": "2027-05-07",
+      "daysSinceMoved": 0
     },
     "eckert": {
       "newest": "2027-03-23",
-      "daysSinceMoved": 16
+      "daysSinceMoved": 22
     },
     "campsAlumni": {
       "newest": "2027-08-20",
-      "daysSinceMoved": 65
+      "daysSinceMoved": 71
     },
     "muGetInvolved": {
       "newest": "2027-10-27",
-      "daysSinceMoved": 50
+      "daysSinceMoved": 56
     },
     "pennManor": {
-      "newest": "2027-12-17",
-      "daysSinceMoved": 6
+      "newest": "2027-12-24",
+      "daysSinceMoved": 5
     },
     "borough": {
       "newest": "2027-10-31",
-      "daysSinceMoved": 53
+      "daysSinceMoved": 59
     },
     "vfw": {
       "newest": "2027-02-21",
-      "daysSinceMoved": 9
+      "daysSinceMoved": 15
     },
     "phantomPower": {
       "newest": "2027-04-30",
-      "daysSinceMoved": 21
+      "daysSinceMoved": 27
     },
     "community": {
       "newest": "2027-05-16",
-      "daysSinceMoved": 43
+      "daysSinceMoved": 49
     },
     "manor": {
       "newest": "2027-12-07",
-      "daysSinceMoved": 16
+      "daysSinceMoved": 22
     },
     "raneyCellars": {
       "newest": "2026-12-10",
-      "daysSinceMoved": 13
+      "daysSinceMoved": 19
     },
     "theBackyard": {
       "newest": "2027-04-28",
-      "daysSinceMoved": 76
+      "daysSinceMoved": 82
     }
   },
   "sports": {
-    "total": 812,
-    "scored": 159,
-    "wins": 87,
-    "losses": 64,
-    "ties": 8
+    "total": 781,
+    "scored": 140,
+    "wins": 78,
+    "losses": 56,
+    "ties": 6
   },
   "registrations": {
     "open": 2,
@@ -168,71 +168,69 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-23T16:51:25.474Z"
+    "lastSyncAt": "2026-12-29T12:51:23.791Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-23T16:52:53.632Z"
+    "checkedAt": "2026-12-29T12:53:28.318Z"
   },
   "artsmuMerge": {
-    "fetched": 34,
-    "merged": 33,
+    "fetched": 33,
+    "merged": 32,
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 358,
+        "value": 359,
         "min": 45,
         "skipped": false
       },
       {
         "key": "muAthletics.horizonDays",
         "ok": true,
-        "value": 325,
+        "value": 319,
         "min": 60,
         "skipped": false
       },
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 323,
+        "value": 317,
         "min": 30,
         "skipped": false
       },
       {
         "key": "borough.horizonDays",
         "ok": true,
-        "value": 312,
+        "value": 306,
         "min": 21,
         "skipped": false
       },
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 466,
+        "value": 447,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 346,
+        "value": 334,
         "min": 100,
         "skipped": false
       },
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 102,
+        "value": 101,
         "min": 10,
         "skipped": false
       },
@@ -246,16 +244,16 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 110,
-        "inWindow": 121,
+        "matched": 107,
+        "inWindow": 118,
         "value": 0.91,
         "min": 0.5
       },
       {
         "key": "pmHudl.matched",
         "ok": true,
-        "matched": 40,
-        "withBroadcasts": 44
+        "matched": 39,
+        "withBroadcasts": 43
       },
       {
         "key": "feeds.carried",
@@ -264,19 +262,8 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 56,
-        "carriedForward": 56,
-        "sources": [
-          "D3:Field Hockey",
-          "D3:Volleyball - Girls",
-          "D3:Tennis - Girls",
-          "D3:Football",
-          "D3:Soccer - Girls",
-          "D3:Soccer - Boys",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
@@ -287,82 +274,82 @@
   },
   "recentlyAdded": [
     {
-      "key": "Trivia Night|2027-01-13T01:00:00.000Z",
-      "firstSeenAt": "2026-12-23T01:52:59.023Z",
-      "title": "Trivia Night",
-      "source": "Jack's Tavern",
-      "date": "2027-01-13T01:00:00.000Z"
-    },
-    {
-      "key": "Boys JV Lacrosse – Boys @ New Oxford High School|2027-04-22T21:30:00.000Z",
-      "firstSeenAt": "2026-12-22T15:53:23.240Z",
-      "title": "Boys JV Lacrosse – Boys @ New Oxford High School",
-      "source": "PM",
-      "date": "2027-04-22T21:30:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Lacrosse – Boys @ New Oxford High School|2027-04-22T23:00:00.000Z",
-      "firstSeenAt": "2026-12-22T15:53:23.240Z",
-      "title": "Boys Varsity Lacrosse – Boys @ New Oxford High School",
-      "source": "PM",
-      "date": "2027-04-22T23:00:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Lacrosse – Boys @ Berks Catholic School|2027-03-19T22:00:00.000Z",
-      "firstSeenAt": "2026-12-22T14:50:30.482Z",
-      "title": "Boys Varsity Lacrosse – Boys @ Berks Catholic School",
-      "source": "PM",
-      "date": "2027-03-19T22:00:00.000Z"
-    },
-    {
-      "key": "Central Manor Elementary Spring Concert|2027-04-08T13:45:00.000Z",
-      "firstSeenAt": "2026-12-21T19:10:24.398Z",
-      "title": "Central Manor Elementary Spring Concert",
-      "source": "PM",
-      "date": "2027-04-08T13:45:00.000Z"
-    },
-    {
-      "key": "FIRST DAY BACK w. Holidays In United States|2027-01-27T00:00:00.000Z",
-      "firstSeenAt": "2026-12-21T06:52:47.546Z",
-      "title": "FIRST DAY BACK w. Holidays In United States",
+      "key": "TOILET FEST 4 w. Disaster Artist, Mid Rats, Indeyevid, Friend, & Dibs|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-29T02:24:57.739Z",
+      "title": "TOILET FEST 4 w. Disaster Artist, Mid Rats, Indeyevid, Friend, & Dibs",
       "source": "Other",
-      "date": "2027-01-27T00:00:00.000Z"
+      "date": "2027-01-24T01:00:00.000Z"
     },
     {
-      "key": "Girls Varsity Wrestling vs Warwick High School|2026-12-22T23:45:00.000Z",
-      "firstSeenAt": "2026-12-20T18:52:54.557Z",
-      "title": "Girls Varsity Wrestling vs Warwick High School",
+      "key": "White Beast|2027-01-24T01:00:00.000Z",
+      "firstSeenAt": "2026-12-29T02:24:57.739Z",
+      "title": "White Beast",
+      "source": "Other",
+      "date": "2027-01-24T01:00:00.000Z"
+    },
+    {
+      "key": "HEATED DANCE PARTY - The Ultimate Rivalry Night|2027-02-14T01:30:00.000Z",
+      "firstSeenAt": "2026-12-28T09:53:26.928Z",
+      "title": "HEATED DANCE PARTY - The Ultimate Rivalry Night",
+      "source": "Other",
+      "date": "2027-02-14T01:30:00.000Z"
+    },
+    {
+      "key": "COMEDIAN ADRIENNE IAPALUCCI|2027-02-08T01:00:00.000Z",
+      "firstSeenAt": "2026-12-27T16:09:07.540Z",
+      "title": "COMEDIAN ADRIENNE IAPALUCCI",
+      "source": "Other",
+      "date": "2027-02-08T01:00:00.000Z"
+    },
+    {
+      "key": "Boys Varsity Swimming @ Warwick High School|2027-12-24T00:30:00.000Z",
+      "firstSeenAt": "2026-12-25T00:13:26.813Z",
+      "title": "Boys Varsity Swimming @ Warwick High School",
       "source": "PM",
-      "date": "2026-12-22T23:45:00.000Z"
+      "date": "2027-12-24T00:30:00.000Z"
     },
     {
-      "key": "Millersville University Wrestling vs West Liberty|2026-12-20T16:30:00.000Z",
-      "firstSeenAt": "2026-12-20T16:52:47.167Z",
-      "title": "Millersville University Wrestling vs West Liberty",
-      "source": "MU",
-      "date": "2026-12-20T16:30:00.000Z"
+      "key": "Girls Varsity Swimming @ Warwick High School|2027-12-24T00:30:00.000Z",
+      "firstSeenAt": "2026-12-25T00:13:26.813Z",
+      "title": "Girls Varsity Swimming @ Warwick High School",
+      "source": "PM",
+      "date": "2027-12-24T00:30:00.000Z"
     },
     {
-      "key": "Millersville University Wrestling vs Muskingum University|2026-12-20T18:00:00.000Z",
-      "firstSeenAt": "2026-12-20T16:52:47.167Z",
-      "title": "Millersville University Wrestling vs Muskingum University",
+      "key": "Millersville University Men's Basketball vs #12 Fairmont State|2026-11-24T22:00:00.000Z",
+      "firstSeenAt": "2026-12-24T22:53:36.235Z",
+      "title": "Millersville University Men's Basketball vs #12 Fairmont State",
       "source": "MU",
-      "date": "2026-12-20T18:00:00.000Z"
+      "date": "2026-11-24T22:00:00.000Z"
     },
     {
-      "key": "Millersville University Wrestling vs Greensboro College|2026-12-20T19:30:00.000Z",
-      "firstSeenAt": "2026-12-20T16:52:47.167Z",
-      "title": "Millersville University Wrestling vs Greensboro College",
-      "source": "MU",
-      "date": "2026-12-20T19:30:00.000Z"
+      "key": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive|2027-01-31T01:00:00.000Z",
+      "firstSeenAt": "2026-12-24T10:52:53.721Z",
+      "title": "WILLY BLAZE & THE BAD NEWS CREW w. Life After Last, Kollektive",
+      "source": "Other",
+      "date": "2027-01-31T01:00:00.000Z"
+    },
+    {
+      "key": "Karaoke Night|2027-01-14T03:00:00.000Z",
+      "firstSeenAt": "2026-12-24T03:53:36.831Z",
+      "title": "Karaoke Night",
+      "source": "Jack's Tavern",
+      "date": "2027-01-14T03:00:00.000Z"
+    },
+    {
+      "key": "Boys Varsity Swimming @ Warwick High School|2027-12-23T00:30:00.000Z",
+      "firstSeenAt": "2026-12-24T00:18:40.070Z",
+      "title": "Boys Varsity Swimming @ Warwick High School",
+      "source": "PM",
+      "date": "2027-12-23T00:30:00.000Z"
     }
   ],
   "addedLastRun": 0,
   "skippedByRule": {
-    "total": 416,
+    "total": 387,
     "reasons": {
-      "pm-sub-varsity": 267,
-      "mu-calendar-athletics": 91,
+      "pm-sub-varsity": 241,
+      "mu-calendar-athletics": 88,
       "camps-skipped": 28,
       "borough-collection": 13,
       "borough-reservation": 16,
@@ -384,16 +371,25 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-23T16:52:24.247Z",
+    "generatedAt": "2026-12-29T12:52:21.654Z",
     "toleranceMin": 15,
-    "hudlEntries": 93,
+    "hudlEntries": 88,
     "teamsLeveled": 4,
-    "checked": 20,
+    "checked": 21,
     "agree": 19,
     "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 1,
+    "flagCount": 2,
     "flags": [
+      {
+        "kind": "time",
+        "team": "Boys Varsity Basketball",
+        "title": "Boys Varsity Basketball @ Palmyra Area High School",
+        "key": "Boys Varsity Basketball @ Palmyra Area High School|2027-01-03T00:00:00.000Z",
+        "link": "https://www.pennmanor.net/event/boys-varsity-basketball-palmyra-area-high-school/",
+        "site": "Sat, Jan 2, 7:00 PM · Palmyra Area High School",
+        "hudl": "Sat, Jan 2, 5:30 PM · Palmyra Area High School"
+      },
       {
         "kind": "opponent",
         "team": "Boys Varsity Basketball",
@@ -406,27 +402,36 @@
     ]
   },
   "pmResults": {
-    "played": 112,
-    "withResult": 70,
+    "played": 100,
+    "withResult": 59,
     "teams": [
       {
         "team": "Girls Field Hockey",
-        "played": 17,
-        "withResult": 11,
+        "played": 15,
+        "withResult": 9,
         "sources": {
-          "District 3": 8,
+          "District 3": 6,
           "Playoff file": 3
         },
         "lastPlayed": "2026-11-17"
       },
       {
-        "team": "Girls Soccer",
-        "played": 10,
-        "withResult": 8,
+        "team": "Boys Basketball",
+        "played": 9,
+        "withResult": 7,
         "sources": {
-          "District 3": 8
+          "District 3": 7
         },
-        "lastPlayed": "2026-10-27"
+        "lastPlayed": "2026-12-28"
+      },
+      {
+        "team": "Boys Wrestling",
+        "played": 9,
+        "withResult": 6,
+        "sources": {
+          "PA-Wrestling": 6
+        },
+        "lastPlayed": "2026-12-28"
       },
       {
         "team": "Girls Basketball",
@@ -438,25 +443,7 @@
         "lastPlayed": "2026-12-21"
       },
       {
-        "team": "Girls Volleyball",
-        "played": 9,
-        "withResult": 9,
-        "sources": {
-          "District 3": 9
-        },
-        "lastPlayed": "2026-10-15"
-      },
-      {
-        "team": "Boys Basketball",
-        "played": 8,
-        "withResult": 7,
-        "sources": {
-          "District 3": 7
-        },
-        "lastPlayed": "2026-12-18"
-      },
-      {
-        "team": "Boys Soccer",
+        "team": "Girls Soccer",
         "played": 8,
         "withResult": 6,
         "sources": {
@@ -465,30 +452,39 @@
         "lastPlayed": "2026-10-27"
       },
       {
-        "team": "Boys Wrestling",
-        "played": 8,
-        "withResult": 6,
+        "team": "Boys Soccer",
+        "played": 7,
+        "withResult": 5,
         "sources": {
-          "PA-Wrestling": 6
+          "District 3": 5
         },
-        "lastPlayed": "2026-12-22"
+        "lastPlayed": "2026-10-27"
       },
       {
         "team": "Boys Football",
-        "played": 7,
-        "withResult": 7,
+        "played": 6,
+        "withResult": 6,
         "sources": {
-          "District 3": 6,
+          "District 3": 5,
           "Hudl": 1
         },
         "lastPlayed": "2026-11-06"
       },
       {
+        "team": "Girls Volleyball",
+        "played": 6,
+        "withResult": 6,
+        "sources": {
+          "District 3": 6
+        },
+        "lastPlayed": "2026-10-15"
+      },
+      {
         "team": "Girls Wrestling",
         "played": 6,
-        "withResult": 4,
+        "withResult": 5,
         "sources": {
-          "PA-Wrestling": 4
+          "PA-Wrestling": 5
         },
         "lastPlayed": "2026-12-22"
       },
@@ -507,17 +503,8 @@
         "lastPlayed": "2026-12-17"
       },
       {
-        "team": "Girls Tennis",
-        "played": 5,
-        "withResult": 4,
-        "sources": {
-          "District 3": 4
-        },
-        "lastPlayed": "2026-10-15"
-      },
-      {
         "team": "Boys Cross Country",
-        "played": 4,
+        "played": 3,
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-10-15"
@@ -544,8 +531,17 @@
         "lastPlayed": "2026-10-16"
       },
       {
-        "team": "Girls Cross Country",
+        "team": "Girls Tennis",
         "played": 2,
+        "withResult": 1,
+        "sources": {
+          "District 3": 1
+        },
+        "lastPlayed": "2026-10-15"
+      },
+      {
+        "team": "Girls Cross Country",
+        "played": 1,
         "withResult": 0,
         "sources": {},
         "lastPlayed": "2026-10-06"
@@ -558,17 +554,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 56,
-    "carriedFrom": [
-      "D3:Field Hockey",
-      "D3:Volleyball - Girls",
-      "D3:Tennis - Girls",
-      "D3:Football",
-      "D3:Soccer - Girls",
-      "D3:Soccer - Boys",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -577,10 +564,10 @@
         "file": "pm-standings.json",
         "present": true,
         "tables": 16,
-        "withResults": 16,
+        "withResults": 15,
         "carried": [],
-        "fetchedAt": "2026-12-23T12:53:48.681Z",
-        "triedAt": "2026-12-23T12:53:48.681Z",
+        "fetchedAt": "2026-12-29T07:53:30.285Z",
+        "triedAt": "2026-12-29T07:53:30.285Z",
         "lastFailed": false
       },
       {
@@ -590,19 +577,19 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-23T14:15:09.840Z",
-        "triedAt": "2026-12-23T14:15:09.840Z",
+        "fetchedAt": "2026-12-29T10:58:37.151Z",
+        "triedAt": "2026-12-29T10:58:37.151Z",
         "lastFailed": false
       },
       {
         "label": "PSAC standings",
         "file": "mu-standings.json",
         "present": true,
-        "tables": 4,
-        "withResults": 4,
+        "tables": 3,
+        "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-23T16:08:23.281Z",
-        "triedAt": "2026-12-23T16:08:23.281Z",
+        "fetchedAt": "2026-12-29T12:53:39.953Z",
+        "triedAt": "2026-12-29T12:53:39.953Z",
         "lastFailed": false
       }
     ]

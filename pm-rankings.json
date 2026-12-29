@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
  "fetchedAt": "2026-12-29T01:54:04.672Z",
- "triedAt": "2026-12-29T01:54:04.672Z",
+ "triedAt": "2026-12-29T05:53:31.070Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -15,7 +15,7 @@
    "total": 32,
    "pmRank": 16,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-28 8:48 pm",
+   "pageAsOf": "2026-12-28 10:51 pm",
    "rows": [
     {
      "rank": 1,
@@ -23,7 +23,7 @@
      "w": 6,
      "l": 1,
      "t": 0,
-     "rating": 0.791615
+     "rating": 0.795023
     },
     {
      "rank": 2,
@@ -31,15 +31,15 @@
      "w": 6,
      "l": 1,
      "t": 0,
-     "rating": 0.779768
+     "rating": 0.782297
     },
     {
      "rank": 3,
      "team": "Wilson (3)",
-     "w": 6,
+     "w": 7,
      "l": 2,
      "t": 0,
-     "rating": 0.752281
+     "rating": 0.770864
     },
     {
      "rank": 4,
@@ -55,7 +55,7 @@
      "w": 7,
      "l": 1,
      "t": 0,
-     "rating": 0.738172
+     "rating": 0.742312
     },
     {
      "rank": 6,
@@ -63,7 +63,7 @@
      "w": 6,
      "l": 2,
      "t": 0,
-     "rating": 0.736944
+     "rating": 0.740873
     },
     {
      "rank": 7,
@@ -79,7 +79,7 @@
      "w": 4,
      "l": 2,
      "t": 0,
-     "rating": 0.703047
+     "rating": 0.704543
     },
     {
      "rank": 9,
@@ -87,7 +87,7 @@
      "w": 5,
      "l": 3,
      "t": 0,
-     "rating": 0.688909
+     "rating": 0.69136
     },
     {
      "rank": 10,
@@ -95,7 +95,7 @@
      "w": 4,
      "l": 2,
      "t": 0,
-     "rating": 0.682789
+     "rating": 0.688171
     },
     {
      "rank": 11,
@@ -103,7 +103,7 @@
      "w": 6,
      "l": 4,
      "t": 0,
-     "rating": 0.677619
+     "rating": 0.679702
     },
     {
      "rank": 12,
@@ -111,18 +111,26 @@
      "w": 3,
      "l": 2,
      "t": 0,
-     "rating": 0.664457
+     "rating": 0.668645
     },
     {
      "rank": 13,
+     "team": "J P McCaskey",
+     "w": 6,
+     "l": 5,
+     "t": 0,
+     "rating": 0.661081
+    },
+    {
+     "rank": 14,
      "team": "Conestoga Valley",
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.656326
+     "rating": 0.657374
     },
     {
-     "rank": 14,
+     "rank": 15,
      "team": "Red Lion",
      "w": 6,
      "l": 5,
@@ -130,20 +138,12 @@
      "rating": 0.642033
     },
     {
-     "rank": 15,
-     "team": "J P McCaskey",
-     "w": 5,
-     "l": 5,
-     "t": 0,
-     "rating": 0.638544
-    },
-    {
      "rank": 16,
      "team": "Penn Manor",
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.635552,
+     "rating": 0.638227,
      "pm": true
     },
     {
@@ -152,7 +152,7 @@
      "w": 3,
      "l": 3,
      "t": 0,
-     "rating": 0.628116
+     "rating": 0.632646
     },
     {
      "rank": 18,
@@ -160,31 +160,31 @@
      "w": 4,
      "l": 4,
      "t": 0,
-     "rating": 0.61618
+     "rating": 0.619917
     },
     {
      "rank": 19,
+     "team": "Mechanicsburg",
+     "w": 3,
+     "l": 4,
+     "t": 0,
+     "rating": 0.593954
+    },
+    {
+     "rank": 20,
      "team": "Exeter Township",
      "w": 3,
      "l": 4,
      "t": 0,
-     "rating": 0.581404
+     "rating": 0.582544
     },
     {
-     "rank": 20,
+     "rank": 21,
      "team": "Carlisle",
      "w": 3,
      "l": 4,
      "t": 0,
-     "rating": 0.557985
-    },
-    {
-     "rank": 21,
-     "team": "Ephrata",
-     "w": 4,
-     "l": 5,
-     "t": 0,
-     "rating": 0.556463
+     "rating": 0.559431
     },
     {
      "rank": 22,
@@ -192,18 +192,26 @@
      "w": 3,
      "l": 5,
      "t": 0,
-     "rating": 0.55452
+     "rating": 0.558189
     },
     {
      "rank": 23,
-     "team": "Mechanicsburg",
-     "w": 2,
-     "l": 4,
+     "team": "Ephrata",
+     "w": 4,
+     "l": 5,
      "t": 0,
-     "rating": 0.546365
+     "rating": 0.556463
     },
     {
      "rank": 24,
+     "team": "Cumberland Valley",
+     "w": 2,
+     "l": 5,
+     "t": 0,
+     "rating": 0.514462
+    },
+    {
+     "rank": 25,
      "team": "Central Dauphin East",
      "w": 2,
      "l": 6,
@@ -211,20 +219,12 @@
      "rating": 0.513502
     },
     {
-     "rank": 25,
-     "team": "Cumberland Valley",
-     "w": 2,
-     "l": 5,
-     "t": 0,
-     "rating": 0.51337
-    },
-    {
      "rank": 26,
      "team": "Governor Mifflin",
      "w": 2,
      "l": 6,
      "t": 0,
-     "rating": 0.464006
+     "rating": 0.466386
     },
     {
      "rank": 27,
@@ -232,10 +232,18 @@
      "w": 3,
      "l": 7,
      "t": 0,
-     "rating": 0.414042
+     "rating": 0.411679
     },
     {
      "rank": 28,
+     "team": "South Western",
+     "w": 1,
+     "l": 8,
+     "t": 0,
+     "rating": 0.390091
+    },
+    {
+     "rank": 29,
      "team": "Dallastown",
      "w": 1,
      "l": 7,
@@ -243,20 +251,12 @@
      "rating": 0.388429
     },
     {
-     "rank": 29,
-     "team": "South Western",
-     "w": 1,
-     "l": 8,
-     "t": 0,
-     "rating": 0.387543
-    },
-    {
      "rank": 30,
      "team": "Lebanon",
      "w": 1,
      "l": 7,
      "t": 0,
-     "rating": 0.385138
+     "rating": 0.38714
     },
     {
      "rank": 31,
@@ -272,11 +272,11 @@
      "w": 1,
      "l": 8,
      "t": 0,
-     "rating": 0.346632
+     "rating": 0.349196
     }
    ],
    "empty": false,
-   "asOf": "2026-12-29T01:54:04.672Z"
+   "asOf": "2026-12-29T05:53:31.070Z"
   },
   {
    "key": "Basketball - Girls",
@@ -290,7 +290,7 @@
    "total": 29,
    "pmRank": 11,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-28 8:52 pm",
+   "pageAsOf": "2026-12-28 10:52 pm",
    "rows": [
     {
      "rank": 1,
@@ -298,7 +298,7 @@
      "w": 6,
      "l": 1,
      "t": 0,
-     "rating": 0.815992
+     "rating": 0.816944
     },
     {
      "rank": 2,
@@ -310,35 +310,35 @@
     },
     {
      "rank": 3,
-     "team": "Governor Mifflin",
-     "w": 5,
-     "l": 1,
-     "t": 0,
-     "rating": 0.780216
-    },
-    {
-     "rank": 4,
      "team": "Wilson (3)",
      "w": 6,
      "l": 1,
      "t": 0,
-     "rating": 0.778874
+     "rating": 0.778309
+    },
+    {
+     "rank": 4,
+     "team": "Governor Mifflin",
+     "w": 5,
+     "l": 1,
+     "t": 0,
+     "rating": 0.778038
     },
     {
      "rank": 5,
-     "team": "Exeter Township",
-     "w": 7,
-     "l": 2,
-     "t": 0,
-     "rating": 0.743497
-    },
-    {
-     "rank": 6,
      "team": "Ephrata",
      "w": 7,
      "l": 1,
      "t": 0,
      "rating": 0.74015
+    },
+    {
+     "rank": 6,
+     "team": "Exeter Township",
+     "w": 7,
+     "l": 2,
+     "t": 0,
+     "rating": 0.73992
     },
     {
      "rank": 7,
@@ -370,7 +370,7 @@
      "w": 6,
      "l": 3,
      "t": 0,
-     "rating": 0.709038
+     "rating": 0.711279
     },
     {
      "rank": 11,
@@ -419,7 +419,7 @@
      "w": 4,
      "l": 5,
      "t": 0,
-     "rating": 0.578659
+     "rating": 0.576818
     },
     {
      "rank": 17,
@@ -443,7 +443,7 @@
      "w": 2,
      "l": 6,
      "t": 0,
-     "rating": 0.433156
+     "rating": 0.434776
     },
     {
      "rank": 20,
@@ -459,7 +459,7 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.40857
+     "rating": 0.407321
     },
     {
      "rank": 22,
@@ -475,7 +475,7 @@
      "w": 1,
      "l": 8,
      "t": 0,
-     "rating": 0.373221
+     "rating": 0.371936
     },
     {
      "rank": 24,
@@ -499,7 +499,7 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.346649
+     "rating": 0.344043
     },
     {
      "rank": 27,
@@ -513,9 +513,9 @@
      "rank": 28,
      "team": "York County School of Technology",
      "w": 2,
-     "l": 7,
+     "l": 8,
      "t": 0,
-     "rating": 0.293584
+     "rating": 0.281339
     },
     {
      "rank": 29,
@@ -523,11 +523,11 @@
      "w": 0,
      "l": 10,
      "t": 0,
-     "rating": 0.272624
+     "rating": 0.270965
     }
    ],
    "empty": false,
-   "asOf": "2026-12-29T01:54:04.672Z"
+   "asOf": "2026-12-29T05:53:31.070Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -1042,7 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-29T01:54:04.672Z"
+   "asOf": "2026-12-29T05:53:31.070Z"
   }
  ]
 }

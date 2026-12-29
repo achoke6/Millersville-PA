@@ -1,42 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-30",
-      "ts": "2026-09-30T23:32:30.516Z",
-      "totalEvents": 1890,
-      "sources": {
-        "muAthletics": 332,
-        "muCalendar": 220,
-        "artsmu": 19,
-        "campsAlumni": 31,
-        "muGetInvolved": 458,
-        "pennManor": 557,
-        "borough": 62,
-        "vfw": 6,
-        "phantomPower": 12,
-        "community": 19,
-        "manor": 40,
-        "raneyCellars": 3,
-        "theBackyard": 12,
-        "muHudlBroadcasts": 59
-      },
-      "newestDates": {
-        "muAthletics": "2027-05-27",
-        "muCalendar": "2027-06-04",
-        "artsmu": "2027-05-02",
-        "campsAlumni": "2027-04-03",
-        "muGetInvolved": "2027-04-29",
-        "pennManor": "2027-09-28",
-        "borough": "2026-12-25",
-        "vfw": "2026-10-22",
-        "phantomPower": "2026-10-24",
-        "community": "2027-04-16",
-        "manor": "2027-09-29",
-        "raneyCellars": "2026-09-24",
-        "theBackyard": "2026-10-12"
-      }
-    },
-    {
       "date": "2026-10-01",
       "ts": "2026-10-02T02:12:14.843Z",
       "totalEvents": 1883,
@@ -4478,7 +4442,70 @@
           "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
         }
       }
+    },
+    {
+      "date": "2026-12-29",
+      "ts": "2026-12-29T05:53:21.407Z",
+      "totalEvents": 1634,
+      "sources": {
+        "muAthletics": 334,
+        "muCalendar": 164,
+        "artsmu": 34,
+        "eckert": 4,
+        "campsAlumni": 8,
+        "muGetInvolved": 361,
+        "pennManor": 548,
+        "borough": 44,
+        "vfw": 8,
+        "phantomPower": 18,
+        "community": 13,
+        "manor": 36,
+        "raneyCellars": 6,
+        "theBackyard": 20,
+        "muHudlBroadcasts": 107
+      },
+      "newestDates": {
+        "muAthletics": "2027-11-13",
+        "muCalendar": "2027-11-11",
+        "artsmu": "2027-06-04",
+        "eckert": "2027-03-23",
+        "campsAlumni": "2027-08-20",
+        "muGetInvolved": "2027-10-27",
+        "pennManor": "2027-12-24",
+        "borough": "2027-10-31",
+        "vfw": "2027-02-21",
+        "phantomPower": "2027-04-30",
+        "community": "2027-05-16",
+        "manor": "2027-12-07",
+        "raneyCellars": "2026-12-10",
+        "theBackyard": "2027-04-28"
+      },
+      "runs": 1,
+      "misses": {
+        "district3": {
+          "label": "District 3 results",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-29T05:53:43.633Z",
+          "lastError": "Football: timeout after 10s",
+          "lastCarried": 5
+        },
+        "paWrestling": {
+          "label": "PA-Wrestling (Penn Manor wrestling)",
+          "count": 1,
+          "partial": 0,
+          "lastTs": "2026-12-29T05:53:43.633Z",
+          "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
+        },
+        "d3Rankings": {
+          "label": "District 3 rankings",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2026-12-29T05:53:43.633Z",
+          "lastError": "Field Hockey: fetch failed"
+        }
+      }
     }
   ],
-  "lastUpdated": "2026-12-29T04:53:56.785Z"
+  "lastUpdated": "2026-12-29T05:53:21.407Z"
 }

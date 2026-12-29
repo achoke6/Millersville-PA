@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:53:17.095Z",
+  "generatedAt": "2026-12-29T15:53:18.505Z",
   "totalEvents": 1633,
   "withDescription": 610,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-29T14:51:17.762Z"
+    "lastSyncAt": "2026-12-29T15:51:18.233Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-29T14:53:14.239Z"
+    "checkedAt": "2026-12-29T15:53:15.590Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -371,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-29T14:52:24.726Z",
+    "generatedAt": "2026-12-29T15:52:19.280Z",
     "toleranceMin": 15,
     "hudlEntries": 88,
     "teamsLeveled": 4,
@@ -402,7 +402,7 @@
     ]
   },
   "pmResults": {
-    "played": 100,
+    "played": 101,
     "withResult": 59,
     "teams": [
       {
@@ -416,20 +416,20 @@
         "lastPlayed": "2026-11-17"
       },
       {
+        "team": "Boys Wrestling",
+        "played": 10,
+        "withResult": 6,
+        "sources": {
+          "PA-Wrestling": 6
+        },
+        "lastPlayed": "2026-12-29"
+      },
+      {
         "team": "Boys Basketball",
         "played": 9,
         "withResult": 7,
         "sources": {
           "District 3": 7
-        },
-        "lastPlayed": "2026-12-28"
-      },
-      {
-        "team": "Boys Wrestling",
-        "played": 9,
-        "withResult": 6,
-        "sources": {
-          "PA-Wrestling": 6
         },
         "lastPlayed": "2026-12-28"
       },

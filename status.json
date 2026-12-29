@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T21:53:24.866Z",
-  "totalEvents": 1633,
+  "generatedAt": "2026-12-29T22:53:20.394Z",
+  "totalEvents": 1634,
   "withDescription": 610,
   "withImage": 138,
   "familyFriendly": 49,
@@ -24,7 +24,7 @@
     "eckert": 4,
     "campsAlumni": 8,
     "muGetInvolved": 361,
-    "pennManor": 548,
+    "pennManor": 549,
     "borough": 44,
     "vfw": 7,
     "phantomPower": 18,
@@ -151,7 +151,7 @@
     }
   },
   "sports": {
-    "total": 781,
+    "total": 782,
     "scored": 140,
     "wins": 78,
     "losses": 56,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-29T21:51:27.583Z"
+    "lastSyncAt": "2026-12-29T22:51:21.886Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-29T21:53:22.509Z"
+    "checkedAt": "2026-12-29T22:53:16.872Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried",
-      "standings.fetch"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -219,7 +216,7 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 447,
+        "value": 448,
         "min": 150,
         "skipped": false
       },
@@ -265,31 +262,24 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 44,
-        "carriedForward": 44,
-        "sources": [
-          "D3:Tennis - Girls",
-          "D3:Soccer - Boys",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
-        "ok": false,
-        "value": 1,
-        "sources": [
-          "District 3 rankings (3 carried)"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Boys Varsity Basketball vs Palmyra Area High School|2027-01-02T22:30:00.000Z",
+      "firstSeenAt": "2026-12-29T22:53:20.391Z",
+      "title": "Boys Varsity Basketball vs Palmyra Area High School",
+      "source": "PM",
+      "date": "2027-01-02T22:30:00.000Z"
+    },
     {
       "key": "Girls Varsity Basketball · Coach McDowell Holiday Tournament|2026-12-30T17:00:00.000Z",
       "firstSeenAt": "2026-12-29T19:01:12.611Z",
@@ -352,16 +342,9 @@
       "title": "Boys Varsity Swimming @ Warwick High School",
       "source": "PM",
       "date": "2027-12-24T00:30:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Swimming @ Warwick High School|2027-12-24T00:30:00.000Z",
-      "firstSeenAt": "2026-12-25T00:13:26.813Z",
-      "title": "Girls Varsity Swimming @ Warwick High School",
-      "source": "PM",
-      "date": "2027-12-24T00:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 387,
     "reasons": {
@@ -388,25 +371,16 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-29T21:52:26.975Z",
+    "generatedAt": "2026-12-29T22:52:21.637Z",
     "toleranceMin": 15,
     "hudlEntries": 88,
     "teamsLeveled": 4,
     "checked": 20,
-    "agree": 18,
+    "agree": 19,
     "unlisted": 1,
     "skippedTeams": 0,
-    "flagCount": 2,
+    "flagCount": 1,
     "flags": [
-      {
-        "kind": "time",
-        "team": "Boys Varsity Basketball",
-        "title": "Boys Varsity Basketball @ Palmyra Area High School",
-        "key": "Boys Varsity Basketball @ Palmyra Area High School|2027-01-03T00:00:00.000Z",
-        "link": "https://www.pennmanor.net/event/boys-varsity-basketball-palmyra-area-high-school/",
-        "site": "Sat, Jan 2, 7:00 PM · Palmyra Area High School",
-        "hudl": "Sat, Jan 2, 5:30 PM · Palmyra Area High School"
-      },
       {
         "kind": "opponent",
         "team": "Boys Varsity Basketball",
@@ -571,17 +545,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 44,
-    "carriedFrom": [
-      "D3:Tennis - Girls",
-      "D3:Soccer - Boys",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -602,14 +567,10 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [
-          "Boys Basketball",
-          "Girls Basketball",
-          "Boys Wrestling"
-        ],
-        "fetchedAt": "2026-12-29T18:44:44.302Z",
-        "triedAt": "2026-12-29T21:54:13.375Z",
-        "lastFailed": true
+        "carried": [],
+        "fetchedAt": "2026-12-29T22:53:26.853Z",
+        "triedAt": "2026-12-29T22:53:26.853Z",
+        "lastFailed": false
       },
       {
         "label": "PSAC standings",

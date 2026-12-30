@@ -372,9 +372,9 @@
   },
   {
     "name": "Club Baseball",
-    "category": "Competition",
+    "category": "Sporting",
     "categories": [
-      "Competition"
+      "Sporting"
     ],
     "shortName": "Club Baseball",
     "id": ""
@@ -418,7 +418,7 @@
     "id": ""
   },
   {
-    "name": "Coding Club",
+    "name": "Coding Club of Millersville University",
     "category": "Meeting",
     "categories": [
       "Meeting",
@@ -990,12 +990,12 @@
   },
   {
     "name": "Marauder Graphics Club",
-    "category": "Meeting",
+    "category": "Arts & Culture",
     "categories": [
-      "Meeting"
+      "Arts & Culture"
     ],
     "shortName": "MGC",
-    "id": ""
+    "id": "maraudergraphics"
   },
   {
     "name": "Marauder Music",
@@ -1161,13 +1161,13 @@
   },
   {
     "name": "Millersville University Cable Station",
-    "category": "Meeting",
+    "category": "Academic",
     "categories": [
-      "Meeting",
-      "Movie or Film"
+      "Academic",
+      "Arts & Culture"
     ],
     "shortName": "MUCS",
-    "id": ""
+    "id": "mutv99"
   },
   {
     "name": "Millersville University Choirs",
@@ -1766,10 +1766,12 @@
   },
   {
     "name": "The Snapper",
-    "category": "",
-    "categories": [],
+    "category": "University Sponsored",
+    "categories": [
+      "University Sponsored"
+    ],
     "shortName": "",
-    "id": ""
+    "id": "thesnapper"
   },
   {
     "name": "Ticket Office",
@@ -1819,8 +1821,8 @@
     "name": "University College",
     "category": "",
     "categories": [],
-    "shortName": "",
-    "id": ""
+    "shortName": "SSN",
+    "id": "ssn"
   },
   {
     "name": "University Theatre",

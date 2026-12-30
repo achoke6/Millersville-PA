@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-29T23:53:23.917Z",
-  "totalEvents": 1634,
-  "withDescription": 610,
+  "generatedAt": "2026-12-30T00:37:36.306Z",
+  "totalEvents": 1626,
+  "withDescription": 606,
   "withImage": 138,
   "familyFriendly": 49,
   "interests": {
-    "learn": 48,
-    "food": 108,
-    "arts": 81,
     "causes": 24,
+    "learn": 46,
+    "arts": 80,
     "music": 90,
     "civic": 86,
     "greek": 10,
+    "food": 107,
     "crafts": 12,
     "active": 4,
     "reshall": 2
   },
   "eventsToday": 6,
   "sources": {
-    "muAthletics": 334,
+    "muAthletics": 331,
     "muCalendar": 164,
     "artsmu": 34,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 361,
-    "pennManor": 549,
+    "muGetInvolved": 357,
+    "pennManor": 548,
     "borough": 44,
     "vfw": 7,
     "phantomPower": 18,
     "community": 13,
-    "manor": 36,
+    "manor": 37,
     "raneyCellars": 6,
-    "theBackyard": 20,
+    "theBackyard": 19,
     "muHudlBroadcasts": 107
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-09-30T20:00:00.000Z",
+      "earliest": "2026-10-01T23:00:00.000Z",
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
@@ -56,11 +56,11 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-09-30T12:00:00.000Z",
+      "earliest": "2026-10-01T16:30:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-09-30T04:00:00.000Z",
+      "earliest": "2026-10-01T05:01:00.000Z",
       "latest": "2027-12-24T00:30:00.000Z"
     },
     "borough": {
@@ -81,14 +81,14 @@
     },
     "manor": {
       "earliest": "2026-12-30T13:30:00.000Z",
-      "latest": "2027-12-07T00:00:00.000Z"
+      "latest": "2027-12-29T13:30:00.000Z"
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
       "latest": "2026-12-10T23:00:00.000Z"
     },
     "theBackyard": {
-      "earliest": "2026-09-30T15:00:00.000Z",
+      "earliest": "2026-10-07T15:00:00.000Z",
       "latest": "2027-04-28T15:00:00.000Z"
     }
   },
@@ -138,8 +138,8 @@
       "daysSinceMoved": 49
     },
     "manor": {
-      "newest": "2027-12-07",
-      "daysSinceMoved": 22
+      "newest": "2027-12-29",
+      "daysSinceMoved": 0
     },
     "raneyCellars": {
       "newest": "2026-12-10",
@@ -151,11 +151,11 @@
     }
   },
   "sports": {
-    "total": 782,
-    "scored": 140,
-    "wins": 78,
-    "losses": 56,
-    "ties": 6
+    "total": 779,
+    "scored": 137,
+    "wins": 77,
+    "losses": 55,
+    "ties": 5
   },
   "registrations": {
     "open": 2,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-29T23:51:23.566Z"
+    "lastSyncAt": "2026-12-30T00:35:10.909Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-29T23:53:20.795Z"
+    "checkedAt": "2026-12-30T00:37:33.819Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -223,23 +223,22 @@
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 334,
+        "value": 331,
         "min": 100,
         "skipped": false
       },
       {
         "key": "pennManorGeneral.count",
         "ok": true,
-        "value": 101,
+        "value": 100,
         "min": 10,
         "skipped": false
       },
       {
         "key": "manor.count",
         "ok": true,
-        "value": 36,
-        "min": 10,
-        "reusedBetweenFetches": 36
+        "value": 37,
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -273,6 +272,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Traffic Commission Meeting|2027-12-29T13:30:00.000Z",
+      "firstSeenAt": "2026-12-30T00:37:36.304Z",
+      "title": "Traffic Commission Meeting",
+      "source": "Manor",
+      "date": "2027-12-29T13:30:00.000Z"
+    },
     {
       "key": "Boys Varsity Basketball vs Palmyra Area High School|2027-01-02T22:30:00.000Z",
       "firstSeenAt": "2026-12-29T22:53:20.391Z",
@@ -335,20 +341,13 @@
       "title": "COMEDIAN ADRIENNE IAPALUCCI",
       "source": "Other",
       "date": "2027-02-08T01:00:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Swimming @ Warwick High School|2027-12-24T00:30:00.000Z",
-      "firstSeenAt": "2026-12-25T00:13:26.813Z",
-      "title": "Boys Varsity Swimming @ Warwick High School",
-      "source": "PM",
-      "date": "2027-12-24T00:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
-    "total": 387,
+    "total": 384,
     "reasons": {
-      "pm-sub-varsity": 241,
+      "pm-sub-varsity": 238,
       "mu-calendar-athletics": 88,
       "camps-skipped": 28,
       "borough-collection": 13,
@@ -371,9 +370,9 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-29T23:52:20.557Z",
+    "generatedAt": "2026-12-30T00:36:13.484Z",
     "toleranceMin": 15,
-    "hudlEntries": 88,
+    "hudlEntries": 87,
     "teamsLeveled": 4,
     "checked": 20,
     "agree": 19,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:53:21.873Z",
+  "generatedAt": "2026-12-30T01:53:27.605Z",
   "totalEvents": 1626,
   "withDescription": 606,
   "withImage": 138,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 6,
+  "eventsToday": 5,
   "sources": {
     "muAthletics": 331,
     "muCalendar": 164,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-30T00:51:20.604Z"
+    "lastSyncAt": "2026-12-30T01:51:26.093Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-30T00:53:19.070Z"
+    "checkedAt": "2026-12-30T01:53:24.811Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried",
+      "standings.fetch"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -262,17 +265,38 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 44,
+        "carriedForward": 44,
+        "sources": [
+          "D3:Tennis - Girls",
+          "D3:Soccer - Boys",
+          "D3:Volleyball - Girls",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       },
       {
         "key": "standings.fetch",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 1,
+        "sources": [
+          "District 3 rankings (3 carried)"
+        ]
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Trivia Night|2027-01-20T01:00:00.000Z",
+      "firstSeenAt": "2026-12-30T01:53:27.603Z",
+      "title": "Trivia Night",
+      "source": "Jack's Tavern",
+      "date": "2027-01-20T01:00:00.000Z"
+    },
     {
       "key": "Traffic Commission Meeting|2027-12-29T13:30:00.000Z",
       "firstSeenAt": "2026-12-30T00:37:36.304Z",
@@ -335,16 +359,9 @@
       "title": "HEATED DANCE PARTY - The Ultimate Rivalry Night",
       "source": "Other",
       "date": "2027-02-14T01:30:00.000Z"
-    },
-    {
-      "key": "COMEDIAN ADRIENNE IAPALUCCI|2027-02-08T01:00:00.000Z",
-      "firstSeenAt": "2026-12-27T16:09:07.540Z",
-      "title": "COMEDIAN ADRIENNE IAPALUCCI",
-      "source": "Other",
-      "date": "2027-02-08T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 384,
     "reasons": {
@@ -371,7 +388,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-30T00:52:21.939Z",
+    "generatedAt": "2026-12-30T01:52:30.330Z",
     "toleranceMin": 15,
     "hudlEntries": 87,
     "teamsLeveled": 4,
@@ -545,8 +562,17 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 44,
+    "carriedFrom": [
+      "D3:Tennis - Girls",
+      "D3:Soccer - Boys",
+      "D3:Volleyball - Girls",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   },
   "standings": {
     "sources": [
@@ -567,10 +593,14 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [],
+        "carried": [
+          "Boys Basketball",
+          "Girls Basketball",
+          "Boys Wrestling"
+        ],
         "fetchedAt": "2026-12-29T22:53:26.853Z",
-        "triedAt": "2026-12-29T22:53:26.853Z",
-        "lastFailed": false
+        "triedAt": "2026-12-30T01:53:37.348Z",
+        "lastFailed": true
       },
       {
         "label": "PSAC standings",

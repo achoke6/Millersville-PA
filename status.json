@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T13:53:59.064Z",
-  "totalEvents": 1626,
+  "generatedAt": "2026-12-30T14:53:19.909Z",
+  "totalEvents": 1624,
   "withDescription": 606,
   "withImage": 138,
   "familyFriendly": 49,
@@ -11,7 +11,7 @@
     "music": 90,
     "civic": 86,
     "greek": 10,
-    "food": 107,
+    "food": 105,
     "crafts": 12,
     "active": 4,
     "reshall": 2
@@ -30,7 +30,7 @@
     "phantomPower": 18,
     "community": 13,
     "manor": 37,
-    "raneyCellars": 6,
+    "raneyCellars": 4,
     "theBackyard": 19,
     "muHudlBroadcasts": 107
   },
@@ -85,7 +85,7 @@
     },
     "raneyCellars": {
       "earliest": "2026-11-12T21:00:00.000Z",
-      "latest": "2026-12-10T23:00:00.000Z"
+      "latest": "2027-01-07T23:00:00.000Z"
     },
     "theBackyard": {
       "earliest": "2026-10-07T15:00:00.000Z",
@@ -142,8 +142,8 @@
       "daysSinceMoved": 1
     },
     "raneyCellars": {
-      "newest": "2026-12-10",
-      "daysSinceMoved": 20
+      "newest": "2027-01-07",
+      "daysSinceMoved": 0
     },
     "theBackyard": {
       "newest": "2027-04-28",
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-30T13:51:25.751Z"
+    "lastSyncAt": "2026-12-30T14:51:19.613Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-30T13:53:55.322Z"
+    "checkedAt": "2026-12-30T14:53:16.929Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -238,7 +238,8 @@
         "key": "manor.count",
         "ok": true,
         "value": 37,
-        "min": 10
+        "min": 10,
+        "reusedBetweenFetches": 37
       },
       {
         "key": "muHudl.pairRatio",
@@ -272,6 +273,20 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "New Years Eve Week|2026-11-26T12:00:00.000Z",
+      "firstSeenAt": "2026-12-30T14:53:19.885Z",
+      "title": "New Years Eve Week",
+      "source": "Raney Cellars",
+      "date": "2026-11-26T12:00:00.000Z"
+    },
+    {
+      "key": "Thurday Trivia 6PM|2027-01-07T23:00:00.000Z",
+      "firstSeenAt": "2026-12-30T14:53:19.885Z",
+      "title": "Thurday Trivia 6PM",
+      "source": "Raney Cellars",
+      "date": "2027-01-07T23:00:00.000Z"
+    },
     {
       "key": "Girls Varsity Basketball vs Oxford Area High School|2026-12-30T20:00:00.000Z",
       "firstSeenAt": "2026-12-30T02:53:18.277Z",
@@ -327,27 +342,13 @@
       "title": "TOILET FEST 4 w. Disaster Artist, Mid Rats, Indeyevid, Friend, & Dibs",
       "source": "Other",
       "date": "2027-01-24T01:00:00.000Z"
-    },
-    {
-      "key": "White Beast|2027-01-24T01:00:00.000Z",
-      "firstSeenAt": "2026-12-29T02:24:57.739Z",
-      "title": "White Beast",
-      "source": "Other",
-      "date": "2027-01-24T01:00:00.000Z"
-    },
-    {
-      "key": "HEATED DANCE PARTY - The Ultimate Rivalry Night|2027-02-14T01:30:00.000Z",
-      "firstSeenAt": "2026-12-28T09:53:26.928Z",
-      "title": "HEATED DANCE PARTY - The Ultimate Rivalry Night",
-      "source": "Other",
-      "date": "2027-02-14T01:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "skippedByRule": {
-    "total": 384,
+    "total": 385,
     "reasons": {
-      "pm-sub-varsity": 238,
+      "pm-sub-varsity": 239,
       "mu-calendar-athletics": 88,
       "camps-skipped": 28,
       "borough-collection": 13,
@@ -370,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-30T13:52:19.330Z",
+    "generatedAt": "2026-12-30T14:52:17.877Z",
     "toleranceMin": 15,
     "hudlEntries": 87,
     "teamsLeveled": 4,
@@ -579,8 +580,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-30T10:54:27.842Z",
-        "triedAt": "2026-12-30T10:54:27.842Z",
+        "fetchedAt": "2026-12-30T14:53:25.992Z",
+        "triedAt": "2026-12-30T14:53:25.992Z",
         "lastFailed": false
       }
     ]

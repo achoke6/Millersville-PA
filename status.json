@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:53:24.568Z",
+  "generatedAt": "2026-12-30T23:53:19.819Z",
   "totalEvents": 1625,
   "withDescription": 606,
   "withImage": 138,
@@ -7,7 +7,7 @@
   "interests": {
     "causes": 24,
     "learn": 46,
-    "arts": 80,
+    "arts": 79,
     "music": 90,
     "civic": 86,
     "greek": 10,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-30T22:51:19.833Z"
+    "lastSyncAt": "2026-12-30T23:51:31.311Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-30T22:53:21.910Z"
+    "checkedAt": "2026-12-30T23:53:17.299Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,8 +182,11 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried",
+      "standings.fetch"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -262,23 +265,37 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 44,
+        "carriedForward": 44,
+        "sources": [
+          "D3:Tennis - Girls",
+          "D3:Soccer - Boys",
+          "D3:Volleyball - Girls",
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       },
       {
         "key": "standings.fetch",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 1,
+        "sources": [
+          "District 3 rankings (3 carried)"
+        ]
       }
     ]
   },
   "recentlyAdded": [
     {
-      "key": "HEATED DANCE PARTY - The Ultimate Rivalry Night|2027-02-14T01:30:00.000Z",
-      "firstSeenAt": "2026-12-30T22:53:24.565Z",
-      "title": "HEATED DANCE PARTY - The Ultimate Rivalry Night",
+      "key": "KING ANIMAL: The Chris Cornell Experience w. RIOT ACT & SOCIAL PARASITE|2027-02-07T01:00:00.000Z",
+      "firstSeenAt": "2026-12-30T23:53:19.817Z",
+      "title": "KING ANIMAL: The Chris Cornell Experience w. RIOT ACT & SOCIAL PARASITE",
       "source": "Other",
-      "date": "2027-02-14T01:30:00.000Z"
+      "date": "2027-02-07T01:00:00.000Z"
     },
     {
       "key": "Coed Unified Bocce vs Solanco High School|2027-01-07T20:45:00.000Z",
@@ -371,7 +388,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-30T22:52:22.546Z",
+    "generatedAt": "2026-12-30T23:52:24.771Z",
     "toleranceMin": 15,
     "hudlEntries": 87,
     "teamsLeveled": 4,
@@ -393,7 +410,7 @@
     ]
   },
   "pmResults": {
-    "played": 102,
+    "played": 103,
     "withResult": 60,
     "teams": [
       {
@@ -407,21 +424,21 @@
         "lastPlayed": "2026-11-17"
       },
       {
+        "team": "Girls Basketball",
+        "played": 11,
+        "withResult": 9,
+        "sources": {
+          "District 3": 8,
+          "Hudl": 1
+        },
+        "lastPlayed": "2026-12-30"
+      },
+      {
         "team": "Boys Wrestling",
         "played": 10,
         "withResult": 6,
         "sources": {
           "PA-Wrestling": 6
-        },
-        "lastPlayed": "2026-12-29"
-      },
-      {
-        "team": "Girls Basketball",
-        "played": 10,
-        "withResult": 9,
-        "sources": {
-          "District 3": 8,
-          "Hudl": 1
         },
         "lastPlayed": "2026-12-29"
       },
@@ -546,8 +563,17 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 44,
+    "carriedFrom": [
+      "D3:Tennis - Girls",
+      "D3:Soccer - Boys",
+      "D3:Volleyball - Girls",
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   },
   "standings": {
     "sources": [
@@ -568,10 +594,14 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [],
+        "carried": [
+          "Boys Basketball",
+          "Girls Basketball",
+          "Boys Wrestling"
+        ],
         "fetchedAt": "2026-12-30T19:53:51.900Z",
-        "triedAt": "2026-12-30T19:53:51.900Z",
-        "lastFailed": false
+        "triedAt": "2026-12-30T23:53:26.301Z",
+        "lastFailed": true
       },
       {
         "label": "PSAC standings",

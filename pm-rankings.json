@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-30T15:53:54.524Z",
- "triedAt": "2026-12-30T15:53:54.524Z",
+ "fetchedAt": "2026-12-30T19:53:51.900Z",
+ "triedAt": "2026-12-30T19:53:51.900Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -15,7 +15,7 @@
    "total": 32,
    "pmRank": 15,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-30 10:27 am",
+   "pageAsOf": "2026-12-30 2:24 pm",
    "rows": [
     {
      "rank": 1,
@@ -47,7 +47,7 @@
      "w": 8,
      "l": 1,
      "t": 0,
-     "rating": 0.739077
+     "rating": 0.733236
     },
     {
      "rank": 5,
@@ -63,7 +63,7 @@
      "w": 6,
      "l": 2,
      "t": 0,
-     "rating": 0.730632
+     "rating": 0.729366
     },
     {
      "rank": 7,
@@ -79,7 +79,7 @@
      "w": 6,
      "l": 3,
      "t": 0,
-     "rating": 0.700698
+     "rating": 0.699166
     },
     {
      "rank": 9,
@@ -103,7 +103,7 @@
      "w": 4,
      "l": 2,
      "t": 0,
-     "rating": 0.680687
+     "rating": 0.682449
     },
     {
      "rank": 12,
@@ -119,7 +119,7 @@
      "w": 6,
      "l": 5,
      "t": 0,
-     "rating": 0.662055
+     "rating": 0.660189
     },
     {
      "rank": 14,
@@ -135,7 +135,7 @@
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.641306,
+     "rating": 0.63992,
      "pm": true
     },
     {
@@ -144,18 +144,10 @@
      "w": 5,
      "l": 4,
      "t": 0,
-     "rating": 0.640699
+     "rating": 0.639202
     },
     {
      "rank": 17,
-     "team": "Conestoga Valley",
-     "w": 4,
-     "l": 4,
-     "t": 0,
-     "rating": 0.626482
-    },
-    {
-     "rank": 18,
      "team": "Exeter Township",
      "w": 4,
      "l": 4,
@@ -163,12 +155,20 @@
      "rating": 0.623892
     },
     {
+     "rank": 18,
+     "team": "Conestoga Valley",
+     "w": 4,
+     "l": 4,
+     "t": 0,
+     "rating": 0.62389
+    },
+    {
      "rank": 19,
      "team": "Cedar Cliff",
      "w": 3,
      "l": 4,
      "t": 0,
-     "rating": 0.585588
+     "rating": 0.585868
     },
     {
      "rank": 20,
@@ -192,7 +192,7 @@
      "w": 3,
      "l": 4,
      "t": 0,
-     "rating": 0.563875
+     "rating": 0.562655
     },
     {
      "rank": 23,
@@ -208,7 +208,7 @@
      "w": 3,
      "l": 5,
      "t": 0,
-     "rating": 0.552337
+     "rating": 0.553835
     },
     {
      "rank": 25,
@@ -224,7 +224,7 @@
      "w": 2,
      "l": 7,
      "t": 0,
-     "rating": 0.46242
+     "rating": 0.461298
     },
     {
      "rank": 27,
@@ -232,7 +232,7 @@
      "w": 2,
      "l": 7,
      "t": 0,
-     "rating": 0.45045
+     "rating": 0.449029
     },
     {
      "rank": 28,
@@ -240,7 +240,7 @@
      "w": 2,
      "l": 9,
      "t": 0,
-     "rating": 0.420642
+     "rating": 0.419072
     },
     {
      "rank": 29,
@@ -256,15 +256,15 @@
      "w": 1,
      "l": 7,
      "t": 0,
-     "rating": 0.387918
+     "rating": 0.386508
     },
     {
      "rank": 31,
      "team": "Waynesboro",
      "w": 1,
-     "l": 5,
+     "l": 6,
      "t": 0,
-     "rating": 0.369279
+     "rating": 0.353379
     },
     {
      "rank": 32,
@@ -272,11 +272,11 @@
      "w": 1,
      "l": 8,
      "t": 0,
-     "rating": 0.347772
+     "rating": 0.347309
     }
    ],
    "empty": false,
-   "asOf": "2026-12-30T15:53:54.524Z"
+   "asOf": "2026-12-30T19:53:51.900Z"
   },
   {
    "key": "Basketball - Girls",
@@ -290,7 +290,7 @@
    "total": 29,
    "pmRank": 11,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-30 10:36 am",
+   "pageAsOf": "2026-12-30 2:27 pm",
    "rows": [
     {
      "rank": 1,
@@ -298,10 +298,18 @@
      "w": 8,
      "l": 1,
      "t": 0,
-     "rating": 0.826833
+     "rating": 0.828478
     },
     {
      "rank": 2,
+     "team": "Central York",
+     "w": 7,
+     "l": 1,
+     "t": 0,
+     "rating": 0.797573
+    },
+    {
+     "rank": 3,
      "team": "Wilson (3)",
      "w": 7,
      "l": 1,
@@ -309,20 +317,12 @@
      "rating": 0.796089
     },
     {
-     "rank": 3,
-     "team": "Central York",
-     "w": 7,
-     "l": 1,
-     "t": 0,
-     "rating": 0.795449
-    },
-    {
      "rank": 4,
      "team": "Governor Mifflin",
      "w": 5,
      "l": 1,
      "t": 0,
-     "rating": 0.781905
+     "rating": 0.783138
     },
     {
      "rank": 5,
@@ -346,7 +346,7 @@
      "w": 5,
      "l": 1,
      "t": 0,
-     "rating": 0.741721
+     "rating": 0.740475
     },
     {
      "rank": 8,
@@ -354,10 +354,18 @@
      "w": 8,
      "l": 2,
      "t": 0,
-     "rating": 0.736822
+     "rating": 0.734046
     },
     {
      "rank": 9,
+     "team": "Red Lion",
+     "w": 7,
+     "l": 3,
+     "t": 0,
+     "rating": 0.72848
+    },
+    {
+     "rank": 10,
      "team": "Cumberland Valley",
      "w": 5,
      "l": 2,
@@ -365,20 +373,12 @@
      "rating": 0.726926
     },
     {
-     "rank": 10,
-     "team": "Red Lion",
-     "w": 6,
-     "l": 3,
-     "t": 0,
-     "rating": 0.711527
-    },
-    {
      "rank": 11,
      "team": "Penn Manor",
      "w": 5,
      "l": 3,
      "t": 0,
-     "rating": 0.669058,
+     "rating": 0.670154,
      "pm": true
     },
     {
@@ -387,7 +387,7 @@
      "w": 5,
      "l": 3,
      "t": 0,
-     "rating": 0.665263
+     "rating": 0.666448
     },
     {
      "rank": 13,
@@ -395,7 +395,7 @@
      "w": 6,
      "l": 3,
      "t": 0,
-     "rating": 0.661294
+     "rating": 0.66291
     },
     {
      "rank": 14,
@@ -427,7 +427,7 @@
      "w": 2,
      "l": 3,
      "t": 0,
-     "rating": 0.536265
+     "rating": 0.537777
     },
     {
      "rank": 18,
@@ -443,18 +443,26 @@
      "w": 2,
      "l": 6,
      "t": 0,
-     "rating": 0.444196
+     "rating": 0.445747
     },
     {
      "rank": 20,
+     "team": "Waynesboro",
+     "w": 2,
+     "l": 6,
+     "t": 0,
+     "rating": 0.416107
+    },
+    {
+     "rank": 21,
      "team": "William Penn",
      "w": 1,
      "l": 7,
      "t": 0,
-     "rating": 0.395601
+     "rating": 0.398942
     },
     {
-     "rank": 21,
+     "rank": 22,
      "team": "Muhlenberg",
      "w": 1,
      "l": 6,
@@ -462,7 +470,7 @@
      "rating": 0.381883
     },
     {
-     "rank": 22,
+     "rank": 23,
      "team": "Central Dauphin East",
      "w": 1,
      "l": 6,
@@ -470,23 +478,23 @@
      "rating": 0.381662
     },
     {
-     "rank": 23,
+     "rank": 24,
      "team": "South Western",
      "w": 1,
      "l": 9,
      "t": 0,
-     "rating": 0.3711
+     "rating": 0.373833
     },
     {
-     "rank": 24,
+     "rank": 25,
      "team": "Elizabethtown",
      "w": 1,
      "l": 7,
      "t": 0,
-     "rating": 0.365111
+     "rating": 0.36618
     },
     {
-     "rank": 25,
+     "rank": 26,
      "team": "Hempfield (3)",
      "w": 1,
      "l": 6,
@@ -494,20 +502,12 @@
      "rating": 0.360451
     },
     {
-     "rank": 26,
-     "team": "Waynesboro",
-     "w": 1,
-     "l": 6,
-     "t": 0,
-     "rating": 0.339028
-    },
-    {
      "rank": 27,
      "team": "Conestoga Valley",
      "w": 0,
      "l": 9,
      "t": 0,
-     "rating": 0.328596
+     "rating": 0.330088
     },
     {
      "rank": 28,
@@ -527,7 +527,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-30T15:53:54.524Z"
+   "asOf": "2026-12-30T19:53:51.900Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -1042,7 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-30T15:53:54.524Z"
+   "asOf": "2026-12-30T19:53:51.900Z"
   }
  ]
 }

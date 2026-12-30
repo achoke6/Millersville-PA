@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:53:22.292Z",
+  "generatedAt": "2026-12-30T06:53:30.548Z",
   "totalEvents": 1626,
   "withDescription": 606,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-30T05:51:26.413Z"
+    "lastSyncAt": "2026-12-30T06:51:20.591Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-30T05:53:19.848Z"
+    "checkedAt": "2026-12-30T06:53:27.365Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -202,7 +202,7 @@
       {
         "key": "muCalendar.horizonDays",
         "ok": true,
-        "value": 317,
+        "value": 316,
         "min": 30,
         "skipped": false
       },
@@ -238,8 +238,7 @@
         "key": "manor.count",
         "ok": true,
         "value": 37,
-        "min": 10,
-        "reusedBetweenFetches": 37
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -371,7 +370,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-30T05:52:24.052Z",
+    "generatedAt": "2026-12-30T06:52:09.963Z",
     "toleranceMin": 15,
     "hudlEntries": 87,
     "teamsLeveled": 4,
@@ -580,8 +579,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-30T03:53:16.947Z",
-        "triedAt": "2026-12-30T03:53:16.947Z",
+        "fetchedAt": "2026-12-30T06:53:36.124Z",
+        "triedAt": "2026-12-30T06:53:36.124Z",
         "lastFailed": false
       }
     ]

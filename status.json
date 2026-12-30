@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:53:38.475Z",
-  "totalEvents": 1626,
+  "generatedAt": "2026-12-30T20:53:42.806Z",
+  "totalEvents": 1625,
   "withDescription": 606,
   "withImage": 138,
   "familyFriendly": 49,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 6,
+  "eventsToday": 5,
   "sources": {
     "muAthletics": 331,
     "muCalendar": 164,
@@ -29,7 +29,7 @@
     "vfw": 7,
     "phantomPower": 18,
     "community": 13,
-    "manor": 37,
+    "manor": 36,
     "raneyCellars": 4,
     "theBackyard": 19,
     "muHudlBroadcasts": 107
@@ -80,7 +80,7 @@
       "latest": "2027-05-16T03:59:00.000Z"
     },
     "manor": {
-      "earliest": "2026-12-30T13:30:00.000Z",
+      "earliest": "2027-01-05T00:00:00.000Z",
       "latest": "2027-12-29T13:30:00.000Z"
     },
     "raneyCellars": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-30T19:51:24.778Z"
+    "lastSyncAt": "2026-12-30T20:51:20.172Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-30T19:53:33.992Z"
+    "checkedAt": "2026-12-30T20:53:39.719Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -237,9 +237,8 @@
       {
         "key": "manor.count",
         "ok": true,
-        "value": 37,
-        "min": 10,
-        "reusedBetweenFetches": 37
+        "value": 36,
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -344,7 +343,7 @@
       "date": "2026-12-30T17:01:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 0,
   "skippedByRule": {
     "total": 385,
     "reasons": {
@@ -371,7 +370,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-30T19:52:24.186Z",
+    "generatedAt": "2026-12-30T20:52:21.027Z",
     "toleranceMin": 15,
     "hudlEntries": 87,
     "teamsLeveled": 4,

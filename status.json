@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:53:27.605Z",
+  "generatedAt": "2026-12-30T02:53:18.280Z",
   "totalEvents": 1626,
   "withDescription": 606,
   "withImage": 138,
@@ -152,9 +152,9 @@
   },
   "sports": {
     "total": 779,
-    "scored": 137,
+    "scored": 138,
     "wins": 77,
-    "losses": 55,
+    "losses": 56,
     "ties": 5
   },
   "registrations": {
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-30T01:51:26.093Z"
+    "lastSyncAt": "2026-12-30T02:51:21.418Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-30T01:53:24.811Z"
+    "checkedAt": "2026-12-30T02:53:15.184Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried",
-      "standings.fetch"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -265,31 +262,24 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 44,
-        "carriedForward": 44,
-        "sources": [
-          "D3:Tennis - Girls",
-          "D3:Soccer - Boys",
-          "D3:Volleyball - Girls",
-          "D3:Soccer - Girls",
-          "D3:Field Hockey",
-          "D3:Football",
-          "D3:Basketball - Boys",
-          "D3:Basketball - Girls"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
-        "ok": false,
-        "value": 1,
-        "sources": [
-          "District 3 rankings (3 carried)"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Girls Varsity Basketball vs Oxford Area High School|2026-12-30T20:00:00.000Z",
+      "firstSeenAt": "2026-12-30T02:53:18.277Z",
+      "title": "Girls Varsity Basketball vs Oxford Area High School",
+      "source": "PM",
+      "date": "2026-12-30T20:00:00.000Z"
+    },
     {
       "key": "Trivia Night|2027-01-20T01:00:00.000Z",
       "firstSeenAt": "2026-12-30T01:53:27.603Z",
@@ -310,13 +300,6 @@
       "title": "Boys Varsity Basketball vs Palmyra Area High School",
       "source": "PM",
       "date": "2027-01-02T22:30:00.000Z"
-    },
-    {
-      "key": "Girls Varsity Basketball · Coach McDowell Holiday Tournament|2026-12-30T17:00:00.000Z",
-      "firstSeenAt": "2026-12-29T19:01:12.611Z",
-      "title": "Girls Varsity Basketball · Coach McDowell Holiday Tournament",
-      "source": "PM",
-      "date": "2026-12-30T17:00:00.000Z"
     },
     {
       "key": "Girls JV Basketball · Coach McDowell Holiday Tournament|2026-12-30T17:01:00.000Z",
@@ -388,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-30T01:52:30.330Z",
+    "generatedAt": "2026-12-30T02:52:17.493Z",
     "toleranceMin": 15,
     "hudlEntries": 87,
     "teamsLeveled": 4,
@@ -411,7 +394,7 @@
   },
   "pmResults": {
     "played": 102,
-    "withResult": 59,
+    "withResult": 60,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -435,9 +418,10 @@
       {
         "team": "Girls Basketball",
         "played": 10,
-        "withResult": 8,
+        "withResult": 9,
         "sources": {
-          "District 3": 8
+          "District 3": 8,
+          "Hudl": 1
         },
         "lastPlayed": "2026-12-29"
       },
@@ -562,17 +546,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 44,
-    "carriedFrom": [
-      "D3:Tennis - Girls",
-      "D3:Soccer - Boys",
-      "D3:Volleyball - Girls",
-      "D3:Soccer - Girls",
-      "D3:Field Hockey",
-      "D3:Football",
-      "D3:Basketball - Boys",
-      "D3:Basketball - Girls"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -593,14 +568,10 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [
-          "Boys Basketball",
-          "Girls Basketball",
-          "Boys Wrestling"
-        ],
-        "fetchedAt": "2026-12-29T22:53:26.853Z",
-        "triedAt": "2026-12-30T01:53:37.348Z",
-        "lastFailed": true
+        "carried": [],
+        "fetchedAt": "2026-12-30T02:53:21.965Z",
+        "triedAt": "2026-12-30T02:53:21.965Z",
+        "lastFailed": false
       },
       {
         "label": "PSAC standings",

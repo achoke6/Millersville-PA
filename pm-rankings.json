@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-31T16:53:00.509Z",
- "triedAt": "2026-12-31T16:53:00.509Z",
+ "fetchedAt": "2026-12-31T19:53:03.019Z",
+ "triedAt": "2026-12-31T19:53:03.019Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -15,7 +15,7 @@
    "total": 32,
    "pmRank": 17,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-31 10:42 am",
+   "pageAsOf": "2026-12-31 2:52 pm",
    "rows": [
     {
      "rank": 1,
@@ -23,7 +23,7 @@
      "w": 7,
      "l": 1,
      "t": 0,
-     "rating": 0.797531
+     "rating": 0.796062
     },
     {
      "rank": 2,
@@ -31,10 +31,18 @@
      "w": 8,
      "l": 1,
      "t": 0,
-     "rating": 0.751748
+     "rating": 0.750777
     },
     {
      "rank": 3,
+     "team": "Muhlenberg",
+     "w": 6,
+     "l": 2,
+     "t": 0,
+     "rating": 0.745625
+    },
+    {
+     "rank": 4,
      "team": "Spring Grove Area",
      "w": 9,
      "l": 1,
@@ -42,7 +50,7 @@
      "rating": 0.742467
     },
     {
-     "rank": 4,
+     "rank": 5,
      "team": "Chambersburg Area",
      "w": 7,
      "l": 2,
@@ -50,20 +58,12 @@
      "rating": 0.737595
     },
     {
-     "rank": 5,
-     "team": "Muhlenberg",
-     "w": 6,
-     "l": 2,
-     "t": 0,
-     "rating": 0.737591
-    },
-    {
      "rank": 6,
      "team": "Wilson (3)",
      "w": 7,
      "l": 3,
      "t": 0,
-     "rating": 0.729265
+     "rating": 0.72476
     },
     {
      "rank": 7,
@@ -127,23 +127,23 @@
      "w": 5,
      "l": 4,
      "t": 0,
-     "rating": 0.657753
+     "rating": 0.65665
     },
     {
      "rank": 15,
-     "team": "Exeter Township",
-     "w": 5,
-     "l": 4,
-     "t": 0,
-     "rating": 0.653404
-    },
-    {
-     "rank": 16,
      "team": "J P McCaskey",
      "w": 6,
      "l": 5,
      "t": 0,
-     "rating": 0.652778
+     "rating": 0.65233
+    },
+    {
+     "rank": 16,
+     "team": "Exeter Township",
+     "w": 5,
+     "l": 4,
+     "t": 0,
+     "rating": 0.650282
     },
     {
      "rank": 17,
@@ -180,14 +180,6 @@
     },
     {
      "rank": 21,
-     "team": "Ephrata",
-     "w": 4,
-     "l": 5,
-     "t": 0,
-     "rating": 0.562893
-    },
-    {
-     "rank": 22,
      "team": "Carlisle",
      "w": 3,
      "l": 4,
@@ -195,12 +187,20 @@
      "rating": 0.561486
     },
     {
-     "rank": 23,
+     "rank": 22,
      "team": "Mechanicsburg",
      "w": 3,
      "l": 5,
      "t": 0,
      "rating": 0.556295
+    },
+    {
+     "rank": 23,
+     "team": "Ephrata",
+     "w": 4,
+     "l": 5,
+     "t": 0,
+     "rating": 0.553982
     },
     {
      "rank": 24,
@@ -260,23 +260,23 @@
     },
     {
      "rank": 31,
-     "team": "Waynesboro",
-     "w": 1,
-     "l": 6,
-     "t": 0,
-     "rating": 0.348501
-    },
-    {
-     "rank": 32,
      "team": "Northeastern",
      "w": 1,
      "l": 8,
      "t": 0,
-     "rating": 0.348205
+     "rating": 0.347246
+    },
+    {
+     "rank": 32,
+     "team": "Waynesboro",
+     "w": 1,
+     "l": 6,
+     "t": 0,
+     "rating": 0.346605
     }
    ],
    "empty": false,
-   "asOf": "2026-12-31T16:53:00.509Z"
+   "asOf": "2026-12-31T19:53:03.019Z"
   },
   {
    "key": "Basketball - Girls",
@@ -290,7 +290,7 @@
    "total": 29,
    "pmRank": 12,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-31 10:41 am",
+   "pageAsOf": "2026-12-31 12:45 pm",
    "rows": [
     {
      "rank": 1,
@@ -354,7 +354,7 @@
      "w": 8,
      "l": 2,
      "t": 0,
-     "rating": 0.737221
+     "rating": 0.738339
     },
     {
      "rank": 9,
@@ -427,7 +427,7 @@
      "w": 2,
      "l": 3,
      "t": 0,
-     "rating": 0.53901
+     "rating": 0.540186
     },
     {
      "rank": 18,
@@ -451,7 +451,7 @@
      "w": 2,
      "l": 7,
      "t": 0,
-     "rating": 0.403612
+     "rating": 0.405951
     },
     {
      "rank": 21,
@@ -527,7 +527,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-31T16:53:00.509Z"
+   "asOf": "2026-12-31T19:53:03.019Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -1042,7 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-31T16:53:00.509Z"
+   "asOf": "2026-12-31T19:53:03.019Z"
   }
  ]
 }

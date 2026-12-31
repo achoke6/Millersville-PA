@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:52:56.774Z",
+  "generatedAt": "2026-12-31T15:53:03.618Z",
   "totalEvents": 1615,
   "withDescription": 603,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-31T14:51:24.076Z"
+    "lastSyncAt": "2026-12-31T15:51:24.534Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-31T14:52:53.172Z"
+    "checkedAt": "2026-12-31T15:53:00.966Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -290,6 +290,13 @@
   },
   "recentlyAdded": [
     {
+      "key": "Park Commission - Cancelled|2027-01-04T23:00:00.000Z",
+      "firstSeenAt": "2026-12-31T15:53:03.616Z",
+      "title": "Park Commission - Cancelled",
+      "source": "Borough",
+      "date": "2027-01-04T23:00:00.000Z"
+    },
+    {
       "key": "KING ANIMAL: The Chris Cornell Experience w. RIOT ACT & SOCIAL PARASITE|2027-02-07T01:00:00.000Z",
       "firstSeenAt": "2026-12-31T06:53:24.282Z",
       "title": "KING ANIMAL: The Chris Cornell Experience w. RIOT ACT & SOCIAL PARASITE",
@@ -351,16 +358,9 @@
       "title": "Traffic Commission Meeting",
       "source": "Manor",
       "date": "2027-12-29T13:30:00.000Z"
-    },
-    {
-      "key": "Boys Varsity Basketball vs Palmyra Area High School|2027-01-02T22:30:00.000Z",
-      "firstSeenAt": "2026-12-29T22:53:20.391Z",
-      "title": "Boys Varsity Basketball vs Palmyra Area High School",
-      "source": "PM",
-      "date": "2027-01-02T22:30:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 381,
     "reasons": {
@@ -387,7 +387,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-31T14:52:22.577Z",
+    "generatedAt": "2026-12-31T15:52:31.616Z",
     "toleranceMin": 15,
     "hudlEntries": 86,
     "teamsLeveled": 5,
@@ -595,7 +595,7 @@
           "Boys Wrestling"
         ],
         "fetchedAt": "2026-12-31T11:52:49.277Z",
-        "triedAt": "2026-12-31T14:53:06.106Z",
+        "triedAt": "2026-12-31T15:53:07.490Z",
         "lastFailed": true
       },
       {

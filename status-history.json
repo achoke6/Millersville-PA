@@ -4537,7 +4537,7 @@
     },
     {
       "date": "2026-12-31",
-      "ts": "2026-12-31T14:52:56.774Z",
+      "ts": "2026-12-31T15:53:03.618Z",
       "totalEvents": 1615,
       "sources": {
         "muAthletics": 330,
@@ -4572,39 +4572,39 @@
         "raneyCellars": "2027-01-07",
         "theBackyard": "2027-04-28"
       },
-      "runs": 11,
+      "runs": 12,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 11,
+          "count": 12,
           "partial": 0,
-          "lastTs": "2026-12-31T14:53:07.610Z",
+          "lastTs": "2026-12-31T15:53:08.991Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 2,
-          "lastTs": "2026-12-31T14:53:07.610Z",
+          "partial": 3,
+          "lastTs": "2026-12-31T15:53:08.991Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 43
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2026-12-31T14:53:07.610Z",
+          "partial": 2,
+          "lastTs": "2026-12-31T15:53:08.991Z",
           "lastError": "HTTP 403 [kept 6 show(s)]"
         },
         "d3Rankings": {
           "label": "District 3 rankings",
-          "count": 1,
+          "count": 2,
           "partial": 0,
-          "lastTs": "2026-12-31T14:53:07.610Z",
+          "lastTs": "2026-12-31T15:53:08.991Z",
           "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-31T14:52:56.774Z"
+  "lastUpdated": "2026-12-31T15:53:03.618Z"
 }

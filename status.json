@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:53:18.129Z",
+  "generatedAt": "2026-12-31T03:53:59.800Z",
   "totalEvents": 1615,
   "withDescription": 603,
   "withImage": 138,
@@ -16,7 +16,7 @@
     "active": 4,
     "reshall": 2
   },
-  "eventsToday": 5,
+  "eventsToday": 4,
   "sources": {
     "muAthletics": 330,
     "muCalendar": 163,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2026-12-31T02:51:22.560Z"
+    "lastSyncAt": "2026-12-31T03:51:22.395Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2026-12-31T02:53:14.413Z"
+    "checkedAt": "2026-12-31T03:53:57.139Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,8 +182,12 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "manor.count",
+      "pmResults.carried",
+      "standings.fetch"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -236,10 +240,11 @@
       },
       {
         "key": "manor.count",
-        "ok": true,
+        "ok": false,
         "value": 36,
         "min": 10,
-        "reusedBetweenFetches": 36
+        "carriedForward": 36,
+        "pagesViaRelay": 3
       },
       {
         "key": "muHudl.pairRatio",
@@ -262,17 +267,37 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 43,
+        "carriedForward": 43,
+        "sources": [
+          "D3:Soccer - Girls",
+          "D3:Field Hockey",
+          "D3:Football",
+          "D3:Soccer - Boys",
+          "D3:Volleyball - Girls",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       },
       {
         "key": "standings.fetch",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 1,
+        "sources": [
+          "District 3 rankings (3 carried)"
+        ]
       }
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Karaoke Night|2027-01-21T03:00:00.000Z",
+      "firstSeenAt": "2026-12-31T03:53:59.798Z",
+      "title": "Karaoke Night",
+      "source": "Jack's Tavern",
+      "date": "2027-01-21T03:00:00.000Z"
+    },
     {
       "key": "KING ANIMAL: The Chris Cornell Experience w. RIOT ACT & SOCIAL PARASITE|2027-02-07T01:00:00.000Z",
       "firstSeenAt": "2026-12-30T23:53:19.817Z",
@@ -335,16 +360,9 @@
       "title": "Boys Varsity Basketball vs Palmyra Area High School",
       "source": "PM",
       "date": "2027-01-02T22:30:00.000Z"
-    },
-    {
-      "key": "Girls JV Basketball · Coach McDowell Holiday Tournament|2026-12-30T17:01:00.000Z",
-      "firstSeenAt": "2026-12-29T19:01:12.611Z",
-      "title": "Girls JV Basketball · Coach McDowell Holiday Tournament",
-      "source": "PM",
-      "date": "2026-12-30T17:01:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
     "total": 381,
     "reasons": {
@@ -371,7 +389,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2026-12-31T02:52:18.303Z",
+    "generatedAt": "2026-12-31T03:52:15.253Z",
     "toleranceMin": 15,
     "hudlEntries": 86,
     "teamsLeveled": 5,
@@ -543,8 +561,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 43,
+    "carriedFrom": [
+      "D3:Soccer - Girls",
+      "D3:Field Hockey",
+      "D3:Football",
+      "D3:Soccer - Boys",
+      "D3:Volleyball - Girls",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   },
   "standings": {
     "sources": [
@@ -565,10 +591,14 @@
         "present": true,
         "tables": 3,
         "withResults": 3,
-        "carried": [],
+        "carried": [
+          "Boys Basketball",
+          "Girls Basketball",
+          "Boys Wrestling"
+        ],
         "fetchedAt": "2026-12-31T00:53:54.243Z",
-        "triedAt": "2026-12-31T00:53:54.243Z",
-        "lastFailed": false
+        "triedAt": "2026-12-31T03:54:06.245Z",
+        "lastFailed": true
       },
       {
         "label": "PSAC standings",
@@ -577,8 +607,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2026-12-31T00:53:54.243Z",
-        "triedAt": "2026-12-31T00:53:54.243Z",
+        "fetchedAt": "2026-12-31T03:54:06.245Z",
+        "triedAt": "2026-12-31T03:54:06.245Z",
         "lastFailed": false
       }
     ]

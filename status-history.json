@@ -4487,7 +4487,7 @@
     },
     {
       "date": "2026-12-30",
-      "ts": "2026-12-31T02:53:18.129Z",
+      "ts": "2026-12-31T03:53:59.800Z",
       "totalEvents": 1615,
       "sources": {
         "muAthletics": 330,
@@ -4522,13 +4522,13 @@
         "raneyCellars": "2027-01-07",
         "theBackyard": "2027-04-28"
       },
-      "runs": 25,
+      "runs": 26,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 25,
+          "count": 26,
           "partial": 0,
-          "lastTs": "2026-12-31T02:53:20.556Z",
+          "lastTs": "2026-12-31T03:54:09.111Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "newsBorough": {
@@ -4549,20 +4549,28 @@
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2026-12-30T23:53:29.161Z",
+          "partial": 2,
+          "lastTs": "2026-12-31T03:54:09.111Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
-          "lastCarried": 44
+          "lastCarried": 43
         },
         "d3Rankings": {
           "label": "District 3 rankings",
+          "count": 2,
+          "partial": 0,
+          "lastTs": "2026-12-31T03:54:09.111Z",
+          "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
+        },
+        "manor": {
+          "label": "Manor Township",
           "count": 1,
           "partial": 0,
-          "lastTs": "2026-12-30T23:53:29.161Z",
-          "lastError": "Field Hockey: no ranking tables in the answer (challenge page?) | Boys Basketball: no ranking tables in the answer (challenge page?) | Girls Basketball: no rank"
+          "lastTs": "2026-12-31T03:54:09.111Z",
+          "lastError": "page 4: Request failed with status code 403 - partial harvest refused, last full set kept",
+          "lastCarried": 36
         }
       }
     }
   ],
-  "lastUpdated": "2026-12-31T02:53:18.129Z"
+  "lastUpdated": "2026-12-31T03:53:59.800Z"
 }

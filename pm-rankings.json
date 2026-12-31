@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-31T04:52:53.939Z",
- "triedAt": "2026-12-31T04:52:53.939Z",
+ "fetchedAt": "2026-12-31T07:53:13.409Z",
+ "triedAt": "2026-12-31T07:53:13.409Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -13,9 +13,9 @@
    "cls": "6A",
    "qualifiers": 16,
    "total": 32,
-   "pmRank": 15,
+   "pmRank": 16,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-30 10:45 pm",
+   "pageAsOf": "2026-12-31 12:15 am",
    "rows": [
     {
      "rank": 1,
@@ -23,7 +23,7 @@
      "w": 7,
      "l": 1,
      "t": 0,
-     "rating": 0.796484
+     "rating": 0.797531
     },
     {
      "rank": 2,
@@ -35,6 +35,14 @@
     },
     {
      "rank": 3,
+     "team": "Muhlenberg",
+     "w": 6,
+     "l": 2,
+     "t": 0,
+     "rating": 0.737591
+    },
+    {
+     "rank": 4,
      "team": "Spring Grove Area",
      "w": 9,
      "l": 1,
@@ -42,7 +50,7 @@
      "rating": 0.736712
     },
     {
-     "rank": 4,
+     "rank": 5,
      "team": "Chambersburg Area",
      "w": 7,
      "l": 2,
@@ -50,20 +58,12 @@
      "rating": 0.736511
     },
     {
-     "rank": 5,
-     "team": "Muhlenberg",
-     "w": 6,
-     "l": 2,
-     "t": 0,
-     "rating": 0.736411
-    },
-    {
      "rank": 6,
      "team": "Wilson (3)",
      "w": 7,
      "l": 3,
      "t": 0,
-     "rating": 0.728267
+     "rating": 0.729265
     },
     {
      "rank": 7,
@@ -71,7 +71,7 @@
      "w": 6,
      "l": 3,
      "t": 0,
-     "rating": 0.695484
+     "rating": 0.696669
     },
     {
      "rank": 8,
@@ -131,15 +131,23 @@
     },
     {
      "rank": 15,
+     "team": "Exeter Township",
+     "w": 5,
+     "l": 4,
+     "t": 0,
+     "rating": 0.653404
+    },
+    {
+     "rank": 16,
      "team": "Penn Manor",
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.639151,
+     "rating": 0.640405,
      "pm": true
     },
     {
-     "rank": 16,
+     "rank": 17,
      "team": "Conestoga Valley",
      "w": 4,
      "l": 4,
@@ -147,20 +155,12 @@
      "rating": 0.623803
     },
     {
-     "rank": 17,
-     "team": "Exeter Township",
-     "w": 4,
-     "l": 4,
-     "t": 0,
-     "rating": 0.623448
-    },
-    {
      "rank": 18,
      "team": "Cedar Cliff",
      "w": 4,
      "l": 4,
      "t": 0,
-     "rating": 0.622438
+     "rating": 0.623546
     },
     {
      "rank": 19,
@@ -168,7 +168,7 @@
      "w": 5,
      "l": 5,
      "t": 0,
-     "rating": 0.608336
+     "rating": 0.609548
     },
     {
      "rank": 20,
@@ -176,7 +176,7 @@
      "w": 4,
      "l": 6,
      "t": 0,
-     "rating": 0.570642
+     "rating": 0.571732
     },
     {
      "rank": 21,
@@ -232,7 +232,7 @@
      "w": 2,
      "l": 7,
      "t": 0,
-     "rating": 0.446812
+     "rating": 0.447891
     },
     {
      "rank": 28,
@@ -276,7 +276,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-31T04:52:53.939Z"
+   "asOf": "2026-12-31T07:53:13.409Z"
   },
   {
    "key": "Basketball - Girls",
@@ -527,7 +527,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-31T04:52:53.939Z"
+   "asOf": "2026-12-31T07:53:13.409Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -1042,7 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-31T04:52:53.939Z"
+   "asOf": "2026-12-31T07:53:13.409Z"
   }
  ]
 }

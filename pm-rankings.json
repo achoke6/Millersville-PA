@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
- "fetchedAt": "2026-12-31T19:53:03.019Z",
- "triedAt": "2026-12-31T19:53:03.019Z",
+ "fetchedAt": "2026-12-31T22:53:25.096Z",
+ "triedAt": "2026-12-31T22:53:25.096Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -15,7 +15,7 @@
    "total": 32,
    "pmRank": 17,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-31 2:52 pm",
+   "pageAsOf": "2026-12-31 3:58 pm",
    "rows": [
     {
      "rank": 1,
@@ -99,6 +99,14 @@
     },
     {
      "rank": 11,
+     "team": "Central Dauphin",
+     "w": 4,
+     "l": 3,
+     "t": 0,
+     "rating": 0.664224
+    },
+    {
+     "rank": 12,
      "team": "Red Lion",
      "w": 7,
      "l": 5,
@@ -106,20 +114,12 @@
      "rating": 0.66332
     },
     {
-     "rank": 12,
+     "rank": 13,
      "team": "William Penn",
      "w": 5,
      "l": 4,
      "t": 0,
      "rating": 0.662359
-    },
-    {
-     "rank": 13,
-     "team": "Central Dauphin",
-     "w": 4,
-     "l": 3,
-     "t": 0,
-     "rating": 0.660708
     },
     {
      "rank": 14,
@@ -276,7 +276,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-31T19:53:03.019Z"
+   "asOf": "2026-12-31T22:53:25.096Z"
   },
   {
    "key": "Basketball - Girls",
@@ -527,7 +527,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-31T19:53:03.019Z"
+   "asOf": "2026-12-31T22:53:25.096Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -1042,7 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2026-12-31T19:53:03.019Z"
+   "asOf": "2026-12-31T22:53:25.096Z"
   }
  ]
 }

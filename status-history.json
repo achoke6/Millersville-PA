@@ -4587,7 +4587,7 @@
     },
     {
       "date": "2027-01-01",
-      "ts": "2027-01-01T14:52:52.882Z",
+      "ts": "2027-01-01T15:52:56.677Z",
       "totalEvents": 1603,
       "sources": {
         "muAthletics": 330,
@@ -4622,13 +4622,13 @@
         "raneyCellars": "2027-01-07",
         "theBackyard": "2027-04-28"
       },
-      "runs": 11,
+      "runs": 12,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 11,
+          "count": 12,
           "partial": 0,
-          "lastTs": "2027-01-01T14:53:01.262Z",
+          "lastTs": "2027-01-01T15:57:33.207Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "phantomJamBase": {
@@ -4645,9 +4645,16 @@
           "lastTs": "2027-01-01T08:14:00.080Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
           "lastCarried": 40
+        },
+        "llStandings": {
+          "label": "LL League standings",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2027-01-01T15:57:33.207Z",
+          "lastError": "Baseball: fetch failed | Boys Lacrosse: fetch failed | Girls Lacrosse: fetch failed (+5 more)"
         }
       }
     }
   ],
-  "lastUpdated": "2027-01-01T14:52:52.882Z"
+  "lastUpdated": "2027-01-01T15:52:56.677Z"
 }

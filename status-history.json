@@ -4587,7 +4587,7 @@
     },
     {
       "date": "2027-01-01",
-      "ts": "2027-01-01T16:52:55.577Z",
+      "ts": "2027-01-01T17:53:02.675Z",
       "totalEvents": 1603,
       "sources": {
         "muAthletics": 330,
@@ -4622,13 +4622,13 @@
         "raneyCellars": "2027-01-07",
         "theBackyard": "2027-04-28"
       },
-      "runs": 14,
+      "runs": 15,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 14,
+          "count": 15,
           "partial": 0,
-          "lastTs": "2027-01-01T16:52:58.689Z",
+          "lastTs": "2027-01-01T17:53:24.136Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "phantomJamBase": {
@@ -4641,10 +4641,10 @@
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 1,
-          "lastTs": "2027-01-01T08:14:00.080Z",
-          "lastError": "Football: no schedule rows in the answer (challenge page?)",
-          "lastCarried": 40
+          "partial": 2,
+          "lastTs": "2027-01-01T17:53:24.136Z",
+          "lastError": "Football: timeout after 10s",
+          "lastCarried": 4
         },
         "llStandings": {
           "label": "LL League standings",
@@ -4652,9 +4652,16 @@
           "partial": 1,
           "lastTs": "2027-01-01T15:57:33.207Z",
           "lastError": "Baseball: fetch failed | Boys Lacrosse: fetch failed | Girls Lacrosse: fetch failed (+5 more)"
+        },
+        "d3Rankings": {
+          "label": "District 3 rankings",
+          "count": 0,
+          "partial": 1,
+          "lastTs": "2027-01-01T17:53:24.136Z",
+          "lastError": "Field Hockey: fetch failed"
         }
       }
     }
   ],
-  "lastUpdated": "2027-01-01T16:52:55.577Z"
+  "lastUpdated": "2027-01-01T17:53:02.675Z"
 }

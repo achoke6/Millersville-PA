@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the PIAA District 3 power-ranking pages. Do not hand-edit.",
  "fetchedAt": "2027-01-01T13:53:28.637Z",
- "triedAt": "2027-01-01T13:53:28.637Z",
+ "triedAt": "2027-01-01T17:53:11.505Z",
  "groups": [
   {
    "key": "Basketball - Boys",
@@ -15,7 +15,7 @@
    "total": 32,
    "pmRank": 17,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-31 3:58 pm",
+   "pageAsOf": "2027-01-01 11:46 am",
    "rows": [
     {
      "rank": 1,
@@ -55,7 +55,7 @@
      "w": 7,
      "l": 2,
      "t": 0,
-     "rating": 0.737595
+     "rating": 0.740176
     },
     {
      "rank": 6,
@@ -95,7 +95,7 @@
      "w": 3,
      "l": 2,
      "t": 0,
-     "rating": 0.665787
+     "rating": 0.668279
     },
     {
      "rank": 11,
@@ -103,7 +103,7 @@
      "w": 4,
      "l": 3,
      "t": 0,
-     "rating": 0.664224
+     "rating": 0.666823
     },
     {
      "rank": 12,
@@ -135,7 +135,7 @@
      "w": 6,
      "l": 5,
      "t": 0,
-     "rating": 0.65233
+     "rating": 0.653453
     },
     {
      "rank": 16,
@@ -160,7 +160,7 @@
      "w": 4,
      "l": 4,
      "t": 0,
-     "rating": 0.622963
+     "rating": 0.624039
     },
     {
      "rank": 19,
@@ -172,19 +172,19 @@
     },
     {
      "rank": 20,
+     "team": "Carlisle",
+     "w": 4,
+     "l": 4,
+     "t": 0,
+     "rating": 0.599897
+    },
+    {
+     "rank": 21,
      "team": "Hempfield (3)",
      "w": 4,
      "l": 6,
      "t": 0,
      "rating": 0.569137
-    },
-    {
-     "rank": 21,
-     "team": "Carlisle",
-     "w": 3,
-     "l": 4,
-     "t": 0,
-     "rating": 0.561486
     },
     {
      "rank": 22,
@@ -200,7 +200,7 @@
      "w": 4,
      "l": 5,
      "t": 0,
-     "rating": 0.553982
+     "rating": 0.555074
     },
     {
      "rank": 24,
@@ -208,7 +208,7 @@
      "w": 3,
      "l": 6,
      "t": 0,
-     "rating": 0.543474
+     "rating": 0.545533
     },
     {
      "rank": 25,
@@ -216,23 +216,23 @@
      "w": 2,
      "l": 6,
      "t": 0,
-     "rating": 0.513609
+     "rating": 0.515437
     },
     {
      "rank": 26,
+     "team": "Governor Mifflin",
+     "w": 2,
+     "l": 7,
+     "t": 0,
+     "rating": 0.449923
+    },
+    {
+     "rank": 27,
      "team": "Dallastown",
      "w": 2,
      "l": 8,
      "t": 0,
      "rating": 0.44905
-    },
-    {
-     "rank": 27,
-     "team": "Governor Mifflin",
-     "w": 2,
-     "l": 7,
-     "t": 0,
-     "rating": 0.448871
     },
     {
      "rank": 28,
@@ -256,7 +256,7 @@
      "w": 1,
      "l": 8,
      "t": 0,
-     "rating": 0.375424
+     "rating": 0.376388
     },
     {
      "rank": 31,
@@ -264,7 +264,7 @@
      "w": 1,
      "l": 8,
      "t": 0,
-     "rating": 0.347246
+     "rating": 0.348418
     },
     {
      "rank": 32,
@@ -272,11 +272,11 @@
      "w": 1,
      "l": 6,
      "t": 0,
-     "rating": 0.346605
+     "rating": 0.347986
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T13:53:28.637Z"
+   "asOf": "2027-01-01T17:53:11.505Z"
   },
   {
    "key": "Basketball - Girls",
@@ -290,7 +290,7 @@
    "total": 29,
    "pmRank": 12,
    "freeze": "Jan 27",
-   "pageAsOf": "2026-12-31 12:45 pm",
+   "pageAsOf": "2027-01-01 9:24 am",
    "rows": [
     {
      "rank": 1,
@@ -378,7 +378,7 @@
      "w": 5,
      "l": 3,
      "t": 0,
-     "rating": 0.665144
+     "rating": 0.663952
     },
     {
      "rank": 12,
@@ -527,7 +527,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T13:53:28.637Z"
+   "asOf": "2027-01-01T17:53:11.505Z"
   },
   {
    "key": "Wrestling - Boys",
@@ -1042,7 +1042,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T13:53:28.637Z"
+   "asOf": "2027-01-01T17:53:11.505Z"
   }
  ]
 }

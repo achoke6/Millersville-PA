@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:53:02.675Z",
+  "generatedAt": "2027-01-01T18:52:48.049Z",
   "totalEvents": 1603,
   "withDescription": 598,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2027-01-01T17:51:19.792Z"
+    "lastSyncAt": "2027-01-01T18:51:21.307Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2027-01-01T17:52:49.887Z"
+    "checkedAt": "2027-01-01T18:52:44.907Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,11 +182,8 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": false,
-    "failing": [
-      "pmResults.carried",
-      "standings.fetch"
-    ],
+    "ok": true,
+    "failing": [],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -265,20 +262,13 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": false,
-        "value": 4,
-        "carriedForward": 4,
-        "sources": [
-          "D3:Football"
-        ]
+        "ok": true,
+        "value": 0
       },
       {
         "key": "standings.fetch",
-        "ok": false,
-        "value": 1,
-        "sources": [
-          "District 3 rankings (last fetch failed)"
-        ]
+        "ok": true,
+        "value": 0
       }
     ]
   },
@@ -381,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2027-01-01T17:52:19.746Z",
+    "generatedAt": "2027-01-01T18:52:13.924Z",
     "toleranceMin": 15,
     "hudlEntries": 85,
     "teamsLeveled": 5,
@@ -553,10 +543,8 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 4,
-    "carriedFrom": [
-      "D3:Football"
-    ]
+    "carried": 0,
+    "carriedFrom": []
   },
   "standings": {
     "sources": [
@@ -578,9 +566,9 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2027-01-01T13:53:28.637Z",
-        "triedAt": "2027-01-01T17:53:11.505Z",
-        "lastFailed": true
+        "fetchedAt": "2027-01-01T18:52:53.750Z",
+        "triedAt": "2027-01-01T18:52:53.750Z",
+        "lastFailed": false
       },
       {
         "label": "PSAC standings",

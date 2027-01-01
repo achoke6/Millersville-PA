@@ -1,7 +1,7 @@
 {
  "_comment": "Scraper-generated (scripts/scrape.js) from the Lancaster-Lebanon League standings sheets. Do not hand-edit.",
- "fetchedAt": "2027-01-01T15:53:05.008Z",
- "triedAt": "2027-01-01T15:53:05.008Z",
+ "fetchedAt": "2027-01-01T21:53:20.842Z",
+ "triedAt": "2027-01-01T21:53:20.842Z",
  "groups": [
   {
    "label": "Cross Country",
@@ -84,7 +84,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Cross Country",
@@ -167,7 +167,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Field Hockey",
@@ -258,7 +258,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Football",
@@ -333,7 +333,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Golf",
@@ -400,7 +400,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Boys Soccer",
@@ -481,7 +481,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Girls Soccer",
@@ -552,7 +552,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Girls Tennis",
@@ -635,7 +635,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Girls Volleyball",
@@ -710,7 +710,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Boys Basketball",
@@ -777,7 +777,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Girls Basketball",
@@ -844,7 +844,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Bowling",
@@ -903,7 +903,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Swimming",
@@ -945,6 +945,14 @@
     },
     {
      "rank": 4,
+     "team": "Cedar Crest",
+     "vals": [
+      1,
+      1
+     ]
+    },
+    {
+     "rank": 5,
      "team": "Penn Manor",
      "vals": [
       1,
@@ -953,19 +961,11 @@
      "pm": true
     },
     {
-     "rank": 5,
-     "team": "Cedar Crest",
-     "vals": [
-      0,
-      1
-     ]
-    },
-    {
      "rank": 6,
      "team": "Ephrata",
      "vals": [
       0,
-      2
+      3
      ]
     },
     {
@@ -978,7 +978,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Swimming",
@@ -1021,7 +1021,7 @@
     },
     {
      "rank": 4,
-     "team": "Warwick",
+     "team": "Ephrata",
      "vals": [
       1,
       2
@@ -1029,15 +1029,15 @@
     },
     {
      "rank": 5,
-     "team": "Cedar Crest",
+     "team": "Warwick",
      "vals": [
-      0,
-      1
+      1,
+      2
      ]
     },
     {
      "rank": 6,
-     "team": "Ephrata",
+     "team": "Cedar Crest",
      "vals": [
       0,
       2
@@ -1053,7 +1053,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Boys Wrestling",
@@ -1120,7 +1120,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   },
   {
    "label": "Girls Wrestling",
@@ -1179,7 +1179,7 @@
     }
    ],
    "empty": false,
-   "asOf": "2027-01-01T15:53:05.008Z"
+   "asOf": "2027-01-01T21:53:20.842Z"
   }
  ]
 }

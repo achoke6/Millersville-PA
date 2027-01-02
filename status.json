@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:53:06.663Z",
+  "generatedAt": "2027-01-02T11:27:04.774Z",
   "totalEvents": 1592,
   "withDescription": 596,
   "withImage": 138,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2027-01-02T10:51:16.264Z"
+    "lastSyncAt": "2027-01-02T11:25:28.809Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2027-01-02T10:53:04.211Z"
+    "checkedAt": "2027-01-02T11:27:02.501Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,8 +182,10 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "pmResults.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
@@ -262,8 +264,18 @@
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 38,
+        "carriedForward": 38,
+        "sources": [
+          "D3:Soccer - Boys",
+          "D3:Soccer - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Field Hockey",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       },
       {
         "key": "standings.fetch",
@@ -371,7 +383,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2027-01-02T10:52:26.951Z",
+    "generatedAt": "2027-01-02T11:26:30.562Z",
     "toleranceMin": 15,
     "hudlEntries": 84,
     "teamsLeveled": 5,
@@ -543,8 +555,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 38,
+    "carriedFrom": [
+      "D3:Soccer - Boys",
+      "D3:Soccer - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Field Hockey",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   },
   "standings": {
     "sources": [
@@ -555,8 +575,8 @@
         "tables": 16,
         "withResults": 16,
         "carried": [],
-        "fetchedAt": "2027-01-02T04:53:16.642Z",
-        "triedAt": "2027-01-02T04:53:16.642Z",
+        "fetchedAt": "2027-01-02T11:27:13.232Z",
+        "triedAt": "2027-01-02T11:27:13.232Z",
         "lastFailed": false
       },
       {

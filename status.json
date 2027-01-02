@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T11:52:44.675Z",
-  "totalEvents": 1592,
-  "withDescription": 596,
+  "generatedAt": "2027-01-02T12:52:39.587Z",
+  "totalEvents": 1593,
+  "withDescription": 597,
   "withImage": 138,
-  "familyFriendly": 47,
+  "familyFriendly": 46,
   "interests": {
     "civic": 86,
     "greek": 10,
     "learn": 45,
-    "arts": 77,
+    "arts": 78,
     "music": 89,
     "causes": 23,
     "food": 105,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2027-01-02T11:51:18.488Z"
+    "lastSyncAt": "2027-01-02T12:51:17.317Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2027-01-02T11:52:42.365Z"
+    "checkedAt": "2027-01-02T12:52:36.864Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -182,13 +182,15 @@
     "standalone": 1
   },
   "sourceHealth": {
-    "ok": true,
-    "failing": [],
+    "ok": false,
+    "failing": [
+      "feeds.carried"
+    ],
     "checks": [
       {
         "key": "pennManorAthletics.horizonDays",
         "ok": true,
-        "value": 356,
+        "value": 355,
         "min": 45,
         "skipped": false
       },
@@ -257,8 +259,11 @@
       },
       {
         "key": "feeds.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 1,
+        "carriedForward": {
+          "muCalendar": 362
+        }
       },
       {
         "key": "pmResults.carried",
@@ -273,6 +278,13 @@
     ]
   },
   "recentlyAdded": [
+    {
+      "key": "Eckert Art Gallery Reception: “Unfolding”|2026-11-12T22:30:00.000Z",
+      "firstSeenAt": "2027-01-02T12:52:39.585Z",
+      "title": "Eckert Art Gallery Reception: “Unfolding”",
+      "source": "MU",
+      "date": "2026-11-12T22:30:00.000Z"
+    },
     {
       "key": "HEATED DANCE PARTY - The Ultimate Rivalry Night|2027-02-14T01:30:00.000Z",
       "firstSeenAt": "2027-01-01T16:40:24.452Z",
@@ -335,21 +347,13 @@
       "title": "Girls Varsity Basketball vs Oxford Area High School",
       "source": "PM",
       "date": "2026-12-30T20:00:00.000Z"
-    },
-    {
-      "key": "Trivia Night|2027-01-20T01:00:00.000Z",
-      "firstSeenAt": "2026-12-30T01:53:27.603Z",
-      "title": "Trivia Night",
-      "source": "Jack's Tavern",
-      "date": "2027-01-20T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "skippedByRule": {
-    "total": 375,
+    "total": 292,
     "reasons": {
       "pm-sub-varsity": 233,
-      "mu-calendar-athletics": 83,
       "camps-skipped": 29,
       "borough-collection": 13,
       "borough-reservation": 16,
@@ -357,21 +361,18 @@
     }
   },
   "gatedToStudents": {
-    "rows": 87,
-    "titles": 31,
+    "rows": 54,
+    "titles": 10,
     "rules": {
-      "default-closed": 51,
+      "default-closed": 27,
       "practice": 9,
       "academic-internal": 15,
-      "club-sports": 3,
-      "club-org": 5,
-      "club-keyword": 2,
-      "title-meeting-tabling": 2
+      "club-sports": 3
     },
-    "other": 77
+    "other": 110
   },
   "pmHudlCheck": {
-    "generatedAt": "2027-01-02T11:52:13.983Z",
+    "generatedAt": "2027-01-02T12:52:08.492Z",
     "toleranceMin": 15,
     "hudlEntries": 84,
     "teamsLeveled": 5,
@@ -566,8 +567,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2027-01-02T08:53:27.115Z",
-        "triedAt": "2027-01-02T08:53:27.115Z",
+        "fetchedAt": "2027-01-02T12:52:46.960Z",
+        "triedAt": "2027-01-02T12:52:46.960Z",
         "lastFailed": false
       },
       {
@@ -577,8 +578,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2027-01-02T08:53:27.115Z",
-        "triedAt": "2027-01-02T08:53:27.115Z",
+        "fetchedAt": "2027-01-02T12:52:46.960Z",
+        "triedAt": "2027-01-02T12:52:46.960Z",
         "lastFailed": false
       }
     ]

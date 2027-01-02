@@ -8,7 +8,74 @@
     "issued": "",
     "days": []
   },
-  "observations": [],
+  "observations": [
+    {
+      "time": "11:00",
+      "temp": "36",
+      "dewpoint": "33",
+      "rh": "87",
+      "windDir": "NNE",
+      "windSpeed": "8",
+      "precip": "0.00",
+      "visibility": "7.3",
+      "condition": "None"
+    },
+    {
+      "time": "10:00",
+      "temp": "35",
+      "dewpoint": "33",
+      "rh": "92",
+      "windDir": "NNE",
+      "windSpeed": "5",
+      "precip": "0.01",
+      "visibility": "4.1",
+      "condition": "Light Rain"
+    },
+    {
+      "time": "09:00",
+      "temp": "35",
+      "dewpoint": "33",
+      "rh": "92",
+      "windDir": "N",
+      "windSpeed": "5",
+      "precip": "0.00",
+      "visibility": "3.7",
+      "condition": "Light Rain Snow"
+    },
+    {
+      "time": "08:00",
+      "temp": "35",
+      "dewpoint": "32",
+      "rh": "90",
+      "windDir": "N",
+      "windSpeed": "5",
+      "precip": "0.00",
+      "visibility": "4.7",
+      "condition": "Light Rain"
+    },
+    {
+      "time": "07:00",
+      "temp": "36",
+      "dewpoint": "29",
+      "rh": "77",
+      "windDir": "N",
+      "windSpeed": "6",
+      "precip": "0.00",
+      "visibility": "9.7",
+      "condition": "None"
+    },
+    {
+      "time": "06:00",
+      "temp": "35",
+      "dewpoint": "28",
+      "rh": "75",
+      "windDir": "NNW",
+      "windSpeed": "3",
+      "precip": "0.00",
+      "visibility": "8.9",
+      "condition": "None"
+    }
+  ],
   "dailySummary": null,
   "discussion": {
     "headline": "major storm system to snarl travel leading up to christmas",
@@ -51,5 +118,5 @@
     }
   ],
   "sourceUrl": "https://www.millersville.edu/weathercenter/",
-  "updated": "2027-01-02T15:51:20.793Z"
+  "updated": "2027-01-02T16:51:23.498Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:53:45.815Z",
+  "generatedAt": "2027-01-02T16:52:49.249Z",
   "totalEvents": 1592,
   "withDescription": 596,
   "withImage": 138,
@@ -21,7 +21,7 @@
     "muAthletics": 325,
     "muCalendar": 159,
     "artsmu": 34,
-    "eckert": 0,
+    "eckert": 4,
     "campsAlumni": 8,
     "muGetInvolved": 353,
     "pennManor": 533,
@@ -47,7 +47,10 @@
       "earliest": "2026-12-04T22:00:00.000Z",
       "latest": "2027-06-04T22:30:00.000Z"
     },
-    "eckert": null,
+    "eckert": {
+      "earliest": "2026-10-15T21:30:00.000Z",
+      "latest": "2027-03-23T21:30:00.000Z"
+    },
     "campsAlumni": {
       "earliest": "2026-10-17T12:30:00.000Z",
       "latest": "2027-08-20T23:30:00.000Z"
@@ -102,7 +105,10 @@
       "newest": "2027-06-04",
       "daysSinceMoved": 58
     },
-    "eckert": null,
+    "eckert": {
+      "newest": "2027-03-23",
+      "daysSinceMoved": 26
+    },
     "campsAlumni": {
       "newest": "2027-08-20",
       "daysSinceMoved": 75
@@ -162,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2027-01-02T15:51:18.936Z"
+    "lastSyncAt": "2027-01-02T16:51:21.437Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2027-01-02T15:53:42.594Z"
+    "checkedAt": "2027-01-02T16:52:46.807Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -232,7 +238,8 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10
+        "min": 10,
+        "reusedBetweenFetches": 36
       },
       {
         "key": "muHudl.pairRatio",
@@ -364,7 +371,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2027-01-02T15:52:26.570Z",
+    "generatedAt": "2027-01-02T16:52:17.660Z",
     "toleranceMin": 15,
     "hudlEntries": 84,
     "teamsLeveled": 5,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T12:52:39.451Z",
+ "generatedAt": "2027-01-02T13:52:43.895Z",
  "scope": "upcoming mu-only rows (hidden from Locals), grouped by the classifier rule that gated them; repeats collapsed per title; club sports listed by ruling; non-classifier mu-only rows counted under other",
  "itemCap": 200,
  "order": [
@@ -28,8 +28,8 @@
  },
  "counts": {
   "default-closed": {
-   "rows": 27,
-   "titles": 5
+   "rows": 51,
+   "titles": 21
   },
   "practice": {
    "rows": 9,
@@ -42,6 +42,18 @@
   "club-sports": {
    "rows": 3,
    "titles": 3
+  },
+  "club-org": {
+   "rows": 5,
+   "titles": 2
+  },
+  "club-keyword": {
+   "rows": 2,
+   "titles": 2
+  },
+  "title-meeting-tabling": {
+   "rows": 2,
+   "titles": 1
   }
  },
  "items": {
@@ -56,6 +68,33 @@
     "link": "https://getinvolved.millersville.edu/event/12846242"
    },
    {
+    "title": "Winter Term - Classes End after last Final Exam",
+    "org": "Registrar's Office",
+    "source": "MU Calendar",
+    "next": "2027-01-17",
+    "count": 1,
+    "key": "Winter Term - Classes End after last Final Exam|2027-01-17T00:00:00",
+    "link": "https://www.millersville.edu/calendar/events/amj6xSV4Tk18IaeHso2i"
+   },
+   {
+    "title": "Martin Luther King, Jr. Day - No Classes, Limited Campus Operations",
+    "org": "Registrar's Office",
+    "source": "MU Calendar",
+    "next": "2027-01-18",
+    "count": 1,
+    "key": "Martin Luther King, Jr. Day - No Classes, Limited Campus Operations|2027-01-18T00:00:00",
+    "link": "https://www.millersville.edu/calendar/events/fsy07HDuw8cQsthn7hiN"
+   },
+   {
+    "title": "Spring Term - Classes Begin",
+    "org": "Registrar's Office",
+    "source": "MU Calendar",
+    "next": "2027-01-19",
+    "count": 1,
+    "key": "Spring Term - Classes Begin|2027-01-19T00:00:00",
+    "link": "https://www.millersville.edu/calendar/events/vF6J34AJQ9A4MtTHlMei"
+   },
+   {
     "title": "Wednesday Night Dinner",
     "org": "John Newman Association",
     "source": "GetInvolved",
@@ -63,6 +102,15 @@
     "count": 15,
     "key": "Wednesday Night Dinner|2027-01-20T23:00:00.000Z",
     "link": "https://getinvolved.millersville.edu/event/12398962"
+   },
+   {
+    "title": "LAST DAY to... Courses",
+    "org": "Registrar's Office",
+    "source": "MU Calendar",
+    "next": "2027-01-26",
+    "count": 1,
+    "key": "LAST DAY to... Courses|2027-01-26T00:00:00",
+    "link": "https://www.millersville.edu/calendar/events/f2QSup59L3Jl5yGKwU1D"
    },
    {
     "title": "\"The Black Swans of Millersville\" Documentary Screening and Discussion",
@@ -90,6 +138,114 @@
     "count": 1,
     "key": "UAB and Campus Rec Ski and Snow Boarding Trip|2027-02-11T18:30:00.000Z",
     "link": "https://getinvolved.millersville.edu/event/13022209"
+   },
+   {
+    "title": "Academic Resilience Speaker Series",
+    "org": "Exploratory Studies & Student Development",
+    "source": "MU Calendar",
+    "next": "2027-02-17",
+    "count": 3,
+    "key": "Academic Resilience Speaker Series|2027-02-17T15:00:00",
+    "link": "https://www.millersville.edu/calendar/events/amC8HY92OpYhV7yZmBkI"
+   },
+   {
+    "title": "Spring Recess - Begins at 7:00am",
+    "org": "Registrar's Office",
+    "source": "MU Calendar",
+    "next": "2027-03-08",
+    "count": 1,
+    "key": "Spring Recess - Begins at 7:00am|2027-03-08T00:00:00",
+    "link": "https://www.millersville.edu/calendar/events/bk31L5jwyFCixYsE0t5n"
+   },
+   {
+    "title": "Spring Recess",
+    "org": "Registrar's Office",
+    "source": "MU Calendar",
+    "next": "2027-03-09",
+    "count": 6,
+    "key": "Spring Recess|2027-03-09T00:00:00",
+    "link": "https://www.millersville.edu/calendar/events/oscaTt9HkCQfHpRFrsJp"
+   },
+   {
+    "title": "Spring Recess - Ends at 7:00am",
+    "org": "Registrar's Office",
+    "source": "MU Calendar",
+    "next": "2027-03-15",
+    "count": 1,
+    "key": "Spring Recess - Ends at 7:00am|2027-03-15T00:00:00",
+    "link": "https://www.millersville.edu/calendar/events/hk3MQTNMAQifEpgTRbI0"
+   },
+   {
+    "title": "Accepted Student Day",
+    "org": "Admissions",
+    "source": "MU Calendar",
+    "next": "2027-03-20",
+    "count": 2,
+    "key": "Accepted Student Day|2027-03-20T08:00:00",
+    "link": "https://www.millersville.edu/calendar/events/jWvW00stUOx6FTBxPx3O"
+   },
+   {
+    "title": "Sharing Perspectives & Insights: Career Panel Discussion",
+    "org": "The Career Center",
+    "source": "MU Calendar",
+    "next": "2027-04-08",
+    "count": 1,
+    "key": "Sharing Perspectives & Insights: Career Panel Discussion|2027-04-08T16:30:00",
+    "link": "https://www.millersville.edu/calendar/events/ErRJPbFlAMhCtgRSZvQc"
+   },
+   {
+    "title": "EPPIIC Journeys Celebration",
+    "org": "Advancement Department",
+    "source": "MU Calendar",
+    "next": "2027-04-27",
+    "count": 1,
+    "key": "EPPIIC Journeys Celebration|2027-04-27T17:00:00",
+    "link": "https://www.millersville.edu/calendar/events/kIXbE6UEDAZecbmfbRKq"
+   },
+   {
+    "title": "Mentorship Recruitment & Recognition Day",
+    "org": "The Career Center",
+    "source": "MU Calendar",
+    "next": "2027-04-28",
+    "count": 1,
+    "key": "Mentorship Recruitment & Recognition Day|2027-04-28T11:30:00",
+    "link": "https://www.millersville.edu/calendar/events/ngEoudInQ3aJX3b7wHWo"
+   },
+   {
+    "title": "Mentorship Recognition and Recruitment Day",
+    "org": "The Career Center",
+    "source": "MU Calendar",
+    "next": "2027-04-29",
+    "count": 1,
+    "key": "Mentorship Recognition and Recruitment Day|2027-04-29T11:30:00",
+    "link": "https://www.millersville.edu/calendar/events/pb30zgLEazMpcawPSjsl"
+   },
+   {
+    "title": "Spring Term - Last Day of Classes!",
+    "org": "Registrar's Office",
+    "source": "MU Calendar",
+    "next": "2027-05-03",
+    "count": 1,
+    "key": "Spring Term - Last Day of Classes!|2027-05-03T00:00:00",
+    "link": "https://www.millersville.edu/calendar/events/m51OcBXimZBD1KQfrRbE"
+   },
+   {
+    "title": "Finals Week and Evaluation Period (special class schedule)",
+    "org": "Registrar's Office",
+    "source": "MU Calendar",
+    "next": "2027-05-04",
+    "count": 1,
+    "key": "Finals Week and Evaluation Period (special class schedule)|2027-05-04T00:00:00",
+    "link": "https://www.millersville.edu/calendar/events/b1ClfRW7o4cpV4YqmLtV"
+   },
+   {
+    "title": "Graduate School Fair",
+    "org": "The Career Center",
+    "source": "MU Calendar",
+    "next": "2027-10-27",
+    "count": 1,
+    "key": "Graduate School Fair|2027-10-27T11:00:00",
+    "link": "https://www.millersville.edu/calendar/events/pcLxA33HGK8UY5qXf1La"
    }
   ],
   "practice": [
@@ -142,14 +298,65 @@
     "key": "'Ville Women's Club Basketball vs Bloomsburg University Doubleheader Games|2027-02-07T10:00:00",
     "link": "https://www.millersville.edu/calendar/events/Z6QdPT4cK9gPd00UPML8"
    }
+  ],
+  "club-org": [
+   {
+    "title": "FSL: AGC Carnival",
+    "org": "Campus Life",
+    "source": "MU Calendar",
+    "next": "2027-01-28",
+    "count": 1,
+    "key": "FSL: AGC Carnival|2027-01-28T17:00:00",
+    "link": "https://www.millersville.edu/calendar/events/eUVsSzcGUO2ZfloBSIs1"
+   },
+   {
+    "title": "Primary Recruitment",
+    "org": "Panhellenic Council",
+    "source": "MU Calendar",
+    "next": "2027-02-04",
+    "count": 4,
+    "key": "Primary Recruitment|2027-02-04T17:00:00",
+    "link": "https://www.millersville.edu/calendar/events/vcTS9QmeA6U4lSABDN8K"
+   }
+  ],
+  "club-keyword": [
+   {
+    "title": "Grade A Practice Interviews",
+    "org": "The Career Center",
+    "source": "MU Calendar",
+    "next": "2027-02-16",
+    "count": 1,
+    "key": "Grade A Practice Interviews|2027-02-16T15:00:00",
+    "link": "https://www.millersville.edu/calendar/events/uuRCc3cBfJKFC28os4JV"
+   },
+   {
+    "title": "Mental Health Matters",
+    "org": "Center for Health Education & Promotion",
+    "source": "MU Calendar",
+    "next": "2027-02-24",
+    "count": 1,
+    "key": "Mental Health Matters|2027-02-24T11:30:00",
+    "link": "https://www.millersville.edu/calendar/events/QChSjAs0u6oYC7KbpOSD"
+   }
+  ],
+  "title-meeting-tabling": [
+   {
+    "title": "FSL: New Member Meeting",
+    "org": "Campus Life",
+    "source": "MU Calendar",
+    "next": "2027-04-27",
+    "count": 2,
+    "key": "FSL: New Member Meeting|2027-04-27T17:00:00",
+    "link": "https://www.millersville.edu/calendar/events/YLkLblbgdSrqiYWTfe9Y"
+   }
   ]
  },
  "other": {
-  "total": 110,
+  "total": 77,
   "bySource": {
-   "MU Calendar / sheet": 34,
    "HUB": 47,
    "Jesus Dogs": 16,
+   "MU Calendar / sheet": 1,
    "The Backyard": 12,
    "Community": 1
   }

@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T12:52:39.587Z",
-  "totalEvents": 1593,
-  "withDescription": 597,
+  "generatedAt": "2027-01-02T13:52:44.019Z",
+  "totalEvents": 1592,
+  "withDescription": 596,
   "withImage": 138,
-  "familyFriendly": 46,
+  "familyFriendly": 47,
   "interests": {
     "civic": 86,
     "greek": 10,
     "learn": 45,
-    "arts": 78,
+    "arts": 77,
     "music": 89,
     "causes": 23,
     "food": 105,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2027-01-02T12:51:17.317Z"
+    "lastSyncAt": "2027-01-02T13:51:24.940Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2027-01-02T12:52:36.864Z"
+    "checkedAt": "2027-01-02T13:52:41.631Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -184,7 +184,7 @@
   "sourceHealth": {
     "ok": false,
     "failing": [
-      "feeds.carried"
+      "pmResults.carried"
     ],
     "checks": [
       {
@@ -259,16 +259,23 @@
       },
       {
         "key": "feeds.carried",
-        "ok": false,
-        "value": 1,
-        "carriedForward": {
-          "muCalendar": 362
-        }
+        "ok": true,
+        "value": 0
       },
       {
         "key": "pmResults.carried",
-        "ok": true,
-        "value": 0
+        "ok": false,
+        "value": 38,
+        "carriedForward": 38,
+        "sources": [
+          "D3:Soccer - Boys",
+          "D3:Soccer - Girls",
+          "D3:Volleyball - Girls",
+          "D3:Field Hockey",
+          "D3:Football",
+          "D3:Basketball - Boys",
+          "D3:Basketball - Girls"
+        ]
       },
       {
         "key": "standings.fetch",
@@ -278,13 +285,6 @@
     ]
   },
   "recentlyAdded": [
-    {
-      "key": "Eckert Art Gallery Reception: “Unfolding”|2026-11-12T22:30:00.000Z",
-      "firstSeenAt": "2027-01-02T12:52:39.585Z",
-      "title": "Eckert Art Gallery Reception: “Unfolding”",
-      "source": "MU",
-      "date": "2026-11-12T22:30:00.000Z"
-    },
     {
       "key": "HEATED DANCE PARTY - The Ultimate Rivalry Night|2027-02-14T01:30:00.000Z",
       "firstSeenAt": "2027-01-01T16:40:24.452Z",
@@ -347,13 +347,21 @@
       "title": "Girls Varsity Basketball vs Oxford Area High School",
       "source": "PM",
       "date": "2026-12-30T20:00:00.000Z"
+    },
+    {
+      "key": "Trivia Night|2027-01-20T01:00:00.000Z",
+      "firstSeenAt": "2026-12-30T01:53:27.603Z",
+      "title": "Trivia Night",
+      "source": "Jack's Tavern",
+      "date": "2027-01-20T01:00:00.000Z"
     }
   ],
-  "addedLastRun": 1,
+  "addedLastRun": 0,
   "skippedByRule": {
-    "total": 292,
+    "total": 375,
     "reasons": {
       "pm-sub-varsity": 233,
+      "mu-calendar-athletics": 83,
       "camps-skipped": 29,
       "borough-collection": 13,
       "borough-reservation": 16,
@@ -361,18 +369,21 @@
     }
   },
   "gatedToStudents": {
-    "rows": 54,
-    "titles": 10,
+    "rows": 87,
+    "titles": 31,
     "rules": {
-      "default-closed": 27,
+      "default-closed": 51,
       "practice": 9,
       "academic-internal": 15,
-      "club-sports": 3
+      "club-sports": 3,
+      "club-org": 5,
+      "club-keyword": 2,
+      "title-meeting-tabling": 2
     },
-    "other": 110
+    "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2027-01-02T12:52:08.492Z",
+    "generatedAt": "2027-01-02T13:52:13.863Z",
     "toleranceMin": 15,
     "hudlEntries": 84,
     "teamsLeveled": 5,
@@ -544,8 +555,16 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 0,
-    "carriedFrom": []
+    "carried": 38,
+    "carriedFrom": [
+      "D3:Soccer - Boys",
+      "D3:Soccer - Girls",
+      "D3:Volleyball - Girls",
+      "D3:Field Hockey",
+      "D3:Football",
+      "D3:Basketball - Boys",
+      "D3:Basketball - Girls"
+    ]
   },
   "standings": {
     "sources": [

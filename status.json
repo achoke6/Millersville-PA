@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T14:52:38.622Z",
+  "generatedAt": "2027-01-02T15:53:45.815Z",
   "totalEvents": 1592,
   "withDescription": 596,
   "withImage": 138,
@@ -21,7 +21,7 @@
     "muAthletics": 325,
     "muCalendar": 159,
     "artsmu": 34,
-    "eckert": 4,
+    "eckert": 0,
     "campsAlumni": 8,
     "muGetInvolved": 353,
     "pennManor": 533,
@@ -47,10 +47,7 @@
       "earliest": "2026-12-04T22:00:00.000Z",
       "latest": "2027-06-04T22:30:00.000Z"
     },
-    "eckert": {
-      "earliest": "2026-10-15T21:30:00.000Z",
-      "latest": "2027-03-23T21:30:00.000Z"
-    },
+    "eckert": null,
     "campsAlumni": {
       "earliest": "2026-10-17T12:30:00.000Z",
       "latest": "2027-08-20T23:30:00.000Z"
@@ -105,10 +102,7 @@
       "newest": "2027-06-04",
       "daysSinceMoved": 58
     },
-    "eckert": {
-      "newest": "2027-03-23",
-      "daysSinceMoved": 26
-    },
+    "eckert": null,
     "campsAlumni": {
       "newest": "2027-08-20",
       "daysSinceMoved": 75
@@ -168,13 +162,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2027-01-02T14:51:21.208Z"
+    "lastSyncAt": "2027-01-02T15:51:18.936Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2027-01-02T14:52:36.051Z"
+    "checkedAt": "2027-01-02T15:53:42.594Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -238,8 +232,7 @@
         "key": "manor.count",
         "ok": true,
         "value": 36,
-        "min": 10,
-        "reusedBetweenFetches": 36
+        "min": 10
       },
       {
         "key": "muHudl.pairRatio",
@@ -371,7 +364,7 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2027-01-02T14:52:08.207Z",
+    "generatedAt": "2027-01-02T15:52:26.570Z",
     "toleranceMin": 15,
     "hudlEntries": 84,
     "teamsLeveled": 5,
@@ -393,7 +386,7 @@
     ]
   },
   "pmResults": {
-    "played": 94,
+    "played": 95,
     "withResult": 53,
     "teams": [
       {
@@ -434,6 +427,15 @@
         "lastPlayed": "2026-12-28"
       },
       {
+        "team": "Girls Wrestling",
+        "played": 7,
+        "withResult": 5,
+        "sources": {
+          "PA-Wrestling": 5
+        },
+        "lastPlayed": "2027-01-02"
+      },
+      {
         "team": "Girls Soccer",
         "played": 6,
         "withResult": 4,
@@ -441,15 +443,6 @@
           "District 3": 4
         },
         "lastPlayed": "2026-10-27"
-      },
-      {
-        "team": "Girls Wrestling",
-        "played": 6,
-        "withResult": 5,
-        "sources": {
-          "PA-Wrestling": 5
-        },
-        "lastPlayed": "2026-12-22"
       },
       {
         "team": "Boys Bowling",
@@ -566,8 +559,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2027-01-02T12:52:46.960Z",
-        "triedAt": "2027-01-02T12:52:46.960Z",
+        "fetchedAt": "2027-01-02T15:53:52.423Z",
+        "triedAt": "2027-01-02T15:53:52.423Z",
         "lastFailed": false
       },
       {
@@ -577,8 +570,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2027-01-02T12:52:46.960Z",
-        "triedAt": "2027-01-02T12:52:46.960Z",
+        "fetchedAt": "2027-01-02T15:53:52.423Z",
+        "triedAt": "2027-01-02T15:53:52.423Z",
         "lastFailed": false
       }
     ]

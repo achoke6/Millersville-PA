@@ -401,9 +401,9 @@
   },
   {
     "name": "Club Tennis",
-    "category": "Sporting",
+    "category": "Service",
     "categories": [
-      "Sporting"
+      "Service"
     ],
     "shortName": "",
     "id": ""
@@ -861,10 +861,12 @@
   },
   {
     "name": "Identity Based Organization Council",
-    "category": "",
-    "categories": [],
+    "category": "Identity-Based",
+    "categories": [
+      "Identity-Based"
+    ],
     "shortName": "IBOC",
-    "id": ""
+    "id": "iboc"
   },
   {
     "name": "Inter-Fraternity Council",
@@ -1868,9 +1870,9 @@
   },
   {
     "name": "Women's Club Soccer",
-    "category": "Service",
+    "category": "Competition",
     "categories": [
-      "Service"
+      "Competition"
     ],
     "shortName": "Women's Club Soccer",
     "id": ""

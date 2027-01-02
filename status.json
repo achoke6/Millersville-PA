@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T23:53:02.201Z",
-  "totalEvents": 1603,
-  "withDescription": 598,
+  "generatedAt": "2027-01-02T00:53:01.287Z",
+  "totalEvents": 1592,
+  "withDescription": 596,
   "withImage": 138,
   "familyFriendly": 47,
   "interests": {
-    "music": 90,
     "civic": 86,
     "greek": 10,
     "learn": 45,
     "arts": 77,
+    "music": 89,
     "causes": 23,
     "food": 105,
     "crafts": 12,
@@ -18,13 +18,13 @@
   },
   "eventsToday": 2,
   "sources": {
-    "muAthletics": 330,
-    "muCalendar": 160,
+    "muAthletics": 325,
+    "muCalendar": 159,
     "artsmu": 34,
     "eckert": 4,
     "campsAlumni": 8,
-    "muGetInvolved": 354,
-    "pennManor": 537,
+    "muGetInvolved": 353,
+    "pennManor": 533,
     "borough": 44,
     "vfw": 7,
     "phantomPower": 18,
@@ -32,15 +32,15 @@
     "manor": 36,
     "raneyCellars": 4,
     "theBackyard": 19,
-    "muHudlBroadcasts": 106
+    "muHudlBroadcasts": 103
   },
   "sourceDateRanges": {
     "muAthletics": {
-      "earliest": "2026-10-03T12:30:00.000Z",
+      "earliest": "2026-10-04T04:00:00.000Z",
       "latest": "2027-11-13T17:00:00.000Z"
     },
     "muCalendar": {
-      "earliest": "2026-10-03T19:30:00.000Z",
+      "earliest": "2026-10-06T18:00:00.000Z",
       "latest": "2027-11-11T18:00:00.000Z"
     },
     "artsmu": {
@@ -56,11 +56,11 @@
       "latest": "2027-08-20T23:30:00.000Z"
     },
     "muGetInvolved": {
-      "earliest": "2026-10-03T11:30:00.000Z",
+      "earliest": "2026-10-04T11:00:00.000Z",
       "latest": "2027-10-27T11:00:00.000Z"
     },
     "pennManor": {
-      "earliest": "2026-10-03T14:00:00.000Z",
+      "earliest": "2026-10-05T21:00:00.000Z",
       "latest": "2027-12-24T00:30:00.000Z"
     },
     "borough": {
@@ -151,11 +151,11 @@
     }
   },
   "sports": {
-    "total": 767,
-    "scored": 133,
-    "wins": 76,
-    "losses": 52,
-    "ties": 5
+    "total": 758,
+    "scored": 126,
+    "wins": 74,
+    "losses": 48,
+    "ties": 4
   },
   "registrations": {
     "open": 2,
@@ -168,13 +168,13 @@
     "pendingPast": 16,
     "pendingBySource": {},
     "stalePast": 47,
-    "lastSyncAt": "2027-01-01T23:51:27.614Z"
+    "lastSyncAt": "2027-01-02T00:51:27.815Z"
   },
   "submissionsQueue": {
     "pendingFuture": 0,
     "pendingPast": 0,
     "approved": 4,
-    "checkedAt": "2027-01-01T23:52:59.653Z"
+    "checkedAt": "2027-01-02T00:52:58.958Z"
   },
   "artsmuMerge": {
     "fetched": 34,
@@ -218,14 +218,14 @@
       {
         "key": "pennManorAthletics.count",
         "ok": true,
-        "value": 437,
+        "value": 433,
         "min": 150,
         "skipped": false
       },
       {
         "key": "muAthletics.count",
         "ok": true,
-        "value": 330,
+        "value": 325,
         "min": 100,
         "skipped": false
       },
@@ -246,16 +246,16 @@
       {
         "key": "muHudl.pairRatio",
         "ok": true,
-        "matched": 106,
-        "inWindow": 117,
-        "value": 0.91,
+        "matched": 103,
+        "inWindow": 114,
+        "value": 0.9,
         "min": 0.5
       },
       {
         "key": "pmHudl.matched",
         "ok": true,
         "matched": 35,
-        "withBroadcasts": 40
+        "withBroadcasts": 39
       },
       {
         "key": "feeds.carried",
@@ -265,8 +265,8 @@
       {
         "key": "pmResults.carried",
         "ok": false,
-        "value": 40,
-        "carriedForward": 40,
+        "value": 38,
+        "carriedForward": 38,
         "sources": [
           "D3:Soccer - Boys",
           "D3:Soccer - Girls",
@@ -358,10 +358,10 @@
   ],
   "addedLastRun": 0,
   "skippedByRule": {
-    "total": 379,
+    "total": 375,
     "reasons": {
-      "pm-sub-varsity": 234,
-      "mu-calendar-athletics": 86,
+      "pm-sub-varsity": 233,
+      "mu-calendar-athletics": 83,
       "camps-skipped": 29,
       "borough-collection": 13,
       "borough-reservation": 16,
@@ -383,9 +383,9 @@
     "other": 77
   },
   "pmHudlCheck": {
-    "generatedAt": "2027-01-01T23:52:24.891Z",
+    "generatedAt": "2027-01-02T00:52:27.407Z",
     "toleranceMin": 15,
-    "hudlEntries": 85,
+    "hudlEntries": 84,
     "teamsLeveled": 5,
     "checked": 20,
     "agree": 19,
@@ -405,8 +405,8 @@
     ]
   },
   "pmResults": {
-    "played": 96,
-    "withResult": 55,
+    "played": 94,
+    "withResult": 53,
     "teams": [
       {
         "team": "Girls Field Hockey",
@@ -447,15 +447,6 @@
       },
       {
         "team": "Girls Soccer",
-        "played": 7,
-        "withResult": 5,
-        "sources": {
-          "District 3": 5
-        },
-        "lastPlayed": "2026-10-27"
-      },
-      {
-        "team": "Boys Soccer",
         "played": 6,
         "withResult": 4,
         "sources": {
@@ -488,6 +479,15 @@
           "Hudl": 1
         },
         "lastPlayed": "2026-11-06"
+      },
+      {
+        "team": "Boys Soccer",
+        "played": 5,
+        "withResult": 3,
+        "sources": {
+          "District 3": 3
+        },
+        "lastPlayed": "2026-10-27"
       },
       {
         "team": "Girls Bowling",
@@ -555,7 +555,7 @@
         "lastPlayed": "2026-12-17"
       }
     ],
-    "carried": 40,
+    "carried": 38,
     "carriedFrom": [
       "D3:Soccer - Boys",
       "D3:Soccer - Girls",
@@ -597,8 +597,8 @@
         "tables": 3,
         "withResults": 3,
         "carried": [],
-        "fetchedAt": "2027-01-01T20:54:07.424Z",
-        "triedAt": "2027-01-01T20:54:07.424Z",
+        "fetchedAt": "2027-01-02T00:53:04.777Z",
+        "triedAt": "2027-01-02T00:53:04.777Z",
         "lastFailed": false
       }
     ]

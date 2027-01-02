@@ -4587,16 +4587,16 @@
     },
     {
       "date": "2027-01-01",
-      "ts": "2027-01-01T23:53:02.201Z",
-      "totalEvents": 1603,
+      "ts": "2027-01-02T00:53:01.287Z",
+      "totalEvents": 1592,
       "sources": {
-        "muAthletics": 330,
-        "muCalendar": 160,
+        "muAthletics": 325,
+        "muCalendar": 159,
         "artsmu": 34,
         "eckert": 4,
         "campsAlumni": 8,
-        "muGetInvolved": 354,
-        "pennManor": 537,
+        "muGetInvolved": 353,
+        "pennManor": 533,
         "borough": 44,
         "vfw": 7,
         "phantomPower": 18,
@@ -4604,7 +4604,7 @@
         "manor": 36,
         "raneyCellars": 4,
         "theBackyard": 19,
-        "muHudlBroadcasts": 106
+        "muHudlBroadcasts": 103
       },
       "newestDates": {
         "muAthletics": "2027-11-13",
@@ -4622,29 +4622,29 @@
         "raneyCellars": "2027-01-07",
         "theBackyard": "2027-04-28"
       },
-      "runs": 22,
+      "runs": 23,
       "misses": {
         "paWrestling": {
           "label": "PA-Wrestling (Penn Manor wrestling)",
-          "count": 22,
+          "count": 23,
           "partial": 0,
-          "lastTs": "2027-01-01T23:53:10.930Z",
+          "lastTs": "2027-01-02T00:53:06.039Z",
           "lastError": "Boys: relay HTTP 502 (pa-wrestling.com answered 403) | Girls: relay HTTP 502 (pa-wrestling.com answered 403)"
         },
         "phantomJamBase": {
           "label": "Phantom Power (JamBase listing)",
           "count": 0,
-          "partial": 2,
-          "lastTs": "2027-01-01T23:53:10.930Z",
+          "partial": 3,
+          "lastTs": "2027-01-02T00:53:06.039Z",
           "lastError": "HTTP 403 [kept 6 show(s)]"
         },
         "district3": {
           "label": "District 3 results",
           "count": 0,
-          "partial": 3,
-          "lastTs": "2027-01-01T23:53:10.930Z",
+          "partial": 4,
+          "lastTs": "2027-01-02T00:53:06.039Z",
           "lastError": "Football: no schedule rows in the answer (challenge page?)",
-          "lastCarried": 40
+          "lastCarried": 38
         },
         "llStandings": {
           "label": "LL League standings",
@@ -4663,5 +4663,5 @@
       }
     }
   ],
-  "lastUpdated": "2027-01-01T23:53:02.201Z"
+  "lastUpdated": "2027-01-02T00:53:01.287Z"
 }
